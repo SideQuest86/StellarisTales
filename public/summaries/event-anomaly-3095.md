@@ -32,6 +32,38 @@ After 3101, 3102 / 3103 are 50/50; after 3097, 3098 / 3099 are 50/50 (only for a
 
 Several event names contain [Root.GetSpeciesAdj] and follow the captives' species; in 3103 dialogue option a only shows a reply and option b ends.
 
+## 多普勒效应 / Doppler Effect
+
+### 如何开始 How it starts
+
+- 3级异常，权重3；仅在有毒/寒冷贫瘠/贫瘠/冰冻/核毁行星上，且所有者拥有旗标birth_of_piracy、不是群体意识时生成。  
+  Level-3 anomaly, weight 3; only on toxic/cold barren/barren/frozen/nuked planets whose owner has the birth_of_piracy flag and is not gestalt consciousness.
+
+### 剧情脉络 Story outline
+
+- 单一结局3090“赎金客：紧急浮标”（研究）→EMERGENCY_BUOY_PROJECT→3091：a联络→3092，b关闭。  
+  Single outcome 3090 (research) → EMERGENCY_BUOY_PROJECT → 3091: a contacts the captives → 3092, b shuts it down.
+- 3092：b拒绝救援→3093结束；c救援→3094→赎金客事件链（ransomeer_chain）。  
+  3092: b refuses → 3093 (end); c agrees → 3094 → the Ransomeers event chain (ransomeer_chain).
+
+### 分支与结局 Branches and outcomes
+
+- 结局：3093拒绝救援，或进入赎金客事件链。  
+  Endings: 3093 (abandoned) or the Ransomeers chain.
+
+### 条件与文明差异 Conditions and variants
+
+- 必须已触发“海盗诞生”旗标。  
+  Requires the birth_of_piracy flag.
+
+### 审阅记录 Review notes
+
+- 审阅 Review：2026-10-13（c3b-exploration）· 已审阅 Reviewed
+- 来源 Sources：`common/anomalies/01_anomaly_categories.txt:1070-1096` · `events/anomaly_events_2.txt` · `common/event_chains/`
+- 已对照类别脚本与树；赎金客事件链本身不属于本故事。  
+  Compared category script and tree; the Ransomeers chain itself is outside this story.
+- 覆盖 Coverage：全部8个文档。 / All 8 docs.
+
 ## 审阅记录 Review notes
 
 - 审阅 Reviewed：2026-10-13（已审阅 reviewed）
@@ -39,3 +71,5 @@ Several event names contain [Root.GetSpeciesAdj] and follow the captives' specie
 已核对 anomaly.3094–3105 与三个 on_action 钩子（983 进入、1577 他人击毁、1630 自己击毁）。修正：草稿把“进入系统”“他人击毁”“自己击毁”作为三个互不相连的故事；现合为一个以事件链“星际绑架者”为起点的故事，用审阅连接还原三种进展，并加互斥组。前半段（浮标、SOS、俘虏通话、链开启）属于 c3b 的 anomaly-uhb-buoy-cat。
 
 Checked anomaly.3094-3105 and the three on_action hooks (983 entering, 1577 destroyed by another, 1630 destroyed by you). Correction: the draft treated 'entering the system', 'destroyed by another' and 'destroyed by you' as three unconnected stories; they are now one story starting from the chain "The Ransomeers" with reviewed links restoring the three paths, plus exclusive groups. The first half (buoy, SOS, captive talk, chain start) belongs to c3b's anomaly-uhb-buoy-cat.
+- 2026-12-09 并入「多普勒效应」（原 `anomaly-uhb-buoy-cat`）。
+  2026-12-09 merged in "Doppler Effect" (formerly `anomaly-uhb-buoy-cat`).

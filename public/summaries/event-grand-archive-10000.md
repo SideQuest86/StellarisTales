@@ -25,6 +25,32 @@ Two kill lines: destroying an Elder Tiyanki or a Voidspawn fires 10055 / 10075 (
 
 - 必须拥有大档案馆DLC与“先进可控变异”（tech_controlled_mutations_2）。 Requires the Grand Archive DLC and Advanced Controlled Mutations.
 
+## 人工繁育 / Artificial Breeding
+
+### 如何开始 How it starts
+
+on_fauna_captured（common/on_actions/00_on_actions.txt:5461-5466）触发隐藏事件 grand_archive.9955（events/grand_archive_events.txt:8232-8251）：原始召唤起源的国家首次俘获太空生物（primal_calling_first_capture_insight）→ 9960。
+On the first fauna capture of a Primal Calling empire, hidden 9955 fires 9960.
+
+### 剧情脉络 Story outline
+
+9960 “人工繁育”：唯一选项；获得“异种克隆”科技选项或 25% 进度（tech_alien_cloning，社会研究）。
+9960: a single option that gives tech_alien_cloning a 25% push.
+
+### 分支与结局 Branches and outcomes
+
+- 无分支；首次克隆、首次接触太空生物各有类似的科技启示（9970、9950，隐藏或属原始召唤故事）。 Sibling insights 9950 (first contact) and 9970 (first cloning).
+
+### 条件与文明差异 Conditions and variants
+
+- 仅原始召唤起源。 Primal Calling only.
+
+### 审阅记录 Review notes
+
+- 审阅 Reviewed 2026-10-13
+- 来源 Sources：events/grand_archive_events.txt, common/on_actions/00_on_actions.txt
+- 已核对 Checked：9955、9960、9970。
+
 ## 审阅记录 Review notes
 
 - 审阅 Reviewed 2026-10-13
@@ -32,3 +58,5 @@ Two kill lines: destroying an Elder Tiyanki or a Voidspawn fires 10055 / 10075 (
 - 已核对 Checked：grand_archive.10000-10080 的触发、阈值与调用的 on_action；inline_script unique_mutation_trigger_check_case。
 - 更正 Corrections：原先 10000、10055、10075 分成三个故事，现并为同一系列；结构（触发→项目→科技）本就正确。
   The three stories are merged into one series; the compiled trigger->project->tech structure was already right.
+- 2026-12-09 并入「人工繁育」（原 `event-grand-archive-9955`）。
+  2026-12-09 merged in "Artificial Breeding" (formerly `event-grand-archive-9955`).

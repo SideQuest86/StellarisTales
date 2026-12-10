@@ -12,7 +12,27 @@
   },
   "sources": [
    "events/planet_destruction_events.txt:20-440",
-   "common/on_actions/01_planet_destruction.txt:14-25"
+   "common/on_actions/01_planet_destruction.txt:14-25",
+   "events/planet_destruction_events.txt:522-784",
+   "common/on_actions/01_planet_destruction.txt:36-45",
+   "events/planet_destruction_events.txt:784-1110",
+   "common/on_actions/01_planet_destruction.txt:56-58",
+   "events/planet_destruction_events.txt:1112-1377",
+   "common/on_actions/01_planet_destruction.txt:73-75",
+   "events/planet_destruction_events.txt:1379-1633",
+   "common/on_actions/01_planet_destruction.txt:90-93",
+   "events/planet_destruction_events.txt:1877-2215",
+   "common/on_actions/01_planet_destruction.txt:124-127",
+   "events/planet_destruction_events.txt:2267-2578",
+   "common/on_actions/01_planet_destruction.txt:146-150",
+   "events/planet_destruction_events.txt:2580-2965",
+   "common/on_actions/01_planet_destruction.txt:165-167",
+   "events/planet_destruction_events.txt:2967-3140",
+   "common/on_actions/01_planet_destruction.txt:182 on_destroy_planet_with_PLANET_KILLER_MAW",
+   "events/planet_destruction_events.txt:49-57",
+   "events/infernals_1_events.txt:468-520",
+   "common/on_actions/01_planet_destruction.txt:194-199 on_destroy_planet_with_PLANET_KILLER_SMELTER",
+   "events/planet_destruction_events.txt:2967-3093"
   ],
   "uncertain": [],
   "guide": "public/summaries/event-planet-destruction-100.md"
@@ -40,6 +60,22 @@
    "From.GetPlanetMoon": {
     "zh": "生态圈",
     "en": "ecosphere"
+   },
+   "From.GetName": {
+    "zh": "这颗星球",
+    "en": "this planet",
+    "note": {
+     "zh": "游戏里这里会出现这颗星球的名称。",
+     "en": "In the game, the name of this planet appears here."
+    }
+   },
+   "FromFrom.Owner.GetName": {
+    "zh": "那个帝国",
+    "en": "the other empire",
+    "note": {
+     "zh": "游戏里这里会出现摧毁这颗星球的帝国名称。",
+     "en": "In the game, the name of the empire that destroyed this planet appears here."
+    }
    }
   },
   "planet_destruction.101": {
@@ -53,6 +89,167 @@
     "zh": "巨像",
     "en": "colossus"
    }
+  },
+  "planet_destruction.210": {
+   "From.GetStarName": {
+    "zh": "这个",
+    "en": "this system"
+   },
+   "From.From.GetName": {
+    "zh": "那座巨构",
+    "en": "the megastructure",
+    "note": {
+     "zh": "游戏里这里会出现发出光束的巨构名称。",
+     "en": "In the game, the name of the megastructure firing the beam appears here."
+    }
+   },
+   "From.GetName": {
+    "zh": "这颗星球",
+    "en": "this planet",
+    "note": {
+     "zh": "游戏里这里会出现这颗星球的名称。",
+     "en": "In the game, the name of this planet appears here."
+    }
+   }
+  },
+  "planet_destruction.301": {
+   "From.From.GetName": {
+    "zh": "那座巨构",
+    "en": "the megastructure",
+    "note": {
+     "zh": "游戏里这里会出现执行灭杀的巨构名称。",
+     "en": "In the game, the name of the megastructure carrying out the sweep appears here."
+    }
+   },
+   "From.GetName": {
+    "zh": "这颗星球",
+    "en": "this planet",
+    "note": {
+     "zh": "游戏里这里会出现这颗星球的名称。",
+     "en": "In the game, the name of this planet appears here."
+    }
+   }
+  },
+  "planet_destruction.401": {
+   "From.From.GetName": {
+    "zh": "那座巨构",
+    "en": "the megastructure",
+    "note": {
+     "zh": "游戏里这里会出现发出灵能射线的巨构名称。",
+     "en": "In the game, the name of the megastructure emitting the psionic ray appears here."
+    }
+   },
+   "From.GetName": {
+    "zh": "这颗星球",
+    "en": "this planet",
+    "note": {
+     "zh": "游戏里这里会出现这颗星球的名称。",
+     "en": "In the game, the name of this planet appears here."
+    }
+   }
+  },
+  "planet_destruction.501": {
+   "From.From.GetName": {
+    "zh": "那座巨构",
+    "en": "the megastructure",
+    "note": {
+     "zh": "游戏里这里会出现部署纳米机器人的巨构名称。",
+     "en": "In the game, the name of the megastructure that deployed the nanobots appears here."
+    }
+   },
+   "From.GetName": {
+    "zh": "这颗星球",
+    "en": "this planet",
+    "note": {
+     "zh": "游戏里这里会出现这颗星球的名称。",
+     "en": "In the game, the name of this planet appears here."
+    }
+   }
+  },
+  "planet_destruction.701": {
+   "From.GetName": {
+    "zh": "这颗星球",
+    "en": "this planet",
+    "note": {
+     "zh": "游戏里这里会出现这颗星球的名称。",
+     "en": "In the game, the name of this planet appears here."
+    }
+   },
+   "FromFrom.GetName": {
+    "zh": "那座巨构",
+    "en": "the megastructure",
+    "note": {
+     "zh": "游戏里这里会出现倾泻水柱的巨构名称。",
+     "en": "In the game, the name of the megastructure releasing the water column appears here."
+    }
+   }
+  },
+  "planet_destruction.801": {
+   "From.GetName": {
+    "zh": "这颗星球",
+    "en": "this planet",
+    "note": {
+     "zh": "游戏里这里会出现这颗星球的名称。",
+     "en": "In the game, the name of this planet appears here."
+    }
+   },
+   "FromFrom.GetName": {
+    "zh": "那座巨构",
+    "en": "the megastructure",
+    "note": {
+     "zh": "游戏里这里会出现释放毒流的巨构名称。",
+     "en": "In the game, the name of the megastructure releasing the toxic stream appears here."
+    }
+   }
+  },
+  "planet_destruction.901": {
+   "From.GetName": {
+    "zh": "这颗星球",
+    "en": "this planet",
+    "note": {
+     "zh": "游戏里这里会出现这颗星球的名称。",
+     "en": "In the game, the name of this planet appears here."
+    }
+   },
+   "FromFrom.GetName": {
+    "zh": "那座巨构",
+    "en": "the megastructure",
+    "note": {
+     "zh": "游戏里这里会出现发出意识清除光束的巨构名称。",
+     "en": "In the game, the name of the megastructure firing the mind-wiping beam appears here."
+    }
+   }
   }
+ },
+ "absorbed": [
+  "event-planet-destruction-200",
+  "event-planet-destruction-300",
+  "event-planet-destruction-400",
+  "event-planet-destruction-500",
+  "event-planet-destruction-700",
+  "event-planet-destruction-800",
+  "event-planet-destruction-900",
+  "event-planet-destruction-1005",
+  "event-infernals-36"
+ ],
+ "family": {
+  "title": {
+   "zh": "行星毁灭",
+   "en": "Planet Destruction"
+  },
+  "category": "stories",
+  "start": "planet_destruction.102",
+  "members": [
+   "planet_destruction.100",
+   "planet_destruction.200",
+   "planet_destruction.300",
+   "planet_destruction.400",
+   "planet_destruction.500",
+   "planet_destruction.700",
+   "planet_destruction.800",
+   "planet_destruction.900",
+   "planet_destruction.1005",
+   "infernals.36"
+  ]
  }
 }

@@ -151,7 +151,8 @@
    "events/utopia_on_action_events.txt",
    "common/special_projects/00_projects_utopia.txt",
    "common/situations/08_machine_age_situations.txt",
-   "events/machine_age_situation_events_2.txt"
+   "events/machine_age_situation_events_2.txt",
+   "common/on_actions/00_on_actions.txt"
   ],
   "uncertain": [
    "synth.505-525 are shared with origin_synthetic_fertility (its own synthesization situation also leads to synth.500)."
@@ -200,6 +201,153 @@
     "zh": "合成人",
     "en": "Synthetics"
    }
+  },
+  "synth.1520": {
+   "From.GetSpeciesAdj": {
+    "zh": "合成",
+    "en": "synthetic",
+    "note": {
+     "zh": "游戏里这里会出现这个物种的形容词。",
+     "en": "In the game, the adjective for this species appears here."
+    }
+   }
+  },
+  "synth.1505": {
+   "owner.species.GetNamePlural": {
+    "zh": "人们",
+    "en": "people",
+    "note": {
+     "zh": "游戏里这里会出现你的物种的复数名称。",
+     "en": "In the game, the plural name of your species appears here."
+    }
+   }
+  },
+  "synth.1510": {
+   "owner.species.GetNamePlural": {
+    "zh": "人们",
+    "en": "people",
+    "note": {
+     "zh": "游戏里这里会出现你的物种的复数名称。",
+     "en": "In the game, the plural name of your species appears here."
+    }
+   }
+  },
+  "synth.1515": {
+   "From.GetRulerName": {
+    "zh": "统治者",
+    "en": "the ruler"
+   },
+   "From.GetRulerTitle": {
+    "zh": "统治者",
+    "en": "the ruler"
+   },
+   "root.GetSpeciesAdj": {
+    "zh": "族人",
+    "en": "our"
+   },
+   "owner.species.GetNamePlural": {
+    "zh": "人们",
+    "en": "people",
+    "note": {
+     "zh": "游戏里这里会出现你的物种的复数名称。",
+     "en": "In the game, the plural name of your species appears here."
+    }
+   }
+  },
+  "synth.1525": {
+   "owner.species.GetNamePlural": {
+    "zh": "人们",
+    "en": "people",
+    "note": {
+     "zh": "游戏里这里会出现你的物种的复数名称。",
+     "en": "In the game, the plural name of your species appears here."
+    }
+   }
+  },
+  "synth.320": {
+   "root.owner.GetSpeciesName": {
+    "zh": "普通",
+    "en": "typical",
+    "note": {
+     "zh": "游戏里这里会出现你的物种的名称。",
+     "en": "In the game, the name of your species appears here."
+    }
+   }
+  },
+  "synth.360": {
+   "roboticist.GetNamePlural": {
+    "zh": "研究员",
+    "en": "roboticists",
+    "note": {
+     "zh": "游戏里这里会出现这类研究员的复数名称。",
+     "en": "In the game, the plural name of these researchers appears here."
+    }
+   }
+  },
+  "synth.630": {
+   "root.GetSpeciesAdj": {
+    "zh": "合成",
+    "en": "synthetic",
+    "note": {
+     "zh": "游戏里这里会出现你的物种的形容词。",
+     "en": "In the game, the adjective for your species appears here."
+    }
+   }
   }
+ },
+ "hubs": [
+  "synth.1505",
+  "synth.1510",
+  "synth.1515",
+  "synth.1520",
+  "synth.1525"
+ ],
+ "absorbed": [
+  "event-synth-1010",
+  "event-synth-1020",
+  "event-synth-1030",
+  "event-synth-120",
+  "event-synth-1520",
+  "event-synth-1505",
+  "event-synth-1510",
+  "event-synth-1515",
+  "event-synth-1525",
+  "event-synth-160",
+  "event-synth-220",
+  "event-synth-260",
+  "event-synth-320",
+  "event-synth-360",
+  "event-synth-610",
+  "event-synth-620",
+  "event-synth-630"
+ ],
+ "family": {
+  "title": {
+   "zh": "合成嬗变",
+   "en": "Synthetic Transformation"
+  },
+  "category": "stories",
+  "start": "utopia.2550",
+  "members": [
+   "utopia.2550",
+   "synth.1",
+   "synth.1010",
+   "synth.1020",
+   "synth.1030",
+   "synth.120",
+   "synth.1520",
+   "synth.1505",
+   "synth.1510",
+   "synth.1515",
+   "synth.1525",
+   "synth.160",
+   "synth.220",
+   "synth.260",
+   "synth.320",
+   "synth.360",
+   "synth.610",
+   "synth.620",
+   "synth.630"
+  ]
  }
 }

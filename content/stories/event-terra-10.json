@@ -62,7 +62,9 @@
    "events/strange_worlds_terraforming_events.txt",
    "common/on_actions/00_on_actions.txt",
    "common/special_projects/00_projects_3.txt",
-   "common/archaeological_site_types/02_ancient_relics_arc_sites.txt"
+   "common/archaeological_site_types/02_ancient_relics_arc_sites.txt",
+   "events/strange_worlds_terraforming_events.txt:573-723",
+   "common/on_actions/00_on_actions.txt:2105,2125 on_terraforming_progress_25 / on_terraforming_complete"
   ],
   "uncertain": [
    "Weapons Cache dig failures use the shared all_random_events incidents (ancrel.80xx), only linked."
@@ -137,6 +139,49 @@
     "zh": "我们的帝国",
     "en": "our empire"
    }
+  },
+  "terra.30": {
+   "Root.GetName": {
+    "zh": "这颗星球",
+    "en": "this planet",
+    "note": {
+     "zh": "游戏里这里会出现这颗星球的名称。",
+     "en": "In the game, the name of this planet appears here."
+    }
+   }
   }
+ },
+ "bridges": [
+  {
+   "from": "strange_worlds.1050",
+   "choice": "strange_worlds.1050.a",
+   "to": "strange_worlds.1060",
+   "conditional": true,
+   "label": {
+    "zh": "环境改造完成：生成垃圾之月",
+    "en": "Terraforming completes: the junk moon spawns"
+   },
+   "evidence": "events/strange_worlds_terraforming_events.txt:632-635,654-672 option a sets spawn_junk_moon and +25% terraform time; strange_worlds.1055 (on_terraforming_complete) fires strange_worlds.1060"
+  }
+ ],
+ "absorbed": [
+  "event-strange-worlds-1045",
+  "event-terra-30"
+ ],
+ "family": {
+  "title": {
+   "zh": "环境改造",
+   "en": "Terraforming"
+  },
+  "category": "stories",
+  "start": "terra.80",
+  "members": [
+   "terra.10",
+   "strange_worlds.1050",
+   "strange_worlds.1045",
+   "strange_worlds.1055",
+   "strange_worlds.1060",
+   "terra.30"
+  ]
  }
 }

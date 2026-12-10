@@ -36,6 +36,31 @@
      "en": "The planet's name is left out in English here, because the sentence already says 'planet'."
     }
    }
+  },
+  "fircon.2001": {
+   "pre_ftl_species.GetName": {
+    "zh": "该物种",
+    "en": "native",
+    "note": {
+     "zh": "游戏里这里会出现这个前FTL物种的名称。",
+     "en": "In the game, the name of the pre-FTL species appears here."
+    }
+   }
   }
+ },
+ "absorbed": [
+  "event-fircon-2000"
+ ],
+ "family": {
+  "title": {
+   "zh": "天上正在下[pre_ftl_species.GetNamePlural]！",
+   "en": "It's Raining [pre_ftl_species.GetNamePlural]!"
+  },
+  "category": "society",
+  "start": "fircon.2011",
+  "members": [
+   "fircon.2010",
+   "fircon.2000"
+  ]
  }
 }

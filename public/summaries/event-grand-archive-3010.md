@@ -24,6 +24,35 @@ After the notice grand_archive.3011 "Science Ship Missing" the player picks one 
 
 The two projects are exclusive (same_option_group); the Cutholoids country and first-encounter conditions are in the trigger.
 
+## 岩居兽灭绝 / Cutholoid Eradication
+
+### 如何开始 How it starts
+
+决议 resolution_cutholoid_eradication（银河共同体）生效后，隐藏事件 3102（决议颁布时由共同体触发，events/grand_archive_events.txt:3843）、3101（岩居兽舰队进入系统，on_entering_system_fleet，:3769）、3106（on_monthly_pulse 每月检查，:3962）向成员国发出提示；成员国境内有岩居兽时被标记为“违反岩居兽决议”（resolution_breached_*_inside_borders）。
+Once the resolution resolution_cutholoid_eradication is active, three hidden events notify member countries; those with Cutholoid inside their borders are flagged as in breach.
+
+### 剧情脉络 Story outline
+
+- grand_archive.3103（决议生效）：向所有境内已有岩居兽的成员国发出通知并标记违规。 Enactment: every member with Cutholoid in its space is notified and flagged.
+- grand_archive.3105（舰队进入）：岩居兽舰队进入尚未违规的成员国边境时通知该国并标记。 A fleet enters a member's border.
+- grand_archive.3107（每月）：仍未清除时，随机一个尚未标记的成员国收到违规通知（含被入侵星系名）。 Monthly: a member still hosting them gets the breach notice.
+- 违规标记会在境内的岩居兽被清除后由每月清理事件撤销。 The flag is cleared by the monthly clean-up when they are gone.
+
+### 分支与结局 Branches and outcomes
+
+- 三条通知是并行的（不同触发），没有选项后果，均只有“确定”。 The notices are parallel and have only an OK option.
+
+### 条件与文明差异 Conditions and variants
+
+- 需要银河共同体已成立且决议生效；仅成员国。 Needs an active resolution and membership.
+
+### 审阅记录 Review notes
+
+- 审阅 Reviewed 2026-10-13
+- 来源 Sources：events/grand_archive_events.txt
+- 已核对 Checked：3102–3106 与清理事件的触发条件。
+- 更正 Corrections：三条只含隐藏路由的单页故事并为一个。 Three single-notice stories are merged into one.
+
 ## 审阅记录 Review notes
 
 - 审阅 Reviewed 2026-10-13
@@ -36,3 +65,5 @@ The two projects are exclusive (same_option_group); the Cutholoids country and f
   r3-integrate (2026-10-13): Merged event-grand-archive-3025 (events/grand_archive_events.txt:3573-3650; on_actions:1432; project 04_projects_grand_archive.txt:153-185) as a family member.
 - r3-integrate（2026-10-13）：并入原 event-grand-archive-2901 与 event-grand-archive-3014。2901（01_first_contact_space_fauna_and_NPCs.txt:499-511）是岩居兽首次接触阶段 cutholoids_stage_1：a（非灭绝者）启动 RESEARCH_CUTHOLOIDS_PROJECT → 2905（太空生物装甲修正或科技 tech_asteroidal_carapace），b 获得“岩居兽狩猎”增益；两对选项各自互斥；接触结束30天后触发 grand_archive.200。3014（击毁，events/grand_archive_events.txt:3315-3351）与 3035（俘获，:3687-3729）是潜伏岩居兽的两个入口，1天后触发 3015（指挥官50%被吞噬），汇入同一个 3016“令人不快的意外”；若俘获且尚未联络，5天后触发 2900。
   r3-integrate (2026-10-13): Folded in the former event-grand-archive-2901 and event-grand-archive-3014. 2901 (01_first_contact_space_fauna_and_NPCs.txt:499-511) is first-contact stage cutholoids_stage_1: a (non-exterminator) starts RESEARCH_CUTHOLOIDS_PROJECT -> 2905 (armor modifier or tech_asteroidal_carapace), b gives the Cutholoid hunting buff; each pair is exclusive; grand_archive.200 fires 30 days after the contact ends. 3014 (destroyed, events/grand_archive_events.txt:3315-3351) and 3035 (captured, :3687-3729) are two entries for the ambushing Cutholoid; a day later 3015 (50% the commander is eaten) leads to the same 3016 "An Unpleasant Surprise"; if captured and contact is missing, 2900 follows 5 days later.
+- 2026-12-09 并入「岩居兽灭绝」（原 `event-grand-archive-3102`）。
+  2026-12-09 merged in "Cutholoid Eradication" (formerly `event-grand-archive-3102`).

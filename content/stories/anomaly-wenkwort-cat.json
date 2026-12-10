@@ -12,7 +12,8 @@
    "common/anomalies/92_anomaly_categories_federations.txt",
    "events/federations_events_3.txt",
    "common/special_projects/00_projects_federations.txt",
-   "common/event_chains/"
+   "common/event_chains/",
+   "common/on_actions/00_on_actions.txt"
   ],
   "uncertain": [
    "生成权重段未完整读取。 / The spawn_chance block was not fully read."
@@ -44,5 +45,55 @@
     "en": "In the game, the name of that star system appears here."
    }
   }
+ },
+ "groups": [
+  {
+   "kind": "exclusive",
+   "members": [
+    "federations3.130",
+    "federations3.125"
+   ],
+   "label": {
+    "zh": "121 的选项b / c",
+    "en": "Options b / c of 121"
+   }
+  }
+ ],
+ "placeholderDocs": {
+  "federations3.121": {
+   "root.System.GetName": {
+    "zh": "目标",
+    "en": "target star",
+    "note": {
+     "zh": "游戏里这里会出现这个星系的名称。",
+     "en": "In the game, the system's name appears here."
+    }
+   }
+  },
+  "federations3.131": {
+   "root.GetName": {
+    "zh": "这颗星球",
+    "en": "this planet",
+    "note": {
+     "zh": "游戏里这里会出现这颗星球的名称。",
+     "en": "In the game, the name of this planet appears here."
+    }
+   }
+  }
+ },
+ "absorbed": [
+  "event-federations3-120"
+ ],
+ "family": {
+  "title": {
+   "zh": "行星花园",
+   "en": "Planetscape Garden"
+  },
+  "category": "exploration",
+  "start": "anomalies:WENKWORT_CAT",
+  "members": [
+   "anomalies:WENKWORT_CAT",
+   "federations3.120"
+  ]
  }
 }

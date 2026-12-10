@@ -26,6 +26,33 @@ Four stances; three replies in 371.
 
 The text differs by whether elderly Tiyanki remain.
 
+## 生命摇篮 / Cradle of Life
+
+### 如何开始 How it starts
+
+勘测标记了 tiyanki_giant1–4 的气态巨行星之一，且本国尚未触发过（tiyanki_survey）时（on_survey_planet）。
+
+Surveying one of the gas giants flagged tiyanki_giant1-4 when the empire has not yet had it (tiyanki_survey) (on_survey_planet).
+
+### 剧情脉络 Story outline
+
+单窗口通知，唯一选项“令人着迷”。
+
+A single notice with one option, "Fascinating".
+
+### 分支与结局 Branches and outcomes
+
+### 条件与文明差异 Conditions and variants
+
+### 审阅记录 Review notes
+
+- 审阅 Reviewed：2026-10-13（已审阅 reviewed）
+- 来源 Sources：`events/galactic_features_events.txt:3050-3108`; `common/on_actions/00_on_actions.txt:1157`
+- 本文为人工审阅导读（评注），不是游戏原文；原文见阅读器。 / Reviewer guide (commentary), not original game text; the original text is in the reader.
+核对了触发与旗标。
+
+Trigger and flag checked.
+
 ## 审阅记录 Review notes
 
 - 审阅 Reviewed：2026-10-13（已审阅 reviewed）
@@ -34,3 +61,5 @@ The text differs by whether elderly Tiyanki remain.
 原先的 event-galactic-features-369 并入；367 与 370 各自只对有情报的人类玩家出现。
 
 The former event-galactic-features-369 is merged; 367 and 370 each reach human players with intel only.
+- 2026-12-09 并入「生命摇篮」（原 `event-galactic-features-368`）。
+  2026-12-09 merged in "Cradle of Life" (formerly `event-galactic-features-368`).

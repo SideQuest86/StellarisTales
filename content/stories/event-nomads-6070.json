@@ -10,7 +10,12 @@
   },
   "sources": [
    "events/nomads_events_1.txt:16912-16993",
-   "events/nomads_events_1.txt:15716-15763"
+   "events/nomads_events_1.txt:15716-15763",
+   "events/nomads_events_1.txt:15777-16145",
+   "events/nomads_events_1.txt:16735-16807",
+   "events/nomads_events_1.txt:16808-16859",
+   "events/nomads_events_1.txt:16860-16911",
+   "events/nomads_events_1.txt:16994-17042"
   ],
   "uncertain": [],
   "guide": "public/summaries/event-nomads-6070.md"
@@ -32,5 +37,80 @@
     "en": "In the game, the name of the empire that noticed your performance appears here."
    }
   }
+ },
+ "placeholderDocs": {
+  "nomads.6005": {
+   "event_target:contract_issuer.GetName": {
+    "zh": "委托方",
+    "en": "the client",
+    "note": {
+     "zh": "游戏里这里会出现委托这项合同的一方名称。",
+     "en": "In the game, the name of the party that commissioned this contract appears here."
+    }
+   }
+  },
+  "nomads.6055": {
+   "event_target:contract_issuer.GetName": {
+    "zh": "委托方",
+    "en": "the client",
+    "note": {
+     "zh": "游戏里这里会出现委托这项合同的一方名称。",
+     "en": "In the game, the name of the party that commissioned this contract appears here."
+    }
+   }
+  },
+  "nomads.6060": {
+   "event_target:contract_issuer.GetName": {
+    "zh": "委托方",
+    "en": "the client",
+    "note": {
+     "zh": "游戏里这里会出现委托这项合同的一方名称。",
+     "en": "In the game, the name of the party that commissioned this contract appears here."
+    }
+   }
+  },
+  "nomads.6065": {
+   "event_target:contract_issuer.GetName": {
+    "zh": "委托方",
+    "en": "the client",
+    "note": {
+     "zh": "游戏里这里会出现委托这项合同的一方名称。",
+     "en": "In the game, the name of the party that commissioned this contract appears here."
+    }
+   }
+  },
+  "nomads.6075": {
+   "event_target:contract_issuer.GetName": {
+    "zh": "委托方",
+    "en": "the client",
+    "note": {
+     "zh": "游戏里这里会出现委托这项合同的一方名称。",
+     "en": "In the game, the name of the party that commissioned this contract appears here."
+    }
+   }
+  }
+ },
+ "absorbed": [
+  "event-nomads-6005",
+  "event-nomads-6055",
+  "event-nomads-6060",
+  "event-nomads-6065",
+  "event-nomads-6075"
+ ],
+ "family": {
+  "title": {
+   "zh": "合约途中的状况",
+   "en": "Contract Complications"
+  },
+  "category": "stories",
+  "start": "nomads.6070",
+  "members": [
+   "nomads.6070",
+   "nomads.6005",
+   "nomads.6055",
+   "nomads.6060",
+   "nomads.6065",
+   "nomads.6075"
+  ]
  }
 }

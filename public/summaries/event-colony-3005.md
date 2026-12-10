@@ -21,6 +21,67 @@
 ## 条件与文明差异 Conditions and variants
 - 3006 的正文和选项随唯灵、有毒骑士起源、封建领地而变；9810/9815 随机械/蜂巢/普通帝国而变；3020–3024 有机械版选项。 / Texts and options vary with spiritualist, Toxic Knights origin, feudal realm, and machine/hive/regular status.
 
+## 跨次元贸易增加 / Inter-Dimensional Trade Increases
+
+### 如何开始 How it starts
+
+殖民地事件「传送门」（colony.3005，目前位于另一个故事）的研究项目可能打开通往镜像次元的通道；与镜像帝国通商的选项给星球与国家设置 `dportal_trader`。此后每五年（`on_five_year_pulse`）隐藏事件 3029 随机挑一个这样的帝国，由 3030 按当前贸易水平决定是否发生：
+
+The Doorway (colony.3005, in another story) can open a portal to a mirror dimension; trading with the mirror empire sets `dportal_trader`. Every five years the hidden 3029/3030 check one such empire:
+
+| 当前贸易 Trade level | 无事 Nothing | 上升 Up（3031） | 下降 Down（3032） |
+| --- | --- | --- | --- |
+| 正常 normal | 60 | 10 | 10 |
+| 偏低 low | 20 | 20 | 10 |
+| 偏高 high | 30 | 10 | 20 |
+
+### 剧情脉络 Story outline
+
+- **跨次元贸易增加（3031）**：镜像帝国经济繁荣，贸易修正升一级；已最高时给一次性消费品与稀有资源。/ Trade rises one level (one-off goods at the top).
+- **跨次元贸易减少（3032）**：降一级；已在低位时危机计数加一，满 5 后再下降即陷入危机，1825–3650 天后 → **传送门紧急广播（3033）**：镜像帝国首都被吞噬。可以徒劳地呼叫几次，最后承认“他们完了”。/ Trade falls; repeated falls at the bottom trigger a crisis and, years later, the *Emergency Portal Broadcast*.
+
+### 分支与结局 Branches and outcomes
+
+3031/3032 可反复、任意次序出现；3033 是终章，之后检查停止。/ 3031/3032 recur in any order; 3033 ends the series.
+
+### 条件与文明差异 Conditions and variants
+
+机械帝国有专门的选项文字与广播文本。/ Machine empires get their own wording.
+
+### 审阅记录 Review notes
+
+- 审阅 Reviewed：2026-10-12（c7b-society）
+- 来源 Sources：`events/colony_events_3.txt:2007–2420` · 前因 prior `:1825–2001` · `common/on_actions/00_on_actions.txt:282`
+- 已核对 Checked：3029–3033 全部脚本、权重与危机计数。故事属于“传送门”镜像结果的后续；该前篇目前在 event-enclave-300（台账请求移回 C7）。
+- 审阅改动 Changes：3033 登记为自由呼叫对话，标注终章与两条注释。/ 3033 registered as a free-call dialogue; finale and notes added.
+
+## 恶魔入侵 / Daemonic Incursion
+
+### 如何开始 How it starts
+
+前因位于另一个故事（“传送门” colony.3005，目前在 event-enclave-300）：传送门研究可能通向地狱般的维度（3006）；“毒性骑士”起源可以派一位骑士进入。3600–4500 天后随机：25% 恶魔从传送门涌出（3050，开启干扰性玩法屏蔽时权重为 0），20% 骑士凯旋，40% 恶魔难民，15% 无事。若 3050 的恶魔陆军在地面战中击败守军（`on_colony_defenders_lose`），触发本事件。
+
+Its cause is in another story (The Doorway, colony.3005): a Toxic Knights empire can send a knight into the hell dimension; years later demons may pour out (3050). If their armies win the ground battle, this event fires.
+
+### 剧情脉络 Story outline
+
+**恶魔入侵（3051）**：堕落的骑士率领恶魔建立“恶魔入侵”国家，夺取星球与所在星系（含殖民地与恒星基地），并获得一支舰队。/ The corrupted knight leads a new Demon Incursion country that seizes the planet and system with a fleet.
+
+### 分支与结局 Branches and outcomes
+
+- “我们要打败这些入侵者！”：作为敌人继续游戏。/ Fight them.
+- “为了骑士的荣耀！”：玩家改为操控恶魔入侵国家。/ The player switches to the demon country.
+
+### 条件与文明差异 Conditions and variants
+
+只有毒性骑士起源才可能走到这里。/ Toxic Knights only.
+
+### 审阅记录 Review notes
+
+- 审阅 Reviewed：2026-10-12（c7b-society）
+- 来源 Sources：`events/colony_events_3.txt:1319–1358、2423–2768` · `common/on_actions/00_on_actions.txt:877–890`
+已核对 3006 的骑士选项权重、3050、3051 与 on_action。抑制了 3 条来自通用开局建筑效果的起源事件伪连接。前篇应与“传送门”一起移回 C7（台账请求）。/ Three false links from the generic start-of-game effect suppressed; prologue relocation requested.
+
 ## 审阅记录 Review notes
 
 - 审阅 Reviewed 2026-10-13 (r2-society)
@@ -28,3 +89,7 @@
 - 已核对 Checked: events/colony_events_3.txt 1175-2005 (3005–3024 options, flags, delays) and 7586-7790 (9800–9815); special projects DPORTAL_*, NULLVOID_PROJECT; the callers of 3005 (two on_action pools, enclave.5170) and cross-story entries 3031, 3051, 9820.
 - 更正 Corrections: this chain had been swept into the Shroudwalker story (event-enclave-300); it is now its own colony story.
 - 不确定 Uncertain: rewards inside 3050/3055/3060 and NULLVOID_PROJECT were checked for structure only; the developer comment at colony_events_3.txt:7587 calls DPORTAL part of the "Rogue Moon" chain but no script call connects them.
+- 2026-12-09 并入「跨次元贸易增加」（原 `event-colony-3029`）。
+  2026-12-09 merged in "Inter-Dimensional Trade Increases" (formerly `event-colony-3029`).
+- 2026-12-09 并入「恶魔入侵」（原 `event-colony-3051`）。
+  2026-12-09 merged in "Daemonic Incursion" (formerly `event-colony-3051`).

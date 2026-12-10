@@ -995,7 +995,8 @@ class Compiler:
                         place_entry(target, {**self.via(segs), **info})
         return chapters, tree, placed
 
-    def compile(self):
+    def plan(self):
+        """The stories to build: [{id, family, entries, pending}] (curated families first, then automatic roots)."""
         self.prepare()
         self.build_edges()
         self.families_membership()
@@ -1022,6 +1023,10 @@ class Compiler:
                 self.root_of[rid] = sid
             ordered = [primary] + [e for e in entries if e != primary]
             plan.append({'id': sid, 'family': None, 'entries': ordered, 'pending': ordered})
+        return plan
+
+    def compile(self):
+        plan = self.plan()
         stories, details, mapping, appearances = [], {}, {}, collections.defaultdict(list)
         for item in plan:
             sid, family = item['id'], item['family']
@@ -1065,7 +1070,9 @@ class Compiler:
                     if text:
                         excerpt_doc, excerpt = start, text
             entry = {'id': sid, 'title': title, 'category': category, 'kind': kind, 'image': image, 'start': start,
-                     'chapters': len(chapters), 'visible': True, 'excerpt': {k: v[:260] for k, v in excerpt.items()}}
+                     # A retired fragment (too small to stand as a story of its own, user 2026-12-09) stays readable
+                     # from links into it but leaves the shelves and search.
+                     'chapters': len(chapters), 'visible': not fragment.get('retired'), 'excerpt': {k: v[:260] for k, v in excerpt.items()}}
             if fragment.get('review'):
                 entry['review'] = {k: fragment['review'][k] for k in ('status', 'date') if k in fragment['review']}
             for rid in ordered_docs:
@@ -1307,7 +1314,9 @@ class Compiler:
             dump(out / f'{sid}.json', d)
         stories.sort(key=lambda s: (s['kind'] not in ('origin', 'family'), -s['chapters'], s['id']))
         # The catalogue needs only identities and art at first paint; excerpts and the record map load later.
-        dump(out / 'index.json', {'version': 4, 'gameVersion': self.version,
+        # Ids of stories merged into another (fragment `absorbed`), so an old address or saved trail still opens.
+        aliases = {old: sid for sid, f in sorted(self.fragments.items()) for old in f.get('absorbed', []) if sid in details}
+        dump(out / 'index.json', {'version': 4, 'gameVersion': self.version, 'aliases': aliases,
                                   'stories': [{k: self.expand_refs(v) if k == 'names' else v for k, v in s.items() if k != 'excerpt'}
                                               for s in stories]})
         dump(out / 'excerpts.json', {s['id']: self.expand_refs(s['excerpt']) for s in stories})

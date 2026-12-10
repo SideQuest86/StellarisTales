@@ -10,7 +10,13 @@
   },
   "sources": [
    "events/on_action_events_1.txt:6228-6420",
-   "common/on_actions/00_on_actions.txt:3123 on_war_won"
+   "common/on_actions/00_on_actions.txt:3123 on_war_won",
+   "events/on_action_events_1.txt:5342-5510",
+   "common/on_actions/00_on_actions.txt:3122 on_war_won",
+   "events/on_action_events_1.txt:5508-5640",
+   "common/on_actions/00_on_actions.txt:3157 on_war_lost",
+   "events/on_action_events_1.txt:5640-5760",
+   "common/on_actions/00_on_actions.txt:3179,3197 on_status_quo, on_status_quo_forced"
   ],
   "uncertain": [],
   "guide": "public/summaries/event-action-48.md"
@@ -40,5 +46,168 @@
     "en": "In the game, your species' name appears here."
    }
   }
+ },
+ "placeholderDocs": {
+  "action.37": {
+   "Root.GetName": {
+    "zh": "你们的帝国",
+    "en": "your empire"
+   },
+   "Root.GetSpeciesAdj": {
+    "zh": "你们",
+    "en": "your species'"
+   },
+   "This.GetName": {
+    "zh": "我们的帝国",
+    "en": "our empire"
+   },
+   "This.GetSpeciesAdj": {
+    "zh": "我族",
+    "en": "our species'"
+   },
+   "From.GetName": {
+    "zh": "那个帝国",
+    "en": "the other empire",
+    "note": {
+     "zh": "游戏里这里会出现那个帝国的名称。",
+     "en": "In the game, the name of the other empire appears here."
+    }
+   },
+   "Root.GetSpeciesNameInsult": {
+    "zh": "东西",
+    "en": "creature",
+    "note": {
+     "zh": "游戏里这里会出现对你们的一种贬称。",
+     "en": "In the game, a derogatory term for you appears here."
+    }
+   },
+   "Root.GetSpeciesNamePlural": {
+    "zh": "你们",
+    "en": "you all",
+    "note": {
+     "zh": "游戏里这里会出现你们的物种名称。",
+     "en": "In the game, your species' name appears here."
+    }
+   },
+   "Root.GetSpeciesSpawnNamePlural": {
+    "zh": "后代",
+    "en": "offspring",
+    "note": {
+     "zh": "游戏里这里会出现你们后代的种类名称。",
+     "en": "In the game, the name of your offspring appears here."
+    }
+   }
+  },
+  "action.38": {
+   "From.GetName": {
+    "zh": "那个帝国",
+    "en": "the other empire",
+    "note": {
+     "zh": "游戏里这里会出现战胜你的帝国的名称。",
+     "en": "In the game, the name of the empire that defeated you appears here."
+    }
+   },
+   "Root.GetAdj": {
+    "zh": "你们的",
+    "en": "your"
+   },
+   "Root.GetName": {
+    "zh": "你们的帝国",
+    "en": "empire"
+   },
+   "Root.GetSpeciesAdj": {
+    "zh": "你们",
+    "en": "your species'"
+   },
+   "This.GetName": {
+    "zh": "我们的帝国",
+    "en": "our empire"
+   },
+   "This.GetSpeciesAdj": {
+    "zh": "我族",
+    "en": "our species'"
+   },
+   "Root.GetSpeciesNameInsult": {
+    "zh": "东西",
+    "en": "creature",
+    "note": {
+     "zh": "游戏里这里会出现对你们的一种贬称。",
+     "en": "In the game, a derogatory term for you appears here."
+    }
+   },
+   "Root.GetSpeciesNamePlural": {
+    "zh": "你们",
+    "en": "you all",
+    "note": {
+     "zh": "游戏里这里会出现你们的物种名称。",
+     "en": "In the game, your species' name appears here."
+    }
+   },
+   "Root.GetSpeciesNamePluralInsult": {
+    "zh": "家伙",
+    "en": "creatures",
+    "note": {
+     "zh": "游戏里这里会出现对你们的一种贬称。",
+     "en": "In the game, a derogatory term for you appears here."
+    }
+   }
+  },
+  "action.39": {
+   "This.GetAdj": {
+    "zh": "对方",
+    "en": "its"
+   },
+   "From.GetName": {
+    "zh": "那个帝国",
+    "en": "the other empire",
+    "note": {
+     "zh": "游戏里这里会出现那个帝国的名称。",
+     "en": "In the game, the name of the other empire appears here."
+    }
+   },
+   "Root.GetSpeciesName": {
+    "zh": "你们的物种",
+    "en": "your species",
+    "note": {
+     "zh": "游戏里这里会出现你们物种的名称。",
+     "en": "In the game, your species' name appears here."
+    }
+   },
+   "Root.GetSpeciesNamePluralInsult": {
+    "zh": "家伙",
+    "en": "creatures",
+    "note": {
+     "zh": "游戏里这里会出现对你们的一种贬称。",
+     "en": "In the game, a derogatory term for you appears here."
+    }
+   },
+   "This.GetName": {
+    "zh": "那个帝国",
+    "en": "the other empire",
+    "note": {
+     "zh": "游戏里这里会出现那个帝国的名称。",
+     "en": "In the game, the name of the other empire appears here."
+    }
+   }
+  }
+ },
+ "absorbed": [
+  "event-action-37",
+  "event-action-38",
+  "event-action-39"
+ ],
+ "family": {
+  "title": {
+   "zh": "战争结局",
+   "en": "Endings of War"
+  },
+  "category": "stories",
+  "start": "action.48",
+  "members": [
+   "action.48",
+   "action.37",
+   "action.38",
+   "action.39"
+  ]
  }
 }

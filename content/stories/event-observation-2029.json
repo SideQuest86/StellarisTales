@@ -40,7 +40,9 @@
   },
   "sources": [
    "events/observation_events.txt:4671-5761",
-   "common/on_actions/00_on_actions.txt:563-575"
+   "common/on_actions/00_on_actions.txt:563-575",
+   "events/observation_events.txt:3432-3642",
+   "common/on_actions/00_on_actions.txt:140-200"
   ],
   "uncertain": [],
   "guide": "public/summaries/event-observation-2029.md"
@@ -81,6 +83,31 @@
      "en": "In the game, the name of the local species appears here."
     }
    }
+  },
+  "observation.1301": {
+   "pre_ftl_country.GetSpeciesNamePlural": {
+    "zh": "土著",
+    "en": "natives",
+    "note": {
+     "zh": "游戏里这里会出现当地原住民的物种名称。",
+     "en": "In the game, the name of the local species appears here."
+    }
+   }
   }
+ },
+ "absorbed": [
+  "event-observation-1300"
+ ],
+ "family": {
+  "title": {
+   "zh": "[pre_ftl_planet.GetName]上的思潮变化",
+   "en": "Ethical changes on [pre_ftl_planet.GetName]"
+  },
+  "category": "society",
+  "start": "observation.2030",
+  "members": [
+   "observation.2029",
+   "observation.1300"
+  ]
  }
 }

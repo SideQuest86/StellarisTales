@@ -30,6 +30,36 @@ arkship.140 needs: no Eternal Chorus running anywhere, non-gestalt owner, not do
 - 全局同时只能进行一条“永恒合唱”（eternal_chorus_active，合同停止时清除）。
   Only one Eternal Chorus can run in the whole galaxy at a time.
 
+## 永恒合唱 / The Eternal Chorus
+
+### 如何开始 How it starts
+
+- 方舟项目ARKSHIP_ETERNAL_CHORUS_PROJECT完成时触发arkship.145（common/special_projects/06_projects_nomads.txt:3294）。  
+  Completion of ARKSHIP_ETERNAL_CHORUS_PROJECT fires arkship.145 (common/special_projects/06_projects_nomads.txt:3294).
+
+### 剧情脉络 Story outline
+
+- arkship.145“永恒合唱”：a铭刻我们的记述；b风险太大。之后（延迟）进入arkship.1的方舟事件序列。  
+  arkship.145 "The Eternal Chorus": a inscribe our account; b the risk is too great. After a delay the arkship event sequence (arkship.1) continues.
+
+### 分支与结局 Branches and outcomes
+
+- a/b互斥。  
+  a/b are exclusive.
+
+### 条件与文明差异 Conditions and variants
+
+- 无特别差异。  
+  No notable variants.
+
+### 审阅记录 Review notes
+
+- 审阅 Review：2026-10-13（c3b-exploration）· 已审阅 Reviewed
+- 来源 Sources：`common/special_projects/06_projects_nomads.txt:3294` · `events/nomads_arkship_events.txt:2099-2240`
+- 已对照事件与项目；后续arkship.1属方舟故事。  
+  Compared the event and the project; arkship.1 onward belongs to the arkship story.
+- 覆盖 Coverage：全部1个文档。 / All 1 docs.
+
 ## 审阅记录 Review notes
 
 - 审阅 Reviewed 2026-10-13
@@ -39,3 +69,5 @@ arkship.140 needs: no Eternal Chorus running anywhere, non-gestalt owner, not do
   Four unconnected one-card stories were the moments of one contract chain and are merged.
 - 请求 Request：中间的 arkship.145 位于另一审阅者的项目故事（project-arkship-eternal-chorus-project）中，建议协调员把它并入本故事。
   arkship.145 sits in another reviewer's project story; the coordinator may merge it here.
+- 2026-12-09 并入「永恒合唱」（原 `project-arkship-eternal-chorus-project`）。
+  2026-12-09 merged in "The Eternal Chorus" (formerly `project-arkship-eternal-chorus-project`).

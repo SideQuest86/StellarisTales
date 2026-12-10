@@ -393,6 +393,43 @@
     "zh": "按政体只出现其一",
     "en": "One by government authority"
    }
+  },
+  {
+   "kind": "exclusive",
+   "members": [
+    "cyber.1270",
+    "cyber.1275"
+   ],
+   "label": {
+    "zh": "精神劫持者：重启或安装神经防火墙",
+    "en": "Mind Jackers: reboot or install neurological firewalls"
+   }
+  },
+  {
+   "kind": "exclusive",
+   "members": [
+    "cyber.821",
+    "cyber.822"
+   ],
+   "label": {
+    "zh": "选项a/b引出的后续",
+    "en": "Follow-ups of options a and b"
+   },
+   "note": {
+    "zh": "a：50%概率20+随机20天后 821「激进抗议」；b：25%概率40+随机30天后 822「激进体质」；c 直接进入休闲池。",
+    "en": "a: 50% chance of 821 \"Radical Protests\" after 20 days (+ random 20); b: 25% chance of 822 \"Radical Physiology\" after 40 days (+ random 30); c goes straight to the leisure pool."
+   }
+  },
+  {
+   "kind": "exclusive",
+   "members": [
+    "cyber.860",
+    "cyber.865"
+   ],
+   "label": {
+    "zh": "政府控制：杰出领袖；否则：平等主义优越性",
+    "en": "Government control: Exceptional Leaders; otherwise Egalitarian Excellence"
+   }
   }
  ],
  "nodeLabels": {
@@ -460,7 +497,9 @@
    "common/situations/08_machine_age_situations.txt",
    "events/machine_age_situation_events_1.txt",
    "common/on_actions/00_on_actions.txt",
-   "common/on_actions/00_on_actions.txt:5183-5204"
+   "common/on_actions/00_on_actions.txt:5183-5204",
+   "common/special_projects",
+   "common/traditions/01_cybernetics_assimilator.txt"
   ],
   "uncertain": [
    "Situation progress speed depends on approach, traditions and situation flags; the gates above are progress values, not dates.",
@@ -574,6 +613,301 @@
     "zh": "义体人",
     "en": "Cyborgs"
    }
+  },
+  "cyber.160": {
+   "Owner.Species.GetAdj": {
+    "zh": "我们的",
+    "en": "our",
+    "note": {
+     "zh": "游戏里这里会出现你的物种的形容词。",
+     "en": "In the game, your species' adjective appears here."
+    }
+   }
+  },
+  "cyber.220": {
+   "owner.species.GetHandNamePlural": {
+    "zh": "手",
+    "en": "hands",
+    "note": {
+     "zh": "游戏里这里会出现你的物种的手的复数称呼。",
+     "en": "In the game, the plural of your species' hands appears here."
+    }
+   }
+  },
+  "cyber.2460": {
+   "owner.Species.GetSpawnNamePlural": {
+    "zh": "孩子",
+    "en": "children",
+    "note": {
+     "zh": "游戏里这里会出现你的物种的后代称呼。",
+     "en": "In the game, the name of your species' offspring appears here."
+    }
+   }
+  },
+  "cyber.820": {
+   "root.GetSpeciesAdj": {
+    "zh": "本族",
+    "en": "imperial",
+    "note": {
+     "zh": "游戏里这里会出现你的物种名称。",
+     "en": "In the game, your species' name appears here."
+    }
+   },
+   "root.GetSpeciesHandNamePlural": {
+    "zh": "肢体",
+    "en": "limbs",
+    "note": {
+     "zh": "游戏里这里会出现你的物种的肢体称呼。",
+     "en": "In the game, the name of your species' limbs appears here."
+    }
+   }
+  },
+  "cyber.822": {
+   "root.GetSpeciesAdj": {
+    "zh": "本族",
+    "en": "imperial",
+    "note": {
+     "zh": "游戏里这里会出现你的物种名称。",
+     "en": "In the game, your species' name appears here."
+    }
+   }
+  },
+  "cyber.821": {
+   "root.GetSpeciesNamePlural": {
+    "zh": "同胞",
+    "en": "people",
+    "note": {
+     "zh": "游戏里这里会出现你的物种的复数名称。",
+     "en": "In the game, the plural name of your species appears here."
+    }
+   }
+  },
+  "cyber.830": {
+   "cold_planet.GetName": {
+    "zh": "这颗星球",
+    "en": "this planet",
+    "note": {
+     "zh": "游戏里这里会出现这颗星球的名称。",
+     "en": "In the game, the name of this planet appears here."
+    }
+   }
+  },
+  "cyber.1015": {
+   "most_populous.GetName": {
+    "zh": "我们人口最多的星球",
+    "en": "our most populous world",
+    "note": {
+     "zh": "游戏里这里会出现你人口最多的星球。",
+     "en": "In the game, your most populous world appears here."
+    }
+   },
+   "sky_megacorp.GetName": {
+    "zh": "企业",
+    "en": "corporation",
+    "note": {
+     "zh": "游戏里这里会出现这家企业的名称。",
+     "en": "In the game, the name of this corporation appears here."
+    }
+   }
+  },
+  "cyber.1010": {
+   "sky_megacorp.GetName": {
+    "zh": "企业",
+    "en": "corporation",
+    "note": {
+     "zh": "游戏里这里会出现这家企业的名称。",
+     "en": "In the game, the name of this corporation appears here."
+    }
+   }
+  },
+  "cyber.660": {
+   "Owner.GetSpeciesNamePlural": {
+    "zh": "同胞",
+    "en": "people",
+    "note": {
+     "zh": "游戏里这里会出现你的物种的复数名称。",
+     "en": "In the game, the plural name of your species appears here."
+    }
+   }
+  },
+  "cyber.1005": {
+   "Owner.GetAdjective": {
+    "zh": "我们的",
+    "en": "our",
+    "note": {
+     "zh": "游戏里这里会出现你的帝国形容词。",
+     "en": "In the game, your empire's adjective appears here."
+    }
+   },
+   "Species.GetName": {
+    "zh": "我们的物种",
+    "en": "species",
+    "note": {
+     "zh": "游戏里这里会出现你的物种名称。",
+     "en": "In the game, your species' name appears here."
+    }
+   }
+  },
+  "cyber.1520": {
+   "root.Capital.GetName": {
+    "zh": "我们的首都",
+    "en": "this world",
+    "note": {
+     "zh": "游戏里这里会出现你首都星球的名称。",
+     "en": "In the game, your capital world's name appears here."
+    }
+   }
+  },
+  "cyber.1505": {
+   "Species.GetNamePlural": {
+    "zh": "同胞",
+    "en": "people",
+    "note": {
+     "zh": "游戏里这里会出现你的物种的复数名称。",
+     "en": "In the game, the plural name of your species appears here."
+    }
+   }
+  },
+  "cyber.1515": {
+   "Ruler.GetTitle": {
+    "zh": "这位领袖",
+    "en": "the leader",
+    "note": {
+     "zh": "游戏里这里会出现你的统治者的称呼和名字。",
+     "en": "In the game, your ruler's title and name appear here."
+    }
+   },
+   "Species.GetAdj": {
+    "zh": "本族",
+    "en": "imperial",
+    "note": {
+     "zh": "游戏里这里会出现你的物种名称。",
+     "en": "In the game, your species' name appears here."
+    }
+   },
+   "Ruler.GetName": {
+    "zh": "领袖",
+    "en": "leader",
+    "note": {
+     "zh": "游戏里这里会出现你的统治者的名字。",
+     "en": "In the game, your ruler's name appears here."
+    }
+   }
+  },
+  "cyber.1525": {
+   "Species.GetAdj": {
+    "zh": "我们的",
+    "en": "our",
+    "note": {
+     "zh": "游戏里这里会出现你的物种的形容词。",
+     "en": "In the game, your species' adjective appears here."
+    }
+   }
+  },
+  "cyber.815": {
+   "root.GetSpeciesNamePlural": {
+    "zh": "同胞",
+    "en": "people",
+    "note": {
+     "zh": "游戏里这里会出现你的物种的复数名称。",
+     "en": "In the game, the plural name of your species appears here."
+    }
+   }
   }
+ },
+ "absorbed": [
+  "event-cyber-120",
+  "event-cyber-160",
+  "event-cyber-210",
+  "event-cyber-220",
+  "event-cyber-2220",
+  "event-cyber-2260",
+  "event-cyber-2320",
+  "event-cyber-2360",
+  "event-cyber-2420",
+  "event-cyber-2460",
+  "event-cyber-260",
+  "event-cyber-320",
+  "event-cyber-360",
+  "event-cyber-1255",
+  "event-cyber-820",
+  "event-cyber-830",
+  "event-cyber-855",
+  "event-cyber-1010",
+  "event-cyber-2010",
+  "event-cyber-655",
+  "event-cyber-1005",
+  "event-cyber-1030",
+  "event-cyber-1055",
+  "event-cyber-1205",
+  "event-cyber-1210",
+  "event-cyber-1520",
+  "event-cyber-1505",
+  "event-cyber-1510",
+  "event-cyber-1515",
+  "event-cyber-1525",
+  "event-cyber-610",
+  "event-cyber-615",
+  "event-cyber-625",
+  "event-cyber-805",
+  "event-cyber-810",
+  "event-cyber-815",
+  "event-cyber-840"
+ ],
+ "hubs": [
+  "cyber.1505",
+  "cyber.1510",
+  "cyber.1515",
+  "cyber.1520",
+  "cyber.1525"
+ ],
+ "family": {
+  "title": {
+   "zh": "血肉苦弱",
+   "en": "The Flesh is Weak"
+  },
+  "category": "stories",
+  "start": "utopia.2500",
+  "members": [
+   "utopia.2500",
+   "cyber.1",
+   "cyber.120",
+   "cyber.160",
+   "cyber.210",
+   "cyber.220",
+   "cyber.2220",
+   "cyber.2260",
+   "cyber.2320",
+   "cyber.2360",
+   "cyber.2420",
+   "cyber.2460",
+   "cyber.260",
+   "cyber.320",
+   "cyber.360",
+   "cyber.1255",
+   "cyber.820",
+   "cyber.830",
+   "cyber.855",
+   "cyber.1010",
+   "cyber.2010",
+   "cyber.655",
+   "cyber.1005",
+   "cyber.1030",
+   "cyber.1055",
+   "cyber.1205",
+   "cyber.1210",
+   "cyber.1520",
+   "cyber.1505",
+   "cyber.1510",
+   "cyber.1515",
+   "cyber.1525",
+   "cyber.610",
+   "cyber.615",
+   "cyber.625",
+   "cyber.805",
+   "cyber.810",
+   "cyber.815",
+   "cyber.840"
+  ]
  }
 }

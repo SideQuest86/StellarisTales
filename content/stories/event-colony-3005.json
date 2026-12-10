@@ -110,6 +110,24 @@
    "kind": "review",
    "zh": "太虚：1825–3650天后再次触发窥探虚空（3040），启动 NULLVOID_PROJECT，完成后得到3041。",
    "en": "Null void: after 1825-3650 days 3040 offers the NULLVOID_PROJECT; its completion shows 3041."
+  },
+  {
+   "doc": "colony.3031",
+   "kind": "review",
+   "zh": "审阅注：这是“传送门”事件（colony.3005，目前在另一个故事中）镜像次元结果的后续插曲：与镜像帝国通商后，每五年随机检查一次贸易。正常时 60无事/10上升/10下降；偏低时 20/20/10；偏高时 30/10/20。上升使贸易修正提高一级（已最高则给一次性奖励）。",
+   "en": "Review note: a recurring interlude after the mirror-dimension outcome of The Doorway (colony.3005, currently in another story). Every five years one trading empire is checked: at normal trade 60 nothing / 10 up / 10 down; low 20/20/10; high 30/10/20. 'Up' raises the trade modifier one level (or pays a bonus at the top)."
+  },
+  {
+   "doc": "colony.3032",
+   "kind": "review",
+   "zh": "审阅注：贸易已处于低位时，每次下降使危机计数加一；计数达到5后再下降，镜像帝国陷入危机，1825–3650天后发来紧急广播。",
+   "en": "Review note: each decline while trade is already low adds to a crisis counter; once it reaches 5 the next decline puts the mirror empire in crisis and the emergency broadcast follows 1825–3650 days later."
+  },
+  {
+   "doc": "colony.3051",
+   "kind": "review",
+   "zh": "审阅注：前因在另一个故事里：“传送门”（colony.3005）的地狱结果3006中，毒性骑士起源可派骑士进入传送门；3600–4500天后以25%（干扰性玩法被屏蔽时为0）触发3050，恶魔陆军出现在星球上。若守军在地面战中失败（on_colony_defenders_lose），触发本事件。",
+   "en": "Review note: the cause sits in another story: in The Doorway's hell outcome (3006) a Toxic Knights empire may send a knight through; 3600–4500 days later, at 25% (0 if disruptive gameplay is blocked), 3050 spawns demon armies on the planet. If the defenders lose the ground battle (on_colony_defenders_lose) this event fires."
   }
  ],
  "review": {
@@ -125,10 +143,16 @@
    "events/colony_events_3.txt:7586-7790",
    "common/special_projects/00_projects_3.txt:803-930",
    "common/on_actions/00_on_actions.txt:885, 1668, 3766, 3819",
-   "events/overlord_enclaves_events.txt:9926"
+   "events/overlord_enclaves_events.txt:9926",
+   "events/colony_events_3.txt:2007-2420",
+   "events/colony_events_3.txt:1825-2001 (dportal_trader set by The Doorway's mirror outcome)",
+   "common/on_actions/00_on_actions.txt:282",
+   "events/colony_events_3.txt:1319-1358, 2423-2768",
+   "common/on_actions/00_on_actions.txt:877-890"
   ],
   "uncertain": [
-   "Details of NULLVOID_PROJECT on_success and 3050/3055/3060 contents were read only for structure, not every reward."
+   "Details of NULLVOID_PROJECT on_success and 3050/3055/3060 contents were read only for structure, not every reward.",
+   "The 3031 and 3032 cards are alternatives of the same five-yearly check and can recur in any order; the tree shows them as two entries."
   ],
   "guide": "public/summaries/event-colony-3005.md"
  },
@@ -234,6 +258,210 @@
     "zh": "我们的帝国",
     "en": "our empire's"
    }
+  },
+  "colony.3031": {
+   "Root.Owner.GetName": {
+    "zh": "那个帝国",
+    "en": "",
+    "omit": [
+     "en"
+    ],
+    "note": {
+     "zh": "英文中这里省略，句子读起来更自然。",
+     "en": "This name is left out in English, so the sentence reads naturally."
+    }
+   }
+  },
+  "colony.3032": {
+   "Root.Owner.GetName": {
+    "zh": "那个帝国",
+    "en": "",
+    "omit": [
+     "en"
+    ],
+    "note": {
+     "zh": "英文中这里省略，句子读起来更自然。",
+     "en": "This name is left out in English, so the sentence reads naturally."
+    }
+   },
+   "Root.Owner.Species.GetName": {
+    "zh": "那个物种",
+    "en": "other species",
+    "note": {
+     "zh": "游戏里这里会出现镜像次元里另一个物种的名称。",
+     "en": "In the game, the name of the mirror species appears here."
+    }
+   }
+  },
+  "colony.3033": {
+   "Root.GetName": {
+    "zh": "这颗星球",
+    "en": "this planet",
+    "note": {
+     "zh": "游戏里这里会出现这颗星球的名称。",
+     "en": "In the game, this planet's name appears here."
+    }
+   },
+   "Root.Owner.Capital.GetName": {
+    "zh": "那个首都",
+    "en": "the other capital",
+    "note": {
+     "zh": "游戏里这里会出现镜像次元里另一个首都的名称。",
+     "en": "In the game, the name of the mirror capital appears here."
+    }
+   },
+   "Root.Owner.GetName": {
+    "zh": "那个帝国",
+    "en": "other empire",
+    "note": {
+     "zh": "游戏里这里会出现镜像次元里另一个帝国的名称。",
+     "en": "In the game, the name of the mirror empire appears here."
+    }
+   },
+   "Root.Owner.Species.GetName": {
+    "zh": "那个物种",
+    "en": "other species",
+    "note": {
+     "zh": "游戏里这里会出现镜像次元里另一个物种的名称。",
+     "en": "In the game, the name of the mirror species appears here."
+    }
+   }
+  },
+  "colony.3051": {
+   "doomslayer_knight.GetFirstName": {
+    "zh": "这位黑暗骑士",
+    "en": "the dark knight",
+    "note": {
+     "zh": "游戏里这里会出现这位骑士的名字。",
+     "en": "In the game, the knight's name appears here."
+    }
+   },
+   "doomslayer_knight.GetHimHer": {
+    "zh": "自己",
+    "en": "their"
+   },
+   "doomslayer_knight.GetName": {
+    "zh": "这位黑暗骑士",
+    "en": "the dark knight",
+    "note": {
+     "zh": "游戏里这里会出现这位骑士的名字。",
+     "en": "In the game, the knight's name appears here."
+    }
+   },
+   "doomslayer_knight.GetTitle": {
+    "zh": "",
+    "en": "",
+    "omit": [
+     "en",
+     "zh"
+    ]
+   },
+   "fromfrom.solar_system.GetName": {
+    "zh": "这个",
+    "en": "star"
+   },
+   "demonic_incursion_country.GetName": {
+    "zh": "恶魔军队",
+    "en": "demonic forces",
+    "note": {
+     "zh": "游戏里这里会出现入侵的恶魔势力名称。",
+     "en": "In the game, the name of the invading demonic forces appears here."
+    }
+   },
+   "doomslayer_knight.GetHisHer": {
+    "zh": "此人",
+    "en": "their",
+    "note": {
+     "zh": "游戏里这里会出现这位骑士的代词。",
+     "en": "In the game, this knight's pronoun appears here."
+    }
+   },
+   "fromfrom.GetName": {
+    "zh": "这颗星球",
+    "en": "this planet",
+    "note": {
+     "zh": "游戏里这里会出现这颗星球的名称。",
+     "en": "In the game, the name of this planet appears here."
+    }
+   }
   }
+ },
+ "dialogues": {
+  "colony.3033": {
+   "states": {
+    "start": [
+     "colony.3033.a",
+     "colony.3033.b",
+     "colony.3033.c",
+     "colony.3033.d",
+     "colony.3033.a.robot",
+     "colony.3033.d.robot"
+    ]
+   },
+   "transitions": {},
+   "exits": [
+    "colony.3033.d",
+    "colony.3033.d.robot"
+   ],
+   "evidence": "events/colony_events_3.txt:2380-2420: a/b/c (non-machine) and a.robot are is_dialog_only calls into the silent portal; d / d.robot end the broadcast and remove the crisis modifier."
+  }
+ },
+ "endings": {
+  "colony.3033": {
+   "label": {
+    "zh": "终章：镜像帝国陷落",
+    "en": "Finale: the mirror empire falls"
+   },
+   "note": {
+    "zh": "镜像帝国的首都被吞噬，传送门沉寂；此后不再有贸易涨落。",
+    "en": "The mirror empire's capital is consumed and the portal falls silent; no further trade swings."
+   },
+   "evidence": "events/colony_events_3.txt:2238-2258, 2351-2420 (dportal_empire_crisis_flag stops colony.3030)."
+  },
+  "colony.3051": {
+   "label": {
+    "zh": "结局：恶魔入侵建国",
+    "en": "Ending: the demon incursion takes the world"
+   },
+   "note": {
+    "zh": "星球与星系归恶魔入侵国家所有，由堕落的骑士领导并获得舰队；选项二让玩家改为操控这个新国家。",
+    "en": "The planet and system pass to the Demon Incursion country, led by the corrupted Knight with a fleet; the second option switches the player to that country."
+   },
+   "evidence": "events/colony_events_3.txt:2470-2768 (3051.b set_player = root)."
+  }
+ },
+ "absorbed": [
+  "event-colony-3029",
+  "event-colony-3051"
+ ],
+ "suppress": [
+  {
+   "from": "colony.3051",
+   "to": "event_chains:cybernetic_creed_chain",
+   "evidence": "Side call of the generic scripted effect generate_start_buildings_and_districts (01_start_of_game_effects.txt:916) used when the demon country reformats the planet; not a story continuation."
+  },
+  {
+   "from": "colony.3051",
+   "to": "machine_age.2150",
+   "evidence": "Same generic start-of-game effect (01_start_of_game_effects.txt:920)."
+  },
+  {
+   "from": "colony.3051",
+   "to": "clones.10",
+   "evidence": "Same generic start-of-game effect (01_start_of_game_effects.txt:1466)."
+  }
+ ],
+ "family": {
+  "title": {
+   "zh": "传送门",
+   "en": "The Doorway"
+  },
+  "category": "society",
+  "start": "colony.3005",
+  "members": [
+   "colony.3005",
+   "colony.3029",
+   "colony.3051"
+  ]
  }
 }

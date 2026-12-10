@@ -45,6 +45,36 @@ If the site planet is a colony, 4018's after block starts a 720-day timer: hidde
 - 遗址掷骰失败使用通用池，其中“垃圾山大滑坡”（ancrel.4021）在此遗址权重20（见“考古遗址：发掘意外”）。 / Failed rolls use the generic pool where "The Great Junkslide" (ancrel.4021) has weight 20 at this site (see the incidents story).
 - 4018.a 与 4019.a 的措辞按是否存在龙的星系和帝国类型略有差别；40182 的提示对机械/机器人殖民地不同（ancrel.4018.after_tooltipB）。 / The 40182 tooltip differs for machine or robot-only colonies (ancrel.4018.after_tooltipB).
 
+## 武器痕迹 / Weapon Trails
+
+### 如何开始 How it starts
+
+- 4级异常，每帝国与全局各一次（max_once、max_once_global），null_spawn_chance 0.6，权重1（古代遗物 has_ancrel）。  
+  Level-4 anomaly, once per empire and once per galaxy (max_once, max_once_global), null_spawn_chance 0.6, weight 1 with Ancient Relics (has_ancrel).
+
+### 剧情脉络 Story outline
+
+- 单一结局ancrel.4010“外星飞船”（研究）：a检查日志→项目RUBRICATOR_SPACECRAFT→4011“抄写员”：a→开启事件链rubricator_chain；b离开。  
+  Single outcome ancrel.4010 (research): a examines the logs → project RUBRICATOR_SPACECRAFT → 4011 "The Rubricator": a begins the rubricator_chain event chain; b leaves.
+
+### 分支与结局 Branches and outcomes
+
+- 结局：事件链或离开。  
+  Endings: the event chain or leaving.
+
+### 条件与文明差异 Conditions and variants
+
+- 无特别差异。  
+  No notable variants.
+
+### 审阅记录 Review notes
+
+- 审阅 Review：2026-10-13（c3b-exploration）· 已审阅 Reviewed
+- 来源 Sources：`common/anomalies/93_anomaly_categories_ancient_relics.txt:5-21` · `events/ancient_relics_events.txt` · `common/event_chains/`
+- 已对照类别脚本与树；红字抄写员事件链本身是另一故事。  
+  Compared the category script and tree; the Rubricator chain itself is another story.
+- 覆盖 Coverage：全部5个文档。 / All 5 docs.
+
 ## 审阅记录 Review notes
 
 - 审阅 Reviewed 2026-10-13
@@ -55,3 +85,5 @@ If the site planet is a colony, 4018's after block starts a 720-day timer: hidde
 - Fix: The draft had three unconnected small stories (arrival 4012, the dragon lunging 4024, Shard's death 4120/4020/4121/4122); they are merged into one: 4012 -> site -> 4018 -> 4019/4023/4024, with Shard's death as an order-independent set of endings.
 - 不确定：4018.after_tooltip 的两个版本（对只有机械/机器人人口的殖民地不同）具体效果见 destroy_colony，脚本里没有额外限制。
 - Uncertain: The two wordings of the colony-destruction tooltip differ for machine-only colonies; the script adds no other restriction.
+- 2026-12-09 并入「武器痕迹」（原 `anomaly-ancrel-rubricator-cat`）。
+  2026-12-09 merged in "Weapon Trails" (formerly `anomaly-ancrel-rubricator-cat`).

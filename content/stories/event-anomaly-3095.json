@@ -6,14 +6,16 @@
    "en": "The Ransomeers"
   },
   "category": "exploration",
-  "start": "event_chains:ransomeer_chain",
+  "start": "anomalies:UHB_BUOY_CAT",
   "members": [
    "event_chains:ransomeer_chain",
    "anomaly.3095",
    "anomaly.3098",
    "anomaly.3099",
    "anomaly.3100",
-   "anomaly.3101"
+   "anomaly.3101",
+   "anomaly.3097",
+   "anomalies:UHB_BUOY_CAT"
   ]
  },
  "bridges": [
@@ -159,7 +161,10 @@
    "events/anomaly_events_2.txt:2768-2906 (anomaly.3101-3105)",
    "common/on_actions/00_on_actions.txt:983 (on_entering_system_fleet)",
    "common/on_actions/00_on_actions.txt:1577 (on_fleet_destroyed_victim)",
-   "common/on_actions/00_on_actions.txt:1630 (on_fleet_destroyed_perp)"
+   "common/on_actions/00_on_actions.txt:1630 (on_fleet_destroyed_perp)",
+   "common/anomalies/01_anomaly_categories.txt",
+   "events/anomaly_events_2.txt",
+   "common/event_chains/"
   ],
   "uncertain": [],
   "guide": "public/summaries/event-anomaly-3095.md"
@@ -251,6 +256,93 @@
      "en": "In the game, your ruler's title appears here."
     }
    }
+  },
+  "anomalies:UHB_BUOY_CAT": {
+   "Root.GetName": {
+    "zh": "这颗星球",
+    "en": "this planet",
+    "note": {
+     "zh": "游戏里这里会出现这颗星球的名称。",
+     "en": "In the game, the planet's name appears here."
+    }
+   }
+  },
+  "anomaly.3090": {
+   "Root.Owner.GetSpeciesAdj": {
+    "zh": "本族",
+    "en": "native",
+    "note": {
+     "zh": "游戏里这里会出现你的物种的形容词。",
+     "en": "In the game, your species' adjective appears here."
+    }
+   }
+  },
+  "anomaly.3091": {
+   "Root.Owner.GetSpeciesAdj": {
+    "zh": "本族",
+    "en": "native",
+    "note": {
+     "zh": "游戏里这里会出现你的物种的形容词。",
+     "en": "In the game, your species' adjective appears here."
+    }
+   }
+  },
+  "anomaly.3092": {
+   "Root.GetName": {
+    "zh": "我们的帝国",
+    "en": "our empire",
+    "note": {
+     "zh": "游戏里这里会出现你的帝国名称。",
+     "en": "In the game, your empire's name appears here."
+    }
+   },
+   "Root.GetSpeciesAdj": {
+    "zh": "本族",
+    "en": "native",
+    "note": {
+     "zh": "游戏里这里会出现你的物种的形容词。",
+     "en": "In the game, your species' adjective appears here."
+    }
+   }
+  },
+  "anomaly.3093": {
+   "Root.GetName": {
+    "zh": "我们的帝国",
+    "en": "our empire",
+    "note": {
+     "zh": "游戏里这里会出现你的帝国名称。",
+     "en": "In the game, your empire's name appears here."
+    }
+   },
+   "Root.GetSpeciesAdj": {
+    "zh": "本族",
+    "en": "native",
+    "note": {
+     "zh": "游戏里这里会出现你的物种的形容词。",
+     "en": "In the game, your species' adjective appears here."
+    }
+   }
+  },
+  "anomaly.3094": {
+   "Root.GetRulerTitle": {
+    "zh": "我们的统治者",
+    "en": "our ruler",
+    "note": {
+     "zh": "游戏里这里会出现你的统治者的称号。",
+     "en": "In the game, your ruler's title appears here."
+    }
+   },
+   "Root.GetSpeciesAdj": {
+    "zh": "本族",
+    "en": "native",
+    "note": {
+     "zh": "游戏里这里会出现你的物种的形容词。",
+     "en": "In the game, your species' adjective appears here."
+    }
+   }
   }
- }
+ },
+ "absorbed": [
+  "anomaly-uhb-buoy-cat"
+ ]
 }

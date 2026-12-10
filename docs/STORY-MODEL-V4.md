@@ -89,7 +89,9 @@ and `other` atoms with a readable label. Commentary (guides, reviewed labels) is
 One file per story: `content/stories/<story-id>.json` (story-id is a readable slug of the root key, never a hash). Fields:
 `root`, `category`, `include` (extra roots/records merged into this story), `exclude` (shared helpers that are not part of
 it), `edges` (reviewed bridges), `suppress` (false auto-edges), `groups` (parallel/exclusive), `endings`, `labels`
-(map titles), `dialogues`, `readings`, `review` (`status`, `scope`, `sources`, `uncertain`, `guide`). The compiler
+(map titles), `dialogues`, `readings`, `review` (`status`, `scope`, `sources`, `uncertain`, `guide`), `absorbed` (ids of stories merged into this one; published as
+`aliases`), `retired` (`{date, reason}`: a small fragment kept off the shelves and search, readable from links into it;
+docs/refine/compress/README.md). The compiler
 rejects references that no longer match the game source. Guides live in `public/summaries/<story-id>.md`.
 
 ## Acceptance

@@ -15,5 +15,48 @@
    "common/situations/03_AI_empire_situations.txt"
   ],
   "guide": "public/summaries/event-fircon-2500.md"
+ },
+ "placeholderDocs": {
+  "fircon.2515": {
+   "pre_ftl_country.GetName": {
+    "zh": "当地势力",
+    "en": "the local power",
+    "note": {
+     "zh": "游戏里这里会出现这个前FTL势力的名称。",
+     "en": "In the game, the name of this pre-FTL power appears here."
+    }
+   }
+  },
+  "fircon.2525": {
+   "pre_ftl_country.GetName": {
+    "zh": "当地势力",
+    "en": "the local power",
+    "note": {
+     "zh": "游戏里这里会出现这个前FTL势力的名称。",
+     "en": "In the game, the name of this pre-FTL power appears here."
+    }
+   }
+  }
+ },
+ "absorbed": [
+  "event-fircon-2510",
+  "event-fircon-2520",
+  "event-fircon-2530",
+  "event-fircon-2550"
+ ],
+ "family": {
+  "title": {
+   "zh": "神经吞噬",
+   "en": "Neural Phagocytosis"
+  },
+  "category": "society",
+  "start": "fircon.2505",
+  "members": [
+   "fircon.2500",
+   "fircon.2510",
+   "fircon.2520",
+   "fircon.2530",
+   "fircon.2550"
+  ]
  }
 }

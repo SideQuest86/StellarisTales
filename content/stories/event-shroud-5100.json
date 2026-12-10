@@ -17,9 +17,26 @@
   "sources": [
    "events/shroud_events.txt:13711-13877",
    "events/game_start.txt:646-651",
-   "common/scripted_triggers/08_scripted_triggers_shroud.txt:205"
+   "common/scripted_triggers/08_scripted_triggers_shroud.txt:205",
+   "events/shroud_events.txt:13879-13935",
+   "common/on_actions/00_on_actions.txt:5801-5817 (on_shroud_delve random 100)"
   ],
   "uncertain": [],
   "guide": "public/summaries/event-shroud-5100.md"
+ },
+ "absorbed": [
+  "event-shroud-5115"
+ ],
+ "family": {
+  "title": {
+   "zh": "天选",
+   "en": "The Chosen"
+  },
+  "category": "stories",
+  "start": "shroud.5105",
+  "members": [
+   "shroud.5100",
+   "shroud.5115"
+  ]
  }
 }

@@ -2,8 +2,8 @@
  "id": "event-nomads-3050",
  "family": {
   "title": {
-   "zh": "囚犯登舰",
-   "en": "Prisoners Embarked"
+   "zh": "方舟舰乘客登船",
+   "en": "Passengers Boarding the Arkship"
   },
   "category": "stories",
   "start": "nomads.3050",
@@ -11,7 +11,11 @@
    "nomads.3050",
    "nomads.3052",
    "nomads.3051",
-   "nomads.3053"
+   "nomads.3053",
+   "nomads.3036",
+   "nomads.3045",
+   "nomads.3060",
+   "nomads.3065"
   ]
  },
  "bridges": [
@@ -24,6 +28,26 @@
     "en": "Next leg of the contract"
    },
    "evidence": "contract_prisoner_disposal: arkship arrives at the next flagged system (on_entering_system_fleet / drop-off on_action), events/nomads_events_1.txt:11756-12218"
+  },
+  {
+   "from": "nomads.3036",
+   "to": "nomads.3045",
+   "conditional": true,
+   "label": {
+    "zh": "合约的下一站",
+    "en": "Next leg of the contract"
+   },
+   "evidence": "contract_diplomatic_support: arkship arrives at the next flagged system (on_entering_system_fleet / drop-off on_action), events/nomads_events_1.txt:11557-11755"
+  },
+  {
+   "from": "nomads.3060",
+   "to": "nomads.3065",
+   "conditional": true,
+   "label": {
+    "zh": "合约的下一站",
+    "en": "Next leg of the contract"
+   },
+   "evidence": "contract_sightseeing_tour: arkship arrives at the next flagged system (on_entering_system_fleet / drop-off on_action), events/nomads_events_1.txt:12284-12480"
   }
  ],
  "review": {
@@ -37,7 +61,9 @@
   "sources": [
    "events/nomads_events_1.txt:11756-12218",
    "common/missions/missions/02_contracts.txt",
-   "common/on_actions/00_on_actions.txt:1086-1092"
+   "common/on_actions/00_on_actions.txt:1086-1092",
+   "events/nomads_events_1.txt:11557-11755",
+   "events/nomads_events_1.txt:12284-12480"
   ],
   "uncertain": [],
   "guide": "public/summaries/event-nomads-3050.md",
@@ -70,5 +96,59 @@
     "en": "In the game, the name of the party that commissioned this job appears here."
    }
   }
- }
+ },
+ "placeholderDocs": {
+  "nomads.3036": {
+   "dropoff_planet.solar_system.GetName": {
+    "zh": "该恒星系",
+    "en": "the star"
+   },
+   "pickup_planet.GetName": {
+    "zh": "出发星球",
+    "en": "the departure planet"
+   },
+   "dropoff_planet.owner.GetName": {
+    "zh": "接收方帝国",
+    "en": "the receiving empire",
+    "note": {
+     "zh": "游戏里这里会出现接收方帝国的名称。",
+     "en": "In the game, the name of the receiving empire appears here."
+    }
+   },
+   "pickup_planet.owner.GetName": {
+    "zh": "派出方帝国",
+    "en": "the sending empire",
+    "note": {
+     "zh": "游戏里这里会出现派出方帝国的名称。",
+     "en": "In the game, the name of the sending empire appears here."
+    }
+   }
+  },
+  "nomads.3045": {
+   "diplomatic_support_issuer.GetName": {
+    "zh": "支持方帝国",
+    "en": "the supporting empire",
+    "note": {
+     "zh": "游戏里这里会出现提供外交支持的帝国名称。",
+     "en": "In the game, the name of the empire giving diplomatic support appears here."
+    }
+   }
+  },
+  "nomads.3060": {
+   "root.solar_system.GetName": {
+    "zh": "该恒星系",
+    "en": "the star"
+   }
+  },
+  "nomads.3065": {
+   "root.solar_system.GetName": {
+    "zh": "该恒星系",
+    "en": "the star"
+   }
+  }
+ },
+ "absorbed": [
+  "event-nomads-3036",
+  "event-nomads-3060"
+ ]
 }

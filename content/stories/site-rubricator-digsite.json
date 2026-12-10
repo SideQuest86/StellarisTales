@@ -27,7 +27,9 @@
    "special_projects:REANIMATE_SHARD_DRAGON",
    "ancrel.4026",
    "special_projects:SHARD_DESTROYED_BY_NON_DEFAULT_EMPIRE",
-   "ancrel.4123"
+   "ancrel.4123",
+   "ancrel.4120",
+   "anomalies:ANCREL_RUBRICATOR_CAT"
   ],
   "sources": []
  },
@@ -117,7 +119,6 @@
    "en": "The dragon lunges (re-entering the system)"
   }
  },
- "notes": [],
  "review": {
   "status": "reviewed",
   "date": "2026-10-13",
@@ -134,7 +135,10 @@
    "common/on_actions/00_on_actions.txt",
    "common/solar_system_initializers/ancient_relics_initializers.txt",
    "localisation/simp_chinese",
-   "localisation/english"
+   "localisation/english",
+   "common/anomalies/93_anomaly_categories_ancient_relics.txt",
+   "events/ancient_relics_events.txt",
+   "common/event_chains/"
   ],
   "uncertain": [
    "The two wordings of the colony-destruction tooltip differ for machine-only colonies; the script adds no other restriction."
@@ -177,6 +181,19 @@
      "en": "In the game, this planet's name appears here."
     }
    }
+  },
+  "anomalies:ANCREL_RUBRICATOR_CAT": {
+   "From.GetName": {
+    "zh": "这颗星球",
+    "en": "this planet",
+    "note": {
+     "zh": "游戏里这里会出现这颗星球的名称。",
+     "en": "In the game, this planet's name appears here."
+    }
+   }
   }
- }
+ },
+ "absorbed": [
+  "anomaly-ancrel-rubricator-cat"
+ ]
 }

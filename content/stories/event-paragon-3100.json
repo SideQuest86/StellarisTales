@@ -42,7 +42,8 @@
    "paragon.3147",
    "paragon.3148",
    "special_projects:LEGENDARY_LEADER_SABOTAGE_FLEET_PROJECT",
-   "paragon.3149"
+   "paragon.3149",
+   "archaeological_site_types:paragon_legendary_leader_homeworld"
   ]
  },
  "bridges": [
@@ -166,6 +167,12 @@
    "zh": "评注：养育选项按帝国伦理出现，选择会设下全局旗标 leader_raised_*，影响之后凯德斯的特质（events/paragon_events_3.txt:1906-1961）。",
    "en": "Commentary: the upbringing options appear by empire ethic and set global flags leader_raised_* that shape Keides' traits later (events/paragon_events_3.txt:1906-1961).",
    "kind": "review"
+  },
+  {
+   "doc": "archaeological_site_types:paragon_legendary_leader_homeworld",
+   "kind": "review",
+   "zh": "遗址权重为0，由星系初始化器 legendary_leader_last_site 创建（common/solar_system_initializers/paragon_initializers.txt:783）：传奇领袖基德斯（Keides）的故乡。遗址必须由基德斯本人发掘。",
+   "en": "Weight 0: created by the system initializer legendary_leader_last_site (common/solar_system_initializers/paragon_initializers.txt:783), the homeworld of the legendary leader Keides. The site must be excavated by Keides himself."
   }
  ],
  "review": {
@@ -181,7 +188,12 @@
    "common/event_chains/00_event_chains_paragon.txt:11",
    "common/solar_system_initializers/paragon_initializers.txt:466,796",
    "common/on_actions/00_on_actions.txt:935,960-962,1670",
-   "common/special_projects/01_projects_paragon.txt"
+   "common/special_projects/01_projects_paragon.txt",
+   "common/archaeological_site_types/08_paragon_arc_sites.txt",
+   "events/paragon_events_3.txt",
+   "common/solar_system_initializers/paragon_initializers.txt",
+   "localisation/simp_chinese",
+   "localisation/english"
   ],
   "guide": "public/summaries/event-paragon-3100.md",
   "uncertain": [
@@ -222,5 +234,8 @@
     "en": "this system"
    }
   }
- }
+ },
+ "absorbed": [
+  "site-paragon-legendary-leader-homeworld"
+ ]
 }

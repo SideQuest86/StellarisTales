@@ -10,9 +10,30 @@
   },
   "sources": [
    "common/traditions/01_purity.txt:20-33",
-   "events/biogenesis_events.txt:3406"
+   "events/biogenesis_events.txt:3406",
+   "common/traditions/01_cloning.txt:50-93",
+   "events/biogenesis_events.txt:3432",
+   "common/traditions/01_mutation.txt:49-62",
+   "events/biogenesis_events.txt:3466"
   ],
   "uncertain": [],
   "guide": "public/summaries/event-bio-185.md"
+ },
+ "absorbed": [
+  "event-bio-190",
+  "event-bio-195"
+ ],
+ "family": {
+  "title": {
+   "zh": "政府改革",
+   "en": "Government Reformation"
+  },
+  "category": "stories",
+  "start": "bio.185",
+  "members": [
+   "bio.185",
+   "bio.190",
+   "bio.195"
+  ]
  }
 }

@@ -40,7 +40,12 @@
    "shroud.5330",
    "shroud.5350",
    "shroud.5355",
-   "special_projects:DELVING_RITUAL"
+   "special_projects:DELVING_RITUAL",
+   "enclave.430",
+   "enclave.4240",
+   "enclave.4239",
+   "enclave.4244",
+   "enclave.4245"
   ],
   "sources": []
  },
@@ -140,6 +145,37 @@
     "zh": "权重40/25/25/10（00_on_actions.txt:4960-4966）。",
     "en": "Weights 40/25/25/10 (00_on_actions.txt:4960-4966)."
    }
+  },
+  {
+   "kind": "exclusive",
+   "members": [
+    "enclave.435",
+    "enclave.440",
+    "observer.95"
+   ],
+   "label": {
+    "zh": "按视角收到一种通知",
+    "en": "One notice per viewpoint"
+   },
+   "note": {
+    "zh": "空间站被摧毁时（on_ship_destroyed_victim，00_on_actions.txt:1425）：摧毁者、其他有通讯的帝国、观察者模式各收到一种。",
+    "en": "When the station is destroyed (on_ship_destroyed_victim, 00_on_actions.txt:1425): the destroyer, other empires in contact and observers each get one."
+   }
+  },
+  {
+   "kind": "exclusive",
+   "members": [
+    "enclave.4240",
+    "enclave.4245"
+   ],
+   "label": {
+    "zh": "虚境行者只离开一次",
+    "en": "The Shroudwalkers leave only once"
+   },
+   "note": {
+    "zh": "两个守门事件都要求全局标记 shroudwalkers_departed 尚未设置，并在 after 中设置它并销毁虚境行者城邦；因此“危机降临”（4240）与“你就是危机”（4245）互斥。",
+    "en": "Both gatekeepers require the global flag shroudwalkers_departed to be unset and set it (destroying the Shroudwalker enclave) afterwards, so the crisis farewell (4240) and the you-are-the-crisis farewell (4245) are alternatives."
+   }
   }
  ],
  "nodeLabels": {
@@ -206,6 +242,14 @@
   "enclave.7000": {
    "zh": "灵能帝国的引见",
    "en": "Introduction to psionic empires"
+  },
+  "enclave.4240": {
+   "zh": "虚境行者告别（危机）",
+   "en": "Farewell: the crisis"
+  },
+  "enclave.4245": {
+   "zh": "虚境行者告别（你即危机）",
+   "en": "Farewell: you are the crisis"
   }
  },
  "notes": [
@@ -238,6 +282,24 @@
    "kind": "review",
    "zh": "审阅注：采纳“大觉醒”传统（灵能或虚境版本）后360–1080天，若尚未联络虚境行者，则由其主动问候并建立通讯（01_psionics.txt:112；01_psionics_shroud.txt:166/201）。",
    "en": "Review note: 360-1080 days after adopting the 'Great Awakening' tradition (psionic or Shroud version), the Shroudwalkers greet an empire they have no contact with yet and establish communications (01_psionics.txt:112; 01_psionics_shroud.txt:166/201)."
+  },
+  {
+   "doc": "enclave.435",
+   "kind": "review",
+   "zh": "审阅注：城邦被毁时同时移除所有帝国的泽珞什一税修正（overlord_enclaves_events.txt:7525-7530）。",
+   "en": "Review note: the destruction also removes every empire's Zro tithe modifier (overlord_enclaves_events.txt:7525-7530)."
+  },
+  {
+   "doc": "enclave.4240",
+   "kind": "review",
+   "zh": "审阅注：由每月国家脉冲（00_on_actions.txt:339）上的隐藏守门事件 enclave.4239 触发：存在危机（偶发危机/维度外来者/普雷索林）、未被击败、虚境行者城邦在场，对每个“虚境导师”起源的帝国发出本窗口，然后销毁虚境行者城邦并设置 shroudwalkers_departed（:7756-7796）。",
+   "en": "Review note: hidden gatekeeper enclave.4239 on the monthly country pulse (00_on_actions.txt:339) needs a live, undefeated crisis (Contingency, Extradimensionals or Prethoryn) and a Shroudwalker enclave; it sends this window to every Teachers of the Shroud empire, then destroys the enclave and sets shroudwalkers_departed (overlord_enclaves_events.txt:7756-7796)."
+  },
+  {
+   "doc": "enclave.4245",
+   "kind": "review",
+   "zh": "审阅注：守门事件 enclave.4244（00_on_actions.txt:341）要求帝国自身达到危机等级5（玩家成为危机）。更早的等级2会触发警告 enclave.4243（属于“虚境导师”起源故事，不在此家族内）。",
+   "en": "Review note: gatekeeper enclave.4244 (00_on_actions.txt:341) needs crisis level 5 (the player is the crisis). The earlier warning enclave.4243 at level 2 belongs to the Teachers of the Shroud origin story, not to this family (overlord_enclaves_events.txt:7836-7917)."
   }
  ],
  "review": {
@@ -252,7 +314,8 @@
    "events/overlord_enclaves_events.txt",
    "events/shroud_events.txt",
    "common/situations/01_overlord_situations.txt",
-   "common/on_actions/00_on_actions.txt"
+   "common/on_actions/00_on_actions.txt",
+   "events/observer_events.txt"
   ],
   "guide": "public/summaries/shroudwalker-enclave.md",
   "uncertain": []
@@ -374,6 +437,92 @@
      }
     ]
    }
+  },
+  "enclave.435": {
+   "shroudwalker_system.GetName": {
+    "zh": "这个星系",
+    "en": "this system",
+    "note": {
+     "zh": "游戏里这里会出现这个星系的名称。",
+     "en": "In the game, this system's name appears here."
+    }
+   },
+   "FROM.GetName": {
+    "zh": "那个城邦",
+    "en": "the enclave",
+    "note": {
+     "zh": "游戏里这里会出现那个城邦的名称。",
+     "en": "In the game, that enclave's name appears here."
+    }
+   }
+  },
+  "enclave.440": {
+   "shroudwalker_system.GetName": {
+    "zh": "这个星系",
+    "en": "this system",
+    "note": {
+     "zh": "游戏里这里会出现这个星系的名称。",
+     "en": "In the game, this system's name appears here."
+    }
+   },
+   "FROM.GetName": {
+    "zh": "那个城邦",
+    "en": "the enclave",
+    "note": {
+     "zh": "游戏里这里会出现那个城邦的名称。",
+     "en": "In the game, that enclave's name appears here."
+    }
+   }
   }
- }
+ },
+ "endings": {
+  "enclave.435": {
+   "label": {
+    "zh": "我们摧毁了虚境行者城邦",
+    "en": "We destroyed the Shroudwalker Enclave"
+   },
+   "note": {
+    "zh": "其服务就此终结。",
+    "en": "Its services end."
+   },
+   "evidence": "events/overlord_enclaves_events.txt enclave.430"
+  },
+  "enclave.440": {
+   "label": {
+    "zh": "虚境行者城邦被他国摧毁",
+    "en": "Shroudwalker Enclave destroyed by others"
+   },
+   "note": {
+    "zh": "得知另一帝国摧毁了虚境行者城邦。",
+    "en": "Word reaches you that another empire has destroyed the Shroudwalker Enclave."
+   },
+   "evidence": "events/overlord_enclaves_events.txt enclave.430"
+  },
+  "enclave.4240": {
+   "label": {
+    "zh": "虚境行者离去（外来危机）",
+    "en": "The Shroudwalkers depart (external crisis)"
+   },
+   "note": {
+    "zh": "a：20年“敬畏”修正；b：20年“愤怒”修正；两者之后都获得50零。",
+    "en": "a: 20-year reverence modifier; b: 20-year anger modifier; both then grant 50 Zro."
+   },
+   "evidence": "events/overlord_enclaves_events.txt:7799-7832"
+  },
+  "enclave.4245": {
+   "label": {
+    "zh": "虚境行者离去（玩家即危机）",
+    "en": "The Shroudwalkers depart (the player is the crisis)"
+   },
+   "note": {
+    "zh": "奖励同“外来危机”告别：依选择获得20年的“敬畏”或“愤怒”修正，随后获得50 Zro。",
+    "en": "Same reward as the external-crisis farewell: a 20-year reverence or anger modifier (by choice), then 50 Zro."
+   },
+   "evidence": "events/overlord_enclaves_events.txt:7920-7959"
+  }
+ },
+ "absorbed": [
+  "event-enclave-430",
+  "shroudwalkers-depart"
+ ]
 }

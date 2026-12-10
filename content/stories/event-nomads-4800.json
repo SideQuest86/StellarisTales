@@ -57,6 +57,31 @@
      "en": "In the game, the fallen empire's name appears here."
     }
    }
+  },
+  "situations:situation_arkship_lithoid_consume_planet": {
+   "Target.GetName": {
+    "zh": "这颗星球",
+    "en": "this planet",
+    "note": {
+     "zh": "游戏里这里会出现被吞食的星球名称。",
+     "en": "In the game, the name of the planet being consumed appears here."
+    }
+   }
   }
+ },
+ "absorbed": [
+  "event-nomads-4750"
+ ],
+ "family": {
+  "title": {
+   "zh": "侵蚀[Target.GetName]",
+   "en": "Subsuming [Target.GetName]"
+  },
+  "category": "stories",
+  "start": "situations:situation_arkship_nanotech_consume_planet",
+  "members": [
+   "nomads.4800",
+   "nomads.4750"
+  ]
  }
 }

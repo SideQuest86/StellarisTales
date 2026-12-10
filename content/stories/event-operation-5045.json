@@ -126,6 +126,22 @@
      "zh": "游戏里这里会出现行动目标帝国的名称。",
      "en": "In the game, the name of the operation's target empire appears here."
     }
+   },
+   "hostile_infiltration_country.GetAdj": {
+    "zh": "该国",
+    "en": "other",
+    "note": {
+     "zh": "游戏里这里会出现该帝国的形容词形式。",
+     "en": "In the game, that empire's adjective appears here."
+    }
+   },
+   "hostile_infiltration_country.GetName": {
+    "zh": "那个敌对帝国",
+    "en": "the hostile empire",
+    "note": {
+     "zh": "游戏里这里会出现这个敌对帝国的名称。",
+     "en": "In the game, the name of this hostile empire appears here."
+    }
    }
   },
   "espionage.1082": {
@@ -133,6 +149,657 @@
     "zh": "本人",
     "en": "the spymaster"
    }
+  },
+  "operation.5000": {
+   "from.GetName": {
+    "zh": "这项",
+    "en": "",
+    "omit": [
+     "en"
+    ],
+    "note": {
+     "zh": "游戏里这里会显示该行动的代号。",
+     "en": "In the game, the codename of this operation appears here."
+    }
+   },
+   "from.spynetwork.leader.GetName": {
+    "zh": "本人",
+    "en": "the spymaster"
+   },
+   "from.spynetwork.target.GetName": {
+    "zh": "那个帝国",
+    "en": "the other empire",
+    "note": {
+     "zh": "游戏里这里会出现行动目标帝国的名称。",
+     "en": "In the game, the name of the target empire appears here."
+    }
+   }
+  },
+  "operation.5001": {
+   "fromfrom.spynetwork.leader.GetName": {
+    "zh": "本人",
+    "en": "the spymaster"
+   },
+   "fromfrom.target.GetName": {
+    "zh": "那个帝国",
+    "en": "the other empire",
+    "note": {
+     "zh": "游戏里这里会出现行动目标帝国的名称。",
+     "en": "In the game, the name of the target empire appears here."
+    }
+   }
+  },
+  "operation.5002": {
+   "fromfrom.GetName": {
+    "zh": "这项",
+    "en": "",
+    "omit": [
+     "en"
+    ],
+    "note": {
+     "zh": "游戏里这里会显示该行动的代号。",
+     "en": "In the game, the codename of this operation appears here."
+    }
+   },
+   "fromfrom.spynetwork.leader.GetName": {
+    "zh": "本人",
+    "en": "the spymaster"
+   },
+   "fromfrom.target.GetAdj": {
+    "zh": "该国",
+    "en": "other",
+    "note": {
+     "zh": "游戏里这里会出现该帝国的形容词形式。",
+     "en": "In the game, that empire's adjective appears here."
+    }
+   },
+   "fromfrom.target.GetName": {
+    "zh": "那个帝国",
+    "en": "the other empire",
+    "note": {
+     "zh": "游戏里这里会出现行动目标帝国的名称。",
+     "en": "In the game, the name of the target empire appears here."
+    }
+   }
+  },
+  "operation.5005": {
+   "from.GetName": {
+    "zh": "这项",
+    "en": "",
+    "omit": [
+     "en"
+    ],
+    "note": {
+     "zh": "游戏里这里会显示该行动的代号。",
+     "en": "In the game, the codename of this operation appears here."
+    }
+   },
+   "from.spynetwork.leader.GetName": {
+    "zh": "本人",
+    "en": "the spymaster"
+   },
+   "from.target.GetName": {
+    "zh": "那个帝国",
+    "en": "the other empire",
+    "note": {
+     "zh": "游戏里这里会出现行动所在帝国的名称。",
+     "en": "In the game, the name of the empire where the operation takes place appears here."
+    }
+   }
+  },
+  "operation.5035": {
+   "from.GetName": {
+    "zh": "这项",
+    "en": "",
+    "omit": [
+     "en"
+    ],
+    "note": {
+     "zh": "游戏里这里会显示该行动的代号。",
+     "en": "In the game, the codename of this operation appears here."
+    }
+   },
+   "from.spynetwork.leader.GetName": {
+    "zh": "本人",
+    "en": "the spymaster"
+   },
+   "snuffedout_country.GetAdj": {
+    "zh": "该国",
+    "en": "rival"
+   },
+   "snuffedout_country.GetName": {
+    "zh": "那个敌国",
+    "en": "the rival empire",
+    "note": {
+     "zh": "游戏里这里会出现那个敌国的名称。",
+     "en": "In the game, the name of that rival empire appears here."
+    }
+   }
+  },
+  "operation.5036": {
+   "fromfrom.spynetwork.leader.GetName": {
+    "zh": "本人",
+    "en": "the spymaster"
+   },
+   "snuffedout_country.GetAdj": {
+    "zh": "该国",
+    "en": "rival"
+   },
+   "snuffedout_country.GetName": {
+    "zh": "那个敌国",
+    "en": "the rival empire",
+    "note": {
+     "zh": "游戏里这里会出现那个敌国的名称。",
+     "en": "In the game, the name of that rival empire appears here."
+    }
+   }
+  },
+  "operation.5037": {
+   "fromfrom.GetName": {
+    "zh": "这项",
+    "en": "",
+    "omit": [
+     "en"
+    ],
+    "note": {
+     "zh": "游戏里这里会显示该行动的代号。",
+     "en": "In the game, the codename of this operation appears here."
+    }
+   },
+   "snuffedout_country.GetAdj": {
+    "zh": "该国",
+    "en": "rival"
+   },
+   "snuffedout_country.GetName": {
+    "zh": "那个敌国",
+    "en": "the rival empire",
+    "note": {
+     "zh": "游戏里这里会出现那个敌国的名称。",
+     "en": "In the game, the name of that rival empire appears here."
+    }
+   }
+  },
+  "espionage.1072": {
+   "from.GetName": {
+    "zh": "那个指控方",
+    "en": "the accuser",
+    "note": {
+     "zh": "游戏里这里会出现提出指控的一方名称。",
+     "en": "In the game, the name of the party making the accusation appears here."
+    }
+   }
+  },
+  "espionage.1073": {
+   "from.GetName": {
+    "zh": "那个指控方",
+    "en": "the accuser",
+    "note": {
+     "zh": "游戏里这里会出现提出指控的一方名称。",
+     "en": "In the game, the name of the party making the accusation appears here."
+    }
+   }
+  },
+  "espionage.1071": {
+   "from.GetName": {
+    "zh": "那个指控方",
+    "en": "the accuser",
+    "note": {
+     "zh": "游戏里这里会出现提出指控的一方名称。",
+     "en": "In the game, the name of the party making the accusation appears here."
+    }
+   }
+  },
+  "operation.5010": {
+   "from.GetName": {
+    "zh": "",
+    "en": "",
+    "omit": [
+     "en",
+     "zh"
+    ],
+    "note": {
+     "zh": "游戏里这里会显示该行动的代号。",
+     "en": "In the game, the codename of this operation appears here."
+    }
+   },
+   "from.spynetwork.leader.GetName": {
+    "zh": "本人",
+    "en": "the spymaster"
+   },
+   "patrol_drone.GetNamePlural": {
+    "zh": "巡逻无人机",
+    "en": "patrol drones"
+   },
+   "from.target.GetName": {
+    "zh": "那个帝国",
+    "en": "the other empire",
+    "note": {
+     "zh": "游戏里这里会出现行动所在帝国的名称。",
+     "en": "In the game, the name of the empire where the operation takes place appears here."
+    }
+   }
+  },
+  "operation.5011": {
+   "fromfrom.spynetwork.leader.GetName": {
+    "zh": "本人",
+    "en": "the spymaster"
+   },
+   "fromfrom.target.GetName": {
+    "zh": "那个目标",
+    "en": "the target",
+    "note": {
+     "zh": "游戏里这里会出现行动目标的名称。",
+     "en": "In the game, the name of the operation's target appears here."
+    }
+   }
+  },
+  "operation.5016": {
+   "fromfrom.GetName": {
+    "zh": "这项",
+    "en": "",
+    "omit": [
+     "en"
+    ],
+    "note": {
+     "zh": "游戏里这里会显示该行动的代号。",
+     "en": "In the game, the codename of this operation appears here."
+    }
+   },
+   "fromfrom.target.GetAdj": {
+    "zh": "该国",
+    "en": "the target's",
+    "note": {
+     "zh": "游戏里这里会出现目标帝国的名称。",
+     "en": "In the game, the target empire's name appears here."
+    }
+   },
+   "fromfrom.target.GetName": {
+    "zh": "目标帝国",
+    "en": "the target empire"
+   }
+  },
+  "operation.5015": {
+   "from.target.GetAdj": {
+    "zh": "该国",
+    "en": "other",
+    "note": {
+     "zh": "游戏里这里会出现该帝国的形容词形式。",
+     "en": "In the game, that empire's adjective appears here."
+    }
+   },
+   "from.target.GetName": {
+    "zh": "那个帝国",
+    "en": "the other empire",
+    "note": {
+     "zh": "游戏里这里会出现行动所在帝国的名称。",
+     "en": "In the game, the name of the empire where the operation takes place appears here."
+    }
+   }
+  },
+  "operation.5020": {
+   "from.target.GetSpeciesName": {
+    "zh": "异星",
+    "en": "alien"
+   },
+   "from.target.GetName": {
+    "zh": "那个帝国",
+    "en": "the other empire",
+    "note": {
+     "zh": "游戏里这里会出现该帝国的名称。",
+     "en": "In the game, the name of that empire appears here."
+    }
+   }
+  },
+  "operation.5025": {
+   "from.GetName": {
+    "zh": "这项",
+    "en": "",
+    "omit": [
+     "en"
+    ],
+    "note": {
+     "zh": "游戏里这里会显示该行动的代号。",
+     "en": "In the game, the codename of this operation appears here."
+    }
+   },
+   "toxic_field_country.GetName": {
+    "zh": "那个帝国",
+    "en": "the other empire's"
+   },
+   "from.target.GetName": {
+    "zh": "那个帝国",
+    "en": "the other empire",
+    "note": {
+     "zh": "游戏里这里会出现该帝国的名称。",
+     "en": "In the game, the name of that empire appears here."
+    }
+   }
+  },
+  "operation.5026": {
+   "event_target:toxic_field_operation.GetName": {
+    "zh": "",
+    "en": "",
+    "omit": [
+     "en",
+     "zh"
+    ],
+    "note": {
+     "zh": "游戏里这里会显示该行动的代号。",
+     "en": "In the game, the codename of this operation appears here."
+    }
+   },
+   "toxic_field_country.GetName": {
+    "zh": "那个帝国",
+    "en": "the other empire's"
+   }
+  },
+  "operation.5027": {
+   "fromfromfrom.GetName": {
+    "zh": "这项",
+    "en": "",
+    "omit": [
+     "en"
+    ],
+    "note": {
+     "zh": "游戏里这里会显示该行动的代号。",
+     "en": "In the game, the codename of this operation appears here."
+    }
+   },
+   "toxic_field_country.GetName": {
+    "zh": "那个帝国",
+    "en": "the other empire",
+    "note": {
+     "zh": "游戏里这里会出现该帝国的名称。",
+     "en": "In the game, the name of that empire appears here."
+    }
+   }
+  },
+  "special_projects:TOXIC_OPERATION_PROJECT": {
+   "toxic_field_country.GetAdj": {
+    "zh": "该国",
+    "en": "other",
+    "note": {
+     "zh": "游戏里这里会出现该帝国的形容词形式。",
+     "en": "In the game, that empire's adjective appears here."
+    }
+   }
+  },
+  "operation.5030": {
+   "from.GetName": {
+    "zh": "这项",
+    "en": "",
+    "omit": [
+     "en"
+    ],
+    "note": {
+     "zh": "游戏里这里会显示该行动的代号。",
+     "en": "In the game, the codename of this operation appears here."
+    }
+   },
+   "excess_noise_country.GetAdj": {
+    "zh": "该国",
+    "en": "other",
+    "note": {
+     "zh": "游戏里这里会出现该帝国的形容词形式。",
+     "en": "In the game, that empire's adjective appears here."
+    }
+   },
+   "excess_noise_country.GetName": {
+    "zh": "那个帝国",
+    "en": "the other empire",
+    "note": {
+     "zh": "游戏里这里会出现该帝国的名称。",
+     "en": "In the game, the name of that empire appears here."
+    }
+   }
+  },
+  "operation.5031": {
+   "fromfromfrom.GetName": {
+    "zh": "这项",
+    "en": "",
+    "omit": [
+     "en"
+    ],
+    "note": {
+     "zh": "游戏里这里会显示该行动的代号。",
+     "en": "In the game, the codename of this operation appears here."
+    }
+   },
+   "excess_noise_country.GetName": {
+    "zh": "那个帝国",
+    "en": "the other empire",
+    "note": {
+     "zh": "游戏里这里会出现该帝国的名称。",
+     "en": "In the game, the name of that empire appears here."
+    }
+   }
+  },
+  "operation.5032": {
+   "event_target:excess_noise_operation.GetName": {
+    "zh": "这项",
+    "en": "",
+    "omit": [
+     "en"
+    ],
+    "note": {
+     "zh": "游戏里这里会显示该行动的代号。",
+     "en": "In the game, the codename of this operation appears here."
+    }
+   },
+   "excess_noise_country.GetName": {
+    "zh": "那个帝国",
+    "en": "the other empire",
+    "note": {
+     "zh": "游戏里这里会出现该帝国的名称。",
+     "en": "In the game, the name of that empire appears here."
+    }
+   }
+  },
+  "special_projects:NOISE_OPERATION_PROJECT": {
+   "excess_noise_country.GetName": {
+    "zh": "那个帝国",
+    "en": "the other empire",
+    "note": {
+     "zh": "游戏里这里会出现该帝国的名称。",
+     "en": "In the game, the name of that empire appears here."
+    }
+   }
+  },
+  "operation.5040": {
+   "from.GetName": {
+    "zh": "",
+    "en": "",
+    "omit": [
+     "en",
+     "zh"
+    ],
+    "note": {
+     "zh": "游戏里这里会显示该行动的代号。",
+     "en": "In the game, the codename of this operation appears here."
+    }
+   },
+   "from.spynetwork.leader.GetHasHave": {
+    "zh": "",
+    "en": "have",
+    "omit": [
+     "zh"
+    ]
+   },
+   "from.spynetwork.leader.GetName": {
+    "zh": "本人",
+    "en": "the spymaster"
+   },
+   "from.target.GetAdj": {
+    "zh": "该国",
+    "en": "other",
+    "note": {
+     "zh": "游戏里这里会出现该帝国的形容词形式。",
+     "en": "In the game, that empire's adjective appears here."
+    }
+   },
+   "from.target.GetName": {
+    "zh": "那个帝国",
+    "en": "the other empire",
+    "note": {
+     "zh": "游戏里这里会出现该帝国的名称。",
+     "en": "In the game, the name of that empire appears here."
+    }
+   }
+  },
+  "operation.5041": {
+   "fromfrom.target.GetName": {
+    "zh": "目标帝国",
+    "en": "the target empire"
+   }
+  },
+  "operation.5042": {
+   "fromfrom.spynetwork.leader.GetName": {
+    "zh": "本人",
+    "en": "the spymaster"
+   },
+   "fromfrom.target.GetName": {
+    "zh": "那个目标",
+    "en": "target"
+   },
+   "fromfrom.target.GetAdj": {
+    "zh": "该国",
+    "en": "other",
+    "note": {
+     "zh": "游戏里这里会出现该帝国的形容词形式。",
+     "en": "In the game, that empire's adjective appears here."
+    }
+   }
+  },
+  "operation.5050": {
+   "from.GetName": {
+    "zh": "这项",
+    "en": "",
+    "omit": [
+     "en"
+    ],
+    "note": {
+     "zh": "游戏里这里会显示该行动的代号。",
+     "en": "In the game, the codename of this operation appears here."
+    }
+   },
+   "from.target.GetName": {
+    "zh": "这座",
+    "en": "local",
+    "note": {
+     "zh": "游戏里这里会出现该恒星基地的名称。",
+     "en": "In the game, the name of this starbase appears here."
+    }
+   },
+   "from.target.owner.GetAdj": {
+    "zh": "该国",
+    "en": "other",
+    "note": {
+     "zh": "游戏里这里会出现该帝国的形容词形式。",
+     "en": "In the game, that empire's adjective appears here."
+    }
+   },
+   "from.target.owner.GetName": {
+    "zh": "那个帝国",
+    "en": "the other empire",
+    "note": {
+     "zh": "游戏里这里会出现该帝国的名称。",
+     "en": "In the game, the name of that empire appears here."
+    }
+   }
+  },
+  "operation.5055": {
+   "from.GetName": {
+    "zh": "这项",
+    "en": "",
+    "omit": [
+     "en"
+    ],
+    "note": {
+     "zh": "游戏里这里会显示该行动的代号。",
+     "en": "In the game, the codename of this operation appears here."
+    }
+   },
+   "operation.leader.GetHeSheCap": {
+    "zh": "此人",
+    "en": "He or she"
+   },
+   "operation.leader.GetName": {
+    "zh": "此人",
+    "en": "the spymaster"
+   },
+   "target_country.GetName": {
+    "zh": "那个帝国",
+    "en": "the other empire",
+    "note": {
+     "zh": "游戏里这里会出现该帝国的名称。",
+     "en": "In the game, the name of that empire appears here."
+    }
+   }
+  },
+  "operation.5056": {
+   "operation.leader.GetName": {
+    "zh": "本人",
+    "en": "the spymaster"
+   },
+   "target_country.GetName": {
+    "zh": "那个帝国",
+    "en": "the other empire",
+    "note": {
+     "zh": "游戏里这里会出现该帝国的名称。",
+     "en": "In the game, the name of that empire appears here."
+    }
+   }
+  },
+  "operation.5057": {
+   "operation.leader.GetName": {
+    "zh": "本人",
+    "en": "the spymaster"
+   },
+   "target_country.GetAdj": {
+    "zh": "该国",
+    "en": "rival"
+   },
+   "target_country.GetName": {
+    "zh": "那个帝国",
+    "en": "the other empire",
+    "note": {
+     "zh": "游戏里这里会出现该帝国的名称。",
+     "en": "In the game, the name of that empire appears here."
+    }
+   }
   }
+ },
+ "absorbed": [
+  "event-operation-5000",
+  "event-operation-5005",
+  "event-operation-5010",
+  "event-operation-5015",
+  "event-operation-5020",
+  "event-operation-5025",
+  "event-operation-5030",
+  "event-operation-5040",
+  "event-operation-5050",
+  "event-operation-5055"
+ ],
+ "family": {
+  "title": {
+   "zh": "行动失手",
+   "en": "Operation Mishaps"
+  },
+  "category": "stories",
+  "start": "operation.5045",
+  "members": [
+   "operation.5045",
+   "operation.5000",
+   "operation.5005",
+   "operation.5010",
+   "operation.5015",
+   "operation.5020",
+   "operation.5025",
+   "operation.5030",
+   "operation.5040",
+   "operation.5050",
+   "operation.5055"
+  ]
  }
 }

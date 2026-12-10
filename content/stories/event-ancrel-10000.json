@@ -32,7 +32,6 @@
    }
   }
  ],
- "notes": [],
  "review": {
   "status": "reviewed",
   "date": "2026-10-13",
@@ -49,5 +48,22 @@
   ],
   "uncertain": [],
   "guide": "public/summaries/event-ancrel-10000.md"
+ },
+ "absorbed": [
+  "event-ancrel-10010",
+  "event-ancrel-10020"
+ ],
+ "family": {
+  "title": {
+   "zh": "奥术解密",
+   "en": "Arcane Deciphering"
+  },
+  "category": "precursors",
+  "start": "ancrel.10001",
+  "members": [
+   "ancrel.10000",
+   "ancrel.10010",
+   "ancrel.10020"
+  ]
  }
 }

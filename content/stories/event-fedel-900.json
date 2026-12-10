@@ -12,9 +12,20 @@
   "sources": [
    "events/federations_election_events.txt:2962-3600",
    "common/federation_laws/13_challenge_type.txt:202-318",
-   "common/on_actions/00_on_actions.txt:3560-3568"
+   "common/on_actions/00_on_actions.txt:3560-3568",
+   "events/federations_election_events.txt:15-720",
+   "common/federation_laws/13_challenge_type.txt:4-106",
+   "events/federations_election_events.txt:1695-2280",
+   "common/federation_laws/13_challenge_type.txt:107-201",
+   "events/federations_election_events.txt:2281-2880",
+   "common/federation_laws/13_challenge_type.txt:203-318",
+   "events/federations_election_events.txt:3536-3760",
+   "common/federation_laws/13_challenge_type.txt:319-400"
   ],
-  "uncertain": [],
+  "uncertain": [
+   "论文胜出的具体计分规则未展开。 / The thesis scoring rule was not expanded.",
+   "各捐献档位对得票的精确加成未逐项展开。 / The exact vote bonus of each contribution tier was not expanded."
+  ],
   "guide": "public/summaries/event-fedel-900.md"
  },
  "placeholders": {
@@ -34,5 +45,385 @@
     "en": "In the game, the name of the winning empire appears here."
    }
   }
+ },
+ "groups": [
+  {
+   "kind": "exclusive",
+   "members": [
+    "fedel.10",
+    "fedel.15",
+    "fedel.16"
+   ],
+   "label": {
+    "zh": "竞技场结果",
+    "en": "Arena outcome"
+   },
+   "note": {
+    "zh": "10：胜者；15：败者；16：不参赛者。",
+    "en": "10: winner; 15: losers; 16: abstainers."
+   }
+  },
+  {
+   "kind": "exclusive",
+   "members": [
+    "fedel.510",
+    "fedel.515"
+   ],
+   "label": {
+    "zh": "结算结果",
+    "en": "Resolution"
+   },
+   "note": {
+    "zh": "510：胜者；515：其他成员。",
+    "en": "510: winner; 515: everyone else."
+   }
+  }
+ ],
+ "placeholderDocs": {
+  "fedel.10": {
+   "rival_chosen_leader.GetRegnalName": {
+    "zh": "对方统治者",
+    "en": "the rival ruler",
+    "note": {
+     "zh": "游戏里这里会出现对方帝国统治者的名字。",
+     "en": "In the game, the other empire's ruler's name appears here."
+    }
+   },
+   "rival_chosen_leader.GetRulerTitle": {
+    "zh": "",
+    "en": "rival",
+    "omit": [
+     "zh"
+    ]
+   },
+   "ruler.GetIsAre": {
+    "zh": "",
+    "en": "they are",
+    "omit": [
+     "zh"
+    ],
+    "note": {
+     "zh": "游戏里这里会出现动词形式。",
+     "en": "In the game, the matching verb form appears here."
+    }
+   },
+   "ruler.GetRegnalName": {
+    "zh": "我们的统治者",
+    "en": "our ruler",
+    "note": {
+     "zh": "游戏里这里会出现你的统治者的名字。",
+     "en": "In the game, your ruler's name appears here."
+    }
+   },
+   "ruler.GetSXX": {
+    "zh": "",
+    "en": "",
+    "omit": [
+     "en",
+     "zh"
+    ],
+    "note": {
+     "zh": "游戏里这里会出现动词词尾。",
+     "en": "In the game, the verb ending appears here."
+    }
+   },
+   "Root.GetAllianceName": {
+    "zh": "联盟",
+    "en": "alliance",
+    "note": {
+     "zh": "游戏里这里会出现联盟的名称。",
+     "en": "In the game, the name of the alliance appears here."
+    }
+   },
+   "rival_chosen_country.GetName": {
+    "zh": "那个帝国",
+    "en": "other empire",
+    "note": {
+     "zh": "游戏里这里会出现另一个帝国的名称。",
+     "en": "In the game, the name of the other empire appears here."
+    }
+   }
+  },
+  "fedel.15": {
+   "ruler.GetHerselfHimself": {
+    "zh": "自己",
+    "en": "themselves",
+    "note": {
+     "zh": "游戏里这里会出现统治者的自称代词。",
+     "en": "In the game, the ruler's reflexive pronoun appears here."
+    }
+   },
+   "ruler.GetIsAre": {
+    "zh": "",
+    "en": "they are",
+    "omit": [
+     "zh"
+    ],
+    "note": {
+     "zh": "游戏里这里会出现动词形式。",
+     "en": "In the game, the matching verb form appears here."
+    }
+   },
+   "ruler.GetRegnalName": {
+    "zh": "我们的统治者",
+    "en": "our ruler",
+    "note": {
+     "zh": "游戏里这里会出现你的统治者的名字。",
+     "en": "In the game, your ruler's name appears here."
+    }
+   },
+   "ruler.GetSXX": {
+    "zh": "",
+    "en": "",
+    "omit": [
+     "en",
+     "zh"
+    ],
+    "note": {
+     "zh": "游戏里这里会出现动词词尾。",
+     "en": "In the game, the verb ending appears here."
+    }
+   },
+   "winning_leader.GetRegnalName": {
+    "zh": "对方统治者",
+    "en": "the rival ruler",
+    "note": {
+     "zh": "游戏里这里会出现获胜帝国统治者的名字。",
+     "en": "In the game, the winning empire's ruler's name appears here."
+    }
+   },
+   "Root.GetAllianceName": {
+    "zh": "联盟",
+    "en": "alliance",
+    "note": {
+     "zh": "游戏里这里会出现联盟的名称。",
+     "en": "In the game, the name of the alliance appears here."
+    }
+   },
+   "winning_country.GetName": {
+    "zh": "那个帝国",
+    "en": "other empire",
+    "note": {
+     "zh": "游戏里这里会出现另一个帝国的名称。",
+     "en": "In the game, the name of the other empire appears here."
+    }
+   }
+  },
+  "fedel.16": {
+   "winning_leader.GetRegnalName": {
+    "zh": "对方统治者",
+    "en": "the rival ruler",
+    "note": {
+     "zh": "游戏里这里会出现获胜帝国统治者的名字。",
+     "en": "In the game, the winning empire's ruler's name appears here."
+    }
+   },
+   "Root.GetAllianceName": {
+    "zh": "联盟",
+    "en": "alliance",
+    "note": {
+     "zh": "游戏里这里会出现联盟的名称。",
+     "en": "In the game, the name of the alliance appears here."
+    }
+   },
+   "winning_country.GetName": {
+    "zh": "那个帝国",
+    "en": "other empire",
+    "note": {
+     "zh": "游戏里这里会出现另一个帝国的名称。",
+     "en": "In the game, the name of the other empire appears here."
+    }
+   }
+  },
+  "fedel.2": {
+   "fed_leader.GetName": {
+    "zh": "",
+    "en": "the chairing empire",
+    "omit": [
+     "zh"
+    ]
+   },
+   "Root.GetAllianceName": {
+    "zh": "联盟",
+    "en": "alliance",
+    "note": {
+     "zh": "游戏里这里会出现联盟的名称。",
+     "en": "In the game, the name of the alliance appears here."
+    }
+   }
+  },
+  "fedel.501": {
+   "GetPsychicNounPlural": {
+    "zh": "灵能者",
+    "en": "psychics",
+    "note": {
+     "zh": "游戏里这里会出现灵能者的复数称呼。",
+     "en": "In the game, the plural name of psychics appears here."
+    }
+   },
+   "Root.GetAllianceName": {
+    "zh": "联盟",
+    "en": "alliance",
+    "note": {
+     "zh": "游戏里这里会出现联盟的名称。",
+     "en": "In the game, the name of the alliance appears here."
+    }
+   }
+  },
+  "fedel.510": {
+   "GetPsychicNounPlural": {
+    "zh": "灵能者",
+    "en": "psychics",
+    "note": {
+     "zh": "游戏里这里会出现灵能者的复数称呼。",
+     "en": "In the game, the plural name of psychics appears here."
+    }
+   },
+   "Root.GetAllianceName": {
+    "zh": "联盟",
+    "en": "alliance",
+    "note": {
+     "zh": "游戏里这里会出现联盟的名称。",
+     "en": "In the game, the name of the alliance appears here."
+    }
+   }
+  },
+  "fedel.515": {
+   "GetPsychicNounPlural": {
+    "zh": "灵能者",
+    "en": "psychics",
+    "note": {
+     "zh": "游戏里这里会出现灵能者的复数称呼。",
+     "en": "In the game, the plural name of psychics appears here."
+    }
+   },
+   "Root.GetAllianceName": {
+    "zh": "联盟",
+    "en": "alliance",
+    "note": {
+     "zh": "游戏里这里会出现联盟的名称。",
+     "en": "In the game, the name of the alliance appears here."
+    }
+   },
+   "winning_country.GetName": {
+    "zh": "那个帝国",
+    "en": "other empire",
+    "note": {
+     "zh": "游戏里这里会出现另一个帝国的名称。",
+     "en": "In the game, the name of the other empire appears here."
+    }
+   }
+  },
+  "fedel.1506": {
+   "Root.GetAllianceName": {
+    "zh": "联盟",
+    "en": "the alliance",
+    "note": {
+     "zh": "游戏里这里会出现联盟的名称。",
+     "en": "In the game, the alliance's name appears here."
+    }
+   },
+   "root.GetAllianceName": {
+    "zh": "联盟",
+    "en": "the alliance",
+    "note": {
+     "zh": "游戏里这里会出现联盟的名称。",
+     "en": "In the game, the alliance's name appears here."
+    }
+   },
+   "ruler.GetTitle": {
+    "zh": "这位领袖",
+    "en": "leader",
+    "note": {
+     "zh": "游戏里这里会出现获胜研究的领袖的称呼。",
+     "en": "In the game, the title of the winning research leader appears here."
+    }
+   },
+   "ruler.GetHerHis": {
+    "zh": "此人",
+    "en": "their",
+    "note": {
+     "zh": "游戏里这里会出现这位统治者的代词。",
+     "en": "In the game, this ruler's pronoun appears here."
+    }
+   },
+   "winning_thesis.GetName": {
+    "zh": "研究团体",
+    "en": "research group",
+    "note": {
+     "zh": "游戏里这里会出现这个研究团体的名称。",
+     "en": "In the game, the name of this research group appears here."
+    }
+   }
+  },
+  "fedel.1501": {
+   "root.GetAllianceName": {
+    "zh": "联盟",
+    "en": "alliance",
+    "note": {
+     "zh": "游戏里这里会出现联盟的名称。",
+     "en": "In the game, the name of the alliance appears here."
+    }
+   }
+  },
+  "fedel.1805": {
+   "Root.GetAllianceName": {
+    "zh": "联盟",
+    "en": "alliance",
+    "note": {
+     "zh": "游戏里这里会出现联盟的名称。",
+     "en": "In the game, the name of the alliance appears here."
+    }
+   }
+  },
+  "fedel.1815": {
+   "conclave_frontrunner.GetName": {
+    "zh": "此人",
+    "en": "the candidate",
+    "note": {
+     "zh": "游戏里这里会出现这位候选人的名字。",
+     "en": "In the game, the name of this candidate appears here."
+    }
+   }
+  },
+  "fedel.1825": {
+   "Root.GetAllianceName": {
+    "zh": "联盟",
+    "en": "alliance",
+    "note": {
+     "zh": "游戏里这里会出现联盟的名称。",
+     "en": "In the game, the name of the alliance appears here."
+    }
+   },
+   "conclave_winner.GetName": {
+    "zh": "此人",
+    "en": "the chosen",
+    "note": {
+     "zh": "游戏里这里会出现当选者的名字。",
+     "en": "In the game, the name of the chosen candidate appears here."
+    }
+   }
+  }
+ },
+ "absorbed": [
+  "event-fedel-1",
+  "event-fedel-500",
+  "event-fedel-1500",
+  "event-fedel-1800"
+ ],
+ "family": {
+  "title": {
+   "zh": "联邦领袖之争",
+   "en": "Federation Leadership Challenges"
+  },
+  "category": "society",
+  "start": "fedel.904",
+  "members": [
+   "fedel.900",
+   "fedel.1",
+   "fedel.500",
+   "fedel.1500",
+   "fedel.1800"
+  ]
  }
 }

@@ -60,6 +60,7 @@ let lang = document.documentElement.lang === "en" ? "en" : "zh", // set before f
   searchPage = 0,
   searchText = "",
   storyById = new Map(),
+  storyAliases = {}, // ids of stories merged into another (index.json aliases): old addresses and saved trails still open
   recordToStory = {};
 // Reading context (src/reading.js): one empire profile for the whole archive, assumptions for unknowable
 // conditions per reading session, flags derived from the path. Docs on a path therefore never contradict.
@@ -409,6 +410,7 @@ function readMark(story) {
 // Loads the stories a saved trail touches and reconciles it with them; null when nothing valid remains.
 async function restoreProgress(saved) {
   if (!saved) return null;
+  for (const step of saved.trail) step.story = storyAliases[step.story] || step.story;
   const ids = [...new Set(saved.trail.map((s) => s.story))];
   const map = new Map();
   try {
@@ -484,6 +486,7 @@ function cancelOpening() {
   if (pendingOpenings) readerTicket++;
 }
 async function openFromLink(storyId, chapterId) {
+  storyId = storyAliases[storyId] || storyId;
   // A link to a story the archive does not have (mistyped, or from an older version) says so, instead of a "could not
   // load, try again" that no retry can fix; the address returns to the archive.
   if (storyById.size && !storyById.has(storyId)) {
@@ -717,6 +720,21 @@ function edgeFacts(e) {
   }
   if (e.story && e.story !== dossier.story.id) notes.push(T("进入另一则故事", "Leads into another story"));
   return { chance, modified: Boolean(e.modified), notes, delay: e.label ? "" : delayText(e.delay) };
+}
+// At the end of a route in a story with several openings (a set of incidents merged into one story, a chain with another way
+// in): the first opening this reader has not read yet, before the next story of the shelf. An opening that is an alternative
+// of the one read (the same random or if/else group) is not offered: only one of them happens.
+function otherOpening(current) {
+  const { root, nodes } = dossier.story.tree;
+  let at = Object.values(nodes).find((n) => n.doc === current && !n.ref);
+  while (at && at.parent && at.parent !== root) at = nodes[at.parent];
+  const group = at?.via?.group;
+  const next = nodes[root].children.map((k) => nodes[k])
+    .find((n) => n.doc && !n.ref && n !== at && !visitedChapters.has(n.doc) && !(group && n.via?.group === group));
+  if (!next) return "";
+  const image = docMap.get(next.doc)?.image;
+  const art = image && image !== chapter?.image ? `<img class="next-art" data-src="${asset(image)}" alt="" decoding="async">` : "";
+  return `<button class="next-chapter${art ? " has-art" : ""}" data-chapter="${esc(next.doc)}" data-story="${esc(dossier.story.id)}"><span class="next-text"><small>${esc(T("另一个入口", "Another way in"))}</small><span class="next-title">${esc(titleFor(next.doc))}</span></span>${art}<b aria-hidden="true">→</b></button>`;
 }
 // At an ending: the next story of the same archive row, so a finished route leads on instead of stopping.
 function endingNext(story) {
@@ -1155,12 +1173,13 @@ function renderChapter(preservePosition = false) {
   let nextReading;
   if (chapter.ending && !nextEdges.length) {
     const name = local(chapter.ending.label), note = local(chapter.ending.note); // a note that repeats the name is not shown
-    nextReading = `<div class="reading-ending"><strong>${esc(name)}</strong>${note && note !== name ? `<p>${esc(note)}</p>` : ""}</div>${endingNext(story)}`;
+    nextReading = `<div class="reading-ending"><strong>${esc(name)}</strong>${note && note !== name ? `<p>${esc(note)}</p>` : ""}</div>${otherOpening(r.id) || endingNext(story)}`;
   } else if (r.choices.length) {
     nextReading = ""; // the "Your choices" heading above already says it
   } else if (!nextEdges.length) {
     // The way back sits under the line, not a scroll away at the chapter's top.
     nextReading = (groupGoesOn ? "" : `<span class="reading-complete">${esc(T("此后再无记载。", "Nothing further is recorded."))}</span>`)
+      + otherOpening(r.id)
       + (trail.length > 1 ? `<button type="button" class="route-back">${esc(T("← 上一章", "← Previous chapter"))}</button>` : "");
   } else nextReading = "";
   let groupPanel = "";
@@ -2066,6 +2085,7 @@ try {
   stories = data.stories;
   for (const s of stories) s.excerpt ||= { zh: "", en: "" };
   storyById = new Map(stories.map((s) => [s.id, s]));
+  storyAliases = data.aliases || {};
   // Excerpts are not needed to draw the archive; fetch them right after the first paint.
   json("stories/excerpts.json").then((excerpts) => {
     for (const s of stories) s.excerpt = excerpts[s.id] || s.excerpt;

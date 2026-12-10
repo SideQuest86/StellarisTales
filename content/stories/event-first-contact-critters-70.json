@@ -9,7 +9,19 @@
   "start": "first_contact_critters.70",
   "members": [
    "first_contact_critters.70",
-   "first_contact_critters.75"
+   "first_contact_critters.75",
+   "first_contact_critters.100",
+   "first_contact_critters.105",
+   "first_contact_critters.90",
+   "first_contact_critters.95",
+   "first_contact_critters.1",
+   "first_contact_critters.5",
+   "first_contact_critters.10",
+   "first_contact_critters.15",
+   "first_contact_critters.50",
+   "first_contact_critters.55",
+   "first_contact_critters.60",
+   "first_contact_critters.65"
   ]
  },
  "titleFrom": "first_contact_critters.70",
@@ -36,6 +48,71 @@
    },
    "evidence": "first_contact_NPC_country_types_events.txt:1001 set_first_contact_stage = caravaneers_stage_2; common/first_contact/01_*.txt:364 fires first_contact_critters.75",
    "choice": "first_contact_critters.70.E"
+  },
+  {
+   "from": "first_contact_critters.100",
+   "to": "first_contact_critters.105",
+   "conditional": true,
+   "label": {
+    "zh": "遭遇进入下一阶段（难度4）",
+    "en": "The encounter's next stage (difficulty 4)"
+   },
+   "evidence": "first_contact_NPC_country_types_events.txt:1271 set_first_contact_stage = neutrals_stage_2; common/first_contact/01_*.txt:323 fires first_contact_critters.105",
+   "choice": "first_contact_critters.100.a"
+  },
+  {
+   "from": "first_contact_critters.90",
+   "to": "first_contact_critters.95",
+   "conditional": true,
+   "label": {
+    "zh": "遭遇进入下一阶段（难度7）",
+    "en": "The encounter's next stage (difficulty 7)"
+   },
+   "evidence": "first_contact_NPC_country_types_events.txt:1221 set_first_contact_stage = nomad_stage_2; common/first_contact/01_*.txt:446 fires first_contact_critters.95",
+   "choice": "first_contact_critters.70.A"
+  },
+  {
+   "from": "first_contact_critters.1",
+   "to": "first_contact_critters.5",
+   "conditional": true,
+   "label": {
+    "zh": "遭遇进入下一阶段（难度5）",
+    "en": "The encounter's next stage (difficulty 5)"
+   },
+   "evidence": "first_contact_NPC_country_types_events.txt:55 set_first_contact_stage = enclave_stage_2; common/first_contact/01_*.txt:36 fires first_contact_critters.5",
+   "choice": "first_contact_critters.1.A"
+  },
+  {
+   "from": "first_contact_critters.10",
+   "choice": "first_contact_critters.10.A",
+   "to": "first_contact_critters.15",
+   "label": {
+    "zh": "进入第二阶段（难度3）",
+    "en": "Stage 2 begins (difficulty 3)"
+   },
+   "evidence": "events/first_contact_NPC_country_types_events.txt:134 option A sets set_first_contact_stage = tiyanki_stage_2; common/first_contact/01_first_contact_space_fauna_and_NPCs.txt:77 tiyanki_stage_2 fires first_contact_critters.15"
+  },
+  {
+   "from": "first_contact_critters.50",
+   "to": "first_contact_critters.55",
+   "conditional": true,
+   "label": {
+    "zh": "遭遇进入下一阶段（难度5）",
+    "en": "The encounter's next stage (difficulty 5)"
+   },
+   "evidence": "first_contact_NPC_country_types_events.txt:762 set_first_contact_stage = marauders_stage_2; common/first_contact/01_*.txt:241 fires first_contact_critters.55",
+   "choice": "first_contact_critters.50.A"
+  },
+  {
+   "from": "first_contact_critters.60",
+   "to": "first_contact_critters.65",
+   "conditional": true,
+   "label": {
+    "zh": "遭遇进入下一阶段（难度5）",
+    "en": "The encounter's next stage (difficulty 5)"
+   },
+   "evidence": "first_contact_NPC_country_types_events.txt:859 set_first_contact_stage = pirates_stage_2; common/first_contact/01_*.txt:282 fires first_contact_critters.65",
+   "choice": "WORRYING"
   }
  ],
  "endings": {
@@ -49,6 +126,61 @@
     "en": "First contact ends; caravaneer follow-ups are in the cara stories."
    },
    "evidence": "events/first_contact_NPC_country_types_events.txt:1006-1069"
+  },
+  "first_contact_critters.105": {
+   "label": {
+    "zh": "结局：中立舰队",
+    "en": "Ending: the neutral fleet"
+   },
+   "note": {
+    "zh": "结束首次接触。",
+    "en": "First contact ends."
+   },
+   "evidence": "events/first_contact_NPC_country_types_events.txt:1276-1307"
+  },
+  "first_contact_critters.95": {
+   "label": {
+    "zh": "结局：游牧民",
+    "en": "Ending: the nomads"
+   },
+   "note": {
+    "zh": "结束首次接触。",
+    "en": "First contact ends."
+   },
+   "evidence": "events/first_contact_NPC_country_types_events.txt:1226-1251"
+  },
+  "first_contact_critters.5": {
+   "label": {
+    "zh": "结局：与独立空间站通讯",
+    "en": "Ending: contact with the independent station"
+   },
+   "note": {
+    "zh": "按帝国 civic 显示不同选项（净化者/吞噬/终结者/普通），随后结束首次接触；飞地后续在其它篇章。",
+    "en": "Option text varies by civic; first contact then ends — the enclave follow-ups live in other stories."
+   },
+   "evidence": "events/first_contact_NPC_country_types_events.txt:60-114"
+  },
+  "first_contact_critters.55": {
+   "label": {
+    "zh": "结局：确认为掠夺者",
+    "en": "Ending: marauders identified"
+   },
+   "note": {
+    "zh": "结束首次接触，后续见掠夺者篇（marauder.1）。",
+    "en": "First contact ends; continues in the marauder story (marauder.1)."
+   },
+   "evidence": "events/first_contact_NPC_country_types_events.txt:767-839"
+  },
+  "first_contact_critters.65": {
+   "label": {
+    "zh": "结局：确认为海盗",
+    "en": "Ending: pirates identified"
+   },
+   "note": {
+    "zh": "结束首次接触，后续见海盗篇（pirate.5）。",
+    "en": "First contact ends; continues in the pirate story (pirate.5)."
+   },
+   "evidence": "events/first_contact_NPC_country_types_events.txt:864-889"
   }
  },
  "review": {
@@ -61,7 +193,21 @@
   },
   "sources": [
    "events/first_contact_NPC_country_types_events.txt:890-1069",
-   "common/first_contact/01_first_contact_space_fauna_and_NPCs.txt:332-370"
+   "common/first_contact/01_first_contact_space_fauna_and_NPCs.txt:332-370",
+   "events/first_contact_NPC_country_types_events.txt:1252-1307",
+   "common/first_contact/01_first_contact_space_fauna_and_NPCs.txt:291-329",
+   "events/first_contact_NPC_country_types_events.txt:1164-1251",
+   "common/first_contact/01_first_contact_space_fauna_and_NPCs.txt:415-452",
+   "events/first_contact_NPC_country_types_events.txt:13-148",
+   "common/first_contact/01_first_contact_space_fauna_and_NPCs.txt:5-42",
+   "common/first_contact/01_first_contact_space_fauna_and_NPCs.txt:45-83",
+   "common/scripted_effects/first_contact_effects.txt:89-656",
+   "events/first_contact_NPC_country_types_events.txt:114-338",
+   "events/first_contact_NPC_country_types_events.txt:115-138",
+   "events/first_contact_NPC_country_types_events.txt:743-839",
+   "common/first_contact/01_first_contact_space_fauna_and_NPCs.txt:209-247",
+   "events/first_contact_NPC_country_types_events.txt:840-889",
+   "common/first_contact/01_first_contact_space_fauna_and_NPCs.txt:250-288"
   ],
   "uncertain": [],
   "guide": "public/summaries/event-first-contact-critters-70.md"
@@ -91,5 +237,206 @@
     "en": "In the game, the name of the nearby star system appears here."
    }
   }
- }
+ },
+ "placeholderDocs": {
+  "first_contact_critters.100": {
+   "This.System.GetName": {
+    "zh": "这个",
+    "en": "nearby",
+    "note": {
+     "zh": "游戏里这里会出现附近恒星系的名称。",
+     "en": "In the game, the name of the nearby star system appears here."
+    }
+   }
+  },
+  "first_contact_critters.105": {
+   "This.ContactCountry.GetRealName": {
+    "zh": "这个文明",
+    "en": "civilisation",
+    "note": {
+     "zh": "游戏里这里会出现这个外星文明的真实名称。",
+     "en": "In the game, the real name of this alien civilisation appears here."
+    }
+   }
+  },
+  "first_contact_critters.90": {
+   "This.System.GetName": {
+    "zh": "这个",
+    "en": "nearby",
+    "note": {
+     "zh": "游戏里这里会出现附近恒星系的名称。",
+     "en": "In the game, the name of the nearby star system appears here."
+    }
+   }
+  },
+  "first_contact_critters.95": {
+   "This.ContactCountry.GetName": {
+    "zh": "外星人",
+    "en": "aliens",
+    "note": {
+     "zh": "游戏里这里会出现这个外星势力的名称。",
+     "en": "In the game, the working name of this alien power appears here."
+    }
+   }
+  },
+  "first_contact_critters.5": {
+   "This.ContactCountry.GetRealName": {
+    "zh": "外星文明",
+    "en": "alien civilisation",
+    "note": {
+     "zh": "游戏里这里会出现这个外星文明的真实名称。",
+     "en": "In the game, the real name of this alien civilisation appears here."
+    }
+   }
+  },
+  "first_contact_critters.10": {
+   "This.System.GetName": {
+    "zh": "这个",
+    "en": "nearby",
+    "note": {
+     "zh": "游戏里这里会出现附近恒星系的名称。",
+     "en": "In the game, the name of the nearby star system appears here."
+    }
+   }
+  },
+  "first_contact_critters.15": {
+   "Owner.GetSpeciesAdj": {
+    "zh": "帝国",
+    "en": "imperial",
+    "note": {
+     "zh": "游戏里这里会出现你的帝国的形容词。",
+     "en": "In the game, your empire's adjective appears here."
+    }
+   }
+  },
+  "first_contact_critters.55": {
+   "encountered_marauder.GetName": {
+    "zh": "掠夺者",
+    "en": "marauders",
+    "note": {
+     "zh": "游戏里这里会出现这个掠夺者群体的名称。",
+     "en": "In the game, the name of this marauder group appears here."
+    }
+   },
+   "encountered_marauder.GetRealName": {
+    "zh": "游牧者",
+    "en": "nomads",
+    "note": {
+     "zh": "游戏里这里会出现这个游牧文明的名称。",
+     "en": "In the game, the name of this nomadic civilisation appears here."
+    }
+   },
+   "encountered_marauder.GetSpeciesName": {
+    "zh": "掠夺者",
+    "en": "marauder",
+    "note": {
+     "zh": "游戏里这里会出现这个掠夺者物种的名称。",
+     "en": "In the game, the name of this marauder species appears here."
+    }
+   },
+   "marauder_system.GetName": {
+    "zh": "这个",
+    "en": "nearby",
+    "note": {
+     "zh": "游戏里这里会出现附近恒星系的名称。",
+     "en": "In the game, the name of the nearby star system appears here."
+    }
+   }
+  },
+  "first_contact_critters.60": {
+   "This.System.GetName": {
+    "zh": "这个",
+    "en": "nearby",
+    "note": {
+     "zh": "游戏里这里会出现附近恒星系的名称。",
+     "en": "In the game, the name of the nearby star system appears here."
+    }
+   }
+  },
+  "first_contact_critters.65": {
+   "This.ContactCountry.GetName": {
+    "zh": "这个势力",
+    "en": "faction",
+    "note": {
+     "zh": "游戏里这里会出现这个势力的名称。",
+     "en": "In the game, the name of this faction appears here."
+    }
+   }
+  }
+ },
+ "absorbed": [
+  "event-first-contact-critters-100",
+  "event-first-contact-critters-90",
+  "event-first-contact-critters-1",
+  "event-first-contact-critters-10",
+  "event-first-contact-critters-50",
+  "event-first-contact-critters-60"
+ ],
+ "notes": [
+  {
+   "doc": "first_contact_critters.1",
+   "kind": "review",
+   "zh": "审阅注：飞地接触另在 set_first_contact_starting_stage 中安排 720–1080 天后的 leviathans.97（若你不及时完成，他们会主动联系）。",
+   "en": "Review note: set_first_contact_starting_stage also schedules leviathans.97 720–1080 days later for enclaves (they contact you if you are too slow)."
+  },
+  {
+   "doc": "first_contact_critters.15",
+   "kind": "review",
+   "zh": "审阅注：这是提亚奇（太空鲸）首次接触的第二阶段 tiyanki_stage_2（难度3）事件；第一阶段是 first_contact_critters.10（故事 event-first-contact-critters-10），其唯一选项进入本阶段。本事件结束首次接触（finish_first_contact_effect），并向所有者隐藏发出 grand_archive.200（原始呼唤起源在此接入）。",
+   "en": "Review note: this is stage 2 (tiyanki_stage_2, difficulty 3) of the Tiyanki first contact; stage 1 is first_contact_critters.10 (story event-first-contact-critters-10), whose single option enters this stage. The event ends first contact (finish_first_contact_effect) and fires the hidden grand_archive.200 to the owner, where the Primal Calling origin hooks in."
+  },
+  {
+   "doc": "first_contact_critters.15",
+   "kind": "review",
+   "zh": "审阅注：选项按本方类型互斥出现——唯灵、唯物或格式塔（无探索协议）、机械探索协议、其余；全部都给“太空鲸武器”科技选项/进度（已有选项则进度更多），其余类型中排外、军国或杀戮帝国额外增加猎杀数。",
+   "en": "Review note: the options are mutually exclusive by empire type: spiritualist, materialist or gestalt (without the exploration protocol), machine exploration protocol, and everyone else. All grant the space-whale weapon tech option/progress (more if the option was already open); in the last group xenophobes, militarists and homicidal empires also raise the hunted-fauna count."
+  }
+ ],
+ "suppress": [
+  {
+   "from": "first_contact_critters.15",
+   "to": "cara.1020",
+   "evidence": "Generic dispatch of the shared finish_first_contact_effect (common/scripted_effects/first_contact_effects.txt:89-656) run in 15's after block (events/first_contact_NPC_country_types_events.txt:177); it picks the follow-up from the contacted country's type, so it is not a continuation of the Tiyanki story."
+  },
+  {
+   "from": "first_contact_critters.15",
+   "to": "cara.2020",
+   "evidence": "Generic dispatch of the shared finish_first_contact_effect (common/scripted_effects/first_contact_effects.txt:89-656) run in 15's after block (events/first_contact_NPC_country_types_events.txt:177); it picks the follow-up from the contacted country's type, so it is not a continuation of the Tiyanki story."
+  },
+  {
+   "from": "first_contact_critters.15",
+   "to": "cara.3020",
+   "evidence": "Generic dispatch of the shared finish_first_contact_effect (common/scripted_effects/first_contact_effects.txt:89-656) run in 15's after block (events/first_contact_NPC_country_types_events.txt:177); it picks the follow-up from the contacted country's type, so it is not a continuation of the Tiyanki story."
+  },
+  {
+   "from": "first_contact_critters.15",
+   "to": "first_contact.1100",
+   "evidence": "Generic dispatch of the shared finish_first_contact_effect (common/scripted_effects/first_contact_effects.txt:89-656) run in 15's after block (events/first_contact_NPC_country_types_events.txt:177); it picks the follow-up from the contacted country's type, so it is not a continuation of the Tiyanki story."
+  },
+  {
+   "from": "first_contact_critters.15",
+   "to": "first_contact.1105",
+   "evidence": "Generic dispatch of the shared finish_first_contact_effect (common/scripted_effects/first_contact_effects.txt:89-656) run in 15's after block (events/first_contact_NPC_country_types_events.txt:177); it picks the follow-up from the contacted country's type, so it is not a continuation of the Tiyanki story."
+  },
+  {
+   "from": "first_contact_critters.15",
+   "to": "first_contact.1110",
+   "evidence": "Generic dispatch of the shared finish_first_contact_effect (common/scripted_effects/first_contact_effects.txt:89-656) run in 15's after block (events/first_contact_NPC_country_types_events.txt:177); it picks the follow-up from the contacted country's type, so it is not a continuation of the Tiyanki story."
+  },
+  {
+   "from": "first_contact_critters.15",
+   "to": "galactic_features.387",
+   "evidence": "Generic dispatch of the shared finish_first_contact_effect (common/scripted_effects/first_contact_effects.txt:89-656) run in 15's after block (events/first_contact_NPC_country_types_events.txt:177); it picks the follow-up from the contacted country's type, so it is not a continuation of the Tiyanki story."
+  },
+  {
+   "from": "first_contact_critters.15",
+   "to": "marauder.15",
+   "evidence": "Generic dispatch of the shared finish_first_contact_effect (common/scripted_effects/first_contact_effects.txt:89-656) run in 15's after block (events/first_contact_NPC_country_types_events.txt:177); it picks the follow-up from the contacted country's type, so it is not a continuation of the Tiyanki story."
+  },
+  {
+   "from": "first_contact_critters.15",
+   "to": "namarian.10",
+   "evidence": "Generic dispatch of the shared finish_first_contact_effect (common/scripted_effects/first_contact_effects.txt:89-656) run in 15's after block (events/first_contact_NPC_country_types_events.txt:177); it picks the follow-up from the contacted country's type, so it is not a continuation of the Tiyanki story."
+  }
+ ]
 }

@@ -27,7 +27,15 @@
   },
   "sources": [
    "events/envoy_events.txt:747-1426",
-   "common/on_actions/00_on_actions.txt:576-592"
+   "common/on_actions/00_on_actions.txt:576-592",
+   "events/envoy_events.txt:15-285",
+   "events/envoy_events.txt:2365-2423",
+   "events/envoy_events.txt:2425-2556",
+   "events/envoy_events.txt:2558-2962",
+   "events/envoy_events.txt:2963-3110",
+   "events/envoy_events.txt:3112-3258",
+   "events/envoy_events.txt:3262-3378",
+   "events/envoy_events.txt:286-478"
   ],
   "guide": "public/summaries/event-envoy-events-7.md"
  },
@@ -124,6 +132,426 @@
     "zh": "外国人",
     "en": "foreign national"
    }
+  },
+  "envoy_events.1": {
+   "Root.GetRulerName": {
+    "zh": "本人",
+    "en": "",
+    "omit": [
+     "en"
+    ],
+    "note": {
+     "zh": "游戏里这里会出现统治者本人。",
+     "en": "In the game, the ruler's own name appears here."
+    }
+   },
+   "Root.GetRulerTitle": {
+    "zh": "统治者",
+    "en": "our ruler"
+   },
+   "event_envoy.GetName": {
+    "zh": "该使节",
+    "en": "",
+    "omit": [
+     "en"
+    ]
+   },
+   "envoy_source.GetAdj": {
+    "zh": "外国",
+    "en": "foreign",
+    "note": {
+     "zh": "游戏里这里会出现特使所属国家的形容词。",
+     "en": "In the game, the adjective for the envoy's home empire appears here."
+    }
+   },
+   "ruler_species.GetNameInsult": {
+    "zh": "物种",
+    "en": "species",
+    "note": {
+     "zh": "游戏里这里会出现对方物种的侮辱性称呼。",
+     "en": "In the game, an insulting name for their species appears here."
+    }
+   }
+  },
+  "envoy_events.2": {
+   "event_envoy.GetName": {
+    "zh": "这位使者",
+    "en": "",
+    "omit": [
+     "en"
+    ]
+   },
+   "From.GetAdj": {
+    "zh": "对方",
+    "en": "rival",
+    "note": {
+     "zh": "游戏里这里会出现对方的形容词。",
+     "en": "In the game, the adjective for the other side appears here."
+    }
+   },
+   "From.GetName": {
+    "zh": "那个帝国",
+    "en": "the other empire",
+    "note": {
+     "zh": "游戏里这里会出现那个帝国的名称。",
+     "en": "In the game, the name of the other empire appears here."
+    }
+   },
+   "Root.GetAdj": {
+    "zh": "我方",
+    "en": "domestic",
+    "note": {
+     "zh": "游戏里这里会出现我方的形容词。",
+     "en": "In the game, the adjective for our side appears here."
+    }
+   },
+   "ruler_species.GetNameInsult": {
+    "zh": "物种",
+    "en": "species",
+    "note": {
+     "zh": "游戏里这里会出现对方物种的侮辱性称呼。",
+     "en": "In the game, an insulting name for their species appears here."
+    }
+   }
+  },
+  "envoy_events.200": {
+   "event_envoy.GetName": {
+    "zh": "此人",
+    "en": "the emissary"
+   }
+  },
+  "envoy_events.205": {
+   "envoy_country.GetSpeciesNamePlural": {
+    "zh": "该物种",
+    "en": "people"
+   },
+   "event_envoy.GetAmbassadorOrNot": {
+    "zh": "大使",
+    "en": "ambassador",
+    "note": {
+     "zh": "游戏里这里会出现使者的职衔。",
+     "en": "In the game, the envoy's title appears here."
+    }
+   },
+   "event_envoy.GetEnvoyLocation": {
+    "zh": "该联邦",
+    "en": "the federation",
+    "note": {
+     "zh": "游戏里这里会出现使者所在的地点。",
+     "en": "In the game, the envoy's location appears here."
+    }
+   },
+   "event_envoy.GetHerHim": {
+    "en": "him or her"
+   },
+   "event_envoy.GetHerHis": {
+    "en": "his or her"
+   },
+   "event_envoy.GetSXX": {
+    "zh": "",
+    "en": "s",
+    "omit": [
+     "zh"
+    ],
+    "note": {
+     "zh": "游戏里这里会出现动词词尾。",
+     "en": "In the game, the verb ending appears here."
+    }
+   },
+   "event_envoy.GetSheHe": {
+    "en": "he or she"
+   },
+   "event_envoy.GetSheHeCap": {
+    "en": "He or she"
+   },
+   "envoy_country.GetAdj": {
+    "zh": "外国",
+    "en": "foreign",
+    "note": {
+     "zh": "游戏里这里会出现使者所属国家的形容词。",
+     "en": "In the game, the adjective for the envoy's home empire appears here."
+    }
+   },
+   "envoy_country.GetName": {
+    "zh": "那个帝国",
+    "en": "the other empire",
+    "note": {
+     "zh": "游戏里这里会出现那个帝国的名称。",
+     "en": "In the game, the name of the other empire appears here."
+    }
+   },
+   "event_envoy.GetName": {
+    "zh": "这位使者",
+    "en": "the envoy",
+    "note": {
+     "zh": "游戏里这里会出现使者的名字。",
+     "en": "In the game, the envoy's name appears here."
+    }
+   }
+  },
+  "envoy_events.210": {
+   "event_envoy.GetHerHim": {
+    "en": "him or her"
+   },
+   "event_envoy.GetHerHis": {
+    "en": "his or her"
+   },
+   "event_envoy.GetSheHe": {
+    "en": "he or she"
+   },
+   "event_envoy.GetSheHeCap": {
+    "en": "He or she"
+   },
+   "Root.GetAdj": {
+    "zh": "本国",
+    "en": "domestic",
+    "note": {
+     "zh": "游戏里这里会出现我国的形容词。",
+     "en": "In the game, the adjective for our nation appears here."
+    }
+   },
+   "Root.GetGovernmentName": {
+    "zh": "该政府",
+    "en": "government",
+    "note": {
+     "zh": "游戏里这里会出现我们政府的名称。",
+     "en": "In the game, the name of our government appears here."
+    }
+   },
+   "Root.GetName": {
+    "zh": "这个帝国",
+    "en": "empire",
+    "note": {
+     "zh": "游戏里这里会出现你的帝国名称。",
+     "en": "In the game, your empire's name appears here."
+    }
+   },
+   "envoy_country.Capital.GetName": {
+    "zh": "那个首都",
+    "en": "the foreign capital",
+    "note": {
+     "zh": "游戏里这里会出现那个帝国首都的名称。",
+     "en": "In the game, the name of the foreign capital appears here."
+    }
+   },
+   "envoy_country.GetAdj": {
+    "zh": "外国",
+    "en": "foreign",
+    "note": {
+     "zh": "游戏里这里会出现使者所属国家的形容词。",
+     "en": "In the game, the adjective for the envoy's home empire appears here."
+    }
+   },
+   "envoy_country.GetName": {
+    "zh": "那个帝国",
+    "en": "the other empire",
+    "note": {
+     "zh": "游戏里这里会出现那个帝国的名称。",
+     "en": "In the game, the name of the other empire appears here."
+    }
+   },
+   "envoy_country.GetSpeciesAdj": {
+    "zh": "异族",
+    "en": "alien",
+    "note": {
+     "zh": "游戏里这里会出现那个物种的形容词。",
+     "en": "In the game, the adjective for that species appears here."
+    }
+   },
+   "envoy_country.GetSpeciesNamePluralCompliment": {
+    "zh": "姑娘",
+    "en": "ladies",
+    "note": {
+     "zh": "游戏里这里会出现这个物种的称呼。",
+     "en": "In the game, the form of address for that species appears here."
+    }
+   },
+   "event_envoy.GetName": {
+    "zh": "这位使者",
+    "en": "the envoy",
+    "note": {
+     "zh": "游戏里这里会出现使者的名字。",
+     "en": "In the game, the envoy's name appears here."
+    }
+   }
+  },
+  "envoy_events.215": {
+   "Root.Capital.GetName": {
+    "zh": "我们的首都星球",
+    "en": "our capital"
+   },
+   "event_envoy.GetEnvoyLocation": {
+    "zh": "该联邦",
+    "en": "the federation",
+    "note": {
+     "zh": "游戏里这里会出现使者所驻机构的名称。",
+     "en": "In the game, the name of the body the envoy serves appears here."
+    }
+   },
+   "event_envoy.GetHerHim": {
+    "en": "him or her"
+   },
+   "event_envoy.GetHerHis": {
+    "en": "his or her"
+   },
+   "event_envoy.GetSheHe": {
+    "en": "he or she"
+   },
+   "event_envoy.GetName": {
+    "zh": "这位使者",
+    "en": "the envoy",
+    "note": {
+     "zh": "游戏里这里会出现使者的名字。",
+     "en": "In the game, the envoy's name appears here."
+    }
+   },
+   "provider_country.GetName": {
+    "zh": "那个帝国",
+    "en": "the other empire",
+    "note": {
+     "zh": "游戏里这里会出现那个帝国的名称。",
+     "en": "In the game, the name of the other empire appears here."
+    }
+   },
+   "provider_country.GetSpeciesNamePlural": {
+    "zh": "其他物种",
+    "en": "the other species",
+    "note": {
+     "zh": "游戏里这里会出现那个帝国所属物种的复数名称。",
+     "en": "In the game, the plural name of that empire's species appears here."
+    }
+   }
+  },
+  "envoy_events.220": {
+   "event_envoy.GetName": {
+    "zh": "这位使者",
+    "en": "the envoy",
+    "note": {
+     "zh": "游戏里这里会出现使者的名字。",
+     "en": "In the game, the envoy's name appears here."
+    }
+   },
+   "offended_party.GetAdj": {
+    "zh": "被冒犯的",
+    "en": "offended",
+    "note": {
+     "zh": "游戏里这里会出现被冒犯一方的形容词。",
+     "en": "In the game, the adjective for the offended side appears here."
+    }
+   },
+   "offended_party.GetName": {
+    "zh": "被冒犯的一方",
+    "en": "the offended party",
+    "note": {
+     "zh": "游戏里这里会出现被冒犯一方的名称。",
+     "en": "In the game, the name of the offended side appears here."
+    }
+   },
+   "offended_party.GetSpeciesNamePluralInsult": {
+    "zh": "生物",
+    "en": "creatures",
+    "note": {
+     "zh": "游戏里这里会出现对方物种的侮辱性称呼。",
+     "en": "In the game, an insulting name for their species appears here."
+    }
+   }
+  },
+  "envoy_events.225": {
+   "event_envoy.GetAmbassadorOrNot": {
+    "zh": "",
+    "en": "",
+    "omit": [
+     "en",
+     "zh"
+    ]
+   },
+   "event_envoy.GetHerselfHimself": {
+    "zh": "自己",
+    "en": "themselves"
+   },
+   "event_envoy.GetName": {
+    "zh": "这位使者",
+    "en": "Envoy"
+   },
+   "Root.GetAdj": {
+    "zh": "我方",
+    "en": "domestic",
+    "note": {
+     "zh": "游戏里这里会出现我方的形容词。",
+     "en": "In the game, the adjective for our side appears here."
+    }
+   },
+   "scandal_empire.GetAdj": {
+    "zh": "该国",
+    "en": "foreign",
+    "note": {
+     "zh": "游戏里这里会出现那个国家的形容词。",
+     "en": "In the game, the adjective for that empire appears here."
+    }
+   },
+   "scandal_empire.GetName": {
+    "zh": "那个帝国",
+    "en": "the other empire",
+    "note": {
+     "zh": "游戏里这里会出现那个帝国的名称。",
+     "en": "In the game, the name of the other empire appears here."
+    }
+   }
+  },
+  "envoy_events.3": {
+   "council_country.GetAdj": {
+    "zh": "该国",
+    "en": "rival",
+    "note": {
+     "zh": "游戏里这里会出现那个国家的形容词。",
+     "en": "In the game, the adjective for that empire appears here."
+    }
+   },
+   "event_envoy.GetName": {
+    "zh": "这位使者",
+    "en": "the envoy",
+    "note": {
+     "zh": "游戏里这里会出现使者的名字。",
+     "en": "In the game, the envoy's name appears here."
+    }
+   },
+   "pathetic_country.GetSpeciesName": {
+    "zh": "生物",
+    "en": "creature",
+    "note": {
+     "zh": "游戏里这里会出现那个物种的名称。",
+     "en": "In the game, the name of that species appears here."
+    }
+   }
   }
+ },
+ "absorbed": [
+  "event-envoy-events-1001",
+  "event-envoy-events-200",
+  "event-envoy-events-205",
+  "event-envoy-events-210",
+  "event-envoy-events-215",
+  "event-envoy-events-220",
+  "event-envoy-events-225",
+  "event-envoy-events-3"
+ ],
+ "family": {
+  "title": {
+   "zh": "亡命鸳鸯",
+   "en": "Star-Crossed Lovers"
+  },
+  "category": "stories",
+  "start": "envoy_events.7",
+  "members": [
+   "envoy_events.7",
+   "envoy_events.1001",
+   "envoy_events.200",
+   "envoy_events.205",
+   "envoy_events.210",
+   "envoy_events.215",
+   "envoy_events.220",
+   "envoy_events.225",
+   "envoy_events.3"
+  ]
  }
 }

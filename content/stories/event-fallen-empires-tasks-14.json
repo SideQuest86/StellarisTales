@@ -14,7 +14,11 @@
    "fallen_empires_tasks.18",
    "fallen_empires_tasks.19",
    "fallen_empires_tasks.20",
-   "event_chains:fe_stop_robots_task_chain"
+   "event_chains:fe_stop_robots_task_chain",
+   "fallen_empires_tasks.1",
+   "fallen_empires_tasks.21",
+   "fallen_empires_tasks.23",
+   "fallen_empires_tasks.3"
   ]
  },
  "bridges": [
@@ -76,7 +80,15 @@
   },
   "sources": [
    "events/fallen_empire_tasks_events.txt:1390-1845",
-   "common/on_actions/00_on_actions.txt:600"
+   "common/on_actions/00_on_actions.txt:600",
+   "events/fallen_empire_tasks_events.txt:11-211",
+   "common/on_actions/00_on_actions.txt:597",
+   "events/fallen_empire_tasks_events.txt:1847-2020",
+   "common/on_actions/00_on_actions.txt:601",
+   "events/fallen_empire_tasks_events.txt:2023-2152",
+   "common/on_actions/00_on_actions.txt:602",
+   "events/fallen_empire_tasks_events.txt:704-953",
+   "common/on_actions/00_on_actions.txt:598"
   ],
   "uncertain": [],
   "guide": "public/summaries/event-fallen-empires-tasks-14.md",
@@ -134,6 +146,152 @@
     "zh": "那个帝国",
     "en": "the rogue empire"
    }
+  },
+  "fallen_empires_tasks.2": {
+   "Root.GetName": {
+    "zh": "这个帝国",
+    "en": "our empire"
+   },
+   "FallenEmpireTaskOrigin.GetName": {
+    "zh": "堕落帝国",
+    "en": "the fallen empire",
+    "note": {
+     "zh": "游戏里这里会出现发来通讯的堕落帝国名称。",
+     "en": "In the game, the name of the fallen empire sending this message appears here."
+    }
+   },
+   "Root.GetSpeciesName": {
+    "zh": "你们",
+    "en": "you",
+    "note": {
+     "zh": "游戏里这里会出现你们物种的名称。",
+     "en": "In the game, the name of your species appears here."
+    }
+   },
+   "Root.GetSpeciesNamePlural": {
+    "zh": "你们的种群",
+    "en": "your kind",
+    "note": {
+     "zh": "游戏里这里会出现你们物种的复数名称。",
+     "en": "In the game, the plural name of your species appears here."
+    }
+   }
+  },
+  "fallen_empires_tasks.22": {
+   "FallenEmpireScientistTarget.GetName": {
+    "zh": "这位科学家",
+    "en": "the scientist",
+    "note": {
+     "zh": "游戏里这里会出现这位科学家的名字。",
+     "en": "In the game, the scientist's name appears here."
+    }
+   },
+   "FallenEmpireTaskOrigin.GetName": {
+    "zh": "堕落帝国",
+    "en": "the fallen empire",
+    "note": {
+     "zh": "游戏里这里会出现堕落帝国的名称。",
+     "en": "In the game, the name of the fallen empire appears here."
+    }
+   },
+   "Root.GetName": {
+    "zh": "我们的帝国",
+    "en": "empire",
+    "note": {
+     "zh": "游戏里这里会出现你的帝国名称。",
+     "en": "In the game, your empire's name appears here."
+    }
+   },
+   "Root.GetRulerName": {
+    "zh": "本人",
+    "en": "in person",
+    "note": {
+     "zh": "游戏里这里会出现统治者的名字。",
+     "en": "In the game, the ruler's name appears here."
+    }
+   }
+  },
+  "fallen_empires_tasks.24": {
+   "FallenEmpireDeadSpecies.GetSpeciesName": {
+    "zh": "该物种",
+    "en": "ancient",
+    "note": {
+     "zh": "游戏里这里会出现那个已灭绝物种的名称。",
+     "en": "In the game, the name of that extinct species appears here."
+    }
+   },
+   "FallenEmpireTaskOrigin.GetAdjective": {
+    "zh": "堕落",
+    "en": "fallen",
+    "note": {
+     "zh": "游戏里这里会出现堕落帝国的形容词。",
+     "en": "In the game, the adjective for the fallen empire appears here."
+    }
+   },
+   "FallenEmpireTaskOrigin.GetName": {
+    "zh": "堕落帝国",
+    "en": "the fallen empire",
+    "note": {
+     "zh": "游戏里这里会出现堕落帝国的名称。",
+     "en": "In the game, the name of the fallen empire appears here."
+    }
+   },
+   "Root.GetSpeciesNamePlural": {
+    "zh": "你们的种群",
+    "en": "your kind",
+    "note": {
+     "zh": "游戏里这里会出现你们物种的复数名称。",
+     "en": "In the game, the plural name of your species appears here."
+    }
+   }
+  },
+  "fallen_empires_tasks.4": {
+   "FallenEmpireTaskOrigin.GetSpeciesName": {
+    "zh": "",
+    "en": "",
+    "omit": [
+     "en",
+     "zh"
+    ],
+    "note": {
+     "zh": "游戏里这里不会单独显示该物种名称。",
+     "en": "In the game, the name of the species is not shown here."
+    }
+   },
+   "Root.GetName": {
+    "zh": "这个帝国",
+    "en": "empire"
+   },
+   "Root.GetSpeciesName": {
+    "zh": "你们的物种",
+    "en": "your species",
+    "note": {
+     "zh": "游戏里这里会出现你们种族的名称。",
+     "en": "In the game, the name of your species appears here."
+    }
+   },
+   "FallenEmpireTaskOrigin.GetName": {
+    "zh": "堕落帝国",
+    "en": "the fallen empire",
+    "note": {
+     "zh": "游戏里这里会出现堕落帝国的名称。",
+     "en": "In the game, the name of the fallen empire appears here."
+    }
+   },
+   "Root.GetSpeciesNamePlural": {
+    "zh": "你们的种群",
+    "en": "your kind",
+    "note": {
+     "zh": "游戏里这里会出现你们物种的复数名称。",
+     "en": "In the game, the plural name of your species appears here."
+    }
+   }
   }
- }
+ },
+ "absorbed": [
+  "event-fallen-empires-tasks-1",
+  "event-fallen-empires-tasks-21",
+  "event-fallen-empires-tasks-23",
+  "event-fallen-empires-tasks-3"
+ ]
 }

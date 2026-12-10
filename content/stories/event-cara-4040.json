@@ -11,7 +11,9 @@
   "sources": [
    "events/caravaneer_events.txt:4717-4930",
    "common/on_actions/00_on_actions.txt:443-451",
-   "events/on_action_events_3.txt:38"
+   "events/on_action_events_3.txt:38",
+   "events/caravaneer_events.txt:4361-4445",
+   "events/caravaneer_events.txt:4448-4527"
   ],
   "guide": "public/summaries/event-cara-4040.md"
  },
@@ -40,5 +42,34 @@
     "en": "In the game, the name of the visiting fleet's species appears here."
    }
   }
+ },
+ "absorbed": [
+  "event-cara-4000",
+  "event-cara-4010"
+ ],
+ "placeholderDocs": {
+  "cara.4010": {
+   "caravan_pops_join_country.GetName": {
+    "zh": "那个帝国",
+    "en": "the other empire",
+    "note": {
+     "zh": "游戏里这里会出现那个帝国的名称。",
+     "en": "In the game, the name of the other empire appears here."
+    }
+   }
+  }
+ },
+ "family": {
+  "title": {
+   "zh": "行商：热烈欢迎！",
+   "en": "Caravaneers: A warm welcome!"
+  },
+  "category": "stories",
+  "start": "cara.4040",
+  "members": [
+   "cara.4040",
+   "cara.4000",
+   "cara.4010"
+  ]
  }
 }

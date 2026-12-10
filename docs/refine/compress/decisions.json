@@ -1,0 +1,2165 @@
+{
+ "merges": [
+  {
+   "target": "anomaly-life-toxic-category",
+   "absorb": [
+    "anomaly-life-asteroid-category",
+    "anomaly-life-barren-category"
+   ],
+   "reason": "Three Life Signs (生命迹象) variants from the same anomaly file; the toxic one is the largest"
+  },
+  {
+   "target": "chain-cloud-chain",
+   "absorb": [
+    "chain-clouds-1-chain"
+   ],
+   "reason": "Objective stub of the same void-cloud chain; the lore story stays as the target"
+  },
+  {
+   "target": "event-nomads-4800",
+   "absorb": [
+    "event-nomads-4750"
+   ],
+   "reason": "One-chapter Arkship swarm piece from the same nomads situation file as the four-chapter Subsuming story."
+  },
+  {
+   "target": "event-ancrel-10000",
+   "absorb": [
+    "event-ancrel-10010",
+    "event-ancrel-10020"
+   ],
+   "reason": "Both are artifact-study focus menus that branch from the Arcane Deciphering event, so they belong to one mechanic."
+  },
+  {
+   "target": "site-rubricator-digsite",
+   "absorb": [
+    "anomaly-ancrel-rubricator-cat"
+   ],
+   "reason": "Weapon Trails is the opening piece of the Rubricator chain, sharing its ancrel 4010-4024 namespace and rubricator_chain."
+  },
+  {
+   "target": "event-anomaly-3095",
+   "absorb": [
+    "anomaly-uhb-buoy-cat"
+   ],
+   "reason": "Buoy signal is the lead-in to the Ransomeers chain; its only inbound-to-outbound path is into 3095",
+   "lead": "anomaly-uhb-buoy-cat"
+  },
+  {
+   "target": "event-anomaly-4036",
+   "absorb": [
+    "anomaly-sun-rays-cat"
+   ],
+   "reason": "Cosmic-ray readings are the first stage of the same star-anomaly chain that 4036 continues",
+   "lead": "anomaly-sun-rays-cat"
+  },
+  {
+   "target": "anomaly-nano-swarm-cat",
+   "absorb": [
+    "event-anomaly-6725"
+   ],
+   "reason": "Lost-colony follow-up to the nanite swarm anomaly, same event file and swarm storyline"
+  },
+  {
+   "target": "anomaly-ast-debris-field-1-cat",
+   "absorb": [
+    "event-anomaly-96"
+   ],
+   "reason": "Find-Sol chain stage reached only from the debris field anomaly"
+  },
+  {
+   "target": "anomaly-gaia-record-cat",
+   "absorb": [
+    "event-anomaly-3115"
+   ],
+   "reason": "Drifting battlefield is the second stage of the wrecked fleet chain begun by the Rubiconian beacon"
+  },
+  {
+   "target": "anomaly-barr-base-cat",
+   "absorb": [
+    "event-anomaly-1193"
+   ],
+   "reason": "Limbo technology event is the second stage of the Limbo chain started at the barren base"
+  },
+  {
+   "target": "anomaly-aianom-researchdepo-cat",
+   "absorb": [
+    "anomaly-aianom-miningdepo-cat"
+   ],
+   "reason": "Same anomaly-category event: identical title and excerpt, a 3-chapter variant of the 4-chapter story."
+  },
+  {
+   "target": "event-apoc-1",
+   "absorb": [
+    "event-apoc-11"
+   ],
+   "reason": "Gateway construction stage of the same Abandoned Gateway chain, in the same event file."
+  },
+  {
+   "target": "event-bio-185",
+   "absorb": [
+    "event-bio-190",
+    "event-bio-195"
+   ],
+   "title": {
+    "zh": "政府改革",
+    "en": "Government Reformation"
+   },
+   "reason": "Three genetic-tradition variants of the same government reformation choice"
+  },
+  {
+   "target": "event-colony-3005",
+   "absorb": [
+    "event-colony-3029",
+    "event-colony-3051"
+   ],
+   "reason": "Both are follow-ups reached only from the 29-chapter Doorway story (3029 trade, 3051 invasion)"
+  },
+  {
+   "target": "anomaly-ast-debris-field-1-cat-2",
+   "absorb": [
+    "anomaly-atomic-clock-cat"
+   ],
+   "reason": "Same 残骸场 debris-field event with identical excerpt and chapter count; variant of one event."
+  },
+  {
+   "target": "anomaly-distar-living-cat",
+   "absorb": [
+    "event-distar-1999"
+   ],
+   "reason": "Follow-up research on the same living sea, sharing its special project and documents."
+  },
+  {
+   "target": "event-manifesti-1",
+   "absorb": [
+    "event-manifesti-30"
+   ],
+   "reason": "One-chapter follow-up that ends the Manifesti protest storyline, same manifesti namespace."
+  },
+  {
+   "target": "anomaly-wenkwort-cat",
+   "absorb": [
+    "event-federations3-120"
+   ],
+   "reason": "Same Wenkwort garden storyline; the visitor-rules event is a follow-on piece of the anomaly"
+  },
+  {
+   "target": "event-fircon-2500",
+   "absorb": [
+    "event-fircon-2510",
+    "event-fircon-2520",
+    "event-fircon-2530",
+    "event-fircon-2550"
+   ],
+   "reason": "Successive stages of one proto-hive chain on the same planet (fircon.25xx documents)."
+  },
+  {
+   "target": "event-fircon-2010",
+   "absorb": [
+    "event-fircon-2000"
+   ],
+   "reason": "Both one-window tractor-beam sample-collection mishaps from the same mechanic."
+  },
+  {
+   "target": "event-first-contact-104",
+   "absorb": [
+    "event-first-contact-100",
+    "event-first-contact-103"
+   ],
+   "title": {
+    "zh": "通讯建立",
+    "en": "Communications Established"
+   },
+   "reason": "Variants of the same breakthrough that opens diplomacy, differing by civilization type"
+  },
+  {
+   "target": "event-first-contact-395",
+   "absorb": [
+    "event-first-contact-385"
+   ],
+   "reason": "Same translation discovery about alien nature; 2-chapter continuation of the 395 branch"
+  },
+  {
+   "target": "event-first-contact-1110",
+   "absorb": [
+    "event-first-contact-1100",
+    "event-first-contact-1105"
+   ],
+   "title": {
+    "zh": "外星俘虏研究",
+    "en": "Study of Captured Aliens"
+   },
+   "reason": "Stages and outcomes of one capture-and-study chain, with many inbound links"
+  },
+  {
+   "target": "event-galcom-102",
+   "absorb": [
+    "event-galactic-features-381"
+   ],
+   "reason": "Tiyanki pest-law thread: the community's protest over killing Tiyanki follows the pest declaration"
+  },
+  {
+   "target": "event-galactic-features-366",
+   "absorb": [
+    "event-galactic-features-368"
+   ],
+   "reason": "Same Tiyanki home system and file; one-choice prequel describing the system before it was scoured"
+  },
+  {
+   "target": "situation-voidworm-country-situation",
+   "absorb": [
+    "event-grand-archive-2051",
+    "event-grand-archive-2102",
+    "event-grand-archive-2190"
+   ],
+   "reason": "Voidworm eradication and attack follow-ups; 2051 is a continuation linked only from the situation"
+  },
+  {
+   "target": "event-grand-archive-3010",
+   "absorb": [
+    "event-grand-archive-3102"
+   ],
+   "reason": "Cutholoid eradication declaration continues the Cutholoids storyline"
+  },
+  {
+   "target": "event-grand-archive-10000",
+   "absorb": [
+    "event-grand-archive-9955"
+   ],
+   "reason": "Capture of wild fauna for cloning feeds the same creature-mutation program, same file and namespace"
+  },
+  {
+   "target": "great-khan",
+   "absorb": [
+    "event-marauder-511"
+   ],
+   "reason": "Great Khan's death is the next beat of the great-khan arc and is linked from it"
+  },
+  {
+   "target": "event-espionage-20",
+   "absorb": [
+    "event-espionage-1"
+   ],
+   "reason": "Same 'spy network established' report text, pre-FTL variant of the same event",
+   "title": {
+    "zh": "间谍网已建立",
+    "en": "Spy Network Established"
+   }
+  },
+  {
+   "target": "event-arkship-140",
+   "absorb": [
+    "project-arkship-eternal-chorus-project"
+   ],
+   "reason": "Same Eternal Chorus event; the one-window project is the decoded ending of this story."
+  },
+  {
+   "target": "event-nomads-3050",
+   "absorb": [
+    "event-nomads-3036",
+    "event-nomads-3060"
+   ],
+   "title": {
+    "zh": "方舟舰乘客登船",
+    "en": "Passengers Boarding the Arkship"
+   },
+   "reason": "Three passenger-boarding variants of one fleet-entry mechanic, each only 2-3 chapters"
+  },
+  {
+   "target": "event-nomads-6070",
+   "absorb": [
+    "event-nomads-6005",
+    "event-nomads-6055",
+    "event-nomads-6060",
+    "event-nomads-6065",
+    "event-nomads-6075"
+   ],
+   "title": {
+    "zh": "合约途中的状况",
+    "en": "Contract Complications"
+   },
+   "reason": "One-chapter incidents from the same 'matter arisen in ongoing contract' event set"
+  },
+  {
+   "target": "event-observation-0",
+   "absorb": [
+    "event-observation-6"
+   ],
+   "reason": "Asteroid destroyed is the other outcome of the same asteroid event in the same file"
+  },
+  {
+   "target": "event-observation-2029",
+   "absorb": [
+    "event-observation-1300"
+   ],
+   "reason": "Same planet ethics-change event, a single-choice variant"
+  },
+  {
+   "target": "event-action-96",
+   "absorb": [
+    "event-action-102",
+    "event-action-105"
+   ],
+   "reason": "Galactic Market station move and yearly market access continue the same market storyline"
+  },
+  {
+   "target": "event-action-81",
+   "absorb": [
+    "event-action-601"
+   ],
+   "reason": "Council's surrender debate is the follow-up to the same orbital bombardment"
+  },
+  {
+   "target": "event-action-48",
+   "absorb": [
+    "event-action-37",
+    "event-action-38",
+    "event-action-39"
+   ],
+   "title": {
+    "zh": "战争结局",
+    "en": "Endings of War"
+   },
+   "reason": "Variant war-end outcomes of the same war, merged under one title"
+  },
+  {
+   "target": "mercenary-enclave",
+   "absorb": [
+    "event-enclave-2",
+    "event-enclave-23",
+    "event-enclave-27"
+   ],
+   "reason": "Foundation, recall and destruction are stages of the same mercenary enclave chain"
+  },
+  {
+   "target": "salvager-enclave",
+   "absorb": [
+    "event-enclave-370"
+   ],
+   "reason": "Destruction of the salvager enclave is the ending of the same chain"
+  },
+  {
+   "target": "shroudwalker-enclave",
+   "absorb": [
+    "event-enclave-430",
+    "shroudwalkers-depart"
+   ],
+   "reason": "Enclave destruction and departure are endings of the same shroudwalker enclave"
+  },
+  {
+   "target": "event-paragon-3100",
+   "absorb": [
+    "site-paragon-legendary-leader-homeworld"
+   ],
+   "reason": "Vagrosian homeworld ruins are the Kedes/Exakeides legendary-leader chain's site; same paragon_events_3 namespace."
+  },
+  {
+   "target": "event-planet-destruction-100",
+   "absorb": [
+    "event-planet-destruction-200",
+    "event-planet-destruction-300",
+    "event-planet-destruction-400",
+    "event-planet-destruction-500",
+    "event-planet-destruction-700",
+    "event-planet-destruction-800",
+    "event-planet-destruction-900",
+    "event-planet-destruction-1005",
+    "event-infernals-36"
+   ],
+   "title": {
+    "zh": "行星毁灭",
+    "en": "Planet Destruction"
+   },
+   "reason": "Variants of one planet-destruction outcome (weapon result), sharing the same ending doc; no single main story"
+  },
+  {
+   "target": "event-shroud-5100",
+   "absorb": [
+    "event-shroud-5115"
+   ],
+   "reason": "Same 'The Chosen' (天选) event split into two stories; the 2-chapter one is the fuller version"
+  },
+  {
+   "target": "event-shroud-4190",
+   "absorb": [
+    "event-shroud-1510",
+    "event-shroud-60"
+   ],
+   "reason": "Pieces of the psionic aura chain: concept, approach, clash and suppressor dismantling",
+   "title": {
+    "zh": "灵能光环",
+    "en": "Psionic Auras"
+   }
+  },
+  {
+   "target": "situation-situation-energy-deficit",
+   "absorb": [
+    "situation-situation-alloys-deficit",
+    "situation-situation-consumer-goods-deficit",
+    "situation-situation-exotic-gases-deficit",
+    "situation-situation-food-deficit",
+    "situation-situation-mineral-deficit",
+    "situation-situation-rare-crystals-deficit",
+    "situation-situation-volatile-motes-deficit"
+   ],
+   "title": {
+    "zh": "资源短缺",
+    "en": "Resource Shortages"
+   },
+   "reason": "Eight variants of one resource-deficit situation with identical template and choices"
+  },
+  {
+   "target": "event-terra-10",
+   "absorb": [
+    "event-strange-worlds-1045",
+    "event-terra-30"
+   ],
+   "reason": "Orbital debris and final residue cleanup are pieces of the same terraforming story (same event file, short follow-ups)"
+  },
+  {
+   "target": "event-unique-135",
+   "absorb": [
+    "event-unique-130"
+   ],
+   "reason": "Baloryz destruction notice is the opening of the Lone Defender story, same system and event file",
+   "lead": "event-unique-130"
+  },
+  {
+   "target": "event-operation-5045",
+   "absorb": [
+    "event-operation-5000",
+    "event-operation-5005",
+    "event-operation-5010",
+    "event-operation-5015",
+    "event-operation-5020",
+    "event-operation-5025",
+    "event-operation-5030",
+    "event-operation-5040",
+    "event-operation-5050",
+    "event-operation-5055"
+   ],
+   "title": {
+    "zh": "行动失手",
+    "en": "Operation Mishaps"
+   },
+   "reason": "One pool of espionage-operation mishap events (on_roll_failed)"
+  },
+  {
+   "target": "event-fedel-900",
+   "absorb": [
+    "event-fedel-1",
+    "event-fedel-500",
+    "event-fedel-1500",
+    "event-fedel-1800"
+   ],
+   "title": {
+    "zh": "联邦领袖之争",
+    "en": "Federation Leadership Challenges"
+   },
+   "reason": "Five challenge types of one federation leadership challenge (on_federation_leader_challenge)"
+  },
+  {
+   "target": "anomaly-distar-nano-cat",
+   "absorb": [
+    "anomaly-distar-nanocity-cat",
+    "anomaly-distar-nanosand-cat"
+   ],
+   "title": {
+    "zh": "纳米机器人残骸",
+    "en": "Nanite Remains"
+   },
+   "reason": "Three nanite reveals of one mechanic on different planets; one story"
+  },
+  {
+   "target": "chain-cybernetic-creed-chain",
+   "absorb": [
+    "chain-the-synth-queen-war-chain"
+   ],
+   "reason": "Cetana's war stage follows on from the cybernetic creed; same file"
+  },
+  {
+   "target": "event-planet-destruction-600",
+   "absorb": [
+    "situation-situation-terravore-consume-planet"
+   ],
+   "reason": "Two-window lead-in to a planet destruction event it links into; reads as its opening stage."
+  },
+  {
+   "target": "event-cara-4040",
+   "absorb": [
+    "event-cara-4000",
+    "event-cara-4010"
+   ],
+   "reason": "Same caravaneer pop-migration storyline: pops join the fleet, then the welcome party leads to their asking to stay."
+  },
+  {
+   "target": "event-envoy-events-7",
+   "absorb": [
+    "event-envoy-events-1001",
+    "event-envoy-events-200",
+    "event-envoy-events-205",
+    "event-envoy-events-210",
+    "event-envoy-events-215",
+    "event-envoy-events-220",
+    "event-envoy-events-225",
+    "event-envoy-events-3"
+   ],
+   "reason": "One-chapter envoy misconduct incidents from the same file, all recall-or-stay choices; folded into the largest envoy story."
+  },
+  {
+   "target": "event-fallen-empires-tasks-14",
+   "absorb": [
+    "event-fallen-empires-tasks-1",
+    "event-fallen-empires-tasks-21",
+    "event-fallen-empires-tasks-23",
+    "event-fallen-empires-tasks-3"
+   ],
+   "reason": "Demands from the same fallen empire task origin; one-chapter requests folded into the largest task story in the file."
+  },
+  {
+   "target": "event-preftl-operation-3040",
+   "absorb": [
+    "event-preftl-operation-3020",
+    "event-preftl-operation-3030",
+    "event-preftl-operation-3100",
+    "event-preftl-operation-3105"
+   ],
+   "reason": "Incidents of one situation: the hive detecting and mirroring our agents in the same operation file"
+  },
+  {
+   "target": "event-bio-3100",
+   "absorb": [
+    "event-bio-3000",
+    "event-bio-3125",
+    "event-bio-3145",
+    "event-bio-3200",
+    "event-bio-3215",
+    "event-bio-3225",
+    "event-bio-3300",
+    "event-bio-3325",
+    "event-bio-3345",
+    "event-bio-3405"
+   ],
+   "lead": "event-bio-3000",
+   "title": {
+    "zh": "失落帝国的要求",
+    "en": "Demands of the Fallen Empire"
+   },
+   "reason": "Demands and messages of one fallen hive empire (biogenesis bio.3000-3405)"
+  },
+  {
+   "target": "event-utopia-2500",
+   "absorb": [
+    "event-cyber-120",
+    "event-cyber-160",
+    "event-cyber-210",
+    "event-cyber-220",
+    "event-cyber-2220",
+    "event-cyber-2260",
+    "event-cyber-2320",
+    "event-cyber-2360",
+    "event-cyber-2420",
+    "event-cyber-2460",
+    "event-cyber-260",
+    "event-cyber-320",
+    "event-cyber-360",
+    "event-cyber-1255",
+    "event-cyber-820",
+    "event-cyber-830",
+    "event-cyber-855",
+    "event-cyber-1010",
+    "event-cyber-2010",
+    "event-cyber-655",
+    "event-cyber-1005",
+    "event-cyber-1030",
+    "event-cyber-1055",
+    "event-cyber-1205",
+    "event-cyber-1210",
+    "event-cyber-1520",
+    "event-cyber-1505",
+    "event-cyber-1510",
+    "event-cyber-1515",
+    "event-cyber-1525",
+    "event-cyber-610",
+    "event-cyber-615",
+    "event-cyber-625",
+    "event-cyber-805",
+    "event-cyber-810",
+    "event-cyber-815",
+    "event-cyber-840"
+   ],
+   "reason": "Incidents of the cybernetic ascension (futureshock chains, cyberization situations) that the Flesh is Weak path starts"
+  },
+  {
+   "target": "event-utopia-2550",
+   "absorb": [
+    "event-synth-1010",
+    "event-synth-1020",
+    "event-synth-1030",
+    "event-synth-120",
+    "event-synth-1520",
+    "event-synth-1505",
+    "event-synth-1510",
+    "event-synth-1515",
+    "event-synth-1525",
+    "event-synth-160",
+    "event-synth-220",
+    "event-synth-260",
+    "event-synth-320",
+    "event-synth-360",
+    "event-synth-610",
+    "event-synth-620",
+    "event-synth-630"
+   ],
+   "reason": "Incidents of the synthetic ascension (digitization situation, synthshock chains) that the Synthetic Evolution path starts"
+  },
+  {
+   "target": "event-fircon-6000",
+   "absorb": [
+    "event-fircon-7500",
+    "event-fircon-7505",
+    "event-fircon-7510",
+    "event-fircon-8000",
+    "event-fircon-8025",
+    "event-fircon-8030",
+    "event-fircon-8035",
+    "event-fircon-8040",
+    "event-fircon-8050",
+    "event-fircon-8045",
+    "event-fircon-8055",
+    "event-fircon-8060",
+    "event-fircon-8500",
+    "event-fircon-8515",
+    "event-fircon-8530",
+    "event-fircon-8565"
+   ],
+   "reason": "One pool of pre-FTL agreement incidents (action.620 every five years)",
+   "title": {
+    "zh": "与前超光速文明的往来",
+    "en": "Dealings with Pre-FTL Civilizations"
+   }
+  },
+  {
+   "target": "event-first-contact-critters-70",
+   "absorb": [
+    "event-first-contact-critters-100",
+    "event-first-contact-critters-90",
+    "event-first-contact-critters-1",
+    "event-first-contact-critters-10",
+    "event-first-contact-critters-50",
+    "event-first-contact-critters-60"
+   ],
+   "reason": "Two-window first contacts with spacefaring non-empires: one detection-then-contact mechanic"
+  }
+ ],
+ "drops": [
+  {
+   "id": "anomaly-beacon-uninhabitable-category",
+   "reason": "Two-window one-choice anomaly ping with no real story"
+  },
+  {
+   "id": "anomaly-living-metal-category",
+   "reason": "Single-choice flavour ping with no follow-up"
+  },
+  {
+   "id": "anomaly-sol-wasteland-category",
+   "reason": "Single-choice flavour line, no real story"
+  },
+  {
+   "id": "anomaly-solar-uninhabitable-category",
+   "reason": "Single-choice flavour ping, short"
+  },
+  {
+   "id": "anomaly-the-lonely-bot-category",
+   "reason": "Single-choice flavour ping, no dilemma"
+  },
+  {
+   "id": "anomaly-writing-uninhabitable-category",
+   "reason": "Single-choice flavour ping, short"
+  },
+  {
+   "id": "anomaly-ast-illicit-dark-cat",
+   "reason": "Single-choice flavour anomaly, two windows"
+  },
+  {
+   "id": "anomaly-atm-anomaly-cat",
+   "reason": "Single-choice flavour anomaly, two windows"
+  },
+  {
+   "id": "anomaly-froz-base2-cat",
+   "reason": "Single-choice flavour anomaly, two windows"
+  },
+  {
+   "id": "anomaly-gaea-checkered-cat",
+   "reason": "Single-choice flavour anomaly, two windows"
+  },
+  {
+   "id": "anomaly-gaia-move-cat",
+   "reason": "Single-choice flavour anomaly, two windows"
+  },
+  {
+   "id": "anomaly-gas-cloudy-cat",
+   "reason": "Single-choice flavour anomaly, two windows"
+  },
+  {
+   "id": "anomaly-gas-zro-ice-cat",
+   "reason": "Single-choice flavour anomaly, very short"
+  },
+  {
+   "id": "anomaly-gen-playground-cat",
+   "reason": "Single-choice flavour anomaly, two windows"
+  },
+  {
+   "id": "anomaly-hab-mat-cat",
+   "reason": "Single-choice flavour anomaly, very short"
+  },
+  {
+   "id": "anomaly-leveled-cat",
+   "reason": "Single-choice flavour anomaly, two windows"
+  },
+  {
+   "id": "anomaly-molten-base-cat",
+   "reason": "Single-choice flavour anomaly, two windows"
+  },
+  {
+   "id": "anomaly-sea-cat",
+   "reason": "Single-choice flavour anomaly, two windows"
+  },
+  {
+   "id": "anomaly-tox-purple-rain-cat",
+   "reason": "Single-choice flavour anomaly, no dilemma"
+  },
+  {
+   "id": "anomaly-arid-planet-cat",
+   "reason": "Single-choice flavour anomaly, two windows"
+  },
+  {
+   "id": "anomaly-ast-mining-cat",
+   "reason": "Single-choice flavour anomaly, two windows"
+  },
+  {
+   "id": "anomaly-breachsealer-cat",
+   "reason": "Single-choice anomaly with only acknowledgement"
+  },
+  {
+   "id": "anomaly-radioactive-planet-cat",
+   "reason": "Single-choice flavour anomaly, two windows"
+  },
+  {
+   "id": "anomaly-temporal-prism-cat",
+   "reason": "Single-choice flavour anomaly, two windows"
+  },
+  {
+   "id": "anomaly-tiyanki-asteroid-cat",
+   "reason": "Single-choice flavour anomaly, two windows"
+  },
+  {
+   "id": "anomaly-trop-biology-cat",
+   "reason": "Single-choice flavour anomaly, two windows"
+  },
+  {
+   "id": "anomaly-trop-conditions-cat",
+   "reason": "Single-choice flavour anomaly, very short"
+  },
+  {
+   "id": "anomaly-unique-system-battle-cat",
+   "reason": "Single-choice flavour anomaly, no real dilemma"
+  },
+  {
+   "id": "anomaly-storms-anom-brain",
+   "reason": "Single-choice storm anomaly ping, no dilemma"
+  },
+  {
+   "id": "anomaly-storms-anom-triplets",
+   "reason": "Single-choice storm anomaly ping, two windows"
+  },
+  {
+   "id": "anomaly-storms-shattered-sattelite",
+   "reason": "Single-choice storm anomaly ping, two windows"
+  },
+  {
+   "id": "anomaly-terrestial-telescope-category",
+   "reason": "Single-choice derelict station notice, two windows"
+  },
+  {
+   "id": "anomaly-tutorial-cat",
+   "reason": "One-window tutorial notification with no choice"
+  },
+  {
+   "id": "chain-establish-colony",
+   "reason": "One-window objective notification, no choice or follow-up"
+  },
+  {
+   "id": "chain-nomads-observation-chain",
+   "reason": "One-window flavour ping with no choice or follow-up"
+  },
+  {
+   "id": "chain-amoebas-1-chain",
+   "reason": "Bare objective line (10 chars), no story"
+  },
+  {
+   "id": "chain-amoebas-2-chain",
+   "reason": "Bare objective line (28 chars), no story"
+  },
+  {
+   "id": "chain-drones-1-chain",
+   "reason": "Bare objective line (17 chars), no story"
+  },
+  {
+   "id": "chain-holy-war",
+   "reason": "One-line objective notification, no story"
+  },
+  {
+   "id": "chain-mineral-planet-chain",
+   "reason": "One-line objective notification, no story"
+  },
+  {
+   "id": "chain-msi-chain",
+   "reason": "One-line status notification, no story"
+  },
+  {
+   "id": "chain-snake-infestation-chain",
+   "reason": "One-line event ping, no story or choice"
+  },
+  {
+   "id": "chain-survey-home-system",
+   "reason": "One-line objective notification, no choice or follow-up"
+  },
+  {
+   "id": "chain-star-crazy-chain",
+   "reason": "Title-only stub (4 chars), no content"
+  },
+  {
+   "id": "chain-arkship-diplomatic-envoy-chain",
+   "reason": "One-line contract order with no follow-up"
+  },
+  {
+   "id": "chain-contract-colony-startup-chain",
+   "reason": "One-line contract order with no follow-up"
+  },
+  {
+   "id": "chain-contract-diplomatic-support-chain",
+   "reason": "One-line transport task with no real story"
+  },
+  {
+   "id": "chain-contract-build-waystation-chain",
+   "reason": "One-line contract order"
+  },
+  {
+   "id": "chain-contract-clear-blockers-chain",
+   "reason": "One-line contract order"
+  },
+  {
+   "id": "chain-contract-deep-scan-chain",
+   "reason": "One-line contract order"
+  },
+  {
+   "id": "chain-contract-host-cfl-tournament-chain",
+   "reason": "One-line contract order with no trigger or follow-up"
+  },
+  {
+   "id": "chain-contract-join-war-chain",
+   "reason": "One-line contract order"
+  },
+  {
+   "id": "chain-contract-megastructure-support-chain",
+   "reason": "One-line support order, status-like"
+  },
+  {
+   "id": "chain-contract-pest-control-chain",
+   "reason": "One-line contract order"
+  },
+  {
+   "id": "chain-contract-raid-planet-chain",
+   "reason": "One-line contract order"
+  },
+  {
+   "id": "chain-contract-scan-debris-chain",
+   "reason": "One-line contract order"
+  },
+  {
+   "id": "chain-contract-sightseeing-tour-chain",
+   "reason": "One-line contract order"
+  },
+  {
+   "id": "event-fircon-10",
+   "reason": "One-window monthly observation status ping with no choices or follow-up."
+  },
+  {
+   "id": "event-cstorms-8100",
+   "reason": "Two-chapter, one-choice maintenance notification about clogged pipes; no real story"
+  },
+  {
+   "id": "project-physics-technology-calling-project",
+   "reason": "Three-chapter research-project notification with no choices and 228 chars"
+  },
+  {
+   "id": "project-endbringers-commune-with-the-voice",
+   "reason": "One-chapter, no-choice project announcement of 119 chars; a status ping"
+  },
+  {
+   "id": "event-arkship-1027",
+   "reason": "One-chapter, no-choice recovery project notification; a status ping"
+  },
+  {
+   "id": "event-ancrel-10030",
+   "reason": "Megastructure-completion notification with a single acknowledgement option."
+  },
+  {
+   "id": "event-ancrel-10040",
+   "reason": "Special-project-unlocked notification with a single acknowledgement option, no story."
+  },
+  {
+   "id": "event-ancrel-2068",
+   "reason": "One-window flavour event with one acknowledgement choice; a found chip, no follow-up. Sits in the 2000-series Baol namespace but the link is not clear enough to merge."
+  },
+  {
+   "id": "event-aquatics-1",
+   "reason": "One-window ascension-perk flavour with only an acknowledgement option."
+  },
+  {
+   "id": "event-apoc-5",
+   "reason": "One-window natural-wormhole discovery notice with a single option and no follow-up."
+  },
+  {
+   "id": "event-astral-planes-1030",
+   "reason": "26-character status ping: dimensional lock destabilizing."
+  },
+  {
+   "id": "event-astral-planes-110",
+   "reason": "One-window tech-unlock notification with a single option."
+  },
+  {
+   "id": "event-cara-4030",
+   "reason": "One-window protest notice with a single acknowledgement option"
+  },
+  {
+   "id": "event-cara-4050",
+   "reason": "One-window theft notice with a single acknowledgement option"
+  },
+  {
+   "id": "event-colony-mod-4",
+   "reason": "One-window comet flavour with a single acknowledgement option"
+  },
+  {
+   "id": "event-colony-160",
+   "reason": "One-window accelerator flavour with a single acknowledgement option"
+  },
+  {
+   "id": "event-colony-161",
+   "reason": "One-window infrastructure flavour with a single acknowledgement option"
+  },
+  {
+   "id": "event-colony-163",
+   "reason": "One-window radiation status notice, no real dilemma"
+  },
+  {
+   "id": "event-colony-164",
+   "reason": "One-chapter faction notice with no follow-up story"
+  },
+  {
+   "id": "event-colony-2001",
+   "reason": "One-chapter faction and politics notice, no story beyond it"
+  },
+  {
+   "id": "event-colony-2050",
+   "reason": "One-chapter bureaucracy notice, no real dilemma"
+  },
+  {
+   "id": "event-cstorms-1700",
+   "reason": "One-window, single-choice status flavour with no follow-up"
+  },
+  {
+   "id": "event-cstorms-1710",
+   "reason": "One-window flavour with only an acknowledgement and no follow-up"
+  },
+  {
+   "id": "event-cstorms-1720",
+   "reason": "One-window flavour sighting with no follow-up story"
+  },
+  {
+   "id": "event-cstorms-1730",
+   "reason": "One-window, single-choice status flavour with no follow-up"
+  },
+  {
+   "id": "event-cstorms-1740",
+   "reason": "One-window, single-choice status flavour with no follow-up"
+  },
+  {
+   "id": "event-cstorms-1750",
+   "reason": "One-window, single-choice status flavour with no follow-up"
+  },
+  {
+   "id": "event-cstorms-500",
+   "reason": "One-window, single-choice reflection with no real story"
+  },
+  {
+   "id": "event-cstorms-8000",
+   "reason": "One-window, single-choice system notification of a terrain change"
+  },
+  {
+   "id": "event-cstorms-1417",
+   "reason": "One-window pirate flavour with no follow-up"
+  },
+  {
+   "id": "event-cstorms-tutorial-1",
+   "reason": "Tutorial tooltip, not a story"
+  },
+  {
+   "id": "event-crime-1000",
+   "reason": "Monthly status notification with no follow-up"
+  },
+  {
+   "id": "event-distar-13060",
+   "reason": "One-window natural wormhole notice with a single choice and no follow-up."
+  },
+  {
+   "id": "event-envoy-events-15",
+   "reason": "One-window flavour with a single acknowledgement choice."
+  },
+  {
+   "id": "event-envoy-events-4",
+   "reason": "One-window praise notification with a single acknowledgement choice."
+  },
+  {
+   "id": "event-envoy-events-230",
+   "reason": "One-window arrest notification with a single choice, no real story."
+  },
+  {
+   "id": "event-factions-0",
+   "reason": "Faction-established status notification, one window, one choice."
+  },
+  {
+   "id": "event-fallen-empires-2",
+   "reason": "One-window consequence notice with a single choice, no follow-up."
+  },
+  {
+   "id": "event-fedev-9500",
+   "reason": "Megastructure construction-complete notification with a single acknowledgement"
+  },
+  {
+   "id": "event-federations-10000",
+   "reason": "One-window resolution-available notification with a single choice"
+  },
+  {
+   "id": "event-federations2-112",
+   "reason": "One-window acknowledgement with no story"
+  },
+  {
+   "id": "event-federations2-20",
+   "reason": "One-window system-entry flavour with only an acknowledgement and no follow-up"
+  },
+  {
+   "id": "event-fedev-499",
+   "reason": "Federation-established system notification with a single choice"
+  },
+  {
+   "id": "event-fircon-1295",
+   "reason": "One-window status notice about non-verbal communication with two flavour choices."
+  },
+  {
+   "id": "event-fircon-1325",
+   "reason": "One-window flavour status ping about art and culture with no real story."
+  },
+  {
+   "id": "event-preftl-10000",
+   "reason": "Resolution passed; system notification with no story"
+  },
+  {
+   "id": "event-preftl-10100",
+   "reason": "Resolution passed; system notification with no story"
+  },
+  {
+   "id": "event-preftl-10156",
+   "reason": "One-window notification with only an acknowledgement option"
+  },
+  {
+   "id": "event-preftl-10160",
+   "reason": "One-window notification with only an acknowledgement option"
+  },
+  {
+   "id": "event-preftl-10200",
+   "reason": "Resolution passed; system notification with no story"
+  },
+  {
+   "id": "event-preftl-10250",
+   "reason": "One-window notification with only an acknowledgement option"
+  },
+  {
+   "id": "event-first-contact-5000",
+   "reason": "One-window linguistics progress notice with only an acknowledgement"
+  },
+  {
+   "id": "event-first-contact-5005",
+   "reason": "One-window linguistics status ping, no follow-up"
+  },
+  {
+   "id": "event-first-contact-5010",
+   "reason": "One-window translation setback notice, no follow-up"
+  },
+  {
+   "id": "event-first-contact-5020",
+   "reason": "One-window capital discovery notice, no real dilemma"
+  },
+  {
+   "id": "event-first-contact-5025",
+   "reason": "One-window status ping, no real story"
+  },
+  {
+   "id": "event-first-contact-5030",
+   "reason": "Short one-window reaction flavour, paired variant of 5035 with a single acknowledgement"
+  },
+  {
+   "id": "event-first-contact-5045",
+   "reason": "One-window translation progress notice with only an acknowledgement"
+  },
+  {
+   "id": "event-first-contact-5050",
+   "reason": "One-window translation setback notice, no follow-up"
+  },
+  {
+   "id": "event-first-contact-5055",
+   "reason": "One-window progress status ping"
+  },
+  {
+   "id": "event-first-contact-5065",
+   "reason": "One-window signal detection notice, no real dilemma"
+  },
+  {
+   "id": "event-first-contact-5075",
+   "reason": "Short one-window flavour with only an acknowledgement"
+  },
+  {
+   "id": "event-galactic-features-2",
+   "reason": "One-window warning message with a single acknowledgement, 84 characters"
+  },
+  {
+   "id": "event-grand-archive-105",
+   "reason": "Technology-unlock notification (Gravity Snares)"
+  },
+  {
+   "id": "event-grand-archive-7015",
+   "reason": "One-window fauna discovery flavour with a single acknowledgement"
+  },
+  {
+   "id": "event-leader-1",
+   "reason": "Leader promotion notification, single window"
+  },
+  {
+   "id": "event-leader-10",
+   "reason": "Commander gains trait notification"
+  },
+  {
+   "id": "event-leader-11",
+   "reason": "Commander gains trait notification"
+  },
+  {
+   "id": "event-leader-12",
+   "reason": "Commander gains trait notification"
+  },
+  {
+   "id": "event-leader-13",
+   "reason": "Commander gains trait notification"
+  },
+  {
+   "id": "event-leader-14",
+   "reason": "Commander gains trait notification"
+  },
+  {
+   "id": "event-leader-15",
+   "reason": "Commander gains trait notification"
+  },
+  {
+   "id": "event-leader-17",
+   "reason": "Commander loses trait notification"
+  },
+  {
+   "id": "event-leader-19",
+   "reason": "Commander gains trait notification"
+  },
+  {
+   "id": "event-leader-30",
+   "reason": "Policy/status notification, single acknowledgement window"
+  },
+  {
+   "id": "event-leader-5",
+   "reason": "Commander gains trait notification"
+  },
+  {
+   "id": "event-leader-6",
+   "reason": "Commander gains trait notification"
+  },
+  {
+   "id": "event-leader-7",
+   "reason": "Commander gains trait notification"
+  },
+  {
+   "id": "event-leader-8",
+   "reason": "Commander gains trait notification"
+  },
+  {
+   "id": "event-leader-9",
+   "reason": "Commander loses trait notification"
+  },
+  {
+   "id": "event-leviathans-4",
+   "reason": "Single-window leviathan defeated status notification"
+  },
+  {
+   "id": "event-cybernetics-5048",
+   "reason": "Single acknowledgement-only flavour window with no real dilemma"
+  },
+  {
+   "id": "event-mega-100",
+   "reason": "One-window, one-choice notification of a lost shrine (140 chars)"
+  },
+  {
+   "id": "event-over-100",
+   "reason": "Network-joined status ping, single chapter"
+  },
+  {
+   "id": "event-necroids-20",
+   "reason": "Ascension perk installed notification, single window"
+  },
+  {
+   "id": "event-necroids-200",
+   "reason": "Edict acknowledgement flavour, one window with one choice, no follow-up"
+  },
+  {
+   "id": "event-necroids-201",
+   "reason": "Edict acknowledgement flavour, one window with one choice, no follow-up"
+  },
+  {
+   "id": "event-necroids-202",
+   "reason": "Edict acknowledgement flavour, one window with one choice, no follow-up"
+  },
+  {
+   "id": "event-necroids-310",
+   "reason": "Single-window ship-destroyed flavour with one acknowledgement choice"
+  },
+  {
+   "id": "event-operation-7000",
+   "reason": "One-window dossier notification with 44 Chinese characters and no follow-up."
+  },
+  {
+   "id": "event-arkship-1070",
+   "reason": "One-window flavour text about travel speed with only an acknowledgement-style choice."
+  },
+  {
+   "id": "event-arkship-860",
+   "reason": "One-window nomad sighting notification with a single acknowledgement option."
+  },
+  {
+   "id": "event-arkship-870",
+   "reason": "One-window nomad sighting notification with a single acknowledgement option."
+  },
+  {
+   "id": "event-arkship-880",
+   "reason": "One-window border-detection notification with a single acknowledgement option."
+  },
+  {
+   "id": "event-arkship-890",
+   "reason": "One-window stealth status notification with a single acknowledgement option."
+  },
+  {
+   "id": "event-arkship-910",
+   "reason": "One-window flavour notification with a single acknowledgement option."
+  },
+  {
+   "id": "event-nomads-50",
+   "reason": "Galaxy-generation starting-drive notification with a single acknowledgement choice"
+  },
+  {
+   "id": "event-nomads-4105",
+   "reason": "One-window status notice with a single acknowledgement choice"
+  },
+  {
+   "id": "event-action-85",
+   "reason": "Colony-loss system notification with no real story"
+  },
+  {
+   "id": "event-action-90",
+   "reason": "Outpost rebuilt status notification"
+  },
+  {
+   "id": "event-action-41",
+   "reason": "War-begins notification with a single acknowledgement"
+  },
+  {
+   "id": "event-paragon-100",
+   "reason": "One-window, one-choice flavour notice about a vanished monolith; no story."
+  },
+  {
+   "id": "event-pirate-13",
+   "reason": "One-window, one-choice status ping that a pirate haven was destroyed."
+  },
+  {
+   "id": "event-planet-destruction-110",
+   "reason": "One-window system notification (natural wormhole formed), one acknowledgement option"
+  },
+  {
+   "id": "event-shroud-5375",
+   "reason": "One-window warning with a single option and no follow-up"
+  },
+  {
+   "id": "event-shroud-3200",
+   "reason": "One-window single-option Shroud vision, no follow-up"
+  },
+  {
+   "id": "event-shroud-3220",
+   "reason": "One-window single-option Shroud vision, no follow-up"
+  },
+  {
+   "id": "event-shroud-3230",
+   "reason": "One-window single-option Shroud vision, no follow-up"
+  },
+  {
+   "id": "event-shroud-3240",
+   "reason": "One-window single-option Shroud vision, no follow-up"
+  },
+  {
+   "id": "event-shroud-3250",
+   "reason": "One-window single-option Shroud vision, no follow-up"
+  },
+  {
+   "id": "event-shroud-3260",
+   "reason": "One-window single-option Shroud vision, no follow-up"
+  },
+  {
+   "id": "event-shroud-3270",
+   "reason": "One-window single-option Shroud vision, no follow-up"
+  },
+  {
+   "id": "event-shroud-3520",
+   "reason": "One-window single-option status flavour"
+  },
+  {
+   "id": "event-shroud-500",
+   "reason": "Research breakthrough notification, one option"
+  },
+  {
+   "id": "event-shroud-505",
+   "reason": "Resource discovery notification, no story"
+  },
+  {
+   "id": "event-shroud-510",
+   "reason": "Fishing-reef discovery notification, one option"
+  },
+  {
+   "id": "event-shroud-515",
+   "reason": "Geothermal vent notification, one option"
+  },
+  {
+   "id": "event-shroud-520",
+   "reason": "Quantum stream discovery notification, no story"
+  },
+  {
+   "id": "event-shroud-525",
+   "reason": "Interdimensional echo discovery notification, no story"
+  },
+  {
+   "id": "event-shroud-530",
+   "reason": "Derelict wreckage notification, one option"
+  },
+  {
+   "id": "event-shroud-535",
+   "reason": "Geothermal metallurgy notification, no story"
+  },
+  {
+   "id": "event-shroud-540",
+   "reason": "Abandoned cruiser notification, one option"
+  },
+  {
+   "id": "event-shroud-545",
+   "reason": "Stability status ping, one option"
+  },
+  {
+   "id": "event-shroud-550",
+   "reason": "Planetary alignment status ping, one option"
+  },
+  {
+   "id": "event-shroud-555",
+   "reason": "Auspicious position status ping, one option"
+  },
+  {
+   "id": "event-shroud-560",
+   "reason": "Elemental harmony status ping, one option"
+  },
+  {
+   "id": "event-shroud-565",
+   "reason": "Luminary bonus status ping, no story"
+  },
+  {
+   "id": "event-shroud-570",
+   "reason": "Councilor harmony status ping, one option"
+  },
+  {
+   "id": "event-shroud-575",
+   "reason": "Archive specimen notification, one option"
+  },
+  {
+   "id": "event-shroud-700",
+   "reason": "Discordance status ping, one option"
+  },
+  {
+   "id": "event-shroud-705",
+   "reason": "Naval collision notification, one option"
+  },
+  {
+   "id": "event-shroud-710",
+   "reason": "Silo fire notification, no real choice"
+  },
+  {
+   "id": "event-shroud-715",
+   "reason": "Diplomatic faux pas notification, one option"
+  },
+  {
+   "id": "event-shroud-720",
+   "reason": "Solar flare notification, one option"
+  },
+  {
+   "id": "event-shroud-725",
+   "reason": "Traffic accident notification, no real story"
+  },
+  {
+   "id": "event-shroud-730",
+   "reason": "Sinkhole notification, one option"
+  },
+  {
+   "id": "event-shroud-735",
+   "reason": "Colony uproar notification, one option"
+  },
+  {
+   "id": "event-shroud-740",
+   "reason": "Infectious disease notification, one option"
+  },
+  {
+   "id": "event-shroud-745",
+   "reason": "Planetary quartile status ping, one option"
+  },
+  {
+   "id": "event-shroud-750",
+   "reason": "Retrograde planet status ping, one option"
+  },
+  {
+   "id": "event-shroud-755",
+   "reason": "Elemental imbalance status ping, one option"
+  },
+  {
+   "id": "event-shroud-760",
+   "reason": "Luminary dimming status ping, one option"
+  },
+  {
+   "id": "event-shroud-765",
+   "reason": "Discordant council status ping, one option"
+  },
+  {
+   "id": "event-shroud-770",
+   "reason": "Careless-talk incident, one option, no follow-up"
+  },
+  {
+   "id": "event-shroud-775",
+   "reason": "Specimen loss notification, one option"
+  },
+  {
+   "id": "event-strange-worlds-2020",
+   "reason": "One-window flavour notification with a single acknowledgement option and no follow-up"
+  },
+  {
+   "id": "event-unique-140",
+   "reason": "One-window welcome broadcast with a single acknowledgement option, no real story"
+  },
+  {
+   "id": "anomaly-invisible-planet-cat",
+   "reason": "Two-window flavour anomaly (discovery and one outcome), no story of its own"
+  },
+  {
+   "id": "anomaly-backwards-orbit-cat",
+   "reason": "Two-window flavour anomaly (discovery and one outcome), no story of its own"
+  },
+  {
+   "id": "anomaly-black-clouds-cat",
+   "reason": "Two-window flavour anomaly (discovery and one outcome), no story of its own"
+  },
+  {
+   "id": "anomaly-carbon-allotropes-cat",
+   "reason": "Two-window flavour anomaly (discovery and one outcome), no story of its own"
+  },
+  {
+   "id": "anomaly-crystalline-plains-cat",
+   "reason": "Two-window flavour anomaly (discovery and one outcome), no story of its own"
+  },
+  {
+   "id": "anomaly-electric-waters-cat",
+   "reason": "Two-window flavour anomaly (discovery and one outcome), no story of its own"
+  },
+  {
+   "id": "anomaly-exploding-skies-cat",
+   "reason": "Two-window flavour anomaly (discovery and one outcome), no story of its own"
+  },
+  {
+   "id": "anomaly-fibrous-atmosphere-cat",
+   "reason": "Two-window flavour anomaly (discovery and one outcome), no story of its own"
+  },
+  {
+   "id": "anomaly-frozen-inferno-cat",
+   "reason": "Two-window flavour anomaly (discovery and one outcome), no story of its own"
+  },
+  {
+   "id": "anomaly-great-blue-spots-cat",
+   "reason": "Two-window flavour anomaly (discovery and one outcome), no story of its own"
+  },
+  {
+   "id": "anomaly-layered-atmosphere-cat",
+   "reason": "Two-window flavour anomaly (discovery and one outcome), no story of its own"
+  },
+  {
+   "id": "anomaly-life-in-darkness-cat",
+   "reason": "Two-window flavour anomaly (discovery and one outcome), no story of its own"
+  },
+  {
+   "id": "anomaly-missing-mass-cat",
+   "reason": "Two-window flavour anomaly (discovery and one outcome), no story of its own"
+  },
+  {
+   "id": "anomaly-molten-metal-ocean-cat",
+   "reason": "Two-window flavour anomaly (discovery and one outcome), no story of its own"
+  },
+  {
+   "id": "anomaly-obsidian-planet-cat",
+   "reason": "Two-window flavour anomaly (discovery and one outcome), no story of its own"
+  },
+  {
+   "id": "anomaly-optical-phenomena-cat",
+   "reason": "Two-window flavour anomaly (discovery and one outcome), no story of its own"
+  },
+  {
+   "id": "anomaly-plasma-trails-cat",
+   "reason": "Two-window flavour anomaly (discovery and one outcome), no story of its own"
+  },
+  {
+   "id": "anomaly-plasma-volcano-cat",
+   "reason": "Two-window flavour anomaly (discovery and one outcome), no story of its own"
+  },
+  {
+   "id": "anomaly-pulsating-object-toxic-cat",
+   "reason": "Two-window flavour anomaly (discovery and one outcome), no story of its own"
+  },
+  {
+   "id": "anomaly-rainbow-rivers-cat",
+   "reason": "Two-window flavour anomaly (discovery and one outcome), no story of its own"
+  },
+  {
+   "id": "anomaly-shearing-force-cat",
+   "reason": "Two-window flavour anomaly (discovery and one outcome), no story of its own"
+  },
+  {
+   "id": "anomaly-subglacial-vibrations-cat",
+   "reason": "Two-window flavour anomaly (discovery and one outcome), no story of its own"
+  },
+  {
+   "id": "anomaly-supermassive-giant-cat",
+   "reason": "Two-window flavour anomaly (discovery and one outcome), no story of its own"
+  },
+  {
+   "id": "anomaly-vapor-plumes-cat",
+   "reason": "Two-window flavour anomaly (discovery and one outcome), no story of its own"
+  },
+  {
+   "id": "anomaly-fractalized-entropy-category",
+   "reason": "Two-window flavour anomaly (discovery and one outcome), no story of its own"
+  },
+  {
+   "id": "anomaly-bioadaptive-flora-category",
+   "reason": "Two-window flavour anomaly (discovery and one outcome), no story of its own"
+  },
+  {
+   "id": "anomaly-crystal-lava-lakes-category",
+   "reason": "Two-window flavour anomaly (discovery and one outcome), no story of its own"
+  },
+  {
+   "id": "anomaly-infernal-oasis-category",
+   "reason": "Two-window flavour anomaly (discovery and one outcome), no story of its own"
+  },
+  {
+   "id": "anomaly-lava-whirlpool-category",
+   "reason": "Two-window flavour anomaly (discovery and one outcome), no story of its own"
+  },
+  {
+   "id": "anomaly-mysterious-ringing-category",
+   "reason": "Two-window flavour anomaly (discovery and one outcome), no story of its own"
+  },
+  {
+   "id": "anomaly-outgassing-category",
+   "reason": "Two-window flavour anomaly (discovery and one outcome), no story of its own"
+  },
+  {
+   "id": "anomaly-spires-of-light-category",
+   "reason": "Two-window flavour anomaly (discovery and one outcome), no story of its own"
+  },
+  {
+   "id": "anomaly-tectonic-icebreaker-category",
+   "reason": "Two-window flavour anomaly (discovery and one outcome), no story of its own"
+  },
+  {
+   "id": "event-distar-13070",
+   "reason": "One-window abandoned-gateway notice, not part of the L-Cluster chain"
+  },
+  {
+   "id": "event-shroud-1550",
+   "reason": "One-window attunement notice, no follow-up"
+  },
+  {
+   "id": "chain-contract-destroy-station-heirs-chain",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "chain-contract-intercept-raid-heirs-chain",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "chain-contract-espionage-support-chain",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "chain-contract-espionage-support-crew-1-chain",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "chain-contract-espionage-support-crew-2-chain",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "chain-contract-espionage-support-crew-3-chain",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "chain-contract-espionage-support-crew-4-chain",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "chain-contract-espionage-support-crew-5-chain",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "chain-contract-espionage-support-passenger-1-chain",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "chain-contract-espionage-support-passenger-2-chain",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "chain-contract-espionage-support-passenger-3-chain",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "chain-contract-espionage-support-passenger-4-chain",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "chain-contract-espionage-support-passenger-5-chain",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "project-contract-espionage-support-project-01",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "project-contract-espionage-support-project-02",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "project-contract-espionage-support-project-03",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "chain-contract-find-resources-alloys-internal-chain",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "chain-contract-find-resources-energy-internal-chain",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "chain-contract-find-resources-minerals-internal-chain",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "chain-contract-harvest-alloys-chain",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "chain-contract-harvest-consumer-goods-chain",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "chain-contract-harvest-energy-chain",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "chain-contract-harvest-exotic-gases-chain",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "chain-contract-harvest-minerals-chain",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "chain-contract-harvest-nanites-chain",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "chain-contract-harvest-rare-crystals-chain",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "chain-contract-harvest-sr-living-metal-chain",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "chain-contract-harvest-volatile-motes-chain",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "chain-contract-onboard-engineering-research-chain",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "chain-contract-onboard-energy-resource-chain",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "chain-contract-onboard-food-resource-chain",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "chain-contract-onboard-minerals-resource-chain",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "chain-contract-onboard-physics-research-chain",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "chain-contract-onboard-society-research-chain",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "chain-contract-prisoner-disposal-chain",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "chain-contract-scientific-observation-engineering-research-internal-chain",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "chain-contract-scientific-observation-physics-research-internal-chain",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "chain-contract-shoreleave-crew-1-chain",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "chain-contract-shoreleave-crew-2-chain",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "chain-contract-shoreleave-crew-3-chain",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "chain-contract-shoreleave-crew-4-chain",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "chain-contract-shoreleave-crew-5-chain",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "chain-contract-shoreleave-passenger-1-chain",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "chain-contract-shoreleave-passenger-2-chain",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "chain-contract-shoreleave-passenger-3-chain",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "chain-contract-shoreleave-passenger-4-chain",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "chain-contract-shoreleave-passenger-5-chain",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "chain-contract-stellar-ignition-chain",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "chain-contract-suntrip-passenger-1-chain",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "chain-contract-suntrip-crew-1-chain",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "chain-contract-suntrip-crew-2-chain",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "chain-contract-suntrip-crew-3-chain",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "chain-contract-suntrip-crew-4-chain",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "chain-contract-suntrip-crew-5-chain",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "chain-contract-suntrip-passenger-2-chain",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "chain-contract-suntrip-passenger-3-chain",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "chain-contract-suntrip-passenger-4-chain",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "chain-contract-suntrip-passenger-5-chain",
+   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+  },
+  {
+   "id": "anomaly-des-planet-cat",
+   "reason": "Two-window flavour survey with only acknowledgement options and no dilemma."
+  },
+  {
+   "id": "anomaly-ancrel-arc-cat",
+   "reason": "Single survey-marker reveal with only acknowledgement options; no real choice."
+  },
+  {
+   "id": "anomaly-distar-geode-cat",
+   "reason": "Resource readout with a single acknowledgement option; reads as a status notification."
+  },
+  {
+   "id": "anomaly-distar-ice-cat",
+   "reason": "Acknowledgement-only property reveal, no follow-up"
+  },
+  {
+   "id": "anomaly-distar-mercury-cat",
+   "reason": "Acknowledgement-only resource reveal, no follow-up"
+  },
+  {
+   "id": "anomaly-distar-metal-cat",
+   "reason": "Acknowledgement-only atmosphere notification"
+  },
+  {
+   "id": "anomaly-distar-molten-cat",
+   "reason": "Acknowledgement-only reveal, no follow-up"
+  },
+  {
+   "id": "anomaly-distar-puzzle-cat",
+   "reason": "Two non-distinct acknowledgement options, no real dilemma"
+  },
+  {
+   "id": "anomaly-distar-rainbow-cat",
+   "reason": "Acknowledgement-only property reveal"
+  },
+  {
+   "id": "anomaly-distar-soothe-cat",
+   "reason": "Acknowledgement-only property notification"
+  },
+  {
+   "id": "anomaly-distar-soothe-gc-cat",
+   "reason": "Acknowledgement-only property notification"
+  },
+  {
+   "id": "anomaly-distar-thirsty-cat",
+   "reason": "Acknowledgement-only geology notification"
+  },
+  {
+   "id": "anomaly-aianom-clue-cat",
+   "reason": "Status-style L-Gate notification with a trivial follow-up"
+  },
+  {
+   "id": "chain-crystals-2-chain",
+   "reason": "Combat objective ping with no story"
+  },
+  {
+   "id": "chain-crystals-1-chain",
+   "reason": "Combat objective ping with no story"
+  },
+  {
+   "id": "chain-mandate-emancipation2-chain",
+   "reason": "Mandate announcement with reward lines and no choices."
+  },
+  {
+   "id": "chain-mandate-district-city-chain",
+   "reason": "Mandate announcement with reward lines and no choices."
+  },
+  {
+   "id": "chain-mandate-district-farming-chain",
+   "reason": "Mandate announcement with reward lines and no choices."
+  },
+  {
+   "id": "chain-mandate-district-generator-chain",
+   "reason": "Mandate announcement with reward lines and no choices."
+  },
+  {
+   "id": "chain-mandate-district-mining-chain",
+   "reason": "Mandate announcement with reward lines and no choices."
+  },
+  {
+   "id": "chain-mandate-emancipation-chain",
+   "reason": "Mandate announcement with reward lines and no choices."
+  },
+  {
+   "id": "chain-mandate-fiscal-reserve-chain",
+   "reason": "Mandate announcement with reward lines and no choices."
+  },
+  {
+   "id": "chain-mandate-miner-chain",
+   "reason": "Mandate announcement with reward lines and no choices."
+  },
+  {
+   "id": "chain-mandate-monthly-alloys-chain",
+   "reason": "Mandate announcement with reward lines and no choices."
+  },
+  {
+   "id": "chain-mandate-monthly-consumer-goods-chain",
+   "reason": "Mandate announcement with reward lines and no choices."
+  },
+  {
+   "id": "chain-mandate-monthly-energy-chain",
+   "reason": "Mandate announcement with reward lines and no choices."
+  },
+  {
+   "id": "chain-mandate-monthly-food-chain",
+   "reason": "Mandate announcement with reward lines and no choices."
+  },
+  {
+   "id": "chain-mandate-monthly-minerals-chain",
+   "reason": "Mandate announcement with reward lines and no choices."
+  },
+  {
+   "id": "chain-mandate-nationalist-chain",
+   "reason": "Mandate announcement with reward lines and no choices."
+  },
+  {
+   "id": "chain-mandate-orbresearch-chain",
+   "reason": "Mandate announcement with reward lines and no choices."
+  },
+  {
+   "id": "chain-mandate-peacemaker-chain",
+   "reason": "Mandate announcement with reward lines and no choices."
+  },
+  {
+   "id": "chain-mandate-separatist-chain",
+   "reason": "Mandate announcement with reward lines and no choices."
+  },
+  {
+   "id": "chain-mandate-shipwright-chain",
+   "reason": "Mandate announcement with reward lines and no choices."
+  },
+  {
+   "id": "chain-mandate-slaver-chain",
+   "reason": "Mandate announcement with reward lines and no choices."
+  },
+  {
+   "id": "chain-mandate-xenopurge-chain",
+   "reason": "Mandate announcement with reward lines and no choices."
+  },
+  {
+   "id": "situation-situation-toxify-world",
+   "reason": "Milestone notification with only a Fantastic acknowledgement."
+  },
+  {
+   "id": "project-establish-communications",
+   "reason": "Special project prompt with reward text only."
+  },
+  {
+   "id": "project-relentless-industrialists-study-project",
+   "reason": "Acknowledgement-only project notice with a weak standalone beat."
+  },
+  {
+   "id": "event-anomaly-2574",
+   "reason": "Terraforming-candidate discovery notice with acknowledgement options only."
+  },
+  {
+   "id": "event-aquatics-4",
+   "reason": "Duplicate frozen terraforming-candidate notice, acknowledgement only."
+  },
+  {
+   "id": "event-anomaly-6660",
+   "reason": "Duplicated abnormal-conditions status readout with one acknowledgement."
+  },
+  {
+   "id": "event-astral-planes-210",
+   "reason": "One-window flavour with a single acknowledgement option."
+  },
+  {
+   "id": "event-cstorms-1830",
+   "reason": "One-window caravan sales offer after a storm; no story beyond the trade pitch."
+  },
+  {
+   "id": "event-country-999",
+   "reason": "Comet sighting notification; every choice is an acknowledgement or omen remark."
+  },
+  {
+   "id": "event-anomaly-4171",
+   "reason": "Gas facility explosion and resource depletion status pings; choices are only Curses or OK."
+  },
+  {
+   "id": "event-galcom-60",
+   "reason": "Two acknowledgement-only flavour windows with no real dilemma or story"
+  },
+  {
+   "id": "event-first-contact-5040",
+   "reason": "One acknowledgement-only window (\"It will become clear, eventually.\"); no real story or choice"
+  },
+  {
+   "id": "event-galactic-features-360",
+   "reason": "Single reaction-only flavour window after a fleet loss; no dilemma or follow-up"
+  },
+  {
+   "id": "event-infernals-30",
+   "reason": "Only acknowledgement options (\"Excellent.\" / \"Acknowledged.\"); flavour notification with no choice"
+  },
+  {
+   "id": "event-mega-200",
+   "reason": "Megastructure completion notification; single ack window plus a second ack-only window"
+  },
+  {
+   "id": "event-mega-201",
+   "reason": "Megastructure completion notification; single ack window plus a second ack-only window"
+  },
+  {
+   "id": "event-arkship-1090",
+   "reason": "Two ack-only flavour windows with no follow-up"
+  },
+  {
+   "id": "event-arkship-900",
+   "reason": "Construction notice for another empire's waystation; ack or quip options only"
+  },
+  {
+   "id": "event-nomads-3095",
+   "reason": "Contract-offer notice with ack-only options (Marvelous / Interesting / Suspicious); no dilemma"
+  },
+  {
+   "id": "event-nomads-4715",
+   "reason": "Ascension-perk modifier notification plus ack-only flavour window"
+  },
+  {
+   "id": "event-observation-2014",
+   "reason": "Technology progress notification with a single acknowledgement option"
+  },
+  {
+   "id": "event-observation-2011",
+   "reason": "Technology progress notification with a single acknowledgement option"
+  },
+  {
+   "id": "event-observation-2016",
+   "reason": "Technology progress notification with a single acknowledgement option"
+  },
+  {
+   "id": "event-observation-2018",
+   "reason": "Technology progress notification with a single acknowledgement option"
+  },
+  {
+   "id": "event-observation-2020",
+   "reason": "Technology progress notification with a single acknowledgement option"
+  },
+  {
+   "id": "event-observation-2022",
+   "reason": "Technology progress notification with a single acknowledgement option"
+  },
+  {
+   "id": "event-observation-3148",
+   "reason": "Societal-shift status notification with a single acknowledgement option"
+  },
+  {
+   "id": "event-observation-3138",
+   "reason": "Societal-shift status notification with a single acknowledgement option"
+  },
+  {
+   "id": "event-observation-3140",
+   "reason": "Societal-shift status notification with a single acknowledgement option"
+  },
+  {
+   "id": "event-observation-3142",
+   "reason": "Societal-shift status notification with a single acknowledgement option"
+  },
+  {
+   "id": "event-observation-3144",
+   "reason": "Societal-shift status notification with a single acknowledgement option"
+  },
+  {
+   "id": "event-observation-3146",
+   "reason": "Societal-shift status notification with a single acknowledgement option"
+  },
+  {
+   "id": "event-observation-3150",
+   "reason": "Societal-shift status notification with a single acknowledgement option"
+  },
+  {
+   "id": "event-observation-3152",
+   "reason": "Societal-shift status notification with a single acknowledgement option"
+  },
+  {
+   "id": "event-paragon-2-2105",
+   "reason": "Generic tech-triggered flavour with two recruit-style acknowledgements; no real dilemma."
+  },
+  {
+   "id": "event-refugees-3",
+   "reason": "Arrival notification with a single welcome acknowledgement; status ping, not a story."
+  },
+  {
+   "id": "event-shroud-5051",
+   "reason": "Two acknowledgement-only windows ('Terrible news', 'Unfortunate'); no choice and no follow-up."
+  },
+  {
+   "id": "event-toxoids-499",
+   "reason": "Survey-result notification with two 'Fascinating' acknowledgements; no story beyond the finding."
+  },
+  {
+   "id": "event-first-contact-5015",
+   "reason": "First-contact progress notice, one window"
+  },
+  {
+   "id": "event-first-contact-5035",
+   "reason": "First-contact progress notice, one window"
+  },
+  {
+   "id": "event-colony-162",
+   "reason": "One-window flavour with an acknowledgement only"
+  },
+  {
+   "id": "event-federations2-701",
+   "reason": "One-window flavour with an acknowledgement only"
+  },
+  {
+   "id": "event-pirate-24",
+   "reason": "Pirate-station-destroyed status notice"
+  },
+  {
+   "id": "event-progress-2",
+   "reason": "Milestone notice (first alien life found), one window"
+  },
+  {
+   "id": "event-progress-3",
+   "reason": "Milestone notice (first colony), one window"
+  }
+ ]
+}

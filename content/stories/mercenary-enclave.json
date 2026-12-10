@@ -37,7 +37,10 @@
    "enclave.299",
    "enclave.2030",
    "enclave.2035",
-   "enclave.2040"
+   "enclave.2040",
+   "enclave.2",
+   "enclave.23",
+   "enclave.27"
   ]
  },
  "nodeLabels": {
@@ -84,6 +87,10 @@
   "enclave.2040": {
    "zh": "共享科技",
    "en": "Share technology"
+  },
+  "situations:mercenary_dividends": {
+   "zh": "佣兵分红（循环）",
+   "en": "Mercenary dividends (repeating)"
   }
  },
  "notes": [
@@ -104,6 +111,24 @@
    "kind": "review",
    "zh": "审阅注：租约10年。到期时由独立故事“舰队合约到期”通知；若城邦遭受攻击，租用方会收到“舰队紧急召回”。",
    "en": "Review note: the lease runs 10 years. Expiry is announced by the separate story 'Fleet Contract Ended'; if the enclave is attacked, the client receives 'Emergency Fleet Recall'."
+  },
+  {
+   "doc": "enclave.2",
+   "kind": "review",
+   "zh": "审阅注：玩家下令将舰队独立为佣兵城邦时触发（on_establish_mercenary_enclave，00_on_actions.txt:4806）；确认后由enclave.21建立城邦、开启分红局势，并立刻打开新城邦的联络菜单。佣兵城邦只会以这种方式在开局后产生（enclave_effects.txt:5）。",
+   "en": "Review note: fires when an empire orders a fleet to become a mercenary enclave (on_establish_mercenary_enclave, 00_on_actions.txt:4806); on acceptance enclave.21 creates the enclave, starts the dividends situation and opens the new enclave's contact menu. Mercenary enclaves only appear this way after game start (enclave_effects.txt:5)."
+  },
+  {
+   "doc": "situations:mercenary_dividends",
+   "kind": "review",
+   "zh": "审阅注：局势属于城邦本身；完成时enclave.275按32/32/32/2/2随机向资助者（城邦所在星系的拥有者或游牧资助者）发放一份分红，并重新开始局势，因此分红会周期性重复（overlord_enclaves_events.txt:2179-2252）。",
+   "en": "Review note: the situation belongs to the enclave; on completion enclave.275 pays the patron (owner of the enclave's system, or a nomad patron) one dividend chosen 32/32/32/2/2 and restarts the situation, so dividends repeat (overlord_enclaves_events.txt:2179-2252)."
+  },
+  {
+   "doc": "enclave.29",
+   "kind": "review",
+   "zh": "审阅注：佣兵城邦空间站卷入战斗时（on_entering_battle，00_on_actions.txt:1378，enclave.27），城邦召回已出租舰队；若租用方不是攻击者，1天后向其发出本通知并退款（overlord_enclaves_events.txt:352-397）。灵督城邦使用另一套文本。",
+   "en": "Review note: when a mercenary enclave station enters battle (on_entering_battle, 00_on_actions.txt:1378, enclave.27) the enclave recalls its leased fleet; if the client is not the attacker it gets this notice with a refund one day later (overlord_enclaves_events.txt:352-397). Mindwarden enclaves use their own wording."
   }
  ],
  "review": {
@@ -115,7 +140,10 @@
    "en": "Complete: entries, all services and follow-ups, patron submenu, returns."
   },
   "sources": [
-   "events/overlord_enclaves_events.txt"
+   "events/overlord_enclaves_events.txt",
+   "common/situations/03_AI_empire_situations.txt",
+   "common/scripted_effects/enclave_effects.txt",
+   "common/on_actions/00_on_actions.txt"
   ],
   "guide": "public/summaries/mercenary-enclave.md"
  },
@@ -127,6 +155,142 @@
     "zh": "游戏里这里会出现佣兵城邦的名称。",
     "en": "In the game, the mercenary enclave's name appears here."
    }
+  }
+ },
+ "placeholderDocs": {
+  "enclave.2000": {
+   "mercenary_enclave_country.GetName": {
+    "zh": "佣兵",
+    "en": "mercenary",
+    "note": {
+     "zh": "游戏里这里会出现佣兵城邦的名称。",
+     "en": "In the game, the mercenary enclave's name appears here."
+    }
+   }
+  },
+  "enclave.2005": {
+   "mercenary_enclave_country.GetName": {
+    "zh": "佣兵",
+    "en": "mercenary",
+    "note": {
+     "zh": "游戏里这里会出现佣兵城邦的名称。",
+     "en": "In the game, the mercenary enclave's name appears here."
+    }
+   }
+  },
+  "enclave.2010": {
+   "mercenary_enclave_country.GetName": {
+    "zh": "佣兵",
+    "en": "mercenary",
+    "note": {
+     "zh": "游戏里这里会出现佣兵城邦的名称。",
+     "en": "In the game, the mercenary enclave's name appears here."
+    }
+   }
+  },
+  "enclave.2020": {
+   "mercenary_enclave_country.GetName": {
+    "zh": "佣兵",
+    "en": "mercenary",
+    "note": {
+     "zh": "游戏里这里会出现佣兵城邦的名称。",
+     "en": "In the game, the mercenary enclave's name appears here."
+    }
+   }
+  },
+  "enclave.2025": {
+   "mercenary_enclave_country.GetName": {
+    "zh": "佣兵",
+    "en": "mercenary",
+    "note": {
+     "zh": "游戏里这里会出现佣兵城邦的名称。",
+     "en": "In the game, the mercenary enclave's name appears here."
+    }
+   }
+  },
+  "enclave.25": {
+   "FROM.GetName": {
+    "zh": "佣兵城邦",
+    "en": "mercenary enclave",
+    "note": {
+     "zh": "游戏里这里会出现佣兵城邦的名称。",
+     "en": "In the game, the mercenary enclave's name appears here."
+    }
+   }
+  },
+  "enclave.26": {
+   "FROM.GetName": {
+    "zh": "佣兵城邦",
+    "en": "mercenary enclave",
+    "note": {
+     "zh": "游戏里这里会出现佣兵城邦的名称。",
+     "en": "In the game, the mercenary enclave's name appears here."
+    }
+   },
+   "mercenary_destroyer.GetName": {
+    "zh": "这支舰队",
+    "en": "the fleet",
+    "note": {
+     "zh": "游戏里这里会出现摧毁佣兵城邦的舰队名称。",
+     "en": "In the game, the name of the fleet that destroyed the enclave appears here."
+    }
+   }
+  },
+  "enclave.29": {
+   "mercenary_enclave_country.GetName": {
+    "zh": "佣兵城邦",
+    "en": "the mercenary enclave",
+    "note": {
+     "zh": "游戏里这里会出现佣兵城邦的名称。",
+     "en": "In the game, the mercenary enclave's name appears here."
+    }
+   }
+  }
+ },
+ "absorbed": [
+  "event-enclave-2",
+  "event-enclave-23",
+  "event-enclave-27"
+ ],
+ "groups": [
+  {
+   "kind": "exclusive",
+   "members": [
+    "enclave.25",
+    "enclave.26"
+   ],
+   "label": {
+    "zh": "摧毁者与其他帝国各收到一种通知",
+    "en": "The destroyer and other empires get different notices"
+   },
+   "note": {
+    "zh": "enclave.23（on_ship_destroyed_victim，00_on_actions.txt:1423）：摧毁者收到enclave.25（+2000合金/能量），其他有通讯的帝国收到enclave.26；建立者另有台词。",
+    "en": "enclave.23 (on_ship_destroyed_victim, 00_on_actions.txt:1423): the destroyer gets enclave.25 (+2000 alloys/energy), every other empire in contact gets enclave.26; the founder has its own reply."
+   }
+  }
+ ],
+ "endings": {
+  "enclave.25": {
+   "label": {
+    "zh": "我们摧毁了佣兵城邦",
+    "en": "We destroyed the mercenaries"
+   },
+   "note": {
+    "zh": "城邦国家随即解散。",
+    "en": "The enclave country is dissolved."
+   },
+   "evidence": "overlord_enclaves_events.txt:273-275 after: destroy_country"
+  },
+  "enclave.26": {
+   "label": {
+    "zh": "佣兵城邦被他国摧毁",
+    "en": "Mercenaries destroyed by others"
+   },
+   "note": {
+    "zh": "其他有通讯的帝国得知佣兵城邦已被他国摧毁。",
+    "en": "Other empires in contact are told that the mercenary enclave was destroyed by another empire."
+   },
+   "evidence": "overlord_enclaves_events.txt:264-271"
   }
  }
 }

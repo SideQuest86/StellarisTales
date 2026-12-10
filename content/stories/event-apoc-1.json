@@ -10,7 +10,10 @@
   "members": [
    "apoc.1",
    "apoc.10",
-   "apoc.12"
+   "apoc.12",
+   "apoc.14",
+   "apoc.11",
+   "apoc.13"
   ]
  },
  "bridges": [
@@ -33,6 +36,26 @@
     "en": "Any later restored gateway (one was already reactivated or built)"
    },
    "evidence": "common/megastructures/05_gateways.txt:475; apoc.12 trigger events/apocalypse_events.txt:275-287 (flag gateway_reactivated or gateway_built; not the Galactic Doorstep or Sharpbeak homegate)"
+  },
+  {
+   "from": "apoc.14",
+   "to": "apoc.11",
+   "conditional": true,
+   "label": {
+    "zh": "基址升级为本国首座星门，约需五年",
+    "en": "When the site is upgraded to a gateway, the empire's first, taking about five years"
+   },
+   "evidence": "common/megastructures/05_gateways.txt:3-217 (gateway_0, build 1080 days, on_build_complete → apoc.14), 219-318 (gateway_final upgrade_from gateway_0, build 1800 days, on_build_complete 313-316 fires apoc.13 and apoc.11); apoc.11 trigger events/apocalypse_events.txt:242-253"
+  },
+  {
+   "from": "apoc.14",
+   "to": "apoc.13",
+   "conditional": true,
+   "label": {
+    "zh": "之后建成的星门（已激活或建造过星门）",
+    "en": "Any later gateway (one was already reactivated or built)"
+   },
+   "evidence": "apoc.13 trigger events/apocalypse_events.txt:308-312 (flag gateway_reactivated or gateway_built)"
   }
  ],
  "groups": [
@@ -49,6 +72,21 @@
    "note": {
     "zh": "同一通知的两个版本：第一座被激活的星门显示 apoc.10，之后的显示 apoc.12。",
     "en": "Two versions of the same notice: the first gateway activated shows apoc.10, later ones apoc.12."
+   }
+  },
+  {
+   "kind": "exclusive",
+   "members": [
+    "apoc.11",
+    "apoc.13"
+   ],
+   "label": {
+    "zh": "首座 / 之后",
+    "en": "First / later"
+   },
+   "note": {
+    "zh": "同一通知的两个版本：本国第一座星门显示 apoc.11，之后的显示 apoc.13。",
+    "en": "Two versions of the same notice: the empire's first gateway shows apoc.11, later ones apoc.13."
    }
   }
  ],
@@ -71,7 +109,9 @@
   "sources": [
    "events/apocalypse_events.txt:6-51",
    "events/apocalypse_events.txt:145-230,264-296",
-   "common/megastructures/05_gateways.txt:321-480"
+   "common/megastructures/05_gateways.txt:321-480",
+   "events/apocalypse_events.txt:232-262,298-345",
+   "common/megastructures/05_gateways.txt:3-318"
   ],
   "guide": "public/summaries/event-apoc-1.md",
   "uncertain": [
@@ -87,5 +127,40 @@
     "en": "In the game, this star system's name appears here."
    }
   }
- }
+ },
+ "placeholderDocs": {
+  "apoc.14": {
+   "gateway_system.GetName": {
+    "zh": "此",
+    "en": "star",
+    "note": {
+     "zh": "游戏里这里会出现这个星系的名称。",
+     "en": "In the game, this star system's name appears here."
+    }
+   }
+  },
+  "apoc.11": {
+   "gateway_system.GetName": {
+    "zh": "此",
+    "en": "star",
+    "note": {
+     "zh": "游戏里这里会出现这个星系的名称。",
+     "en": "In the game, this star system's name appears here."
+    }
+   }
+  },
+  "apoc.13": {
+   "gateway_system.GetName": {
+    "zh": "此",
+    "en": "star",
+    "note": {
+     "zh": "游戏里这里会出现这个星系的名称。",
+     "en": "In the game, this star system's name appears here."
+    }
+   }
+  }
+ },
+ "absorbed": [
+  "event-apoc-11"
+ ]
 }

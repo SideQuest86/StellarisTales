@@ -5,6 +5,11 @@
    "zh": "全游戏文件中没有 begin_event_chain 引用此事件链。",
    "en": "No begin_event_chain anywhere in the game files starts this chain.",
    "evidence": "common/event_chains/00_event_chains_2.txt:148; grep of the whole install for \"cloud_chain\" finds only the definition"
+  },
+  "event_chains:clouds_1_chain": {
+   "zh": "全游戏文件中没有 begin_event_chain 引用此事件链。",
+   "en": "No begin_event_chain anywhere in the game files starts this chain.",
+   "evidence": "common/event_chains/00_event_chains_2.txt:117; grep of the whole install for \"clouds_1_chain\" finds only the definition"
   }
  },
  "review": {
@@ -16,9 +21,25 @@
    "en": "Root and trigger, conditions, options and outcomes, and category checked against the game files; bilingual guide written."
   },
   "sources": [
-   "common/event_chains/00_event_chains_2.txt:148"
+   "common/event_chains/00_event_chains_2.txt:148",
+   "common/event_chains/00_event_chains_2.txt:117"
   ],
   "uncertain": [],
   "guide": "public/summaries/chain-cloud-chain.md"
+ },
+ "absorbed": [
+  "chain-clouds-1-chain"
+ ],
+ "family": {
+  "title": {
+   "zh": "流云",
+   "en": "Drifting Clouds"
+  },
+  "category": "stories",
+  "start": "event_chains:cloud_chain",
+  "members": [
+   "event_chains:cloud_chain",
+   "event_chains:clouds_1_chain"
+  ]
  }
 }

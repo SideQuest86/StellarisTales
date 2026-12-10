@@ -11,7 +11,9 @@
   },
   "sources": [
    "events/faction_events.txt:975-1860",
-   "common/on_actions/00_on_actions.txt:3952"
+   "common/on_actions/00_on_actions.txt:3952",
+   "events/faction_events.txt:1859-1925",
+   "common/pop_faction_types/00_manifesti.txt:409-421"
   ],
   "uncertain": [],
   "guide": "public/summaries/event-manifesti-1.md"
@@ -72,6 +74,31 @@
      "en": "In the game, the planet where the protests took place appears here."
     }
    }
+  },
+  "manifesti.30": {
+   "root.GetAdj": {
+    "zh": "帝国",
+    "en": "imperial",
+    "note": {
+     "zh": "游戏里这里会出现你的帝国的形容词。",
+     "en": "In the game, your empire's adjective appears here."
+    }
+   }
   }
+ },
+ "absorbed": [
+  "event-manifesti-30"
+ ],
+ "family": {
+  "title": {
+   "zh": "狂欢的反对派",
+   "en": "Carnival Protestors"
+  },
+  "category": "society",
+  "start": "manifesti.1",
+  "members": [
+   "manifesti.1",
+   "manifesti.30"
+  ]
  }
 }

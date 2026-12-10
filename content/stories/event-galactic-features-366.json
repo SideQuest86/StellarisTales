@@ -10,7 +10,10 @@
   "members": [
    "galactic_features.367",
    "galactic_features.370",
-   "galactic_features.371"
+   "galactic_features.371",
+   "galactic_features.366",
+   "galactic_features.369",
+   "galactic_features.368"
   ]
  },
  "groups": [
@@ -39,7 +42,9 @@
    "en": "The two triggers (home cleared / species extinct), the informing conditions and the Fallen Empire transmission were checked."
   },
   "sources": [
-   "events/galactic_features_events.txt:2869-3010,3109-3300"
+   "events/galactic_features_events.txt:2869-3010,3109-3300",
+   "events/galactic_features_events.txt:3050-3108",
+   "common/on_actions/00_on_actions.txt:1157"
   ],
   "guide": "public/summaries/event-galactic-features-366.md"
  },
@@ -79,6 +84,19 @@
     "zh": "凡人",
     "en": "mortal"
    }
+  },
+  "galactic_features.368": {
+   "tiyanki_system.GetName": {
+    "zh": "这个星系",
+    "en": "home",
+    "note": {
+     "zh": "游戏里这里会出现缇扬奇母星系的名称。",
+     "en": "In the game, the name of the Tiyanki home system appears here."
+    }
+   }
   }
- }
+ },
+ "absorbed": [
+  "event-galactic-features-368"
+ ]
 }

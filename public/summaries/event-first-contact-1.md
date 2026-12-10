@@ -11,7 +11,7 @@
 
 1. **遭遇（1）**：单一选项，进入默认第一阶段（难度5），按条件加权抽取 **5 / 10 / 15 / 20 / 25**（见分支标签）。/ One option into stage 1, which draws 5, 10, 15, 20 or 25.
 2. **第一阶段事件**：每个都有“攻击”选项（需允许攻击政策；进入敌对阶段，见 event-first-contact-250）和平和选项：同族 → **101**；双方机械 → **102**（失落殖民地 **1020**）；双方蜂巢 → **105**；否则进入第二阶段。/ Each offers attack (hostile route) or a peaceful option routed by relationship.
-3. **第二阶段（难度7）**按权重抽取一条故事线：标准开场 **50**（对方非主动，权重80）/ **60**（对方主动，权重80），或特殊故事线——蜂巢遇常规帝国(380，event-first-contact-385)、机械遇有机(390，event-first-contact-395)、谜语人(350，event-first-contact-355)、恐怖噪音(365，-375)、表面敌意(400，-405)、频率问题(415，-420)、光影展示(430，-435)、色彩语言学(5070，-5071)、诗歌(450，-480)、异星晚宴(1120，-1120)、穿梭机审判(5080，-5085)。/ Stage 2 draws a storyline: the standard 50/60 or one of the special chains listed (each has its own story).
+3. **第二阶段（难度7）**按权重抽取一条故事线：标准开场 **50**（对方非主动，权重80）/ **60**（对方主动，权重80），或特殊故事线——蜂巢遇常规帝国(380)与机械遇有机(390，同在 event-first-contact-395)、谜语人(350，event-first-contact-355)、恐怖噪音(365，-375)、表面敌意(400，-405)、频率问题(415，-420)、光影展示(430，-435)、色彩语言学(5070，-5071)、诗歌(450，-480)、异星晚宴(1120，-1120)、穿梭机审判(5080，-5085)。/ Stage 2 draws a storyline: the standard 50/60 or one of the special chains listed (each has its own story).
 4. **50**：A/B 进入通用谨慎收尾阶段（难度7）；C（仅非主动政策）→ 入侵阶段（event-first-contact-200）。**60** → 通用主动收尾阶段（难度5）。收尾事件 100 / 103 / 104 是共享的收尾页。/ 50: A/B generic cautious end, C hacking; 60: proactive end; 100/103/104 are the shared closing pages.
 
 ## 分支与结局 Branches and outcomes

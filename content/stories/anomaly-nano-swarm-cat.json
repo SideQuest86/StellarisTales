@@ -88,7 +88,9 @@
    "common/special_projects/00_projects_3.txt",
    "events/anomaly_events_4.txt"
   ],
-  "uncertain": [],
+  "uncertain": [
+   "与anomaly-nano-swarm-cat的关联仅由旗标/修正推断。 / The link to anomaly-nano-swarm-cat is inferred from the modifier."
+  ],
   "guide": "public/summaries/anomaly-nano-swarm-cat.md"
  },
  "placeholders": {
@@ -128,5 +130,20 @@
     }
    }
   }
+ },
+ "absorbed": [
+  "event-anomaly-6725"
+ ],
+ "family": {
+  "title": {
+   "zh": "荒芜的沙漠",
+   "en": "Deserted Desert"
+  },
+  "category": "exploration",
+  "start": "anomalies:NANO_SWARM_CAT",
+  "members": [
+   "anomalies:NANO_SWARM_CAT",
+   "anomaly.6725"
+  ]
  }
 }

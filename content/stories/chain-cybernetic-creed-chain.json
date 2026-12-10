@@ -12,5 +12,20 @@
    "common/event_chains/"
   ],
   "guide": "public/summaries/chain-cybernetic-creed-chain.md"
+ },
+ "absorbed": [
+  "chain-the-synth-queen-war-chain"
+ ],
+ "family": {
+  "title": {
+   "zh": "义体信条",
+   "en": "Cybernetic Creed"
+  },
+  "category": "stories",
+  "start": "event_chains:cybernetic_creed_chain",
+  "members": [
+   "event_chains:cybernetic_creed_chain",
+   "event_chains:the_synth_queen_war_chain"
+  ]
  }
 }

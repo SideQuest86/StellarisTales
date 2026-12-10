@@ -83,6 +83,37 @@
     "zh": "同上规则。2445（早期测试）对机械物种不出现；2450 的第二个选项启动特殊项目 VOIDWORM_GLANDS_PROJECT。",
     "en": "Same rule. 2445 (early testing) is skipped for mechanical species; 2450's second option starts VOIDWORM_GLANDS_PROJECT."
    }
+  },
+  {
+   "kind": "exclusive",
+   "members": [
+    "grand_archive.2054",
+    "grand_archive.2053"
+   ],
+   "label": {
+    "zh": "母巢被毁后的结果",
+    "en": "Result of a nest falling"
+   },
+   "note": {
+    "zh": "仍有其它母巢 → 虚空虫巢穴被毁；最后一个被毁 → 虚空虫被肃清。",
+    "en": "More nests left -> burrow destroyed; the last nest -> eradicated."
+   }
+  },
+  {
+   "kind": "parallel",
+   "members": [
+    "grand_archive.2103",
+    "grand_archive.2105",
+    "grand_archive.2107"
+   ],
+   "label": {
+    "zh": "三种通知场景",
+    "en": "Three notice scenarios"
+   },
+   "note": {
+    "zh": "触发各不相同：决议生效时、舰队进入时、每月检查。",
+    "en": "Different triggers: enactment, a fleet entering, the monthly check."
+   }
   }
  ],
  "nodeLabels": {
@@ -156,7 +187,8 @@
    "common/inline_scripts/grand_archive/voidworm_crisis_random_events.txt",
    "events/grand_archive_events.txt:609-659, 732-847, 1535-1710, 1808-2600, 2621-2650",
    "common/scripted_effects/grand_archive_effects.txt:25-57, 160, 251",
-   "common/scripted_variables/07_scripted_variables_grand_archive.txt:82, 164, 168"
+   "common/scripted_variables/07_scripted_variables_grand_archive.txt:82, 164, 168",
+   "events/grand_archive_events.txt"
   ],
   "uncertain": [
    "Exact numeric value of voidworm_crisis_start_chance (scaling + surplus script values) not evaluated.",
@@ -220,6 +252,101 @@
      "zh"
     ]
    }
+  },
+  "grand_archive.2107": {
+   "invaded_system.GetName": {
+    "zh": "家园",
+    "en": "home"
+   },
+   "this.GetName": {
+    "zh": "我们的帝国",
+    "en": "the empire",
+    "note": {
+     "zh": "游戏里这里会出现你的帝国名称。",
+     "en": "In the game, your empire's name appears here."
+    }
+   },
+   "this.GetSpeciesName": {
+    "zh": "我们",
+    "en": "our",
+    "note": {
+     "zh": "游戏里这里会出现你的物种的所属名称。",
+     "en": "In the game, the name of your species' space appears here."
+    }
+   }
+  },
+  "grand_archive.2103": {
+   "this.GetName": {
+    "zh": "我们的帝国",
+    "en": "the empire",
+    "note": {
+     "zh": "游戏里这里会出现你的帝国名称。",
+     "en": "In the game, your empire's name appears here."
+    }
+   }
+  },
+  "grand_archive.2105": {
+   "from.GetName": {
+    "zh": "那个",
+    "en": "other",
+    "note": {
+     "zh": "游戏里这里会出现那个星系的名称。",
+     "en": "In the game, the name of that star system appears here."
+    }
+   },
+   "this.GetName": {
+    "zh": "我们的帝国",
+    "en": "the empire",
+    "note": {
+     "zh": "游戏里这里会出现你的帝国名称。",
+     "en": "In the game, your empire's name appears here."
+    }
+   },
+   "this.GetSpeciesName": {
+    "zh": "我们",
+    "en": "our",
+    "note": {
+     "zh": "游戏里这里会出现你的物种的所属名称。",
+     "en": "In the game, the name of your species' space appears here."
+    }
+   }
+  },
+  "grand_archive.2195": {
+   "from.GetName": {
+    "zh": "目标",
+    "en": "the target",
+    "note": {
+     "zh": "游戏里这里会出现被攻击目标的名称。",
+     "en": "In the game, the name of the attacked target appears here."
+    }
+   }
   }
+ },
+ "absorbed": [
+  "event-grand-archive-2051",
+  "event-grand-archive-2102",
+  "event-grand-archive-2190"
+ ],
+ "family": {
+  "title": {
+   "zh": "虚空虫行为",
+   "en": "Voidworms Behavior"
+  },
+  "category": "society",
+  "start": "situations:voidworm_country_situation",
+  "members": [
+   "situations:voidworm_country_situation",
+   "grand_archive.2054",
+   "grand_archive.2050",
+   "grand_archive.2051",
+   "grand_archive.2053",
+   "grand_archive.2103",
+   "grand_archive.2101",
+   "grand_archive.2102",
+   "grand_archive.2106",
+   "grand_archive.2105",
+   "grand_archive.2107",
+   "grand_archive.2190"
+  ]
  }
 }

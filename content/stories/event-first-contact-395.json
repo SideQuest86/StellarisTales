@@ -10,7 +10,9 @@
   "members": [
    "first_contact.390",
    "first_contact.395",
-   "first_contact.397"
+   "first_contact.397",
+   "first_contact.380",
+   "first_contact.385"
   ]
  },
  "titleFrom": "first_contact.390",
@@ -37,6 +39,17 @@
    },
    "evidence": "first_contact_events.txt:5887 set_first_contact_stage = machine_meets_default_end_stage_proactive; common/first_contact/00_*.txt:1810 fires first_contact.397; first_contact_events.txt:5899 set_first_contact_stage = machine_meets_default_end_stage_cautious; common/first_contact/00_*.txt:1847 fires first_contact.397",
    "choice": "INTERESTING"
+  },
+  {
+   "from": "first_contact.380",
+   "to": "first_contact.385",
+   "conditional": true,
+   "label": {
+    "zh": "进入阶段：蜂巢遇常规帝国收尾（对方主动）（难度5） / 蜂巢遇常规帝国收尾（对方谨慎）（难度7）",
+    "en": "Stage: hive meets regular empire end stage (proactive) (difficulty 5) / hive meets regular empire end stage (cautious) (difficulty 7)"
+   },
+   "evidence": "first_contact_events.txt:5692 set_first_contact_stage = hive_meets_default_end_stage_proactive; common/first_contact/00_*.txt:1752 fires first_contact.385; first_contact_events.txt:5695 set_first_contact_stage = hive_meets_default_end_stage_cautious; common/first_contact/00_*.txt:1772 fires first_contact.385",
+   "choice": "first_contact.380.A"
   }
  ],
  "groups": [
@@ -78,6 +91,17 @@
     "en": "Unity bonus."
    },
    "evidence": "events/first_contact_events.txt:6014-6136"
+  },
+  "first_contact.385": {
+   "label": {
+    "zh": "结局：个体文明",
+    "en": "Ending: a civilization of individuals"
+   },
+   "note": {
+    "zh": "获得社会研究加成（tier3），结束首次接触。",
+    "en": "Grants a tier-3 society-research bonus; first contact ends."
+   },
+   "evidence": "events/first_contact_events.txt:5701-5770"
   }
  },
  "review": {
@@ -91,7 +115,10 @@
   "sources": [
    "events/first_contact_events.txt:5771-6136",
    "common/first_contact/00_first_contact.txt:409-451",
-   "common/first_contact/00_first_contact.txt:1780-1856"
+   "common/first_contact/00_first_contact.txt:1780-1856",
+   "events/first_contact_events.txt:5614-5770",
+   "common/first_contact/00_first_contact.txt:383-407",
+   "common/first_contact/00_first_contact.txt:1741-1779"
   ],
   "uncertain": [],
   "guide": "public/summaries/event-first-contact-395.md"
@@ -142,6 +169,61 @@
      "en": "In the game, your government appears here."
     }
    }
+  },
+  "first_contact.380": {
+   "This.ContactCountry.GetName": {
+    "zh": "未知外星人",
+    "en": "unknown aliens",
+    "note": {
+     "zh": "游戏里这里会出现这个外星势力的代称。",
+     "en": "In the game, the working name of this alien power appears here."
+    }
+   },
+   "this.ContactCountry.GetName": {
+    "zh": "未知外星人",
+    "en": "unknown aliens",
+    "note": {
+     "zh": "游戏里这里会出现这个外星势力的代称。",
+     "en": "In the game, the working name of this alien power appears here."
+    }
+   }
+  },
+  "first_contact.385": {
+   "This.ContactCountry.GetGovernmentName": {
+    "zh": "集体",
+    "en": "collective",
+    "note": {
+     "zh": "游戏里这里会出现这个外星群体的政府名称。",
+     "en": "In the game, the government name of this alien group appears here."
+    }
+   },
+   "This.ContactCountry.GetName": {
+    "zh": "未知外星人",
+    "en": "unknown aliens",
+    "note": {
+     "zh": "游戏里这里会出现这个外星势力的代称。",
+     "en": "In the game, the working name of this alien power appears here."
+    }
+   },
+   "This.ContactCountry.GetSpeciesName": {
+    "zh": "外星",
+    "en": "alien",
+    "note": {
+     "zh": "游戏里这里会出现这个外星物种的名称。",
+     "en": "In the game, the name of this alien species appears here."
+    }
+   },
+   "This.ContactCountry.GetSpeciesNamePlural": {
+    "zh": "外星人",
+    "en": "aliens",
+    "note": {
+     "zh": "游戏里这里会出现这个外星物种的复数名称。",
+     "en": "In the game, the plural name of this alien species appears here."
+    }
+   }
   }
- }
+ },
+ "absorbed": [
+  "event-first-contact-385"
+ ]
 }

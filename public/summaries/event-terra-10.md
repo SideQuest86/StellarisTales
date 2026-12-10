@@ -32,6 +32,62 @@ When a planet finishes terraforming, hidden terra.10 (once per planet, not relic
 - 多个事件的选项按蜂巢/机械/格式塔、排外、进化掠食者等改变；“天空墓穴”的排除条件写法特殊（见审阅说明）。
   Options vary by empire type and ethics; Sky Burials has an unusual exclusion clause.
 
+## 轨道残骸 / Orbital Debris
+
+### 如何开始 How it starts
+
+星球环境改造进行到25%时（on_terraforming_progress_25，common/on_actions/00_on_actions.txt:2105，随机30/180），若星系里有被毁巨型建筑、该星球首次改造且国家尚未触发过，隐藏事件 strange_worlds.1045 记下该星球，30+150天后 strange_worlds.1050。
+
+When a planet's terraforming reaches 25% (on_terraforming_progress_25, common/on_actions/00_on_actions.txt:2105, random 30/180), if the system has a ruined megastructure, it is the planet's first terraformation and the country has not had the chain, hidden strange_worlds.1045 records the planet and strange_worlds.1050 follows after 30+150 days.
+
+### 剧情脉络 Story outline
+
+strange_worlds.1050“轨道残骸”：a“给我们造一个卫星”——改造总时间+25%，并在改造完成时（on_terraforming_complete，common/on_actions/00_on_actions.txt:2125）由隐藏事件 strange_worlds.1055 触发 strange_worlds.1060“垃圾之月”（生成一颗含矿物与合金矿点的垃圾卫星）；b“它自己会烧掉的”——星球获得 d_space_junk_hazards 矿点。两者都给工程研究。
+
+strange_worlds.1050 "Orbital Debris": a "Make us a moon" - terraforming takes 25% longer and, when it completes (on_terraforming_complete, common/on_actions/00_on_actions.txt:2125), hidden strange_worlds.1055 fires strange_worlds.1060 "Junk Moon" (a junk moon with mineral and alloy deposits is spawned); b "It will burn up on its own" - the planet gets the d_space_junk_hazards deposit. Both give engineering research.
+
+### 分支与结局 Branches and outcomes
+
+a（垃圾之月）与 b（碎片危害）互斥。
+
+a (junk moon) and b (debris hazards) are exclusive.
+
+### 条件与文明差异 Conditions and variants
+
+### 审阅记录 Review notes
+
+- 审阅 Reviewed 2026-10-13
+- 来源 Sources：events/strange_worlds_terraforming_events.txt:573-723; common/on_actions/00_on_actions.txt:2105,2125 on_terraforming_progress_25 / on_terraforming_complete
+- 已核对入口、触发、选项与结果。
+  Checked the entry, trigger, options and outcomes.
+- （以上为审阅者撰写的说明，不是游戏原文；原文见阅读页。）
+  (Commentary written by the reviewer, not game text; the original text is in the reader.)
+
+## 以错为鉴 / Learning From Mistakes
+
+### 如何开始 How it starts
+
+清除一个障碍矿藏时（on_blocker_cleared），若该星球带有 terraform_blocker_flag 且已没有其他“环境改造障碍”矿藏，就出现本事件，并移除该标记。
+Fires when a blocker is cleared on a planet flagged terraform_blocker_flag that has no other terraforming-blocker deposit left.
+
+### 剧情脉络 Story outline
+
+单篇事件：图片随星球类别变化。唯一选项按已有科技推进下一项改造科技：已有生态适应 → 气候修复20%；已有地表塑形 → 生态适应40%；否则地表塑形80%。
+A single event; the reward advances the next terraforming tech (20% / 40% / 80%).
+
+### 分支与结局 Branches and outcomes
+
+- 无分支，无后续。No branches or follow-ups.
+
+### 条件与文明差异 Conditions and variants
+
+- 只有图片随星球类别不同。Only the picture varies by planet class.
+
+### 审阅记录 Review notes
+
+- 来源 Sources：events/terraforming_events.txt:688–797、common/on_actions/00_on_actions.txt:2507（on_blocker_cleared）· 审阅 Reviewed 2026-10-12
+- 已核对 Checked：触发条件、选项效果、调用它的 on_action。与“环境改造”完成随机池（terra.10）无调用关系，保持独立。
+
 ## 审阅记录 Review notes
 
 - 审阅 Reviewed 2026-10-12
@@ -40,3 +96,7 @@ When a planet finishes terraforming, hidden terra.10 (once per planet, not relic
 - 更正 Corrections：故事原以第一项“过剩的环境改造设备”为题，实为整个改造完成随机池；改为游戏原文“环境改造”，并把全部结果标为互斥组。
   The story was titled after its first outcome; it is the whole pool, now titled "Terraforming" (game text) with an exclusive group.
 - 覆盖范围 Coverage：本故事全部文档已核对；“以错为鉴”（清除改造障碍时触发）是独立故事。
+- 2026-12-09 并入「轨道残骸」（原 `event-strange-worlds-1045`）。
+  2026-12-09 merged in "Orbital Debris" (formerly `event-strange-worlds-1045`).
+- 2026-12-09 并入「以错为鉴」（原 `event-terra-30`）。
+  2026-12-09 merged in "Learning From Mistakes" (formerly `event-terra-30`).

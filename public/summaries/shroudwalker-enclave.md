@@ -28,6 +28,57 @@ Repeatable menu enclave.405, opened via enclave.404 after first contact and via 
 问候按首次/再次来访、是否灵能飞升变化；敌对、屠杀主义、“灵督”起源、与灵督交好（信任≥100）或已与“轮回之终末”立约的帝国，城邦拒绝交谈（只剩“……”）。
 Greetings differ for first/return visits and psionic ascension. Hostile or homicidal empires, the Mindwardens origin, friends of the Mindwardens (trust ≥100) and empires covenanted with the End of the Cycle are refused service.
 
+## 虚境行者城邦被毁 / Shroudwalker Enclave Destroyed
+
+### 如何开始 How it starts
+虚境行者城邦空间站被击毁时（on_ship_destroyed_victim → 隐藏 enclave.430）。When the Shroudwalker station is destroyed.
+
+### 剧情脉络 Story outline
+按视角收到一种通知（互斥）：摧毁者 enclave.435——攻入后发现城邦几乎人去楼空，只剩一名冥想中的侍僧；其他有通讯的帝国 enclave.440；观察者 observer.95。同时所有帝国的“泽珞什一税”修正被移除（:7527–7529）。
+One notice per viewpoint: the destroyer (enclave.435) finds the station almost empty save one meditating acolyte; others in contact get enclave.440; observers observer.95. Every empire's Zro tithe modifier is removed.
+
+### 分支与结局 Branches and outcomes
+
+### 条件与文明差异 Conditions and variants
+
+### 审阅记录 Review notes
+
+- 审阅 Reviewed 2026-10-12（C6）
+- 来源 Sources：events/overlord_enclaves_events.txt:7493（enclave.430）, :7535（enclave.435）, :7564（enclave.440）; events/observer_events.txt:1605（observer.95）; common/on_actions/00_on_actions.txt:1425
+已核对接收者与效果。覆盖完整。Coverage complete.
+（评注：435 中“其余成员去向不明”为原文，本档案不作推测。Commentary: where the others went is left unexplained in the source.）
+
+## 最终觉醒 / 教育的失败 / Final Awakening / A Failure of Education
+
+### 如何开始 How it starts
+每月检查（隐藏守门事件）。仅对“虚境导师”起源的帝国发出窗口。
+Monthly gatekeeper checks; only Teachers of the Shroud empires see a window.
+
+### 剧情脉络 Story outline
+- 外来危机爆发（偶发危机、维度外来者、普雷索林）且未被击败：enclave.4239 → 4240“最终觉醒”。  
+  An external crisis (Contingency, Extradimensionals or Prethoryn) erupts and is not defeated: enclave.4239 → 4240 "Final Awakening".
+- 玩家自己成为危机（危机等级5）：enclave.4244 → 4245“教育的失败”。（等级2时更早出现警告 4243，属于起源故事。）  
+  The player becomes the crisis (crisis level 5): enclave.4244 → 4245 "A Failure of Education". (The earlier warning 4243 at level 2 belongs to the origin story.)
+- 两种情形都会销毁虚境行者城邦并设置 shroudwalkers_departed，因此只会发生一次。  
+  Both cases destroy the Shroudwalker enclave and set shroudwalkers_departed, so this happens only once.
+
+### 分支与结局 Branches and outcomes
+两个窗口各有两个选项：a 敬畏（20年修正 shroudwalkers_depart_reverence），b 愤怒（shroudwalkers_depart_anger）；之后都获得50零。4245 另设置成就标记。
+
+Both windows have two options: a reverence (20-year modifier shroudwalkers_depart_reverence), b anger (shroudwalkers_depart_anger); both then grant 50 Zro. 4245 also sets an achievement flag.
+
+### 条件与文明差异 Conditions and variants
+窗口只对 origin_shroudwalker_apprentice 起源的帝国发出；有可汗危机或灰色风暴危机时守门事件不触发。
+
+The windows are sent only to empires with the origin_shroudwalker_apprentice origin; the gatekeeper event does not fire while a Khan crisis or Gray Tempest crisis is active.
+
+### 审阅记录 Review notes
+
+- 审阅 Reviewed 2026-10-13
+- 来源 Sources：events/overlord_enclaves_events.txt:7755-7959; common/on_actions/00_on_actions.txt:339-341
+合并 event-enclave-4239 / -4244。4243 警告在起源故事中，已在账本请求中标注。完整。
+Merged two stories; the 4243 warning lives in the origin story. Complete.
+
 ## 审阅记录 Review notes
 
 - 审阅 Reviewed 2026-10-12（C6）
@@ -38,3 +89,7 @@ Greetings differ for first/return visits and psionic ascension. Hostile or homic
 - 覆盖完整。Coverage complete.
 - 2026-10-13 r3-inherit：事件继承修复后复查：shroud.5300 子菜单现为独立页面，删除 10 条已无用的 suppress，修正审阅注；其余服务窗口（base = enclave.405 + option_clear）与菜单回指核对无误。
   2026-10-13 r3-inherit: re-checked after the inheritance fix: submenu shroud.5300 is now its own page; the 10 now-redundant suppress entries were removed and the review note corrected; the other service windows (base = enclave.405 + option_clear) and their returns were checked.
+- 2026-12-09 并入「虚境行者城邦被毁」（原 `event-enclave-430`）。
+  2026-12-09 merged in "Shroudwalker Enclave Destroyed" (formerly `event-enclave-430`).
+- 2026-12-09 并入「最终觉醒 / 教育的失败」（原 `shroudwalkers-depart`）。
+  2026-12-09 merged in "Final Awakening / A Failure of Education" (formerly `shroudwalkers-depart`).
