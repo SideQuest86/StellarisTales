@@ -1,2023 +1,3140 @@
 {
- "cases": [
+ "note": "v5 sample-name referents: Sonnet checks against the game scripts, applied in order by scripts/refine/apply_referents.py",
+ "rounds": [
   {
-   "case": 0,
-   "clusters": [
+   "answers": [
     {
-     "members": [
-      "ancrel.107 From.Planet.GetName"
+     "case": 0,
+     "clusters": [
+      {
+       "members": [
+        "ancrel.107 From.Planet.GetName"
+       ],
+       "what": "the anomaly planet (random uncolonized system planet that got the anomaly)"
+      },
+      {
+       "members": [
+        "ancrel.107 arc_site_planet.GetName"
+       ],
+       "what": "the system planet holding the it_was_aliens_site archaeological site"
+      }
      ],
-     "what": "the anomaly planet (random uncolonized system planet that got the anomaly)"
+     "sure": false,
+     "evidence": "ancient_relics_arcsite_events_1.txt:984-991 picks the anomaly planet as any non-colony system planet, while :1068-1075 picks arc_site_planet by site type, so they need not be the same planet."
     },
     {
-     "members": [
-      "ancrel.107 arc_site_planet.GetName"
+     "case": 1,
+     "clusters": [
+      {
+       "members": [
+        "anomalies:atomic_clock_cat Root.GetName",
+        "distar.1045 From.GetName",
+        "distar.311 From.From.From.GetName",
+        "distar.315 From.From.From.GetName",
+        "distar.320 From.From.From.GetName",
+        "distar.330 From.From.From.GetName",
+        "distar.335 From.From.From.GetName"
+       ],
+       "what": "the atomic clock anomaly planet"
+      },
+      {
+       "members": [
+        "distar.330 nuked_primitive_planet.GetName"
+       ],
+       "what": "the nuked primitive planet (another planet in the system)"
+      },
+      {
+       "members": [
+        "distar.335 nuked_planet.GetName"
+       ],
+       "what": "the nuked habitable planet (another planet in the system)"
+      }
      ],
-     "what": "the system planet holding the it_was_aliens_site archaeological site"
-    }
-   ],
-   "sure": false,
-   "evidence": "ancient_relics_arcsite_events_1.txt:984-991 picks the anomaly planet as any non-colony system planet, while :1068-1075 picks arc_site_planet by site type, so they need not be the same planet."
-  },
-  {
-   "case": 1,
-   "clusters": [
-    {
-     "members": [
-      "anomalies:atomic_clock_cat Root.GetName",
-      "distar.1045 From.GetName",
-      "distar.311 From.From.From.GetName",
-      "distar.315 From.From.From.GetName",
-      "distar.320 From.From.From.GetName",
-      "distar.330 From.From.From.GetName",
-      "distar.335 From.From.From.GetName"
-     ],
-     "what": "the atomic clock anomaly planet"
+     "sure": true,
+     "evidence": "distant_stars_events_2.txt:2128-2156 and :225-306 chain distar.1045 to 310 to 311-335 so From.From.From is the anomaly planet, while :588-660 save nuked_* as other random system planets."
     },
     {
-     "members": [
-      "distar.330 nuked_primitive_planet.GetName"
+     "case": 2,
+     "clusters": [
+      {
+       "members": [
+        "anomaly.4055 From.From.GetName",
+        "anomaly.4076 From.From.GetName",
+        "anomaly.4077 From.From.GetName",
+        "anomaly.4141 From.From.From.GetName",
+        "anomaly_failure.4136 From.From.From.GetName",
+        "anomaly.4055 From.GetName",
+        "anomaly.4140 From.GetName"
+       ],
+       "what": "the cold anomaly planet"
+      }
      ],
-     "what": "the nuked primitive planet (another planet in the system)"
+     "sure": true,
+     "evidence": "anomaly_events_3.txt:2349-2407 (4075 fires 4076/4077 so From.From is the planet), :4096 and :4145 plus 00_projects_3.txt:416 chain 4140 to 4141 with the same planet in the localisation (documents found on it), and the 4055 tooltip names the planet."
     },
     {
-     "members": [
-      "distar.335 nuked_planet.GetName"
+     "case": 3,
+     "clusters": [
+      {
+       "members": [
+        "anomalies:disco_impossible_organism_cat From.GetName",
+        "distar.3010 From.GetName",
+        "distar.3010 impossible_organism_planet.GetName",
+        "special_projects:impossible_organism_project_1 impossible_organism_planet.GetName",
+        "special_projects:impossible_organism_project_2 impossible_organism_planet.GetName",
+        "distar.3014 impossible_organism_planet.GetName"
+       ],
+       "what": "the toxic impossible-organism anomaly planet"
+      }
      ],
-     "what": "the nuked habitable planet (another planet in the system)"
-    }
-   ],
-   "sure": true,
-   "evidence": "distant_stars_events_2.txt:2128-2156 and :225-306 chain distar.1045 to 310 to 311-335 so From.From.From is the anomaly planet, while :588-660 save nuked_* as other random system planets."
-  },
-  {
-   "case": 2,
-   "clusters": [
-    {
-     "members": [
-      "anomaly.4055 From.From.GetName",
-      "anomaly.4076 From.From.GetName",
-      "anomaly.4077 From.From.GetName",
-      "anomaly.4141 From.From.From.GetName",
-      "anomaly_failure.4136 From.From.From.GetName",
-      "anomaly.4055 From.GetName",
-      "anomaly.4140 From.GetName"
-     ],
-     "what": "the cold anomaly planet"
-    }
-   ],
-   "sure": true,
-   "evidence": "anomaly_events_3.txt:2349-2407 (4075 fires 4076/4077 so From.From is the planet), :4096 and :4145 plus 00_projects_3.txt:416 chain 4140 to 4141 with the same planet in the localisation (documents found on it), and the 4055 tooltip names the planet."
-  },
-  {
-   "case": 3,
-   "clusters": [
-    {
-     "members": [
-      "anomalies:disco_impossible_organism_cat From.GetName",
-      "distar.3010 From.GetName",
-      "distar.3010 impossible_organism_planet.GetName",
-      "special_projects:impossible_organism_project_1 impossible_organism_planet.GetName",
-      "special_projects:impossible_organism_project_2 impossible_organism_planet.GetName",
-      "distar.3014 impossible_organism_planet.GetName"
-     ],
-     "what": "the toxic impossible-organism anomaly planet"
-    }
-   ],
-   "sure": true,
-   "evidence": "distant_stars_events_2.txt:7143-7149 saves impossible_organism_planet from the anomaly planet, and the loc of distar.3010.b.tooltip and the category desc use [From.GetName] for that same toxic planet."
-  },
-  {
-   "case": 4,
-   "clusters": [
-    {
-     "members": [
-      "anomalies:DISTAR_DEAD_GOD_CAT From.GetName",
-      "distar.80 From.GetName"
-     ],
-     "what": "the dead god's moon (anomaly body)"
+     "sure": true,
+     "evidence": "distant_stars_events_2.txt:7143-7149 saves impossible_organism_planet from the anomaly planet, and the loc of distar.3010.b.tooltip and the category desc use [From.GetName] for that same toxic planet."
     },
     {
-     "members": [
-      "distar.80 primitive_planet.GetName",
-      "distar.82 dead_god_planet.GetName"
+     "case": 4,
+     "clusters": [
+      {
+       "members": [
+        "anomalies:DISTAR_DEAD_GOD_CAT From.GetName",
+        "distar.80 From.GetName"
+       ],
+       "what": "the dead god's moon (anomaly body)"
+      },
+      {
+       "members": [
+        "distar.80 primitive_planet.GetName",
+        "distar.82 dead_god_planet.GetName"
+       ],
+       "what": "the primitive natives' homeworld the moon orbits"
+      }
      ],
-     "what": "the primitive natives' homeworld the moon orbits"
-    }
-   ],
-   "sure": true,
-   "evidence": "distant_stars_events_1.txt:3494-3509 saves primitive_planet as the primitive parent of the moon From, and :3563-3577 saves dead_god_planet as the planet carrying the dead_god_planet modifier, which is that parent."
-  },
-  {
-   "case": 5,
-   "clusters": [
-    {
-     "members": [
-      "anomalies:DISTAR_WARFORM_CAT From.GetName",
-      "distar.155 From.GetName",
-      "special_projects:RECOVER_WARFORM_PROJECT From.GetName",
-      "distar.156 From.From.GetName",
-      "distar.157 From.From.GetName",
-      "distar.156 From.GetName"
-     ],
-     "what": "the toxic warform anomaly planet"
-    }
-   ],
-   "sure": true,
-   "evidence": "distant_stars_events_1.txt:4550-4575 enable the project at From, 00_projects_distant_stars.txt:195 passes from = from to distar.156, and distar.156/157 loc describe the warship found on that planet."
-  },
-  {
-   "case": 6,
-   "clusters": [
-    {
-     "members": [
-      "anomaly.7115 Root.GetLeaderName",
-      "anomaly.7120 intemporal_explorer.GetName",
-      "anomaly.7115 intemporal_leader.GetName"
-     ],
-     "what": "the scientist touched by the orb, later the explorer"
-    }
-   ],
-   "sure": true,
-   "evidence": "anomaly_events_4.txt:4210-4250 saves intemporal_leader as the ship's leader (or a created junior scientist for immortal/heir leaders) and saves it as intemporal_explorer, who returns in anomaly.7120."
-  },
-  {
-   "case": 7,
-   "clusters": [
-    {
-     "members": [
-      "anomaly.4155 From.GetName",
-      "anomaly.4157 WarriorHomePlanet.GetName",
-      "anomaly.4161 WarriorHomePlanet.GetName",
-      "anomaly_failure.4157 WarriorHomePlanet.GetName",
-      "anomaly_failure.4158 WarriorHomePlanet.GetName",
-      "anomaly_failure.4156 WarriorHomePlanet.GetName"
-     ],
-     "what": "the underground vault anomaly planet"
+     "sure": true,
+     "evidence": "distant_stars_events_1.txt:3494-3509 saves primitive_planet as the primitive parent of the moon From, and :3563-3577 saves dead_god_planet as the planet carrying the dead_god_planet modifier, which is that parent."
     },
     {
-     "members": [
-      "anomaly.4157 HomePlanet.GetName"
+     "case": 5,
+     "clusters": [
+      {
+       "members": [
+        "anomalies:DISTAR_WARFORM_CAT From.GetName",
+        "distar.155 From.GetName",
+        "special_projects:RECOVER_WARFORM_PROJECT From.GetName",
+        "distar.156 From.From.GetName",
+        "distar.157 From.From.GetName",
+        "distar.156 From.GetName"
+       ],
+       "what": "the toxic warform anomaly planet"
+      }
      ],
-     "what": "the player's capital (where the alien is held)"
-    }
-   ],
-   "sure": true,
-   "evidence": "anomaly_events_3.txt:4291-4296 flags the From planet cryo_pod_planet and :4383-4386 saves WarriorHomePlanet as that flagged planet, while 4157 saves HomePlanet from the project's capital location (00_projects_3.txt:505-521; loc 'You are on [HomePlanet]')."
-  },
-  {
-   "case": 8,
-   "clusters": [
-    {
-     "members": [
-      "distar.2006 From.From.From.GetName",
-      "distar.2006 From.From.GetName"
-     ],
-     "what": "the weapon-testing anomaly planet (project location)"
-    }
-   ],
-   "sure": false,
-   "evidence": "The only name use in distar.2006 is [From.From.From.GetName] (localisation distar.2006.desc.a/b) and location = fromfromfrom (distant_stars_events_2.txt:3417), fired once from the WEAPONS_TESTING project (special_projects/00_projects_distant_stars.txt:1220); the From.From key appears to be a parse artifact of the same text, no separate use found."
-  },
-  {
-   "case": 9,
-   "clusters": [
-    {
-     "members": [
-      "federations3.121 root.Planet.GetName",
-      "federations3.131 root.GetName",
-      "federations3.131 root.Planet.GetName"
-     ],
-     "what": "the Wenkwort planet (wenkwort_artem)"
-    }
-   ],
-   "sure": true,
-   "evidence": "Both are carrier_events on the Wenkwort planet (federations_events_3.txt:233 root = { carrier_event 121 }, location = event_target:wenkwort_artem at 254/346), so Root is the planet and Root.Planet is the same planet."
-  },
-  {
-   "case": 10,
-   "clusters": [
-    {
-     "members": [
-      "leviathans.301 From.GetName",
-      "leviathans.301 from.GetName"
-     ],
-     "what": "the Artisan Troupe enclave country"
-    }
-   ],
-   "sure": true,
-   "evidence": "leviathans_events_1.txt:3395 trigger requires from = enclave with artist_enclave_country flag; From and from are the same scope (case only)."
-  },
-  {
-   "case": 11,
-   "clusters": [
-    {
-     "members": [
-      "leviathans.301 From.GetName",
-      "leviathans.301 from.GetName"
-     ],
-     "what": "the Artisan Troupe enclave country"
-    }
-   ],
-   "sure": true,
-   "evidence": "Same members as case 10; leviathans_events_1.txt:3395 shows from is the artist enclave country, and 295 is fired from the same on_action (3091-3094) with that country as From."
-  },
-  {
-   "case": 12,
-   "clusters": [
-    {
-     "members": [
-      "astral_planes.100 From.solar_system.GetName",
-      "astral_situation.55 target.solar_system.GetName",
-      "astral_situation.60 target.solar_system.GetName",
-      "astral_situation.65 target.solar_system.GetName",
-      "astral_planes.100 from.solar_system.GetName"
-     ],
-     "what": "the system of the astral rift"
-    }
-   ],
-   "sure": true,
-   "evidence": "astral_planes_events.txt:1228-1231 starts the situation with target = from (the rift), so the situation events' target.solar_system (astral_planes_situation_events.txt:315 etc.) is the same rift's system."
-  },
-  {
-   "case": 13,
-   "clusters": [
-    {
-     "members": [
-      "crisis.20100 fromfrom.GetName"
-     ],
-     "what": "Synth Queen history site 1 planet"
+     "sure": true,
+     "evidence": "distant_stars_events_1.txt:4550-4575 enable the project at From, 00_projects_distant_stars.txt:195 passes from = from to distar.156, and distar.156/157 loc describe the warship found on that planet."
     },
     {
-     "members": [
-      "crisis.20200 fromfrom.GetName"
+     "case": 6,
+     "clusters": [
+      {
+       "members": [
+        "anomaly.7115 Root.GetLeaderName",
+        "anomaly.7120 intemporal_explorer.GetName",
+        "anomaly.7115 intemporal_leader.GetName"
+       ],
+       "what": "the scientist touched by the orb, later the explorer"
+      }
      ],
-     "what": "history site 2 planet"
+     "sure": true,
+     "evidence": "anomaly_events_4.txt:4210-4250 saves intemporal_leader as the ship's leader (or a created junior scientist for immortal/heir leaders) and saves it as intemporal_explorer, who returns in anomaly.7120."
     },
     {
-     "members": [
-      "crisis.20300 fromfrom.GetName"
+     "case": 7,
+     "clusters": [
+      {
+       "members": [
+        "anomaly.4155 From.GetName",
+        "anomaly.4157 WarriorHomePlanet.GetName",
+        "anomaly.4161 WarriorHomePlanet.GetName",
+        "anomaly_failure.4157 WarriorHomePlanet.GetName",
+        "anomaly_failure.4158 WarriorHomePlanet.GetName",
+        "anomaly_failure.4156 WarriorHomePlanet.GetName"
+       ],
+       "what": "the underground vault anomaly planet"
+      },
+      {
+       "members": [
+        "anomaly.4157 HomePlanet.GetName"
+       ],
+       "what": "the player's capital (where the alien is held)"
+      }
      ],
-     "what": "history site 3 planet"
+     "sure": true,
+     "evidence": "anomaly_events_3.txt:4291-4296 flags the From planet cryo_pod_planet and :4383-4386 saves WarriorHomePlanet as that flagged planet, while 4157 saves HomePlanet from the project's capital location (00_projects_3.txt:505-521; loc 'You are on [HomePlanet]')."
     },
     {
-     "members": [
-      "crisis.20500 fromfrom.GetName"
+     "case": 8,
+     "clusters": [
+      {
+       "members": [
+        "distar.2006 From.From.From.GetName",
+        "distar.2006 From.From.GetName"
+       ],
+       "what": "the weapon-testing anomaly planet (project location)"
+      }
      ],
-     "what": "history site 4 planet"
+     "sure": false,
+     "evidence": "The only name use in distar.2006 is [From.From.From.GetName] (localisation distar.2006.desc.a/b) and location = fromfromfrom (distant_stars_events_2.txt:3417), fired once from the WEAPONS_TESTING project (special_projects/00_projects_distant_stars.txt:1220); the From.From key appears to be a parse artifact of the same text, no separate use found."
     },
     {
-     "members": [
-      "crisis.20600 fromfrom.GetName"
+     "case": 9,
+     "clusters": [
+      {
+       "members": [
+        "federations3.121 root.Planet.GetName",
+        "federations3.131 root.GetName",
+        "federations3.131 root.Planet.GetName"
+       ],
+       "what": "the Wenkwort planet (wenkwort_artem)"
+      }
      ],
-     "what": "the fake/other investigation site planet"
+     "sure": true,
+     "evidence": "Both are carrier_events on the Wenkwort planet (federations_events_3.txt:233 root = { carrier_event 121 }, location = event_target:wenkwort_artem at 254/346), so Root is the planet and Root.Planet is the same planet."
     },
     {
-     "members": [
-      "crisis.20400 apostate_site_planet.GetName",
-      "crisis.20400 fromfrom.GetName"
+     "case": 10,
+     "clusters": [
+      {
+       "members": [
+        "leviathans.301 From.GetName",
+        "leviathans.301 from.GetName"
+       ],
+       "what": "the Artisan Troupe enclave country"
+      }
      ],
-     "what": "the apostate site planet (paragon investigation)"
-    }
-   ],
-   "sure": true,
-   "evidence": "special_projects/04_projects_machine_age.txt:223-256 dispatches 20100/20200/20300/20500/20600 by planet flag synth_queen_history_site_1..4/else, each a different planet, and 20400 (line 360) comes from the PARAGON project located at the saved apostate_site_planet (machine_age_crisis_events.txt:14032-14050), so fromfrom equals it there."
-  },
-  {
-   "case": 14,
-   "clusters": [
-    {
-     "members": [
-      "event_chains:contract_prisoner_disposal_chain from.GetName",
-      "event_chains:contract_prisoner_disposal_chain fromfrom.GetName"
-     ],
-     "what": "the contract's target system (from and fromfrom both used as the target system)"
-    }
-   ],
-   "sure": false,
-   "evidence": "02_contracts.txt:2617 uses SYSTEM = from and 2626 SYSTEM = fromfrom for the same reachability check, but desc text (nomads_1_l_english.yml:4255) calls from an owner, so the scopes are not clearly resolved."
-  },
-  {
-   "case": 15,
-   "clusters": [
-    {
-     "members": [
-      "progress.4 Root.Capital.GetName",
-      "progress.5 Root.Capital.GetName",
-      "progress.6 Root.Capital.GetName"
-     ],
-     "what": "the player's own capital planet"
+     "sure": true,
+     "evidence": "leviathans_events_1.txt:3395 trigger requires from = enclave with artist_enclave_country flag; From and from are the same scope (case only)."
     },
     {
-     "members": [
-      "progress.5 From.Planet.GetName"
+     "case": 11,
+     "clusters": [
+      {
+       "members": [
+        "leviathans.301 From.GetName",
+        "leviathans.301 from.GetName"
+       ],
+       "what": "the Artisan Troupe enclave country"
+      }
      ],
-     "what": "the pre-sapient lifeform planet (storm-chaser contact)"
-    }
-   ],
-   "sure": true,
-   "evidence": "progress_events.txt:956/1106/1243 are country events whose Root is the player, so Root.Capital is our capital; localisation progress.5.desc.storm.normal (1333) uses From.Planet for the discovered pre-sapient planet, a different object."
-  },
-  {
-   "case": 16,
-   "clusters": [
-    {
-     "members": [
-      "action.140 From.From.From.GetName",
-      "action.140 conquered_primitive_world.GetName"
-     ],
-     "what": "the conquered primitive world"
-    }
-   ],
-   "sure": true,
-   "evidence": "on_action_events_1.txt:4345-4400 action.14 saves FROMFROM as conquered_primitive_world and fires action.140, so From.From.From of action.140 is that same FROMFROM (comment at 4416)."
-  },
-  {
-   "case": 17,
-   "clusters": [
-    {
-     "members": [
-      "action.39 From.GetName",
-      "action.39 This.GetName"
-     ],
-     "what": "the other empire in the white peace"
-    }
-   ],
-   "sure": true,
-   "evidence": "on_action_events_1.txt:5659-5680 desc text runs in scope hidden:from.owner, and loc events_1_l_english.yml:462-466 speaks as 'between [Root.GetName] and [This.GetName]', so This is the From empire (on_status_quo From = recipient, 00_on_actions.txt:3270)."
-  },
-  {
-   "case": 18,
-   "clusters": [
-    {
-     "members": [
-      "action.94 From.GetStarName",
-      "action.94 Root.Fleet.GetStarName"
-     ],
-     "what": "the system of the surveyed resource planet"
-    }
-   ],
-   "sure": true,
-   "evidence": "on_action_events_1.txt:7938-8010 action.941 fires action.94 with scopes from=from (the anomaly planet) while Root is the surveying ship whose fleet sits in that same system."
-  },
-  {
-   "case": 19,
-   "clusters": [
-    {
-     "members": [
-      "bio.3205 FallenEmpireTaskOrigin.GetName",
-      "bio.3210 FallenEmpireTaskOrigin.GetName",
-      "bio.3210 fallen_empire_hive_growth.GetName"
-     ],
-     "what": "the growth fallen empire"
-    }
-   ],
-   "sure": true,
-   "evidence": "biogenesis_events.txt:7964-7968 saves event_target:fallen_empire_hive_growth as FallenEmpireTaskOrigin then fires bio.3205, which fires bio.3210 (8047)."
-  },
-  {
-   "case": 20,
-   "clusters": [
-    {
-     "members": [
-      "bio.3305 FallenEmpireTaskOrigin.GetName",
-      "bio.3310 fallen_empire_hive_control.GetName",
-      "bio.3315 FallenEmpireTaskOrigin.GetName",
-      "bio.3315 fallen_empire_hive_control.GetName"
-     ],
-     "what": "the control fallen empire"
-    }
-   ],
-   "sure": true,
-   "evidence": "biogenesis_events.txt:9048-9052 saves fallen_empire_hive_control as FallenEmpireTaskOrigin and fires bio.3305, which leads to bio.3310/3315 (9129-9132)."
-  },
-  {
-   "case": 21,
-   "clusters": [
-    {
-     "members": [
-      "cara.2200 fleet2deal8planet.GetName",
-      "cara.2200 fleet2deal9planet.GetName"
-     ],
-     "what": "the player's planet targeted by the caravaneer's single current deal (alternate deal branches)"
-    }
-   ],
-   "sure": true,
-   "evidence": "caravaneer_events.txt:2527-2545 cara.2200 desc branches on mutually exclusive has_country_flag fleet2dealN, so only one of the two keys appears per route (loc megacorp_l_english.yml:4262,4265)."
-  },
-  {
-   "case": 22,
-   "clusters": [
-    {
-     "members": [
-      "cara.2200 fleet2deal8planet.GetName",
-      "cara.2200 fleet2deal9planet.GetName"
-     ],
-     "what": "the player's planet targeted by the caravaneer's single current deal (alternate deal branches)"
-    }
-   ],
-   "sure": true,
-   "evidence": "Same as case 21: cara.2100 fires cara.2200 (caravaneer_events.txt:2508), whose desc branches are exclusive per deal flag."
-  },
-  {
-   "case": 23,
-   "clusters": [
-    {
-     "members": [
-      "cara.3200 fleet3deal7planet.GetName",
-      "cara.3251 fleet3deal7planet.GetName",
-      "cara.3200 fleet3deal8planet.GetName",
-      "cara.3251 fleet3deal8planet.GetName"
-     ],
-     "what": "the planet targeted by the fleet-3 deal (alternate deal branches, same in 3200 and 3251)"
-    }
-   ],
-   "sure": true,
-   "evidence": "caravaneer_events.txt:3440-3445 and 3591-3596 branch on exclusive fleet3deal7/8 flags; 3251's immediate (3618-3645) re-saves the same flagged planet targets."
-  },
-  {
-   "case": 24,
-   "clusters": [
-    {
-     "members": [
-      "cara.3200 fleet3deal7planet.GetName",
-      "cara.3200 fleet3deal8planet.GetName"
-     ],
-     "what": "the planet targeted by the fleet-3 deal (alternate deal branches)"
-    }
-   ],
-   "sure": true,
-   "evidence": "caravaneer_events.txt:3440-3445 cara.3200 desc branches on mutually exclusive fleet3deal7/fleet3deal8 flags, so only one appears per route."
-  },
-  {
-   "case": 25,
-   "clusters": [
-    {
-     "members": [
-      "colony.3051 doomslayer_knight.GetFirstName",
-      "colony.3051 doomslayer_knight.GetName"
-     ],
-     "what": "the Doomslayer knight (exiled leader)"
-    }
-   ],
-   "sure": true,
-   "evidence": "Both keys read the same saved event target doomslayer_knight (events/colony_events_3.txt:1339, 2492); only the name part differs."
-  },
-  {
-   "case": 26,
-   "clusters": [
-    {
-     "members": [
-      "colony_fed.100 Root.GetName",
-      "colony_fed.105 Root.GetName",
-      "colony_fed.110 From.GetName",
-      "colony_fed.110 Root.GetName",
-      "colony_fed.111 From.GetName",
-      "colony_fed.106 Root.GetName",
-      "colony_fed.120 Root.GetName"
-     ],
-     "what": "the Blue Lotus cirque planet"
-    }
-   ],
-   "sure": true,
-   "evidence": "100/105/106/110/120 are planet carrier_events chained on one planet (colony_events_3.txt:3441-3505, 3662); 111 is fired as from = { carrier_event } by BLUELOTUS_SCALE_PROJECT located on that planet (common/special_projects/00_projects_federations.txt:389)."
-  },
-  {
-   "case": 27,
-   "clusters": [
-    {
-     "members": [
-      "distar.240 From.GetName",
-      "distar.242 From.GetName",
-      "distar.242 sealed_entry_system.GetName",
-      "distar.244 sealed_entry_system.GetName"
-     ],
-     "what": "the sealed entry system"
-    }
-   ],
-   "sure": true,
-   "evidence": "distar.240 requires FROM = { has_star_flag = sealed_entry_system } (distant_stars_events_1.txt:8785) and that system is saved globally as event target sealed_entry_system (distant_stars_initializers.txt:3701); 242 From was not traced separately."
-  },
-  {
-   "case": 28,
-   "clusters": [
-    {
-     "members": [
-      "distar.5010 From.GetName",
-      "distar.5003 From.GetName",
-      "distar.5003 hatchling_egg.GetName",
-      "distar.5005 hatchling_egg.GetName",
-      "distar.5007 hatchling_egg.GetName",
-      "distar.5013 hatchling_egg.GetName"
-     ],
-     "what": "the hatchling egg planet"
+     "sure": true,
+     "evidence": "Same members as case 10; leviathans_events_1.txt:3395 shows from is the artist enclave country, and 295 is fired from the same on_action (3091-3094) with that country as From."
     },
     {
-     "members": [
-      "distar.5015 Root.GetName"
+     "case": 12,
+     "clusters": [
+      {
+       "members": [
+        "astral_planes.100 From.solar_system.GetName",
+        "astral_situation.55 target.solar_system.GetName",
+        "astral_situation.60 target.solar_system.GetName",
+        "astral_situation.65 target.solar_system.GetName",
+        "astral_planes.100 from.solar_system.GetName"
+       ],
+       "what": "the system of the astral rift"
+      }
      ],
-     "what": "the owning country (Root of a country_event; loc text wrongly says planet)"
-    }
-   ],
-   "sure": true,
-   "evidence": "5010/5003 fire on the egg planet (distant_stars_events_3.txt:31,143) while 5015 is sent via owner = { country_event } (line 710) so Root is the country, though its text says 'on [Root.GetName]'."
-  },
-  {
-   "case": 29,
-   "clusters": [
-    {
-     "members": [
-      "fedel.1506 ruler.GetRegnalName",
-      "fedel.1506 winning_thesis.ruler.GetRegnalName"
-     ],
-     "what": "the ruler of the winning thesis empire"
-    }
-   ],
-   "sure": true,
-   "evidence": "In the win branches ruler is Root's ruler and Root is winning_thesis (federations_election_events.txt:2815-2837); the fail branch uses winning_thesis.ruler, so one route shows only one of them, both denoting the winner's ruler."
-  },
-  {
-   "case": 30,
-   "clusters": [
-    {
-     "members": [
-      "federations2.55 federation_leader.Capital.GetName",
-      "federations2.56 From.Capital.GetName",
-      "federations2.56 federation_leader.Capital.GetName",
-      "special_projects:hegemony_joint_project_member This.GetName",
-      "federations2.59 FromFrom.GetName",
-      "federations2.60 FromFrom.GetName",
-      "federations2.61 FromFrom.GetName",
-      "federations2.62 FromFrom.GetName",
-      "federations2.72 FromFrom.GetName",
-      "federations2.71 FromFrom.GetName",
-      "federations2.70 FromFrom.GetName"
-     ],
-     "what": "the federation leader's capital (monument site)"
+     "sure": true,
+     "evidence": "astral_planes_events.txt:1228-1231 starts the situation with target = from (the rift), so the situation events' target.solar_system (astral_planes_situation_events.txt:315 etc.) is the same rift's system."
     },
     {
-     "members": [
-      "special_projects:hegemony_joint_project_leader This.GetName",
-      "federations2.57 FromFrom.GetName",
-      "federations2.58 FromFrom.GetName"
+     "case": 13,
+     "clusters": [
+      {
+       "members": [
+        "crisis.20100 fromfrom.GetName"
+       ],
+       "what": "Synth Queen history site 1 planet"
+      },
+      {
+       "members": [
+        "crisis.20200 fromfrom.GetName"
+       ],
+       "what": "history site 2 planet"
+      },
+      {
+       "members": [
+        "crisis.20300 fromfrom.GetName"
+       ],
+       "what": "history site 3 planet"
+      },
+      {
+       "members": [
+        "crisis.20500 fromfrom.GetName"
+       ],
+       "what": "history site 4 planet"
+      },
+      {
+       "members": [
+        "crisis.20600 fromfrom.GetName"
+       ],
+       "what": "the fake/other investigation site planet"
+      },
+      {
+       "members": [
+        "crisis.20400 apostate_site_planet.GetName",
+        "crisis.20400 fromfrom.GetName"
+       ],
+       "what": "the apostate site planet (paragon investigation)"
+      }
      ],
-     "what": "an ally member's capital (delegation site)"
-    }
-   ],
-   "sure": false,
-   "evidence": "Member project is enabled on from.capital_scope (leader, federations_events_2.txt:1520-1525) and leader project on each ally's capital (1450-1456); 70/71 are fired from project on_cancel blocks (00_projects_federations.txt:539,547,842) so their FromFrom scope is uncertain."
-  },
-  {
-   "case": 31,
-   "clusters": [
-    {
-     "members": [
-      "federations3.2103 event_target:leylines_world.GetName",
-      "archaeological_site_types:leylines_digsite From.Planet.GetName",
-      "federations3.2120 From.Planet.GetName",
-      "federations3.2120 from.Planet.GetName"
-     ],
-     "what": "the leylines world (dig site planet)"
+     "sure": true,
+     "evidence": "special_projects/04_projects_machine_age.txt:223-256 dispatches 20100/20200/20300/20500/20600 by planet flag synth_queen_history_site_1..4/else, each a different planet, and 20400 (line 360) comes from the PARAGON project located at the saved apostate_site_planet (machine_age_crisis_events.txt:14032-14050), so fromfrom equals it there."
     },
     {
-     "members": [
-      "federations3.2135 root.Capital.GetName",
-      "federations3.2136 root.Capital.GetName",
-      "federations3.2137 root.Capital.GetName"
+     "case": 14,
+     "clusters": [
+      {
+       "members": [
+        "event_chains:contract_prisoner_disposal_chain from.GetName",
+        "event_chains:contract_prisoner_disposal_chain fromfrom.GetName"
+       ],
+       "what": "the contract's target system (from and fromfrom both used as the target system)"
+      }
      ],
-     "what": "the receiving member's own capital"
-    }
-   ],
-   "sure": true,
-   "evidence": "leylines_world is a non-capital planet chosen and flagged at federations_events_3.txt:1395-1405 and used as the dig site location, while 2135-2137 go to every_member (2132, lines 2150-2174) and name each member's own capital."
-  },
-  {
-   "case": 32,
-   "clusters": [
-    {
-     "members": [
-      "first_contact.1 This.System.GetName",
-      "first_contact.5 This.System.GetName",
-      "first_contact.10 This.System.GetName"
-     ],
-     "what": "the system where first contact happened"
+     "sure": false,
+     "evidence": "02_contracts.txt:2617 uses SYSTEM = from and 2626 SYSTEM = fromfrom for the same reachability check, but desc text (nomads_1_l_english.yml:4255) calls from an owner, so the scopes are not clearly resolved."
     },
     {
-     "members": [
-      "first_contact.15 known_planet.System.GetName",
-      "first_contact.15 known_system.GetName"
+     "case": 15,
+     "clusters": [
+      {
+       "members": [
+        "progress.4 Root.Capital.GetName",
+        "progress.5 Root.Capital.GetName",
+        "progress.6 Root.Capital.GetName"
+       ],
+       "what": "the player's own capital planet"
+      },
+      {
+       "members": [
+        "progress.5 From.Planet.GetName"
+       ],
+       "what": "the pre-sapient lifeform planet (storm-chaser contact)"
+      }
      ],
-     "what": "a known system of the contact empire (planet's system, or fallback system)"
-    }
-   ],
-   "sure": true,
-   "evidence": "first_contact.15 immediate saves known_planet from the contact country's owned planets, or known_system as a fallback only if no known_planet exists (first_contact_events.txt:767-805), unrelated to the first-contact site system This.System."
-  },
-  {
-   "case": 33,
-   "clusters": [
-    {
-     "members": [
-      "first_contact.250 This.ContactCountry.GetName",
-      "first_contact.285 This.ContactCountry.GetName",
-      "first_contact.290 This.ContactCountry.GetName",
-      "first_contact.295 This.ContactCountry.GetName"
-     ],
-     "what": "the contacted (victim) empire"
+     "sure": true,
+     "evidence": "progress_events.txt:956/1106/1243 are country events whose Root is the player, so Root.Capital is our capital; localisation progress.5.desc.storm.normal (1333) uses From.Planet for the discovered pre-sapient planet, a different object."
     },
     {
-     "members": [
-      "first_contact.252 From.Owner.GetName",
-      "first_contact.253 From.Owner.GetName",
-      "first_contact.254 From.Owner.GetName",
-      "first_contact.252 from.owner.GetName",
-      "first_contact.253 from.owner.GetName",
-      "first_contact.254 from.owner.GetName"
+     "case": 16,
+     "clusters": [
+      {
+       "members": [
+        "action.140 From.From.From.GetName",
+        "action.140 conquered_primitive_world.GetName"
+       ],
+       "what": "the conquered primitive world"
+      }
      ],
-     "what": "the aggressor empire (site owner)"
-    }
-   ],
-   "sure": true,
-   "evidence": "first_contact_events.txt:2709-2711 comment 'this = victim | from = first contact site | from.owner = aggressor', while in 250 etc. contact_country is the other side of the site."
-  },
-  {
-   "case": 34,
-   "clusters": [
-    {
-     "members": [
-      "first_contact.295 This.ContactCountry.GetName",
-      "first_contact.260 This.ContactCountry.GetName"
-     ],
-     "what": "the contacted (victim) empire"
+     "sure": true,
+     "evidence": "on_action_events_1.txt:4345-4400 action.14 saves FROMFROM as conquered_primitive_world and fires action.140, so From.From.From of action.140 is that same FROMFROM (comment at 4416)."
     },
     {
-     "members": [
-      "first_contact.262 From.Owner.GetName",
-      "first_contact.262 from.owner.GetName"
+     "case": 17,
+     "clusters": [
+      {
+       "members": [
+        "action.39 From.GetName",
+        "action.39 This.GetName"
+       ],
+       "what": "the other empire in the white peace"
+      }
      ],
-     "what": "the aggressor empire (site owner)"
-    }
-   ],
-   "sure": true,
-   "evidence": "first_contact_events.txt:3284-3286 'this = victim | from.owner = aggressor' versus contact_country in site events 260/295."
-  },
-  {
-   "case": 35,
-   "clusters": [
-    {
-     "members": [
-      "first_contact.321 abduction_planet.System.GetName",
-      "first_contact.320 abduction_planet.System.GetName",
-      "first_contact.330 abduction_planet.System.GetName",
-      "first_contact.320 abduction_system.GetName",
-      "first_contact.322 abduction_system.GetName",
-      "first_contact.330 abduction_system.GetName",
-      "first_contact.332 abduction_system.GetName"
-     ],
-     "what": "the abducted-from system (planet's system, or fallback saved system)"
-    }
-   ],
-   "sure": true,
-   "evidence": "first_contact_events.txt:4208-4240 and 4610-4749: abduction_system is saved only when no abduction_planet exists, and descs branch on exists = abduction_planet, so they are exclusive alternatives for one system."
-  },
-  {
-   "case": 36,
-   "clusters": [
-    {
-     "members": [
-      "first_contact.321 abduction_planet.System.GetName",
-      "first_contact.320 abduction_planet.System.GetName",
-      "first_contact.330 abduction_planet.System.GetName",
-      "first_contact.320 abduction_system.GetName",
-      "first_contact.330 abduction_system.GetName"
-     ],
-     "what": "the abducted-from system (planet's system, or fallback saved system)"
-    }
-   ],
-   "sure": true,
-   "evidence": "first_contact_events.txt:4213-4240 abduction_system saved only if NOT exists abduction_planet; descs at 4070/4120 are exclusive."
-  },
-  {
-   "case": 37,
-   "clusters": [
-    {
-     "members": [
-      "nomads.105 From.GetName",
-      "nomads.105 from.GetName"
-     ],
-     "what": "the other empire (same key, case only)"
-    }
-   ],
-   "sure": true,
-   "evidence": "nomads_events_1.txt:2418 the two keys differ only in letter case."
-  },
-  {
-   "case": 38,
-   "clusters": [
-    {
-     "members": [
-      "operation.3001 Root.SpyNetwork.leader.GetName",
-      "operation.3001 root.spynetwork.leader.GetName"
-     ],
-     "what": "leader of the player's spy network running the smear operation"
+     "sure": true,
+     "evidence": "on_action_events_1.txt:5659-5680 desc text runs in scope hidden:from.owner, and loc events_1_l_english.yml:462-466 speaks as 'between [Root.GetName] and [This.GetName]', so This is the From empire (on_status_quo From = recipient, 00_on_actions.txt:3270)."
     },
     {
-     "members": [
-      "espionage.1082 insidious_plot_spymaster.GetName"
+     "case": 18,
+     "clusters": [
+      {
+       "members": [
+        "action.94 From.GetStarName",
+        "action.94 Root.Fleet.GetStarName"
+       ],
+       "what": "the system of the surveyed resource planet"
+      }
      ],
-     "what": "leader of the spy network of the plot's victim country (a different event family)"
-    }
-   ],
-   "sure": false,
-   "evidence": "nemesis_espionage_events.txt:2608-2614 saves leader of root's spynetwork targeting the plot network, in a separate espionage plot chain from operation.3001 (nemesis_operations_events_1.txt:1873); no link seen, kept apart."
-  },
-  {
-   "case": 39,
-   "clusters": [
-    {
-     "members": [
-      "operation.4005 crisis_beacon_target_capital.GetName",
-      "operation.4010 crisis_beacon_target_capital.GetName",
-      "operation.4010 root.capital_scope.GetName"
-     ],
-     "what": "the target country's capital planet"
-    }
-   ],
-   "sure": true,
-   "evidence": "nemesis_operations_events_1.txt:2790-2793 saves target.capital_scope as crisis_beacon_target_capital; 4010 is fired at crisis_beacon_target_country (2878-2879) so root.capital_scope is that same capital."
-  },
-  {
-   "case": 40,
-   "clusters": [
-    {
-     "members": [
-      "operation.5025 from.target.GetName",
-      "operation.5027 toxic_field_country.GetName"
-     ],
-     "what": "the operation's target empire"
-    }
-   ],
-   "sure": true,
-   "evidence": "nemesis_operations_events_1.txt:3933-3936 saves from.target (the operation's target) as toxic_field_country; 5027 uses that target (4021)."
-  },
-  {
-   "case": 41,
-   "clusters": [
-    {
-     "members": [
-      "paragon.1045 event_target:leader_event_target.GetName",
-      "paragon.1045 root.GetName"
-     ],
-     "what": "the leader (event root)"
-    }
-   ],
-   "sure": true,
-   "evidence": "paragon_events.txt:5057-5059 paragon.1045 is a leader_event whose immediate does save_event_target_as = leader_event_target on Root."
-  },
-  {
-   "case": 42,
-   "clusters": [
-    {
-     "members": [
-      "pirate.25 From.From.GetStarName",
-      "pirate.25 pirate_slayers.GetStarName"
-     ],
-     "what": "system of the player's fleet that destroyed the pirate station"
-    }
-   ],
-   "sure": true,
-   "evidence": "pirate_events.txt:1264 pirate_slayers = fromfrom of pirate.24, which is fired into pirate.25; the vanilla loc pirate.25.desc in events_1_l_english.yml:2462 uses it where the older text used From.From."
-  },
-  {
-   "case": 43,
-   "clusters": [
-    {
-     "members": [
-      "planet_destruction.610 From.GetName",
-      "situations:situation_terravore_consume_planet Target.GetName",
-      "colony.185 Target.GetName"
-     ],
-     "what": "the consumed (holy) target planet"
+     "sure": true,
+     "evidence": "on_action_events_1.txt:7938-8010 action.941 fires action.94 with scopes from=from (the anomaly planet) while Root is the surveying ship whose fleet sits in that same system."
     },
     {
-     "members": [
-      "colony.185 Owner.Capital.GetName"
+     "case": 19,
+     "clusters": [
+      {
+       "members": [
+        "bio.3205 FallenEmpireTaskOrigin.GetName",
+        "bio.3210 FallenEmpireTaskOrigin.GetName",
+        "bio.3210 fallen_empire_hive_growth.GetName"
+       ],
+       "what": "the growth fallen empire"
+      }
      ],
-     "what": "the owner's capital where drones evacuate"
-    }
-   ],
-   "sure": true,
-   "evidence": "02_strategic_situations.txt fires carrier_event planet_destruction.605 from the target planet which fires 610 (loc 'From was a holy world'); colony.185.desc says drones evacuated to Owner.Capital, a different planet."
-  },
-  {
-   "case": 44,
-   "clusters": [
-    {
-     "members": [
-      "preftl_espionage.1110 prelude_to_war_planet.GetName",
-      "special_projects:AVERT_PRIMITIVE_WAR_PROJECT prelude_to_war_planet.GetName",
-      "preftl_espionage.1115 prelude_to_war_planet.GetName",
-      "preftl_espionage.1120 From.From.GetName",
-      "preftl_espionage.1120 From.from.GetName"
-     ],
-     "what": "the primitive capital planet (prelude_to_war_planet)"
+     "sure": true,
+     "evidence": "biogenesis_events.txt:7964-7968 saves event_target:fallen_empire_hive_growth as FallenEmpireTaskOrigin then fires bio.3205, which fires bio.3210 (8047)."
     },
     {
-     "members": [
-      "preftl_espionage.1110 From.GetName"
+     "case": 20,
+     "clusters": [
+      {
+       "members": [
+        "bio.3305 FallenEmpireTaskOrigin.GetName",
+        "bio.3310 fallen_empire_hive_control.GetName",
+        "bio.3315 FallenEmpireTaskOrigin.GetName",
+        "bio.3315 fallen_empire_hive_control.GetName"
+       ],
+       "what": "the control fallen empire"
+      }
      ],
-     "what": "From of 1110: firing scope of 1100, likely the player country, intended as the planet but unclear"
-    }
-   ],
-   "sure": false,
-   "evidence": "first_contact_dlc_espionage_events.txt:584 saves prelude_to_war_planet = capital of primitive; 1120 is fired from the special project located on that planet (00_projects_1.txt:2881); 1110 is fired from 1100 at root scope so From is not clearly the planet."
-  },
-  {
-   "case": 45,
-   "clusters": [
-    {
-     "members": [
-      "progress.2 From.GetName",
-      "progress.2 from.GetName"
-     ],
-     "what": "the planet with alien life"
-    }
-   ],
-   "sure": true,
-   "evidence": "Scope names are case-insensitive; progress_events.txt:57 ship_event uses From as the surveyed planet in the same desc."
-  },
-  {
-   "case": 46,
-   "clusters": [
-    {
-     "members": [
-      "progress.3 Root.GetName",
-      "progress.3 planet.GetName"
-     ],
-     "what": "the newly colonized planet"
-    }
-   ],
-   "sure": false,
-   "evidence": "progress_events.txt:402 progress.3 is a carrier_event on the planet (Root = planet); no event target named planet is saved for it, but the lithoid desc (federations loc) refers to the same landing planet."
-  },
-  {
-   "case": 47,
-   "clusters": [
-    {
-     "members": [
-      "refugees.1 Root.GetSpeciesName"
-     ],
-     "what": "the refugees' species (the pop group's species)"
+     "sure": true,
+     "evidence": "biogenesis_events.txt:9048-9052 saves fallen_empire_hive_control as FallenEmpireTaskOrigin and fires bio.3305, which leads to bio.3310/3315 (9129-9132)."
     },
     {
-     "members": [
-      "refugees.1 RefugeeEscapedFrom.GetSpeciesName"
+     "case": 21,
+     "clusters": [
+      {
+       "members": [
+        "cara.2200 fleet2deal8planet.GetName",
+        "cara.2200 fleet2deal9planet.GetName"
+       ],
+       "what": "the player's planet targeted by the caravaneer's single current deal (alternate deal branches)"
+      }
      ],
-     "what": "species of the country that expelled the refugees"
-    }
-   ],
-   "sure": true,
-   "evidence": "event_chains_l_english.yml:164 uses Root.GetSpeciesName for the refugees and RefugeeEscapedFrom.GetSpeciesName for the authorities who expelled them; refugee_events.txt:12 is a new-species arrival."
-  },
-  {
-   "case": 48,
-   "clusters": [
-    {
-     "members": [
-      "utopia.2682 chosen_leader.GetName"
-     ],
-     "what": "the newly chosen leader"
+     "sure": true,
+     "evidence": "caravaneer_events.txt:2527-2545 cara.2200 desc branches on mutually exclusive has_country_flag fleet2dealN, so only one of the two keys appears per route (loc megacorp_l_english.yml:4262,4265)."
     },
     {
-     "members": [
-      "utopia.2682 previous_chosen_leader.GetName"
+     "case": 22,
+     "clusters": [
+      {
+       "members": [
+        "cara.2200 fleet2deal8planet.GetName",
+        "cara.2200 fleet2deal9planet.GetName"
+       ],
+       "what": "the player's planet targeted by the caravaneer's single current deal (alternate deal branches)"
+      }
      ],
-     "what": "the previous chosen leader, the heretic"
-    }
-   ],
-   "sure": true,
-   "evidence": "utopia_ascension_l_english.yml:935-938: chosen_leader is the new Chosen; previous_chosen_leader is the former patron's Chosen who expires."
-  },
-  {
-   "case": 49,
-   "clusters": [
-    {
-     "members": [
-      "utopia.2682 chosen_leader.GetName"
-     ],
-     "what": "the newly chosen leader"
+     "sure": true,
+     "evidence": "Same as case 21: cara.2100 fires cara.2200 (caravaneer_events.txt:2508), whose desc branches are exclusive per deal flag."
     },
     {
-     "members": [
-      "utopia.2682 previous_chosen_leader.GetName"
+     "case": 23,
+     "clusters": [
+      {
+       "members": [
+        "cara.3200 fleet3deal7planet.GetName",
+        "cara.3251 fleet3deal7planet.GetName",
+        "cara.3200 fleet3deal8planet.GetName",
+        "cara.3251 fleet3deal8planet.GetName"
+       ],
+       "what": "the planet targeted by the fleet-3 deal (alternate deal branches, same in 3200 and 3251)"
+      }
      ],
-     "what": "the former chosen leader of the old patron, exiled and dead"
-    }
-   ],
-   "sure": true,
-   "evidence": "events/utopia_on_action_events.txt:3744-3759 saves previous_chosen_leader from a leader that is NOT is_same_value chosen_leader."
-  },
-  {
-   "case": 50,
-   "clusters": [
-    {
-     "members": [
-      "utopia.2682 chosen_leader.GetName"
-     ],
-     "what": "the newly chosen leader"
+     "sure": true,
+     "evidence": "caravaneer_events.txt:3440-3445 and 3591-3596 branch on exclusive fleet3deal7/8 flags; 3251's immediate (3618-3645) re-saves the same flagged planet targets."
     },
     {
-     "members": [
-      "utopia.2682 previous_chosen_leader.GetName"
+     "case": 24,
+     "clusters": [
+      {
+       "members": [
+        "cara.3200 fleet3deal7planet.GetName",
+        "cara.3200 fleet3deal8planet.GetName"
+       ],
+       "what": "the planet targeted by the fleet-3 deal (alternate deal branches)"
+      }
      ],
-     "what": "the former chosen leader of the old patron, exiled and dead"
-    }
-   ],
-   "sure": true,
-   "evidence": "events/utopia_on_action_events.txt:3744-3759 saves previous_chosen_leader from a leader that is NOT is_same_value chosen_leader."
-  },
-  {
-   "case": 51,
-   "clusters": [
-    {
-     "members": [
-      "utopia.2682 chosen_leader.GetName"
-     ],
-     "what": "the newly chosen leader"
+     "sure": true,
+     "evidence": "caravaneer_events.txt:3440-3445 cara.3200 desc branches on mutually exclusive fleet3deal7/fleet3deal8 flags, so only one appears per route."
     },
     {
-     "members": [
-      "utopia.2682 previous_chosen_leader.GetName"
+     "case": 25,
+     "clusters": [
+      {
+       "members": [
+        "colony.3051 doomslayer_knight.GetFirstName",
+        "colony.3051 doomslayer_knight.GetName"
+       ],
+       "what": "the Doomslayer knight (exiled leader)"
+      }
      ],
-     "what": "the former chosen leader of the old patron, exiled and dead"
-    }
-   ],
-   "sure": true,
-   "evidence": "events/utopia_on_action_events.txt:3744-3759 saves previous_chosen_leader from a leader that is NOT is_same_value chosen_leader."
-  },
-  {
-   "case": 52,
-   "clusters": [
-    {
-     "members": [
-      "utopia.2682 chosen_leader.GetName"
-     ],
-     "what": "the newly chosen leader"
+     "sure": true,
+     "evidence": "Both keys read the same saved event target doomslayer_knight (events/colony_events_3.txt:1339, 2492); only the name part differs."
     },
     {
-     "members": [
-      "utopia.2682 previous_chosen_leader.GetName"
+     "case": 26,
+     "clusters": [
+      {
+       "members": [
+        "colony_fed.100 Root.GetName",
+        "colony_fed.105 Root.GetName",
+        "colony_fed.110 From.GetName",
+        "colony_fed.110 Root.GetName",
+        "colony_fed.111 From.GetName",
+        "colony_fed.106 Root.GetName",
+        "colony_fed.120 Root.GetName"
+       ],
+       "what": "the Blue Lotus cirque planet"
+      }
      ],
-     "what": "the former chosen leader of the old patron, exiled and dead"
-    }
-   ],
-   "sure": true,
-   "evidence": "events/utopia_on_action_events.txt:3744-3759 saves previous_chosen_leader from a leader that is NOT is_same_value chosen_leader."
-  },
-  {
-   "case": 53,
-   "clusters": [
-    {
-     "members": [
-      "situation.1170 Target.GetName",
-      "situation.1170 target.GetName",
-      "situations:situation_stellarite_infested_star Target.GetName",
-      "situation.1125 Target.capital_scope.Solar_System.GetName"
-     ],
-     "what": "the target empire's capital star (named as its capital system)"
+     "sure": true,
+     "evidence": "100/105/106/110/120 are planet carrier_events chained on one planet (colony_events_3.txt:3441-3505, 3662); 111 is fired as from = { carrier_event } by BLUELOTUS_SCALE_PROJECT located on that planet (common/special_projects/00_projects_federations.txt:389)."
     },
     {
-     "members": [
-      "situation.1125 Target.GetName"
+     "case": 27,
+     "clusters": [
+      {
+       "members": [
+        "distar.240 From.GetName",
+        "distar.242 From.GetName",
+        "distar.242 sealed_entry_system.GetName",
+        "distar.244 sealed_entry_system.GetName"
+       ],
+       "what": "the sealed entry system"
+      }
      ],
-     "what": "the target empire itself (Target is the country in the espionage event, not the star)"
-    }
-   ],
-   "sure": true,
-   "evidence": "situation_events.txt:5559-5562 starts the situation with target = root.capital_star (1170 and the situation Target are that star); 1125 is an espionage operation whose Target is the country (localisation uses Target.GetAdj/GetSpeciesAdj, Target.capital_scope.Solar_System is its capital system)."
-  },
-  {
-   "case": 54,
-   "clusters": [
-    {
-     "members": [
-      "strange_worlds.105 Root.GetName",
-      "strange_worlds.110 Root.GetName",
-      "strange_worlds.115 Root.GetName",
-      "strange_worlds.120 Root.GetName",
-      "strange_worlds.120 This.GetName"
-     ],
-     "what": "the one planet the carrier event chain runs on"
-    }
-   ],
-   "sure": true,
-   "evidence": "events/strange_worlds_events.txt:1332-1392 chains 105->110->115->120 with carrier_event in the same planet scope, location = this."
-  },
-  {
-   "case": 55,
-   "clusters": [
-    {
-     "members": [
-      "situations:situation_planetary_revolt Target.GetName",
-      "unrest.4200 Root.Target.GetName",
-      "unrest.4200 Target.GetName",
-      "unrest.4200 target.GetName",
-      "unrest.4220 rebel_planet.GetName",
-      "unrest.4300 target.GetName",
-      "unrest.4000 Target.GetName",
-      "unrest.4000 target.GetName",
-      "unrest.4060 target.GetName",
-      "unrest.101 Root.Target.GetName",
-      "unrest.105 Root.Target.GetName",
-      "unrest.110 Root.Target.GetName",
-      "unrest.157 target.GetName",
-      "unrest.159 target.GetName"
-     ],
-     "what": "the revolting planet (the situation's target)"
-    }
-   ],
-   "sure": true,
-   "evidence": "These are situation events whose target is the revolt planet; rebel_planet is saved from it (common/scripted_effects/forceofwill_scripted_effects.txt:973-974, 00_scripted_effects.txt:5412-5416)."
-  },
-  {
-   "case": 56,
-   "clusters": [
-    {
-     "members": [
-      "unrest.4200 new_owner_empire.GetName",
-      "unrest.4060 From.GetName",
-      "unrest.4060 from.GetName"
-     ],
-     "what": "the foreign empire backing the revolt"
-    }
-   ],
-   "sure": true,
-   "evidence": "unrest_events.txt:1436-1441 country_event 4055 (Root = backer) fires situation_event 4060, so From = backer; new_owner_empire is saved as that joining backer (forceofwill_scripted_effects.txt:1243, 02_strategic_situations.txt:111)."
-  },
-  {
-   "case": 57,
-   "clusters": [
-    {
-     "members": [
-      "uplift.6000 From.GetName",
-      "uplift.6010 Root.GetName",
-      "uplift.7000 From.GetName",
-      "uplift.7205 Root.GetName",
-      "uplift.7210 Root.GetName",
-      "uplift.6000 from.GetName"
-     ],
-     "what": "the pre-sapient planet being uplifted"
-    }
-   ],
-   "sure": true,
-   "evidence": "events/uplifting_events.txt:11,183-215 (6000 From = planet, sets upl_ongoing_planet), 253/335-345 (6010 carrier root = planet), 363-407 (7199 'from = planet' fires 7000), 495-503 and 562-570 (7205/7210 location = root, any_owned_pop_group on the planet)."
-  },
-  {
-   "case": 58,
-   "clusters": [
-    {
-     "members": [
-      "marauder.501 raider_khanate.GetSpeciesName",
-      "marauder.504 From.GetSpeciesName",
-      "marauder.550 From.GetSpeciesName",
-      "marauder.620 From.GetSpeciesName",
-      "marauder.640 From.GetSpeciesName",
-      "marauder.665 From.GetSpeciesName"
-     ],
-     "what": "the Great Khan's (marauder) species"
+     "sure": true,
+     "evidence": "distar.240 requires FROM = { has_star_flag = sealed_entry_system } (distant_stars_events_1.txt:8785) and that system is saved globally as event target sealed_entry_system (distant_stars_initializers.txt:3701); 242 From was not traced separately."
     },
     {
-     "members": [
-      "marauder.550 Root.GetSpeciesName",
-      "marauder.551 Root.GetSpeciesName"
+     "case": 28,
+     "clusters": [
+      {
+       "members": [
+        "distar.5010 From.GetName",
+        "distar.5003 From.GetName",
+        "distar.5003 hatchling_egg.GetName",
+        "distar.5005 hatchling_egg.GetName",
+        "distar.5007 hatchling_egg.GetName",
+        "distar.5013 hatchling_egg.GetName"
+       ],
+       "what": "the hatchling egg planet"
+      },
+      {
+       "members": [
+        "distar.5015 Root.GetName"
+       ],
+       "what": "the owning country (Root of a country_event; loc text wrongly says planet)"
+      }
      ],
-     "what": "the player's own species, addressed by the Khan"
-    }
-   ],
-   "sure": true,
-   "evidence": "events/marauder_events.txt:7317 (raider_khanate saved as the new khan country), 7474-7479 (503 root = awakened marauder fires 504 so From = khan), 214-221 and 8375 (550 fired with From = khan, trigger From awakened_marauders; Root = player), 8607 (551 fired from 550 option, Root = player), 9205/9389/9645 (620/640 fired from the khan's scope)."
-  },
-  {
-   "case": 59,
-   "clusters": [
-    {
-     "members": [
-      "marauder.501 raider_khanate.GetSpeciesNamePlural",
-      "marauder.550 From.GetSpeciesNamePlural",
-      "marauder.513 raider_khanate.GetSpeciesNamePlural",
-      "marauder.620 From.GetSpeciesNamePlural",
-      "marauder.660 From.GetSpeciesNamePlural",
-      "marauder.630 From.GetSpeciesNamePlural"
-     ],
-     "what": "the Great Khan's (marauder) species, plural"
+     "sure": true,
+     "evidence": "5010/5003 fire on the egg planet (distant_stars_events_3.txt:31,143) while 5015 is sent via owner = { country_event } (line 710) so Root is the country, though its text says 'on [Root.GetName]'."
     },
     {
-     "members": [
-      "marauder.550 Root.GetSpeciesNamePlural",
-      "marauder.551 Root.GetSpeciesNamePlural",
-      "marauder.553 Root.GetSpeciesNamePlural",
-      "marauder.554 Root.GetSpeciesNamePlural"
+     "case": 29,
+     "clusters": [
+      {
+       "members": [
+        "fedel.1506 ruler.GetRegnalName",
+        "fedel.1506 winning_thesis.ruler.GetRegnalName"
+       ],
+       "what": "the ruler of the winning thesis empire"
+      }
      ],
-     "what": "the player's own species, plural"
-    }
-   ],
-   "sure": true,
-   "evidence": "events/marauder_events.txt:7317 (raider_khanate), 8375 (550 From = khan, Root = player), 8607/8670/8712 (551, 553, 554 fired down the chain from 550 with Root = player), 9230/9544/9645 (620/660/630 fired from the khan's scope)."
-  },
-  {
-   "case": 60,
-   "clusters": [
-    {
-     "members": [
-      "origin-intro:origin_doomsday Root.Capital.GetName",
-      "origin.61 Root.GetName",
-      "origin.65 Root.GetName",
-      "origin.70 Root.GetName",
-      "origin.75 Root.GetName",
-      "origin.76 Root.GetName",
-      "nomads.4710 From.GetName",
-      "origin.81 From.GetName",
-      "origin.91 From.GetName",
-      "origin.80 Root.GetName",
-      "origin.90 From.GetName",
-      "origin.91 from.GetName",
-      "origin.90 from.GetName"
-     ],
-     "what": "the doomed origin homeworld (capital)"
+     "sure": true,
+     "evidence": "In the win branches ruler is Root's ruler and Root is winning_thesis (federations_election_events.txt:2815-2837); the fail branch uses winning_thesis.ruler, so one route shows only one of them, both denoting the winner's ruler."
     },
     {
-     "members": [
-      "origin.85 Root.GetName"
+     "case": 30,
+     "clusters": [
+      {
+       "members": [
+        "federations2.55 federation_leader.Capital.GetName",
+        "federations2.56 From.Capital.GetName",
+        "federations2.56 federation_leader.Capital.GetName",
+        "special_projects:hegemony_joint_project_member This.GetName",
+        "federations2.59 FromFrom.GetName",
+        "federations2.60 FromFrom.GetName",
+        "federations2.61 FromFrom.GetName",
+        "federations2.62 FromFrom.GetName",
+        "federations2.72 FromFrom.GetName",
+        "federations2.71 FromFrom.GetName",
+        "federations2.70 FromFrom.GetName"
+       ],
+       "what": "the federation leader's capital (monument site)"
+      },
+      {
+       "members": [
+        "special_projects:hegemony_joint_project_leader This.GetName",
+        "federations2.57 FromFrom.GetName",
+        "federations2.58 FromFrom.GetName"
+       ],
+       "what": "an ally member's capital (delegation site)"
+      }
      ],
-     "what": "the newly colonized first planet after the home is lost"
-    }
-   ],
-   "sure": true,
-   "evidence": "events/origin_events_1.txt:2135-2147 (origin.60 dooms the capital_scope and chains 61-76-80 as carrier events on that planet), 2420 (4710 fired from 76, From = planet), 2562-2589 (81/90/91 fired from 80), 2685-2700 (origin.84 fires 85 on a newly colonized planet, a different planet)."
-  },
-  {
-   "case": 61,
-   "clusters": [
-    {
-     "members": [
-      "shroud.6050 exiled_system_border.GetName",
-      "special_projects:EXPLORE_BORDER_SYSTEM exiled_system_border.GetName",
-      "shroud.6200 exiled_system_border.GetName",
-      "special_projects:PSI_RADIATION_PROJECT exiled_system_border.GetName",
-      "event_chains:shroud_seal_construction_chain exiled_system_border.GetName",
-      "shroud.6505 exiled_system_border.GetName",
-      "shroud.6525 exiled_system_border.GetName",
-      "shroud.6550 exiled_system_border.GetName",
-      "shroud.6500 exiled_system_border.GetName",
-      "shroud.6510 exiled_system_border.GetName",
-      "shroud.6220 exiled_system_border.GetName",
-      "shroud.6205 exiled_system_border.GetName",
-      "shroud.6215 exiled_system_border.GetName"
-     ],
-     "what": "the exiled border (buffer) system"
+     "sure": false,
+     "evidence": "Member project is enabled on from.capital_scope (leader, federations_events_2.txt:1520-1525) and leader project on each ally's capital (1450-1456); 70/71 are fired from project on_cancel blocks (00_projects_federations.txt:539,547,842) so their FromFrom scope is uncertain."
     },
     {
-     "members": [
-      "shroud.6205 exiled_center_system.GetName",
-      "event_chains:the_psionic_war_chain exiled_center_system.GetName",
-      "shroud.6580 exiled_center_system.GetName",
-      "shroud.6110 This.System.GetName",
-      "shroud.6115 This.System.GetName",
-      "shroud.6120 This.System.GetName"
+     "case": 31,
+     "clusters": [
+      {
+       "members": [
+        "federations3.2103 event_target:leylines_world.GetName",
+        "archaeological_site_types:leylines_digsite From.Planet.GetName",
+        "federations3.2120 From.Planet.GetName",
+        "federations3.2120 from.Planet.GetName"
+       ],
+       "what": "the leylines world (dig site planet)"
+      },
+      {
+       "members": [
+        "federations3.2135 root.Capital.GetName",
+        "federations3.2136 root.Capital.GetName",
+        "federations3.2137 root.Capital.GetName"
+       ],
+       "what": "the receiving member's own capital"
+      }
      ],
-     "what": "the exiled center system (first contact location)"
+     "sure": true,
+     "evidence": "leylines_world is a non-capital planet chosen and flagged at federations_events_3.txt:1395-1405 and used as the dig site location, while 2135-2137 go to every_member (2132, lines 2150-2174) and name each member's own capital."
     },
     {
-     "members": [
-      "origin-intro:origin_mindwardens capital_scope.System.GetName",
-      "shroud.6215 Root.home_planet.System.GetName"
+     "case": 32,
+     "clusters": [
+      {
+       "members": [
+        "first_contact.1 This.System.GetName",
+        "first_contact.5 This.System.GetName",
+        "first_contact.10 This.System.GetName"
+       ],
+       "what": "the system where first contact happened"
+      },
+      {
+       "members": [
+        "first_contact.15 known_planet.System.GetName",
+        "first_contact.15 known_system.GetName"
+       ],
+       "what": "a known system of the contact empire (planet's system, or fallback system)"
+      }
      ],
-     "what": "the player's own home system"
+     "sure": true,
+     "evidence": "first_contact.15 immediate saves known_planet from the contact country's owned planets, or known_system as a fallback only if no known_planet exists (first_contact_events.txt:767-805), unrelated to the first-contact site system This.System."
     },
     {
-     "members": [
-      "shroud.6825 This.Solar_System.GetName"
+     "case": 33,
+     "clusters": [
+      {
+       "members": [
+        "first_contact.250 This.ContactCountry.GetName",
+        "first_contact.285 This.ContactCountry.GetName",
+        "first_contact.290 This.ContactCountry.GetName",
+        "first_contact.295 This.ContactCountry.GetName"
+       ],
+       "what": "the contacted (victim) empire"
+      },
+      {
+       "members": [
+        "first_contact.252 From.Owner.GetName",
+        "first_contact.253 From.Owner.GetName",
+        "first_contact.254 From.Owner.GetName",
+        "first_contact.252 from.owner.GetName",
+        "first_contact.253 from.owner.GetName",
+        "first_contact.254 from.owner.GetName"
+       ],
+       "what": "the aggressor empire (site owner)"
+      }
      ],
-     "what": "the candidate system of the enclave fleet"
-    }
-   ],
-   "sure": false,
-   "evidence": "common/solar_system_initializers/shroud_initializers.txt:125 and 179 (exiled_system_border and exiled_center_system are saved as two different systems), events/origin_events_shadows_shroud.txt:490 (6110 location = exiled_center_system; 6115/6120 first-contact scope only inferred), 912 (6215 location = home_planet), 2949 (6825 fleet system)."
-  },
-  {
-   "case": 62,
-   "clusters": [
-    {
-     "members": [
-      "infernals.105 FromFromFrom.GetName",
-      "infernals.110 FromFromFrom.GetName",
-      "infernals.115 FromFromFrom.GetName",
-      "infernals.115 FromFromFromFrom.Target.solar_system.GetName"
-     ],
-     "what": "the red giant system being triangulated"
-    }
-   ],
-   "sure": false,
-   "evidence": "events/infernals_1_events.txt:1797-1835 (100 relays 105/110/115 via prev ship_event) and 1879-1937 (FromFromFromFrom.Target is the red giant target planet, whose solar_system should be FromFromFrom); common/special_projects/00_projects_infernals.txt:122; the scope chain is inferred."
-  },
-  {
-   "case": 63,
-   "clusters": [
-    {
-     "members": [
-      "toxoids.7006 questing_knight_1.GetName",
-      "toxoids.7007 questing_knight_1.GetName",
-      "toxoids.7008 questing_knight_1.GetName",
-      "toxoids.7009 questing_knight_1.GetName",
-      "toxoids.7010 questing_knight_1.GetFirstName",
-      "toxoids.7011 questing_knight_1.GetName",
-      "toxoids.7010 questing_knight_1.GetName"
-     ],
-     "what": "knight 1 (first created knight)"
+     "sure": true,
+     "evidence": "first_contact_events.txt:2709-2711 comment 'this = victim | from = first contact site | from.owner = aggressor', while in 250 etc. contact_country is the other side of the site."
     },
     {
-     "members": [
-      "toxoids.7055 questing_knight_X.GetName",
-      "toxoids.7060 questing_knight_X.GetName",
-      "toxoids.7065 questing_knight_X.GetName",
-      "toxoids.7255 questing_knight_8.GetFirstName",
-      "toxoids.7255 questing_knight_8.GetName",
-      "toxoids.7260 questing_knight_8.GetName",
-      "toxoids.7295 questing_knight_8.GetFirstName",
-      "toxoids.7295 questing_knight_8.GetName"
+     "case": 34,
+     "clusters": [
+      {
+       "members": [
+        "first_contact.295 This.ContactCountry.GetName",
+        "first_contact.260 This.ContactCountry.GetName"
+       ],
+       "what": "the contacted (victim) empire"
+      },
+      {
+       "members": [
+        "first_contact.262 From.Owner.GetName",
+        "first_contact.262 from.owner.GetName"
+       ],
+       "what": "the aggressor empire (site owner)"
+      }
      ],
-     "what": "knight X, later re-saved as knight 8"
+     "sure": true,
+     "evidence": "first_contact_events.txt:3284-3286 'this = victim | from.owner = aggressor' versus contact_country in site events 260/295."
     },
     {
-     "members": [
-      "toxoids.7080 questing_knight_2.GetName",
-      "toxoids.7085 questing_knight_2.GetName"
+     "case": 35,
+     "clusters": [
+      {
+       "members": [
+        "first_contact.321 abduction_planet.System.GetName",
+        "first_contact.320 abduction_planet.System.GetName",
+        "first_contact.330 abduction_planet.System.GetName",
+        "first_contact.320 abduction_system.GetName",
+        "first_contact.322 abduction_system.GetName",
+        "first_contact.330 abduction_system.GetName",
+        "first_contact.332 abduction_system.GetName"
+       ],
+       "what": "the abducted-from system (planet's system, or fallback saved system)"
+      }
      ],
-     "what": "knight 2 (the squire)"
+     "sure": true,
+     "evidence": "first_contact_events.txt:4208-4240 and 4610-4749: abduction_system is saved only when no abduction_planet exists, and descs branch on exists = abduction_planet, so they are exclusive alternatives for one system."
     },
     {
-     "members": [
-      "toxoids.7110 questing_knight_10.GetFirstName",
-      "toxoids.7130 questing_knight_10.GetFirstName",
-      "toxoids.7110 questing_knight_10.GetName",
-      "toxoids.7115 questing_knight_10.GetName",
-      "toxoids.7120 questing_knight_10.GetName"
+     "case": 36,
+     "clusters": [
+      {
+       "members": [
+        "first_contact.321 abduction_planet.System.GetName",
+        "first_contact.320 abduction_planet.System.GetName",
+        "first_contact.330 abduction_planet.System.GetName",
+        "first_contact.320 abduction_system.GetName",
+        "first_contact.330 abduction_system.GetName"
+       ],
+       "what": "the abducted-from system (planet's system, or fallback saved system)"
+      }
      ],
-     "what": "knight 10"
+     "sure": true,
+     "evidence": "first_contact_events.txt:4213-4240 abduction_system saved only if NOT exists abduction_planet; descs at 4070/4120 are exclusive."
     },
     {
-     "members": [
-      "toxoids.7145 questing_knight_6.GetFirstName",
-      "toxoids.7160 questing_knight_6.GetFirstName",
-      "toxoids.7165 questing_knight_6.GetFirstName",
-      "toxoids.7145 questing_knight_6.GetName",
-      "toxoids.7150 questing_knight_6.GetName",
-      "toxoids.7155 questing_knight_6.GetName",
-      "toxoids.7156 questing_knight_6.GetName",
-      "toxoids.7157 questing_knight_6.GetName",
-      "toxoids.7158 questing_knight_6.GetName",
-      "toxoids.7159 questing_knight_6.GetName",
-      "toxoids.7160 questing_knight_6.GetName",
-      "toxoids.7164 questing_knight_6.GetName",
-      "toxoids.7165 questing_knight_6.GetName"
+     "case": 37,
+     "clusters": [
+      {
+       "members": [
+        "nomads.105 From.GetName",
+        "nomads.105 from.GetName"
+       ],
+       "what": "the other empire (same key, case only)"
+      }
      ],
-     "what": "knight 6"
+     "sure": true,
+     "evidence": "nomads_events_1.txt:2418 the two keys differ only in letter case."
     },
     {
-     "members": [
-      "toxoids.7195 questing_knight_15.GetFirstName",
-      "toxoids.7200 questing_knight_15.GetFirstName",
-      "toxoids.7205 questing_knight_15.GetFirstName",
-      "toxoids.7215 questing_knight_15.GetFirstName",
-      "toxoids.7210 questing_knight_15.GetFirstName",
-      "toxoids.7195 questing_knight_15.GetName",
-      "toxoids.7200 questing_knight_15.GetName",
-      "toxoids.7215 questing_knight_15.GetName",
-      "toxoids.7220 questing_knight_15.GetName",
-      "toxoids.7225 questing_knight_15.GetName",
-      "toxoids.7210 questing_knight_15.GetName"
+     "case": 38,
+     "clusters": [
+      {
+       "members": [
+        "operation.3001 Root.SpyNetwork.leader.GetName",
+        "operation.3001 root.spynetwork.leader.GetName"
+       ],
+       "what": "leader of the player's spy network running the smear operation"
+      },
+      {
+       "members": [
+        "espionage.1082 insidious_plot_spymaster.GetName"
+       ],
+       "what": "leader of the spy network of the plot's victim country (a different event family)"
+      }
      ],
-     "what": "knight 15"
-    }
-   ],
-   "sure": true,
-   "evidence": "events/toxoids_events.txt:653,663,1154-1156,1458,1663-1664,2124-2126 (each knight is a separately created leader with its own event target) and 2368-2375 (7250 re-saves questing_knight_X as questing_knight_8, so X and 8 are one person)."
-  },
-  {
-   "case": 64,
-   "clusters": [
-    {
-     "members": [
-      "toxoids.7300 questing_knight_8.GetFirstName",
-      "toxoids.7300 questing_knight_8.GetName"
-     ],
-     "what": "the returned knight (knight 8, same person as knight X)"
-    }
-   ],
-   "sure": true,
-   "evidence": "events/toxoids_events.txt:2368-2370 (questing_knight_8 is the saved questing_knight_X leader); one target only."
-  },
-  {
-   "case": 65,
-   "clusters": [
-    {
-     "members": [
-      "toxoids.7025 questing_knight_A.GetFirstName",
-      "toxoids.7030 questing_knight_A.GetFirstName",
-      "toxoids.7035 questing_knight_A.GetFirstName",
-      "toxoids.7040 questing_knight_A.GetFirstName",
-      "toxoids.7025 questing_knight_A.GetName",
-      "toxoids.7040 questing_knight_A.GetName"
-     ],
-     "what": "the first knight (knight A)"
-    }
-   ],
-   "sure": true,
-   "evidence": "events/toxoids_events.txt:949 (questing_knight_A saved once; all members use the same target)."
-  },
-  {
-   "case": 66,
-   "clusters": [
-    {
-     "members": [
-      "toxoids.7025 questing_knight_B.GetFirstName",
-      "toxoids.7030 questing_knight_B.GetFirstName",
-      "toxoids.7035 questing_knight_B.GetFirstName",
-      "toxoids.7040 questing_knight_B.GetFirstName",
-      "toxoids.7025 questing_knight_B.GetName",
-      "toxoids.7030 questing_knight_B.GetName",
-      "toxoids.7035 questing_knight_B.GetName",
-      "toxoids.7040 questing_knight_B.GetName"
-     ],
-     "what": "the second knight (knight B)"
-    }
-   ],
-   "sure": true,
-   "evidence": "events/toxoids_events.txt:958 (questing_knight_B saved once; all members use the same target)."
-  },
-  {
-   "case": 67,
-   "clusters": [
-    {
-     "members": [
-      "toxoids.7080 questing_knight_4.GetFirstName",
-      "toxoids.7085 questing_knight_4.GetFirstName",
-      "toxoids.7090 questing_knight_4.GetFirstName",
-      "toxoids.7080 questing_knight_4.GetName",
-      "toxoids.7085 questing_knight_4.GetName",
-      "toxoids.7090 questing_knight_4.GetName",
-      "toxoids.7095 questing_knight_4.GetName"
-     ],
-     "what": "the champion (knight 4)"
-    }
-   ],
-   "sure": true,
-   "evidence": "events/toxoids_events.txt:1298 (questing_knight_4 saved once; all members use the same target)."
-  },
-  {
-   "case": 68,
-   "sure": false,
-   "evidence": "Black Needle base planet: origin_events_grand_archive.txt:2981-3000, 3175, 4263-4266 and projects 04_projects_grand_archive.txt:389-500 (location=yes). Smeegibb settlement planet (flag smeegibb_shelter): origin_events_grand_archive.txt:3734, 4205-4208, 4513 (chart piece 3 project enabled there); the digsite planet is in the hidden_treasure_system (grand_archive_initializers.txt:88); 8290 is fired with From = a random owned colony (grand_archive_events.txt:6290-6375), so it may match one of the 5015 candidates but cannot be determined.",
-   "clusters": [
-    {
-     "members": [
-      "grand_archive.8100 From.GetName",
-      "special_projects:BLACK_NEEDLE_BASE_HACK FromFrom.GetName",
-      "grand_archive.8105 FromFrom.GetName",
-      "grand_archive.8110 FromFromFrom.GetName",
-      "grand_archive.8125 FromFromFromFrom.GetName",
-      "special_projects:BLACK_NEEDLE_BASE_BOMBARD This.GetName",
-      "grand_archive.8103 FromFrom.GetName",
-      "special_projects:BLACK_NEEDLE_BASE_BOMBARD_REINFORCEMENTS_KILLED This.GetName",
-      "special_projects:BLACK_NEEDLE_BASE_DEPLOY_ARMIES FromFrom.GetName",
-      "grand_archive.8245 black_needle_base.GetName"
-     ],
-     "what": "the Black Needle base planet"
+     "sure": false,
+     "evidence": "nemesis_espionage_events.txt:2608-2614 saves leader of root's spynetwork targeting the plot network, in a separate espionage plot chain from operation.3001 (nemesis_operations_events_1.txt:1873); no link seen, kept apart."
     },
     {
-     "members": [
-      "grand_archive.8200 FROM.GetName",
-      "grand_archive.8210 from.GetName",
-      "grand_archive.8241 smeegibb_shelter.GetName",
-      "special_projects:TREASURE_HUNTERS_CHART_PIECE_3_PROJECT this.GetName",
-      "grand_archive.8270 from.GetName"
+     "case": 39,
+     "clusters": [
+      {
+       "members": [
+        "operation.4005 crisis_beacon_target_capital.GetName",
+        "operation.4010 crisis_beacon_target_capital.GetName",
+        "operation.4010 root.capital_scope.GetName"
+       ],
+       "what": "the target country's capital planet"
+      }
      ],
-     "what": "the Smeegibb shelter (settlement) planet"
+     "sure": true,
+     "evidence": "nemesis_operations_events_1.txt:2790-2793 saves target.capital_scope as crisis_beacon_target_capital; 4010 is fired at crisis_beacon_target_country (2878-2879) so root.capital_scope is that same capital."
     },
     {
-     "members": [
-      "archaeological_site_types:smeegibb_digsite fromfrom.planet.GetName"
+     "case": 40,
+     "clusters": [
+      {
+       "members": [
+        "operation.5025 from.target.GetName",
+        "operation.5027 toxic_field_country.GetName"
+       ],
+       "what": "the operation's target empire"
+      }
      ],
-     "what": "the Smeegibb dig-site planet in the first hidden system"
+     "sure": true,
+     "evidence": "nemesis_operations_events_1.txt:3933-3936 saves from.target (the operation's target) as toxic_field_country; 5027 uses that target (4021)."
     },
     {
-     "members": [
-      "grand_archive.8090 fromfrom.GetName"
+     "case": 41,
+     "clusters": [
+      {
+       "members": [
+        "paragon.1045 event_target:leader_event_target.GetName",
+        "paragon.1045 root.GetName"
+       ],
+       "what": "the leader (event root)"
+      }
      ],
-     "what": "the Grand Archive's star system (opening exhibition), not a story planet"
+     "sure": true,
+     "evidence": "paragon_events.txt:5057-5059 paragon.1045 is a leader_event whose immediate does save_event_target_as = leader_event_target on Root."
     },
     {
-     "members": [
-      "grand_archive.5015 event_target:treasure_planet_candidate_1.GetName"
+     "case": 42,
+     "clusters": [
+      {
+       "members": [
+        "pirate.25 From.From.GetStarName",
+        "pirate.25 pirate_slayers.GetStarName"
+       ],
+       "what": "system of the player's fleet that destroyed the pirate station"
+      }
      ],
-     "what": "first candidate: one of the player's own colonies"
+     "sure": true,
+     "evidence": "pirate_events.txt:1264 pirate_slayers = fromfrom of pirate.24, which is fired into pirate.25; the vanilla loc pirate.25.desc in events_1_l_english.yml:2462 uses it where the older text used From.From."
     },
     {
-     "members": [
-      "grand_archive.5015 event_target:treasure_planet_candidate_2.GetName"
+     "case": 43,
+     "clusters": [
+      {
+       "members": [
+        "planet_destruction.610 From.GetName",
+        "situations:situation_terravore_consume_planet Target.GetName",
+        "colony.185 Target.GetName"
+       ],
+       "what": "the consumed (holy) target planet"
+      },
+      {
+       "members": [
+        "colony.185 Owner.Capital.GetName"
+       ],
+       "what": "the owner's capital where drones evacuate"
+      }
      ],
-     "what": "second candidate colony"
+     "sure": true,
+     "evidence": "02_strategic_situations.txt fires carrier_event planet_destruction.605 from the target planet which fires 610 (loc 'From was a holy world'); colony.185.desc says drones evacuated to Owner.Capital, a different planet."
     },
     {
-     "members": [
-      "grand_archive.5015 event_target:treasure_planet_candidate_3.GetName"
+     "case": 44,
+     "clusters": [
+      {
+       "members": [
+        "preftl_espionage.1110 prelude_to_war_planet.GetName",
+        "special_projects:AVERT_PRIMITIVE_WAR_PROJECT prelude_to_war_planet.GetName",
+        "preftl_espionage.1115 prelude_to_war_planet.GetName",
+        "preftl_espionage.1120 From.From.GetName",
+        "preftl_espionage.1120 From.from.GetName"
+       ],
+       "what": "the primitive capital planet (prelude_to_war_planet)"
+      },
+      {
+       "members": [
+        "preftl_espionage.1110 From.GetName"
+       ],
+       "what": "From of 1110: firing scope of 1100, likely the player country, intended as the planet but unclear"
+      }
      ],
-     "what": "third candidate colony"
+     "sure": false,
+     "evidence": "first_contact_dlc_espionage_events.txt:584 saves prelude_to_war_planet = capital of primitive; 1120 is fired from the special project located on that planet (00_projects_1.txt:2881); 1110 is fired from 1100 at root scope so From is not clearly the planet."
     },
     {
-     "members": [
-      "grand_archive.5015 event_target:treasure_planet_candidate_4.GetName"
+     "case": 45,
+     "clusters": [
+      {
+       "members": [
+        "progress.2 From.GetName",
+        "progress.2 from.GetName"
+       ],
+       "what": "the planet with alien life"
+      }
      ],
-     "what": "fourth candidate colony"
+     "sure": true,
+     "evidence": "Scope names are case-insensitive; progress_events.txt:57 ship_event uses From as the surveyed planet in the same desc."
     },
     {
-     "members": [
-      "grand_archive.8290 from.GetName"
+     "case": 46,
+     "clusters": [
+      {
+       "members": [
+        "progress.3 Root.GetName",
+        "progress.3 planet.GetName"
+       ],
+       "what": "the newly colonized planet"
+      }
      ],
-     "what": "the selected treasure planet (one of the candidates or the trove planet)"
+     "sure": false,
+     "evidence": "progress_events.txt:402 progress.3 is a carrier_event on the planet (Root = planet); no event target named planet is saved for it, but the lithoid desc (federations loc) refers to the same landing planet."
+    },
+    {
+     "case": 47,
+     "clusters": [
+      {
+       "members": [
+        "refugees.1 Root.GetSpeciesName"
+       ],
+       "what": "the refugees' species (the pop group's species)"
+      },
+      {
+       "members": [
+        "refugees.1 RefugeeEscapedFrom.GetSpeciesName"
+       ],
+       "what": "species of the country that expelled the refugees"
+      }
+     ],
+     "sure": true,
+     "evidence": "event_chains_l_english.yml:164 uses Root.GetSpeciesName for the refugees and RefugeeEscapedFrom.GetSpeciesName for the authorities who expelled them; refugee_events.txt:12 is a new-species arrival."
+    },
+    {
+     "case": 48,
+     "clusters": [
+      {
+       "members": [
+        "utopia.2682 chosen_leader.GetName"
+       ],
+       "what": "the newly chosen leader"
+      },
+      {
+       "members": [
+        "utopia.2682 previous_chosen_leader.GetName"
+       ],
+       "what": "the previous chosen leader, the heretic"
+      }
+     ],
+     "sure": true,
+     "evidence": "utopia_ascension_l_english.yml:935-938: chosen_leader is the new Chosen; previous_chosen_leader is the former patron's Chosen who expires."
+    },
+    {
+     "case": 49,
+     "clusters": [
+      {
+       "members": [
+        "utopia.2682 chosen_leader.GetName"
+       ],
+       "what": "the newly chosen leader"
+      },
+      {
+       "members": [
+        "utopia.2682 previous_chosen_leader.GetName"
+       ],
+       "what": "the former chosen leader of the old patron, exiled and dead"
+      }
+     ],
+     "sure": true,
+     "evidence": "events/utopia_on_action_events.txt:3744-3759 saves previous_chosen_leader from a leader that is NOT is_same_value chosen_leader."
+    },
+    {
+     "case": 50,
+     "clusters": [
+      {
+       "members": [
+        "utopia.2682 chosen_leader.GetName"
+       ],
+       "what": "the newly chosen leader"
+      },
+      {
+       "members": [
+        "utopia.2682 previous_chosen_leader.GetName"
+       ],
+       "what": "the former chosen leader of the old patron, exiled and dead"
+      }
+     ],
+     "sure": true,
+     "evidence": "events/utopia_on_action_events.txt:3744-3759 saves previous_chosen_leader from a leader that is NOT is_same_value chosen_leader."
+    },
+    {
+     "case": 51,
+     "clusters": [
+      {
+       "members": [
+        "utopia.2682 chosen_leader.GetName"
+       ],
+       "what": "the newly chosen leader"
+      },
+      {
+       "members": [
+        "utopia.2682 previous_chosen_leader.GetName"
+       ],
+       "what": "the former chosen leader of the old patron, exiled and dead"
+      }
+     ],
+     "sure": true,
+     "evidence": "events/utopia_on_action_events.txt:3744-3759 saves previous_chosen_leader from a leader that is NOT is_same_value chosen_leader."
+    },
+    {
+     "case": 52,
+     "clusters": [
+      {
+       "members": [
+        "utopia.2682 chosen_leader.GetName"
+       ],
+       "what": "the newly chosen leader"
+      },
+      {
+       "members": [
+        "utopia.2682 previous_chosen_leader.GetName"
+       ],
+       "what": "the former chosen leader of the old patron, exiled and dead"
+      }
+     ],
+     "sure": true,
+     "evidence": "events/utopia_on_action_events.txt:3744-3759 saves previous_chosen_leader from a leader that is NOT is_same_value chosen_leader."
+    },
+    {
+     "case": 53,
+     "clusters": [
+      {
+       "members": [
+        "situation.1170 Target.GetName",
+        "situation.1170 target.GetName",
+        "situations:situation_stellarite_infested_star Target.GetName",
+        "situation.1125 Target.capital_scope.Solar_System.GetName"
+       ],
+       "what": "the target empire's capital star (named as its capital system)"
+      },
+      {
+       "members": [
+        "situation.1125 Target.GetName"
+       ],
+       "what": "the target empire itself (Target is the country in the espionage event, not the star)"
+      }
+     ],
+     "sure": true,
+     "evidence": "situation_events.txt:5559-5562 starts the situation with target = root.capital_star (1170 and the situation Target are that star); 1125 is an espionage operation whose Target is the country (localisation uses Target.GetAdj/GetSpeciesAdj, Target.capital_scope.Solar_System is its capital system)."
+    },
+    {
+     "case": 54,
+     "clusters": [
+      {
+       "members": [
+        "strange_worlds.105 Root.GetName",
+        "strange_worlds.110 Root.GetName",
+        "strange_worlds.115 Root.GetName",
+        "strange_worlds.120 Root.GetName",
+        "strange_worlds.120 This.GetName"
+       ],
+       "what": "the one planet the carrier event chain runs on"
+      }
+     ],
+     "sure": true,
+     "evidence": "events/strange_worlds_events.txt:1332-1392 chains 105->110->115->120 with carrier_event in the same planet scope, location = this."
+    },
+    {
+     "case": 55,
+     "clusters": [
+      {
+       "members": [
+        "situations:situation_planetary_revolt Target.GetName",
+        "unrest.4200 Root.Target.GetName",
+        "unrest.4200 Target.GetName",
+        "unrest.4200 target.GetName",
+        "unrest.4220 rebel_planet.GetName",
+        "unrest.4300 target.GetName",
+        "unrest.4000 Target.GetName",
+        "unrest.4000 target.GetName",
+        "unrest.4060 target.GetName",
+        "unrest.101 Root.Target.GetName",
+        "unrest.105 Root.Target.GetName",
+        "unrest.110 Root.Target.GetName",
+        "unrest.157 target.GetName",
+        "unrest.159 target.GetName"
+       ],
+       "what": "the revolting planet (the situation's target)"
+      }
+     ],
+     "sure": true,
+     "evidence": "These are situation events whose target is the revolt planet; rebel_planet is saved from it (common/scripted_effects/forceofwill_scripted_effects.txt:973-974, 00_scripted_effects.txt:5412-5416)."
+    },
+    {
+     "case": 56,
+     "clusters": [
+      {
+       "members": [
+        "unrest.4200 new_owner_empire.GetName",
+        "unrest.4060 From.GetName",
+        "unrest.4060 from.GetName"
+       ],
+       "what": "the foreign empire backing the revolt"
+      }
+     ],
+     "sure": true,
+     "evidence": "unrest_events.txt:1436-1441 country_event 4055 (Root = backer) fires situation_event 4060, so From = backer; new_owner_empire is saved as that joining backer (forceofwill_scripted_effects.txt:1243, 02_strategic_situations.txt:111)."
+    },
+    {
+     "case": 57,
+     "clusters": [
+      {
+       "members": [
+        "uplift.6000 From.GetName",
+        "uplift.6010 Root.GetName",
+        "uplift.7000 From.GetName",
+        "uplift.7205 Root.GetName",
+        "uplift.7210 Root.GetName",
+        "uplift.6000 from.GetName"
+       ],
+       "what": "the pre-sapient planet being uplifted"
+      }
+     ],
+     "sure": true,
+     "evidence": "events/uplifting_events.txt:11,183-215 (6000 From = planet, sets upl_ongoing_planet), 253/335-345 (6010 carrier root = planet), 363-407 (7199 'from = planet' fires 7000), 495-503 and 562-570 (7205/7210 location = root, any_owned_pop_group on the planet)."
+    },
+    {
+     "case": 58,
+     "clusters": [
+      {
+       "members": [
+        "marauder.501 raider_khanate.GetSpeciesName",
+        "marauder.504 From.GetSpeciesName",
+        "marauder.550 From.GetSpeciesName",
+        "marauder.620 From.GetSpeciesName",
+        "marauder.640 From.GetSpeciesName",
+        "marauder.665 From.GetSpeciesName"
+       ],
+       "what": "the Great Khan's (marauder) species"
+      },
+      {
+       "members": [
+        "marauder.550 Root.GetSpeciesName",
+        "marauder.551 Root.GetSpeciesName"
+       ],
+       "what": "the player's own species, addressed by the Khan"
+      }
+     ],
+     "sure": true,
+     "evidence": "events/marauder_events.txt:7317 (raider_khanate saved as the new khan country), 7474-7479 (503 root = awakened marauder fires 504 so From = khan), 214-221 and 8375 (550 fired with From = khan, trigger From awakened_marauders; Root = player), 8607 (551 fired from 550 option, Root = player), 9205/9389/9645 (620/640 fired from the khan's scope)."
+    },
+    {
+     "case": 59,
+     "clusters": [
+      {
+       "members": [
+        "marauder.501 raider_khanate.GetSpeciesNamePlural",
+        "marauder.550 From.GetSpeciesNamePlural",
+        "marauder.513 raider_khanate.GetSpeciesNamePlural",
+        "marauder.620 From.GetSpeciesNamePlural",
+        "marauder.660 From.GetSpeciesNamePlural",
+        "marauder.630 From.GetSpeciesNamePlural"
+       ],
+       "what": "the Great Khan's (marauder) species, plural"
+      },
+      {
+       "members": [
+        "marauder.550 Root.GetSpeciesNamePlural",
+        "marauder.551 Root.GetSpeciesNamePlural",
+        "marauder.553 Root.GetSpeciesNamePlural",
+        "marauder.554 Root.GetSpeciesNamePlural"
+       ],
+       "what": "the player's own species, plural"
+      }
+     ],
+     "sure": true,
+     "evidence": "events/marauder_events.txt:7317 (raider_khanate), 8375 (550 From = khan, Root = player), 8607/8670/8712 (551, 553, 554 fired down the chain from 550 with Root = player), 9230/9544/9645 (620/660/630 fired from the khan's scope)."
+    },
+    {
+     "case": 60,
+     "clusters": [
+      {
+       "members": [
+        "origin-intro:origin_doomsday Root.Capital.GetName",
+        "origin.61 Root.GetName",
+        "origin.65 Root.GetName",
+        "origin.70 Root.GetName",
+        "origin.75 Root.GetName",
+        "origin.76 Root.GetName",
+        "nomads.4710 From.GetName",
+        "origin.81 From.GetName",
+        "origin.91 From.GetName",
+        "origin.80 Root.GetName",
+        "origin.90 From.GetName",
+        "origin.91 from.GetName",
+        "origin.90 from.GetName"
+       ],
+       "what": "the doomed origin homeworld (capital)"
+      },
+      {
+       "members": [
+        "origin.85 Root.GetName"
+       ],
+       "what": "the newly colonized first planet after the home is lost"
+      }
+     ],
+     "sure": true,
+     "evidence": "events/origin_events_1.txt:2135-2147 (origin.60 dooms the capital_scope and chains 61-76-80 as carrier events on that planet), 2420 (4710 fired from 76, From = planet), 2562-2589 (81/90/91 fired from 80), 2685-2700 (origin.84 fires 85 on a newly colonized planet, a different planet)."
+    },
+    {
+     "case": 61,
+     "clusters": [
+      {
+       "members": [
+        "shroud.6050 exiled_system_border.GetName",
+        "special_projects:EXPLORE_BORDER_SYSTEM exiled_system_border.GetName",
+        "shroud.6200 exiled_system_border.GetName",
+        "special_projects:PSI_RADIATION_PROJECT exiled_system_border.GetName",
+        "event_chains:shroud_seal_construction_chain exiled_system_border.GetName",
+        "shroud.6505 exiled_system_border.GetName",
+        "shroud.6525 exiled_system_border.GetName",
+        "shroud.6550 exiled_system_border.GetName",
+        "shroud.6500 exiled_system_border.GetName",
+        "shroud.6510 exiled_system_border.GetName",
+        "shroud.6220 exiled_system_border.GetName",
+        "shroud.6205 exiled_system_border.GetName",
+        "shroud.6215 exiled_system_border.GetName"
+       ],
+       "what": "the exiled border (buffer) system"
+      },
+      {
+       "members": [
+        "shroud.6205 exiled_center_system.GetName",
+        "event_chains:the_psionic_war_chain exiled_center_system.GetName",
+        "shroud.6580 exiled_center_system.GetName",
+        "shroud.6110 This.System.GetName",
+        "shroud.6115 This.System.GetName",
+        "shroud.6120 This.System.GetName"
+       ],
+       "what": "the exiled center system (first contact location)"
+      },
+      {
+       "members": [
+        "origin-intro:origin_mindwardens capital_scope.System.GetName",
+        "shroud.6215 Root.home_planet.System.GetName"
+       ],
+       "what": "the player's own home system"
+      },
+      {
+       "members": [
+        "shroud.6825 This.Solar_System.GetName"
+       ],
+       "what": "the candidate system of the enclave fleet"
+      }
+     ],
+     "sure": false,
+     "evidence": "common/solar_system_initializers/shroud_initializers.txt:125 and 179 (exiled_system_border and exiled_center_system are saved as two different systems), events/origin_events_shadows_shroud.txt:490 (6110 location = exiled_center_system; 6115/6120 first-contact scope only inferred), 912 (6215 location = home_planet), 2949 (6825 fleet system)."
+    },
+    {
+     "case": 62,
+     "clusters": [
+      {
+       "members": [
+        "infernals.105 FromFromFrom.GetName",
+        "infernals.110 FromFromFrom.GetName",
+        "infernals.115 FromFromFrom.GetName",
+        "infernals.115 FromFromFromFrom.Target.solar_system.GetName"
+       ],
+       "what": "the red giant system being triangulated"
+      }
+     ],
+     "sure": false,
+     "evidence": "events/infernals_1_events.txt:1797-1835 (100 relays 105/110/115 via prev ship_event) and 1879-1937 (FromFromFromFrom.Target is the red giant target planet, whose solar_system should be FromFromFrom); common/special_projects/00_projects_infernals.txt:122; the scope chain is inferred."
+    },
+    {
+     "case": 63,
+     "clusters": [
+      {
+       "members": [
+        "toxoids.7006 questing_knight_1.GetName",
+        "toxoids.7007 questing_knight_1.GetName",
+        "toxoids.7008 questing_knight_1.GetName",
+        "toxoids.7009 questing_knight_1.GetName",
+        "toxoids.7010 questing_knight_1.GetFirstName",
+        "toxoids.7011 questing_knight_1.GetName",
+        "toxoids.7010 questing_knight_1.GetName"
+       ],
+       "what": "knight 1 (first created knight)"
+      },
+      {
+       "members": [
+        "toxoids.7055 questing_knight_X.GetName",
+        "toxoids.7060 questing_knight_X.GetName",
+        "toxoids.7065 questing_knight_X.GetName",
+        "toxoids.7255 questing_knight_8.GetFirstName",
+        "toxoids.7255 questing_knight_8.GetName",
+        "toxoids.7260 questing_knight_8.GetName",
+        "toxoids.7295 questing_knight_8.GetFirstName",
+        "toxoids.7295 questing_knight_8.GetName"
+       ],
+       "what": "knight X, later re-saved as knight 8"
+      },
+      {
+       "members": [
+        "toxoids.7080 questing_knight_2.GetName",
+        "toxoids.7085 questing_knight_2.GetName"
+       ],
+       "what": "knight 2 (the squire)"
+      },
+      {
+       "members": [
+        "toxoids.7110 questing_knight_10.GetFirstName",
+        "toxoids.7130 questing_knight_10.GetFirstName",
+        "toxoids.7110 questing_knight_10.GetName",
+        "toxoids.7115 questing_knight_10.GetName",
+        "toxoids.7120 questing_knight_10.GetName"
+       ],
+       "what": "knight 10"
+      },
+      {
+       "members": [
+        "toxoids.7145 questing_knight_6.GetFirstName",
+        "toxoids.7160 questing_knight_6.GetFirstName",
+        "toxoids.7165 questing_knight_6.GetFirstName",
+        "toxoids.7145 questing_knight_6.GetName",
+        "toxoids.7150 questing_knight_6.GetName",
+        "toxoids.7155 questing_knight_6.GetName",
+        "toxoids.7156 questing_knight_6.GetName",
+        "toxoids.7157 questing_knight_6.GetName",
+        "toxoids.7158 questing_knight_6.GetName",
+        "toxoids.7159 questing_knight_6.GetName",
+        "toxoids.7160 questing_knight_6.GetName",
+        "toxoids.7164 questing_knight_6.GetName",
+        "toxoids.7165 questing_knight_6.GetName"
+       ],
+       "what": "knight 6"
+      },
+      {
+       "members": [
+        "toxoids.7195 questing_knight_15.GetFirstName",
+        "toxoids.7200 questing_knight_15.GetFirstName",
+        "toxoids.7205 questing_knight_15.GetFirstName",
+        "toxoids.7215 questing_knight_15.GetFirstName",
+        "toxoids.7210 questing_knight_15.GetFirstName",
+        "toxoids.7195 questing_knight_15.GetName",
+        "toxoids.7200 questing_knight_15.GetName",
+        "toxoids.7215 questing_knight_15.GetName",
+        "toxoids.7220 questing_knight_15.GetName",
+        "toxoids.7225 questing_knight_15.GetName",
+        "toxoids.7210 questing_knight_15.GetName"
+       ],
+       "what": "knight 15"
+      }
+     ],
+     "sure": true,
+     "evidence": "events/toxoids_events.txt:653,663,1154-1156,1458,1663-1664,2124-2126 (each knight is a separately created leader with its own event target) and 2368-2375 (7250 re-saves questing_knight_X as questing_knight_8, so X and 8 are one person)."
+    },
+    {
+     "case": 64,
+     "clusters": [
+      {
+       "members": [
+        "toxoids.7300 questing_knight_8.GetFirstName",
+        "toxoids.7300 questing_knight_8.GetName"
+       ],
+       "what": "the returned knight (knight 8, same person as knight X)"
+      }
+     ],
+     "sure": true,
+     "evidence": "events/toxoids_events.txt:2368-2370 (questing_knight_8 is the saved questing_knight_X leader); one target only."
+    },
+    {
+     "case": 65,
+     "clusters": [
+      {
+       "members": [
+        "toxoids.7025 questing_knight_A.GetFirstName",
+        "toxoids.7030 questing_knight_A.GetFirstName",
+        "toxoids.7035 questing_knight_A.GetFirstName",
+        "toxoids.7040 questing_knight_A.GetFirstName",
+        "toxoids.7025 questing_knight_A.GetName",
+        "toxoids.7040 questing_knight_A.GetName"
+       ],
+       "what": "the first knight (knight A)"
+      }
+     ],
+     "sure": true,
+     "evidence": "events/toxoids_events.txt:949 (questing_knight_A saved once; all members use the same target)."
+    },
+    {
+     "case": 66,
+     "clusters": [
+      {
+       "members": [
+        "toxoids.7025 questing_knight_B.GetFirstName",
+        "toxoids.7030 questing_knight_B.GetFirstName",
+        "toxoids.7035 questing_knight_B.GetFirstName",
+        "toxoids.7040 questing_knight_B.GetFirstName",
+        "toxoids.7025 questing_knight_B.GetName",
+        "toxoids.7030 questing_knight_B.GetName",
+        "toxoids.7035 questing_knight_B.GetName",
+        "toxoids.7040 questing_knight_B.GetName"
+       ],
+       "what": "the second knight (knight B)"
+      }
+     ],
+     "sure": true,
+     "evidence": "events/toxoids_events.txt:958 (questing_knight_B saved once; all members use the same target)."
+    },
+    {
+     "case": 67,
+     "clusters": [
+      {
+       "members": [
+        "toxoids.7080 questing_knight_4.GetFirstName",
+        "toxoids.7085 questing_knight_4.GetFirstName",
+        "toxoids.7090 questing_knight_4.GetFirstName",
+        "toxoids.7080 questing_knight_4.GetName",
+        "toxoids.7085 questing_knight_4.GetName",
+        "toxoids.7090 questing_knight_4.GetName",
+        "toxoids.7095 questing_knight_4.GetName"
+       ],
+       "what": "the champion (knight 4)"
+      }
+     ],
+     "sure": true,
+     "evidence": "events/toxoids_events.txt:1298 (questing_knight_4 saved once; all members use the same target)."
+    },
+    {
+     "case": 68,
+     "sure": false,
+     "evidence": "Black Needle base planet: origin_events_grand_archive.txt:2981-3000, 3175, 4263-4266 and projects 04_projects_grand_archive.txt:389-500 (location=yes). Smeegibb settlement planet (flag smeegibb_shelter): origin_events_grand_archive.txt:3734, 4205-4208, 4513 (chart piece 3 project enabled there); the digsite planet is in the hidden_treasure_system (grand_archive_initializers.txt:88); 8290 is fired with From = a random owned colony (grand_archive_events.txt:6290-6375), so it may match one of the 5015 candidates but cannot be determined.",
+     "clusters": [
+      {
+       "members": [
+        "grand_archive.8100 From.GetName",
+        "special_projects:BLACK_NEEDLE_BASE_HACK FromFrom.GetName",
+        "grand_archive.8105 FromFrom.GetName",
+        "grand_archive.8110 FromFromFrom.GetName",
+        "grand_archive.8125 FromFromFromFrom.GetName",
+        "special_projects:BLACK_NEEDLE_BASE_BOMBARD This.GetName",
+        "grand_archive.8103 FromFrom.GetName",
+        "special_projects:BLACK_NEEDLE_BASE_BOMBARD_REINFORCEMENTS_KILLED This.GetName",
+        "special_projects:BLACK_NEEDLE_BASE_DEPLOY_ARMIES FromFrom.GetName",
+        "grand_archive.8245 black_needle_base.GetName"
+       ],
+       "what": "the Black Needle base planet"
+      },
+      {
+       "members": [
+        "grand_archive.8200 FROM.GetName",
+        "grand_archive.8210 from.GetName",
+        "grand_archive.8241 smeegibb_shelter.GetName",
+        "special_projects:TREASURE_HUNTERS_CHART_PIECE_3_PROJECT this.GetName",
+        "grand_archive.8270 from.GetName"
+       ],
+       "what": "the Smeegibb shelter (settlement) planet"
+      },
+      {
+       "members": [
+        "archaeological_site_types:smeegibb_digsite fromfrom.planet.GetName"
+       ],
+       "what": "the Smeegibb dig-site planet in the first hidden system"
+      },
+      {
+       "members": [
+        "grand_archive.8090 fromfrom.GetName"
+       ],
+       "what": "the Grand Archive's star system (opening exhibition), not a story planet"
+      },
+      {
+       "members": [
+        "grand_archive.5015 event_target:treasure_planet_candidate_1.GetName"
+       ],
+       "what": "first candidate: one of the player's own colonies"
+      },
+      {
+       "members": [
+        "grand_archive.5015 event_target:treasure_planet_candidate_2.GetName"
+       ],
+       "what": "second candidate colony"
+      },
+      {
+       "members": [
+        "grand_archive.5015 event_target:treasure_planet_candidate_3.GetName"
+       ],
+       "what": "third candidate colony"
+      },
+      {
+       "members": [
+        "grand_archive.5015 event_target:treasure_planet_candidate_4.GetName"
+       ],
+       "what": "fourth candidate colony"
+      },
+      {
+       "members": [
+        "grand_archive.8290 from.GetName"
+       ],
+       "what": "the selected treasure planet (one of the candidates or the trove planet)"
+      }
+     ]
+    },
+    {
+     "case": 69,
+     "sure": false,
+     "evidence": "01_start_of_game_effects.txt:5100-5128 saves maker, taken, creators and unplugged homeworld planets as separate targets; origin_unplugged_machine_legacy_core_planet is set at unplugged_initializers.txt:619; the pre-FTL planet is in unplugged_events.txt:271 (unplugged.100); stage events use From/FromFrom from the anomaly or archaeology site (unplugged_events.txt:383-850, 846-1230, 1388, 2030 fromfrom = site planet). 3205/3206/3250/3255 fromfrom are empires, not planets (loc comments); 2005's fromfrom is inferred.",
+     "clusters": [
+      {
+       "members": [
+        "archaeological_site_types:pre_ftl_remains_site From.Planet.GetName",
+        "unplugged.3300 From.Planet.GetName",
+        "unplugged.3315 from.planet.GetName"
+       ],
+       "what": "the pre-FTL planet (Ruined Cradle)"
+      },
+      {
+       "members": [
+        "anomalies:MACHINE_LEGACY_MAKERS_UNPLUGGED_CAT from.GetName",
+        "unplugged.2005 fromfrom.GetName",
+        "unplugged.2010 from.planet.GetName",
+        "unplugged.2022 from.planet.GetName",
+        "unplugged.2030 fromfrom.planet.GetName",
+        "unplugged.2037 origin_unplugged_maker_planet.GetName",
+        "unplugged.2038 origin_unplugged_maker_planet.GetName",
+        "anomalies:MACHINE_LEGACY_MAKERS_CAT from.GetName",
+        "unplugged.2006 from.GetName"
+       ],
+       "what": "the Makers factory planet"
+      },
+      {
+       "members": [
+        "unplugged.2036 origin_unplugged_taken_planet.GetName",
+        "special_projects:MACHINE_LEGACY_TAKEN_UNPLUGGED from.GetName",
+        "unplugged.2100 fromfrom.GetName",
+        "unplugged.2110 from.planet.GetName",
+        "unplugged.2115 from.planet.GetName",
+        "unplugged.2125 from.planet.GetName",
+        "unplugged.2121 from.planet.GetName",
+        "anomalies:MACHINE_LEGACY_TAKEN_CAT root.GetName",
+        "unplugged.2037 origin_unplugged_taken_planet.GetName",
+        "unplugged.2038 origin_unplugged_taken_planet.GetName"
+       ],
+       "what": "the Taken (medieval cyborg) planet"
+      },
+      {
+       "members": [
+        "special_projects:MACHINE_LEGACY_CREATORS_UNPLUGGED fromfrom.GetName",
+        "unplugged.2200 fromfrom.GetName",
+        "archaeological_site_types:machine_legacy_creators_site from.planet.GetName",
+        "unplugged.2210 from.planet.GetName",
+        "unplugged.2215 from.planet.GetName",
+        "unplugged.2205 origin_unplugged_creators_planet.GetName",
+        "anomalies:MACHINE_LEGACY_CREATORS_CAT fromfrom.GetName"
+       ],
+       "what": "the Creators desert planet with the monitoring station"
+      },
+      {
+       "members": [
+        "archaeological_site_types:machine_legacy_unplugged_site from.planet.GetName",
+        "unplugged.2325 from.planet.GetName"
+       ],
+       "what": "the player's species homeworld (Unplugged site)"
+      },
+      {
+       "members": [
+        "unplugged.2401 origin_unplugged_machine_legacy_core_planet.GetName",
+        "unplugged.2420 origin_unplugged_machine_legacy_core_planet.GetName",
+        "unplugged.2430 origin_unplugged_machine_legacy_core_planet.GetName",
+        "unplugged.2435 origin_unplugged_machine_legacy_core_planet.GetName",
+        "unplugged.2440 origin_unplugged_machine_legacy_core_planet.GetName",
+        "unplugged.2445 origin_unplugged_machine_legacy_core_planet.GetName",
+        "unplugged.2425 origin_unplugged_machine_legacy_core_planet.GetName",
+        "unplugged.2402 origin_unplugged_machine_legacy_core_planet.GetName",
+        "unplugged.2403 origin_unplugged_machine_legacy_core_planet.GetName"
+       ],
+       "what": "the Machine Nexus core planet"
+      },
+      {
+       "members": [
+        "unplugged.3206 fromfrom.GetName"
+       ],
+       "what": "another empire (not a planet)"
+      },
+      {
+       "members": [
+        "unplugged.3205 fromfrom.GetName"
+       ],
+       "what": "the pre-FTL country (not a planet)"
+      },
+      {
+       "members": [
+        "unplugged.3250 fromfrom.GetName"
+       ],
+       "what": "a contacted machine empire (not a planet)"
+      },
+      {
+       "members": [
+        "unplugged.3255 fromfrom.GetName"
+       ],
+       "what": "another contacted machine empire (not a planet)"
+      }
+     ]
+    },
+    {
+     "case": 70,
+     "sure": true,
+     "evidence": "owner/root/target are the player's own empire in these country/situation events (unplugged_events.txt:2608, 2666, 2829, 2918 target = root), while creator_species is a separately created random species saved at unplugged_events.txt:2352-2360.",
+     "clusters": [
+      {
+       "members": [
+        "unplugged.2010 owner.GetSpeciesNamePlural",
+        "unplugged.3005 owner.GetSpeciesNamePlural",
+        "unplugged.3010 owner.GetSpeciesNamePlural",
+        "unplugged.3105 target.GetSpeciesNamePlural",
+        "unplugged.3107 target.GetSpeciesNamePlural",
+        "unplugged.3090 owner.GetSpeciesNamePlural",
+        "unplugged.3115 target.GetSpeciesNamePlural",
+        "unplugged.3116 target.GetSpeciesNamePlural",
+        "unplugged.3117 target.GetSpeciesNamePlural",
+        "unplugged.3110 target.GetSpeciesNamePlural",
+        "unplugged.3112 target.GetSpeciesNamePlural",
+        "unplugged.3000 root.GetSpeciesNamePlural",
+        "unplugged.3100 root.GetSpeciesNamePlural",
+        "unplugged.2445 root.GetSpeciesNamePlural",
+        "unplugged.3206 root.GetSpeciesNamePlural",
+        "unplugged.3205 root.GetSpeciesNamePlural",
+        "unplugged.3250 root.GetSpeciesNamePlural",
+        "unplugged.4005 root.GetSpeciesNamePlural"
+       ],
+       "what": "the player's own species"
+      },
+      {
+       "members": [
+        "unplugged.2445 creator_species.GetNamePlural"
+       ],
+       "what": "the extinct Creator species"
+      }
+     ]
+    },
+    {
+     "case": 71,
+     "sure": true,
+     "evidence": "paragon_events_4.txt:2307 and 2407 are leader_events in the same renowned leader story; Root is the leader in both.",
+     "clusters": [
+      {
+       "members": [
+        "paragon.40410 Root.GetFirstName",
+        "paragon.40410 Root.GetName",
+        "paragon.40420 Root.GetName"
+       ],
+       "what": "the renowned leader (Gia Zumon)"
+      }
+     ]
+    },
+    {
+     "case": 72,
+     "sure": true,
+     "evidence": "paragon_events_4.txt:1870 and 1984 are leader_events of one story; Root is the leader.",
+     "clusters": [
+      {
+       "members": [
+        "paragon.40110 Root.GetFirstName",
+        "paragon.40120 Root.GetFirstName",
+        "paragon.40110 Root.GetName",
+        "paragon.40120 Root.GetName"
+       ],
+       "what": "the renowned leader (Lysator Syng)"
+      }
+     ]
+    },
+    {
+     "case": 73,
+     "sure": true,
+     "evidence": "paragon_events_4.txt:3619 saves planet_governed for the leader in 41520; both keys are the same event target.",
+     "clusters": [
+      {
+       "members": [
+        "paragon.41520 event_target:planet_governed.GetName",
+        "paragon.41520 planet_governed.GetName"
+       ],
+       "what": "the planet the leader governs"
+      }
+     ]
+    },
+    {
+     "case": 74,
+     "sure": true,
+     "evidence": "paragon_events_4.txt:3283 and 3309 are leader_events of one story; Root is the leader.",
+     "clusters": [
+      {
+       "members": [
+        "paragon.41210 Root.GetName",
+        "paragon.41220 Root.GetFirstName",
+        "paragon.41220 Root.GetName"
+       ],
+       "what": "the renowned leader (Vas the Gilded)"
+      }
+     ]
+    },
+    {
+     "case": 75,
+     "sure": true,
+     "evidence": "paragon_events_4.txt:2892 and 2988 are leader_events of one story; Root is the leader.",
+     "clusters": [
+      {
+       "members": [
+        "paragon.40910 Root.GetName",
+        "paragon.40920 Root.GetFirstName",
+        "paragon.40920 Root.GetName"
+       ],
+       "what": "the renowned leader (Xondar)"
+      }
+     ]
+    },
+    {
+     "case": 76,
+     "clusters": [
+      {
+       "members": [
+        "astral_rift.2225 astral_rift_dimensional_dump_leader_loc.GetName",
+        "astral_rift.2225 event_target:astral_rift_dimensional_dump_leader_loc.GetName"
+       ],
+       "what": "the newly created rescued alien leader"
+      },
+      {
+       "members": [
+        "astral_rift.2220 Leader.GetName"
+       ],
+       "what": "the scientist leader killed on the explorer ship (failure branch)"
+      }
+     ],
+     "sure": true,
+     "evidence": "astral_rifts_2_events.txt:773/820 saves the created leader as the loc target in 2225, while 2220 (line 716-735, reached via on_roll_failed at 603, not via 2215->2225) kills the ship's existing scientist."
+    },
+    {
+     "case": 77,
+     "clusters": [
+      {
+       "members": [
+        "astral_rift.2790 This.GetName",
+        "astral_rift.2790 this.GetName"
+       ],
+       "what": "the leader who brokered the agreement"
+      }
+     ],
+     "sure": true,
+     "evidence": "astral_rifts_2_events.txt:3926-3935 fires 2790 as a leader_event on fleet.leader, so This is that leader; the two keys are the same scope."
+    },
+    {
+     "case": 78,
+     "clusters": [
+      {
+       "members": [
+        "enclave.5005 Root.GetName",
+        "enclave.5010 Root.GetName",
+        "enclave.5025 Root.GetName",
+        "enclave.5030 Root.GetName",
+        "enclave.5035 Root.GetName"
+       ],
+       "what": "the Lucid-drug colony planet"
+      },
+      {
+       "members": [
+        "enclave.5055 Root.GetName"
+       ],
+       "what": "the science ship lost to the Shroud (not a planet)"
+      },
+      {
+       "members": [
+        "enclave.5075 Root.GetName",
+        "enclave.5076 Root.GetName",
+        "enclave.5077 Root.GetName",
+        "enclave.5080 Root.GetName",
+        "enclave.5081 Root.GetName",
+        "enclave.5082 Root.GetName"
+       ],
+       "what": "the rogue shaman colony planet"
+      },
+      {
+       "members": [
+        "enclave.5106 Root.GetName",
+        "enclave.5110 Root.GetName",
+        "enclave.5115 Root.GetName"
+       ],
+       "what": "the Reformers colony planet"
+      },
+      {
+       "members": [
+        "enclave.5195 Root.GetName"
+       ],
+       "what": "the Hero Redivivus capital planet"
+      },
+      {
+       "members": [
+        "enclave.5500 shattered_frontier_planet.GetName",
+        "special_projects:SHATTERED_FRONTIER_ANOMALY shattered_frontier_planet.GetName",
+        "enclave.5504 root.GetName",
+        "enclave.5510 root.GetName",
+        "enclave.5551 shattered_frontier_planet.GetName",
+        "enclave.5540 shattered_frontier_planet.GetName",
+        "enclave.5516 shattered_frontier_planet.GetName",
+        "enclave.5526 shattered_frontier_planet.GetName",
+        "enclave.5520 shattered_frontier_planet.GetName",
+        "enclave.5531 shattered_frontier_planet.GetName",
+        "enclave.5506 root.GetName",
+        "enclave.5501 root.GetName",
+        "enclave.5502 root.GetName",
+        "enclave.5503 root.GetName"
+       ],
+       "what": "the Shattered Frontier anomaly colony planet"
+      },
+      {
+       "members": [
+        "enclave.5520 root.GetName",
+        "enclave.5531 root.GetName"
+       ],
+       "what": "Root of country events (the empire), not the planet"
+      }
+     ],
+     "sure": false,
+     "evidence": "overlord_enclaves_events.txt:10361 saves shattered_frontier_planet and 5501-5510 are carrier events on it (Root = that planet); each other divination (5000, 5050, 5070, 5105, 5190) picks its own planet/ship; 5520/5531 are country events (11207, 11413) so Root is the country, which I did not verify in their text."
+    },
+    {
+     "case": 79,
+     "clusters": [
+      {
+       "members": [
+        "ancrel.11015 Root.System.GetName",
+        "ancrel.11020 From.System.GetName",
+        "ancrel.11020 eldritch_location.GetName",
+        "ancrel.11035 eldritch_location.GetName",
+        "ancrel.11025 eldritch_location.GetName"
+       ],
+       "what": "the dig site's star system"
+      }
+     ],
+     "sure": true,
+     "evidence": "ancient_relics_arcsite_events_2.txt:7797-7799 saves from.solar_system as eldritch_location in 11015 and fires 11020 from the same fleet, so Root.System and From.System are the same system."
+    },
+    {
+     "case": 80,
+     "clusters": [
+      {
+       "members": [
+        "action.94 From.GetStarName",
+        "action.94 Root.Fleet.GetStarName"
+       ],
+       "what": "the star system of the discovery"
+      }
+     ],
+     "sure": true,
+     "evidence": "on_action_events_1.txt:8010/8029 fire action.94 with from = the planet/object holding the resource, found by the ship at that location; the ship is in the same system as From."
+    },
+    {
+     "case": 81,
+     "clusters": [
+      {
+       "members": [
+        "situation.1050 Target.Solar_System.GetName",
+        "situation.1065 Target.Solar_System.GetName",
+        "situation.1080 Target.Solar_System.GetName",
+        "situation.1100 Target.Solar_System.GetName"
+       ],
+       "what": "the system of the celebration's target planet"
+      },
+      {
+       "members": [
+        "situation.1120 dead_stellarite.solar_system.GetName",
+        "situation.1120 dead_stellarite.system.GetName"
+       ],
+       "what": "the system where the Stellar Devourer died"
+      }
+     ],
+     "sure": true,
+     "evidence": "situation_events.txt:5339-5353 sets dead_stellarite from a random system with star flag stellarite_slain (the kill site), while 1050/1065/1080/1100 use the situation Target (the parade planet's system); the two dead_stellarite keys are the same object."
+    },
+    {
+     "case": 82,
+     "clusters": [
+      {
+       "members": [
+        "special_projects:BREACHING_SHROUD_PROJECT Root.Capital.GetName",
+        "utopia.3100 Root.Capital.GetName",
+        "utopia.3020 Root.Capital.GetName",
+        "utopia.3021 Root.Capital.GetName",
+        "special_projects:FORM_COVENANT_PROJECT Root.Capital.GetName",
+        "utopia.3320 former_capital.GetName"
+       ],
+       "what": "the player's capital"
+      },
+      {
+       "members": [
+        "utopia.3401 From.Capital.GetName"
+       ],
+       "what": "the capital of the other empire that crowned the Chosen One"
+      },
+      {
+       "members": [
+        "utopia.3336 planet_target.GetName",
+        "utopia.3343 planet_target.GetName"
+       ],
+       "what": "a random owned planet that loses pops"
+      },
+      {
+       "members": [
+        "utopia.3337 planet_target.GetName",
+        "utopia.3337 shrouded_planet.GetName"
+       ],
+       "what": "the planet turned into a Shrouded world"
+      },
+      {
+       "members": [
+        "utopia.3346 devolved_species_planet.GetName"
+       ],
+       "what": "the planet whose pops devolve"
+      }
+     ],
+     "sure": false,
+     "evidence": "utopia_shroud_events.txt:7659/7669 saves planet_target and shrouded_planet in the same scope; shroud_shadows_scripted_effects.txt:2478 saves capital_scope as former_capital; 3401 is fired to other countries (8778) so From is the crowning empire; capital identity across routes and 3336 vs 3343 being one cluster are inferred."
+    },
+    {
+     "case": 83,
+     "clusters": [
+      {
+       "members": [
+        "utopia.3190 leader_1.GetName",
+        "utopia.2681 leader_1.GetName"
+       ],
+       "what": "first Chosen One candidate (the ruler)"
+      },
+      {
+       "members": [
+        "utopia.3190 leader_2.GetName",
+        "utopia.2681 leader_2.GetName"
+       ],
+       "what": "second candidate"
+      },
+      {
+       "members": [
+        "utopia.3190 leader_3.GetName",
+        "utopia.2681 leader_3.GetName"
+       ],
+       "what": "third candidate"
+      },
+      {
+       "members": [
+        "utopia.3190 leader_4.GetName",
+        "utopia.2681 leader_4.GetName"
+       ],
+       "what": "fourth candidate"
+      },
+      {
+       "members": [
+        "utopia.3331 leader_target.GetName",
+        "utopia.3332 leader_target.GetName"
+       ],
+       "what": "a random leader sacrificed or targeted"
+      },
+      {
+       "members": [
+        "utopia.3335 devoured_leader.GetName"
+       ],
+       "what": "the devoured leader"
+      }
+     ],
+     "sure": false,
+     "evidence": "utopia_shroud_events.txt:4494-4590 and utopia_on_action_events.txt:3570-3630 pick leader_1..4 with the same logic (distinct slots per event); 7119/7196 and 7472 save separate random leaders in alternative branches, whose sameness I did not trace."
+    },
+    {
+     "case": 84,
+     "clusters": [
+      {
+       "members": [
+        "utopia.3191 chosen_leader.GetName",
+        "utopia.3192 chosen_leader.GetName",
+        "utopia.3193 chosen_leader.GetName",
+        "utopia.2682 chosen_leader.GetName"
+       ],
+       "what": "the Chosen One"
+      },
+      {
+       "members": [
+        "utopia.3350 lavish_leader.GetName"
+       ],
+       "what": "the leader of the lavish event"
+      },
+      {
+       "members": [
+        "utopia.3302 leader_to_kill.GetName"
+       ],
+       "what": "the leader to be killed"
+      },
+      {
+       "members": [
+        "utopia.2682 chosen_leader_lost_patron.GetName"
+       ],
+       "what": "the leader who lost their patron"
+      },
+      {
+       "members": [
+        "utopia.2682 previous_chosen_leader.GetName"
+       ],
+       "what": "the previous Chosen One"
+      }
+     ],
+     "sure": false,
+     "evidence": "utopia_on_action_events.txt:3662-3689 saves chosen_leader from leader_1..4, 3743-3758 saves lost_patron (not the same as chosen_leader) and previous_chosen_leader separately; lavish_leader (shroud_events:8583) and leader_to_kill (5726) are separate random picks."
+    },
+    {
+     "case": 85,
+     "clusters": [
+      {
+       "members": [
+        "war_in_heaven.4 From.GetName",
+        "war_in_heaven.7 From.GetName",
+        "war_in_heaven.4 from.GetName"
+       ],
+       "what": "the rival awakened empire (the other elder empire in the war)"
+      },
+      {
+       "members": [
+        "war_in_heaven.19 From.GetName",
+        "war_in_heaven.20 From.GetName",
+        "war_in_heaven.21 From.GetName",
+        "war_in_heaven.22 From.GetName"
+       ],
+       "what": "the Non-Aligned League leader empire"
+      }
+     ],
+     "sure": true,
+     "evidence": "events/war_in_heaven_events.txt:341-357 fires .4/.7 from the awakened empire's scope (desc uses From.GetSpeciesName as the rival of FirstSleeper); :1586/:1597 fire .19/.22 from the league leader, and .20/.21 are fired from event .15 (:1721,:1861) whose From is that same leader, so these are a different empire."
+    },
+    {
+     "case": 86,
+     "clusters": [
+      {
+       "members": [
+        "ancrel.1 From.Planet.GetName",
+        "ancrel.4 From.Planet.GetName"
+       ],
+       "what": "first Zroni planet (intro site, digsite_1 created on it)"
+      },
+      {
+       "members": [
+        "ancrel.5 From.Planet.GetName"
+       ],
+       "what": "second Zroni digsite planet"
+      },
+      {
+       "members": [
+        "archaeological_site_types:zroni_digsite_3 From.Planet.GetName"
+       ],
+       "what": "third Zroni digsite planet (temple)"
+      },
+      {
+       "members": [
+        "ancrel.9 From.Planet.GetName"
+       ],
+       "what": "fourth Zroni digsite planet"
+      },
+      {
+       "members": [
+        "ancrel.11 From.Planet.GetName",
+        "archaeological_site_types:zroni_digsite_5 From.GetName",
+        "archaeological_site_types:zroni_digsite_5 From.Planet.GetName"
+       ],
+       "what": "fifth Zroni digsite planet (core world)"
+      }
+     ],
+     "sure": true,
+     "evidence": "events/ancient_relics_arcsite_events_1.txt:94 creates digsite_1 on the intro planet (ancrel.1/.4 share it), while common/scripted_effects/00_scripted_effects.txt:7851-7907 spawns each later digsite in a different system/planet; the digsite_5 desc (localisation ancient_relics_events_l_english.yml:202) uses From.Planet.GetName and From.GetName for the same site planet, as ancrel.11 does."
     }
    ]
   },
   {
-   "case": 69,
-   "sure": false,
-   "evidence": "01_start_of_game_effects.txt:5100-5128 saves maker, taken, creators and unplugged homeworld planets as separate targets; origin_unplugged_machine_legacy_core_planet is set at unplugged_initializers.txt:619; the pre-FTL planet is in unplugged_events.txt:271 (unplugged.100); stage events use From/FromFrom from the anomaly or archaeology site (unplugged_events.txt:383-850, 846-1230, 1388, 2030 fromfrom = site planet). 3205/3206/3250/3255 fromfrom are empires, not planets (loc comments); 2005's fromfrom is inferred.",
-   "clusters": [
+   "answers": [
     {
-     "members": [
-      "archaeological_site_types:pre_ftl_remains_site From.Planet.GetName",
-      "unplugged.3300 From.Planet.GetName",
-      "unplugged.3315 from.planet.GetName"
+     "case": 200,
+     "clusters": [
+      {
+       "members": [
+        "special_projects:BREACHING_SHROUD_PROJECT Root.Capital.GetName",
+        "special_projects:FORM_COVENANT_PROJECT Root.Capital.GetName",
+        "utopia.3020 Root.Capital.GetName",
+        "utopia.3021 Root.Capital.GetName",
+        "utopia.3100 Root.Capital.GetName",
+        "utopia.3320 former_capital.GetName"
+       ],
+       "what": "the player's own capital planet (former_capital is capital_scope of the same country)"
+      },
+      {
+       "members": [
+        "utopia.3401 From.Capital.GetName"
+       ],
+       "what": "capital of another empire (From is the country that crowned its Chosen One)"
+      },
+      {
+       "members": [
+        "utopia.3336 planet_target.GetName"
+       ],
+       "what": "random owned planet with pop>400 eaten in 3336"
+      },
+      {
+       "members": [
+        "utopia.3337 planet_target.GetName",
+        "utopia.3337 shrouded_planet.GetName"
+       ],
+       "what": "planet turned into a shrouded planet (both targets saved on same planet)"
+      },
+      {
+       "members": [
+        "utopia.3343 planet_target.GetName"
+       ],
+       "what": "random owned planet with pop>100 in 3343"
+      },
+      {
+       "members": [
+        "utopia.3346 devolved_species_planet.GetName"
+       ],
+       "what": "owned planet with 800+ psionic pops"
+      }
      ],
-     "what": "the pre-FTL planet (Ruined Cradle)"
+     "sure": true,
+     "evidence": "events/utopia_shroud_events.txt:7540,7659-7669,8168,8408 (each event saves its own planet_target), shroud_shadows_scripted_effects.txt:2478 (capital_scope saved as former_capital), utopia_shroud_events.txt:8778 (3401 fired by another country's From)."
     },
     {
-     "members": [
-      "anomalies:MACHINE_LEGACY_MAKERS_UNPLUGGED_CAT from.GetName",
-      "unplugged.2005 fromfrom.GetName",
-      "unplugged.2010 from.planet.GetName",
-      "unplugged.2022 from.planet.GetName",
-      "unplugged.2030 fromfrom.planet.GetName",
-      "unplugged.2037 origin_unplugged_maker_planet.GetName",
-      "unplugged.2038 origin_unplugged_maker_planet.GetName",
-      "anomalies:MACHINE_LEGACY_MAKERS_CAT from.GetName",
-      "unplugged.2006 from.GetName"
+     "case": 201,
+     "clusters": [
+      {
+       "members": [
+        "utopia.2681 leader_1.GetName"
+       ],
+       "what": "first covenant candidate (ruler if suitable)"
+      },
+      {
+       "members": [
+        "utopia.2681 leader_2.GetName"
+       ],
+       "what": "second covenant candidate"
+      },
+      {
+       "members": [
+        "utopia.2681 leader_3.GetName"
+       ],
+       "what": "third covenant candidate"
+      },
+      {
+       "members": [
+        "utopia.2681 leader_4.GetName"
+       ],
+       "what": "fourth covenant candidate"
+      },
+      {
+       "members": [
+        "utopia.3190 leader_1.GetName"
+       ],
+       "what": "first shroud-diplomacy candidate (ruler if suitable)"
+      },
+      {
+       "members": [
+        "utopia.3190 leader_2.GetName"
+       ],
+       "what": "second shroud-diplomacy candidate"
+      },
+      {
+       "members": [
+        "utopia.3190 leader_3.GetName"
+       ],
+       "what": "third shroud-diplomacy candidate"
+      },
+      {
+       "members": [
+        "utopia.3190 leader_4.GetName"
+       ],
+       "what": "fourth shroud-diplomacy candidate"
+      },
+      {
+       "members": [
+        "utopia.3331 leader_target.GetName"
+       ],
+       "what": "leader targeted in 3331"
+      },
+      {
+       "members": [
+        "utopia.3332 leader_target.GetName"
+       ],
+       "what": "leader targeted in 3332"
+      },
+      {
+       "members": [
+        "utopia.3335 devoured_leader.GetName"
+       ],
+       "what": "leader devoured in 3335"
+      }
      ],
-     "what": "the Makers factory planet"
+     "sure": false,
+     "evidence": "events/utopia_on_action_events.txt:3570-3655 and utopia_shroud_events.txt:4494-4593 recompute leader_1..4 independently in each event (both start with the ruler, so leader_1 could coincide), and 7119/7196/8331 save leader_target afresh per event."
     },
     {
-     "members": [
-      "unplugged.2036 origin_unplugged_taken_planet.GetName",
-      "special_projects:MACHINE_LEGACY_TAKEN_UNPLUGGED from.GetName",
-      "unplugged.2100 fromfrom.GetName",
-      "unplugged.2110 from.planet.GetName",
-      "unplugged.2115 from.planet.GetName",
-      "unplugged.2125 from.planet.GetName",
-      "unplugged.2121 from.planet.GetName",
-      "anomalies:MACHINE_LEGACY_TAKEN_CAT root.GetName",
-      "unplugged.2037 origin_unplugged_taken_planet.GetName",
-      "unplugged.2038 origin_unplugged_taken_planet.GetName"
+     "case": 202,
+     "clusters": [
+      {
+       "members": [
+        "utopia.2682 chosen_leader.GetName"
+       ],
+       "what": "covenant chosen leader picked in 2681"
+      },
+      {
+       "members": [
+        "utopia.2682 chosen_leader_lost_patron.GetName"
+       ],
+       "what": "other leader with both chosen traits"
+      },
+      {
+       "members": [
+        "utopia.2682 previous_chosen_leader.GetName"
+       ],
+       "what": "previous patron-chosen leader, exiled"
+      },
+      {
+       "members": [
+        "utopia.3191 chosen_leader.GetName",
+        "utopia.3192 chosen_leader.GetName",
+        "utopia.3193 chosen_leader.GetName"
+       ],
+       "what": "leader picked in shroud-diplomacy event 3190 (alternative outcomes)"
+      },
+      {
+       "members": [
+        "utopia.3302 leader_to_kill.GetName"
+       ],
+       "what": "leader with chosen/psionic trait to be killed"
+      },
+      {
+       "members": [
+        "utopia.3350 lavish_leader.GetName"
+       ],
+       "what": "random psionic leader"
+      }
      ],
-     "what": "the Taken (medieval cyborg) planet"
+     "sure": false,
+     "evidence": "events/utopia_on_action_events.txt:3662-3689,3747-3758 (lost_patron and previous exclude chosen_leader) and utopia_shroud_events.txt:4634-4909 (3190 saves its own chosen_leader); the covenant and shroud-diplomacy chosen leaders may be the same person but are not guaranteed."
     },
     {
-     "members": [
-      "special_projects:MACHINE_LEGACY_CREATORS_UNPLUGGED fromfrom.GetName",
-      "unplugged.2200 fromfrom.GetName",
-      "archaeological_site_types:machine_legacy_creators_site from.planet.GetName",
-      "unplugged.2210 from.planet.GetName",
-      "unplugged.2215 from.planet.GetName",
-      "unplugged.2205 origin_unplugged_creators_planet.GetName",
-      "anomalies:MACHINE_LEGACY_CREATORS_CAT fromfrom.GetName"
+     "case": 203,
+     "clusters": [
+      {
+       "members": [
+        "grand_archive.8100 From.GetName",
+        "grand_archive.8103 FromFrom.GetName",
+        "grand_archive.8105 FromFrom.GetName",
+        "grand_archive.8110 FromFromFrom.GetName",
+        "grand_archive.8125 FromFromFromFrom.GetName",
+        "grand_archive.8245 black_needle_base.GetName",
+        "special_projects:BLACK_NEEDLE_BASE_BOMBARD This.GetName",
+        "special_projects:BLACK_NEEDLE_BASE_BOMBARD_REINFORCEMENTS_KILLED This.GetName",
+        "special_projects:BLACK_NEEDLE_BASE_DEPLOY_ARMIES FromFrom.GetName",
+        "special_projects:BLACK_NEEDLE_BASE_HACK FromFrom.GetName"
+       ],
+       "what": "the Black Needle Base planet (d_black_needle_base deposit)"
+      },
+      {
+       "members": [
+        "grand_archive.8200 FROM.GetName",
+        "grand_archive.8210 from.GetName",
+        "grand_archive.8241 smeegibb_shelter.GetName",
+        "grand_archive.8270 from.GetName",
+        "special_projects:TREASURE_HUNTERS_CHART_PIECE_3_PROJECT this.GetName"
+       ],
+       "what": "Smeegibb's shelter planet"
+      },
+      {
+       "members": [
+        "archaeological_site_types:smeegibb_digsite fromfrom.planet.GetName"
+       ],
+       "what": "the Smeegibb dig-site planet (smeegibb_arc_site, hidden system)"
+      },
+      {
+       "members": [
+        "grand_archive.8090 fromfrom.GetName"
+       ],
+       "what": "the Grand Archive's system"
+      },
+      {
+       "members": [
+        "grand_archive.8290 from.GetName"
+       ],
+       "what": "selected treasure planet (one of the treasure candidates, or a trove planet)"
+      },
+      {
+       "members": [
+        "grand_archive.5015 event_target:treasure_planet_candidate_1.GetName"
+       ],
+       "what": "treasure candidate 1"
+      },
+      {
+       "members": [
+        "grand_archive.5015 event_target:treasure_planet_candidate_2.GetName"
+       ],
+       "what": "treasure candidate 2"
+      },
+      {
+       "members": [
+        "grand_archive.5015 event_target:treasure_planet_candidate_3.GetName"
+       ],
+       "what": "treasure candidate 3"
+      },
+      {
+       "members": [
+        "grand_archive.5015 event_target:treasure_planet_candidate_4.GetName"
+       ],
+       "what": "treasure candidate 4"
+      }
      ],
-     "what": "the Creators desert planet with the monitoring station"
+     "sure": false,
+     "evidence": "origin_events_grand_archive.txt:3097-3199,4266 (Black Needle Base planet by d_black_needle_base), 3730,3871,4184,4525 and 04_projects_grand_archive.txt:536 (shelter planet), 3890-3905 (arc site is a separate planet), grand_archive_events.txt:6290-6373,6659 (candidates and 8290's from); 8210's from and 8290's identity are uncertain."
     },
     {
-     "members": [
-      "archaeological_site_types:machine_legacy_unplugged_site from.planet.GetName",
-      "unplugged.2325 from.planet.GetName"
+     "case": 204,
+     "clusters": [
+      {
+       "members": [
+        "infernals.105 FromFromFrom.GetName",
+        "infernals.110 FromFromFrom.GetName",
+        "infernals.115 FromFromFrom.GetName",
+        "infernals.115 FromFromFromFrom.Target.solar_system.GetName"
+       ],
+       "what": "the red giant triangulation system (project location and situation target)"
+      }
      ],
-     "what": "the player's species homeworld (Unplugged site)"
+     "sure": false,
+     "evidence": "events/infernals_1_events.txt:1769-1778 enables the project at red_giant_triangulation_planet, 1855-1870 comments FromFromFrom = special project and FromFromFromFrom = situation, 1916-1930 uses FromFromFromFrom.Target; all three triangulation events share one project/planet but it is unverified that FromFromFrom.GetName resolves to the system name."
     },
     {
-     "members": [
-      "unplugged.2401 origin_unplugged_machine_legacy_core_planet.GetName",
-      "unplugged.2420 origin_unplugged_machine_legacy_core_planet.GetName",
-      "unplugged.2430 origin_unplugged_machine_legacy_core_planet.GetName",
-      "unplugged.2435 origin_unplugged_machine_legacy_core_planet.GetName",
-      "unplugged.2440 origin_unplugged_machine_legacy_core_planet.GetName",
-      "unplugged.2445 origin_unplugged_machine_legacy_core_planet.GetName",
-      "unplugged.2425 origin_unplugged_machine_legacy_core_planet.GetName",
-      "unplugged.2402 origin_unplugged_machine_legacy_core_planet.GetName",
-      "unplugged.2403 origin_unplugged_machine_legacy_core_planet.GetName"
+     "case": 205,
+     "clusters": [
+      {
+       "members": [
+        "espionage.1082 insidious_plot_spymaster.GetName"
+       ],
+       "what": "spymaster of the receiving empire's network on the plotting country"
+      },
+      {
+       "members": [
+        "operation.3001 Root.SpyNetwork.leader.GetName",
+        "operation.3001 root.spynetwork.leader.GetName"
+       ],
+       "what": "spymaster of the smear-campaign operation's own network"
+      }
      ],
-     "what": "the Machine Nexus core planet"
+     "sure": false,
+     "evidence": "events/nemesis_espionage_events.txt:2614 saves the leader of root's own spynetwork on the plot country, while events/nemesis_operations_events_1.txt:1873 is the operation owner's spynetwork leader; they sit in different empires' networks. The two keys of operation.3001 are one object."
     },
     {
-     "members": [
-      "unplugged.3206 fromfrom.GetName"
+     "case": 206,
+     "clusters": [
+      {
+       "members": [
+        "espionage.1070 from.GetName",
+        "operation.3010 from.GetName",
+        "operation.3011 from.GetName",
+        "operation.3012 from.GetName"
+       ],
+       "what": "the inciting empire that ran the smear campaign"
+      }
      ],
-     "what": "another empire (not a planet)"
+     "sure": true,
+     "evidence": "events/nemesis_operations_events_1.txt:2155-2157 and 2187 fire espionage.1070 and operation.3010-3012 from the same operation, and the comments at nemesis_espionage_events.txt:1632 and nemesis_operations_events_1.txt:2187 say 'from = inciting country' for both."
     },
     {
-     "members": [
-      "unplugged.3205 fromfrom.GetName"
+     "case": 207,
+     "clusters": [
+      {
+       "members": [
+        "preftl_espionage.1110 prelude_to_war_planet.GetName",
+        "preftl_espionage.1115 prelude_to_war_planet.GetName",
+        "preftl_espionage.1120 From.From.GetName",
+        "preftl_espionage.1120 From.from.GetName",
+        "special_projects:AVERT_PRIMITIVE_WAR_PROJECT prelude_to_war_planet.GetName"
+       ],
+       "what": "the primitive capital (prelude to war planet)"
+      },
+      {
+       "members": [
+        "preftl_espionage.1110 From.GetName"
+       ],
+       "what": "the firing scope of 1110 (probably the player empire; the game's own localisation bug)"
+      }
      ],
-     "what": "the pre-FTL country (not a planet)"
+     "sure": false,
+     "evidence": "first_contact_dlc_espionage_events.txt:584 saves the planet and :615 enables the project at it with location = this, so 1120's FromFrom is that planet (:658 location = FROMFROM, loc uses From.From.Owner species). 1110 is fired by country_event from 1100's root at :589, so its From is not the planet."
     },
     {
-     "members": [
-      "unplugged.3250 fromfrom.GetName"
+     "case": 208,
+     "clusters": [
+      {
+       "members": [
+        "distar.2006 From.From.From.GetName",
+        "distar.2006 From.From.GetName"
+       ],
+       "what": "the planet where the alien weapons were found"
+      }
      ],
-     "what": "a contacted machine empire (not a planet)"
+     "sure": true,
+     "evidence": "distant_stars_events_2.txt:3405+ has location = fromfromfrom and the localisation only uses [From.From.From.GetName], whose text also matches the From.From.GetName key as a substring; the project at 00_projects_distant_stars.txt:1220 fires it from the 2005 planet."
     },
     {
-     "members": [
-      "unplugged.3255 fromfrom.GetName"
+     "case": 209,
+     "clusters": [
+      {
+       "members": [
+        "ancrel.107 From.Planet.GetName"
+       ],
+       "what": "the anomaly planet holding the abandoned alien outpost"
+      },
+      {
+       "members": [
+        "ancrel.107 arc_site_planet.GetName"
+       ],
+       "what": "another planet in the system with the it_was_aliens archaeological site (the invasion target)"
+      }
      ],
-     "what": "another contacted machine empire (not a planet)"
+     "sure": false,
+     "evidence": "ancient_relics_arcsite_events_1.txt:1062-1075 saves arc_site_planet as a random system planet with the aliens site, and the ancrel.107.aliens1/2 text (ancient_relics_events_l_english.yml:189-190) names it as a separate planet from From.Planet; the script does not exclude the same planet."
+    },
+    {
+     "case": 210,
+     "clusters": [
+      {
+       "members": [
+        "event_chains:contract_prisoner_disposal_chain from.GetName"
+       ],
+       "what": "the contract issuer empire"
+      },
+      {
+       "members": [
+        "event_chains:contract_prisoner_disposal_chain fromfrom.GetName"
+       ],
+       "what": "the contract location (pickup system)"
+      }
+     ],
+     "sure": true,
+     "evidence": "localisation/english/nomads_1_l_english.yml:4255 uses 'criminals from [fromfrom.GetName]' (the location) and 'planet owned by [from.GetName]' (the issuer); common/missions/missions/02_contracts.txt:2570 has location = yes, so fromfrom is the location, not an empire."
+    },
+    {
+     "case": 211,
+     "clusters": [
+      {
+       "members": [
+        "progress.3 Root.GetName",
+        "progress.3 planet.GetName"
+       ],
+       "what": "the first-colony planet"
+      }
+     ],
+     "sure": true,
+     "evidence": "events/progress_events.txt:401 is a carrier_event whose Root is the planet (is_planet_class check); loc progress.3.desc_lith uses [planet.GetName] where desc_01 uses [Root.GetName], and no event target named planet is saved in this event."
+    },
+    {
+     "case": 212,
+     "clusters": [
+      {
+       "members": [
+        "crisis.20400 apostate_site_planet.GetName",
+        "crisis.20400 fromfrom.GetName",
+        "special_projects:THE_SYNTH_QUEENS_INVESTIGATION_PARAGON apostate_site_planet.GetName"
+       ],
+       "what": "the apostate site planet"
+      },
+      {
+       "members": [
+        "crisis.20100 fromfrom.GetName"
+       ],
+       "what": "history site 1 planet"
+      },
+      {
+       "members": [
+        "crisis.20200 fromfrom.GetName"
+       ],
+       "what": "history site 2 planet"
+      },
+      {
+       "members": [
+        "crisis.20300 fromfrom.GetName"
+       ],
+       "what": "history site 3 planet"
+      },
+      {
+       "members": [
+        "crisis.20500 fromfrom.GetName"
+       ],
+       "what": "history site 4 planet"
+      },
+      {
+       "members": [
+        "crisis.20600 fromfrom.GetName"
+       ],
+       "what": "the empty history site planet"
+      }
+     ],
+     "sure": false,
+     "evidence": "common/scripted_effects/02_machine_age_effects.txt:1490-1630 flags each site on a different planet (site_1..4, empty); events/machine_age_crisis_events.txt:14032/14050 saves apostate_site_planet, and the paragon project (04_projects_machine_age.txt:342) is enabled at that planet; it is unclear whether the apostate planet could coincide with the site_1 planet, so they are kept apart."
+    },
+    {
+     "case": 213,
+     "clusters": [
+      {
+       "members": [
+        "enclave.5005 Root.GetName",
+        "enclave.5010 Root.GetName",
+        "enclave.5025 Root.GetName",
+        "enclave.5030 Root.GetName",
+        "enclave.5035 Root.GetName"
+       ],
+       "what": "the too-lucid colony planet"
+      },
+      {
+       "members": [
+        "enclave.5055 Root.GetName"
+       ],
+       "what": "the science ship lost to the Shroud (not a planet)"
+      },
+      {
+       "members": [
+        "enclave.5075 Root.GetName",
+        "enclave.5076 Root.GetName",
+        "enclave.5077 Root.GetName",
+        "enclave.5080 Root.GetName",
+        "enclave.5081 Root.GetName",
+        "enclave.5082 Root.GetName"
+       ],
+       "what": "the rogue shaman colony planet"
+      },
+      {
+       "members": [
+        "enclave.5106 Root.GetName",
+        "enclave.5110 Root.GetName",
+        "enclave.5115 Root.GetName"
+       ],
+       "what": "the Reformers' (schism) colony planet"
+      },
+      {
+       "members": [
+        "enclave.5195 Root.GetName"
+       ],
+       "what": "the homeworld where the hero returns"
+      },
+      {
+       "members": [
+        "enclave.5501 root.GetName",
+        "enclave.5502 root.GetName",
+        "enclave.5503 root.GetName",
+        "enclave.5504 root.GetName",
+        "enclave.5505 root.GetName",
+        "enclave.5506 root.GetName",
+        "enclave.5510 root.GetName"
+       ],
+       "what": "the shattered frontier planet"
+      },
+      {
+       "members": [
+        "enclave.5520 root.GetName",
+        "enclave.5531 root.GetName",
+        "enclave.5540 root.GetName"
+       ],
+       "what": "the player's own empire (country_event Root, not a planet)"
+      }
+     ],
+     "sure": true,
+     "evidence": "overlord_enclaves_events.txt: 8118-8125 (5005 chain, carrier_event chaining on one planet), 8414 (ship_event 5055), 8624/8666-8872 (shaman chain), 8914-9192 (schism chain), 10178-10218 (5195 on homeworld), 10293-10360 with 00_projects_overlord.txt:381-427 (event_scope planet_event, shattered_frontier_planet), 11190/11392/11593 (country_event, loc 'the [root.GetName]' = empire); each divination situation picks its own planet."
+    },
+    {
+     "case": 214,
+     "clusters": [
+      {
+       "members": [
+        "toxoids.7055 questing_knight_X.GetName",
+        "toxoids.7060 questing_knight_X.GetName",
+        "toxoids.7065 questing_knight_X.GetName",
+        "toxoids.7255 questing_knight_8.GetFirstName",
+        "toxoids.7255 questing_knight_8.GetName",
+        "toxoids.7260 questing_knight_8.GetName",
+        "toxoids.7295 questing_knight_8.GetFirstName",
+        "toxoids.7295 questing_knight_8.GetName",
+        "toxoids.7300 questing_knight_8.GetFirstName",
+        "toxoids.7300 questing_knight_8.GetName"
+       ],
+       "what": "the Holy Visitor knight leader"
+      }
+     ],
+     "sure": true,
+     "evidence": "events/toxoids_events.txt:1153-1156 creates and saves questing_knight_X once; :2368-2369 saves questing_knight_8 from that same global target; neither name is saved again elsewhere."
+    },
+    {
+     "case": 215,
+     "clusters": [
+      {
+       "members": [
+        "shroud.6205 Root.home_planet.System.GetName",
+        "shroud.6210 Root.home_planet.System.GetName",
+        "shroud.6215 Root.home_planet.System.GetName"
+       ],
+       "what": "the Mindwarden empire's home system"
+      }
+     ],
+     "sure": true,
+     "evidence": "All three are country_events (events/origin_events_shadows_shroud.txt:789,834,912) whose Root is the same country, so Root.home_planet.System is one system."
+    },
+    {
+     "case": 216,
+     "clusters": [
+      {
+       "members": [
+        "origin.1205 Leader.GetName"
+       ],
+       "what": "scientist of the ex-gravitas dig (site 1200-1215)"
+      },
+      {
+       "members": [
+        "origin.1225 Leader.GetName",
+        "origin.1230 Leader.GetName",
+        "origin.1235 Leader.GetName"
+       ],
+       "what": "scientist of the something-waiting dig (site 1220-1235)"
+      },
+      {
+       "members": [
+        "origin.1265 Leader.GetName"
+       ],
+       "what": "scientist of the 1250-1265 dig"
+      },
+      {
+       "members": [
+        "origin.1270 Leader.GetName",
+        "origin.1285 Leader.GetName"
+       ],
+       "what": "scientist of the 1270-1285 dig"
+      },
+      {
+       "members": [
+        "origin.1295 Leader.GetName"
+       ],
+       "what": "scientist of the 1290-1297 dig"
+      },
+      {
+       "members": [
+        "origin.1305 Leader.GetName"
+       ],
+       "what": "scientist of the tyrant's remorse dig"
+      }
+     ],
+     "sure": false,
+     "evidence": "Each is a fleet_event of a different archaeological site (common/archaeological_site_types/03_federations_arc_sites.txt:100-391), Leader is whichever scientist's ship digs it, and stages of one site may even use different ships, so the sites are kept apart."
+    },
+    {
+     "case": 217,
+     "clusters": [
+      {
+       "members": [
+        "anomalies:STORMS_PREC_WM_ONE From.Planet.GetName",
+        "cstorms.105 From.Planet.GetName",
+        "cstorms.110 From.Planet.GetName",
+        "cstorms.130 From.Planet.GetName"
+       ],
+       "what": "the ancient storm shelter planet (anomaly planet)"
+      },
+      {
+       "members": [
+        "archaeological_site_types:site_weathermanipulators_CoordinatesA_Residential_Planet From.Planet.GetName",
+        "cstorms.140 From.Planet.GetName",
+        "cstorms.150 From.Planet.GetName"
+       ],
+       "what": "the Coordinates A digsite planet"
+      },
+      {
+       "members": [
+        "cstorms.181 From.Planet.GetName"
+       ],
+       "what": "the storm formation digsite planet"
+      },
+      {
+       "members": [
+        "cstorms.190 From.Planet.GetName"
+       ],
+       "what": "the last storm shelter planet"
+      }
+     ],
+     "sure": true,
+     "evidence": "Each cluster is one archaeological site (10_cosmic_storms_arc_sites.txt:72-114, 124-157, 251-289, 299-334); the sites sit on different planets (precursor_events_cosmic_storms.txt:145 storm shelter, 1234 storm formation, 1604 last shelter via cstorms.185 random_system)."
+    },
+    {
+     "case": 218,
+     "clusters": [
+      {
+       "members": [
+        "operation.5025 from.target.GetName",
+        "operation.5025 toxic_field_country.GetName",
+        "operation.5026 toxic_field_country.GetName",
+        "operation.5027 toxic_field_country.GetName"
+       ],
+       "what": "the target empire of the toxic field operation"
+      }
+     ],
+     "sure": true,
+     "evidence": "events/nemesis_operations_events_1.txt:3934-3936 saves from.target as toxic_field_country, and 5026/5027 (3997, 4021) reuse that target."
+    },
+    {
+     "case": 219,
+     "clusters": [
+      {
+       "members": [
+        "ancrel.1 From.Planet.GetName",
+        "ancrel.4 From.Planet.GetName"
+       ],
+       "what": "Zroni digsite 1 planet"
+      },
+      {
+       "members": [
+        "ancrel.5 From.Planet.GetName"
+       ],
+       "what": "Zroni digsite 2 planet"
+      },
+      {
+       "members": [
+        "archaeological_site_types:zroni_digsite_3 From.Planet.GetName"
+       ],
+       "what": "Zroni digsite 3 planet"
+      },
+      {
+       "members": [
+        "ancrel.9 From.Planet.GetName"
+       ],
+       "what": "Zroni digsite 4 planet"
+      },
+      {
+       "members": [
+        "ancrel.11 From.Planet.GetName",
+        "archaeological_site_types:zroni_digsite_5 From.GetName",
+        "archaeological_site_types:zroni_digsite_5 From.Planet.GetName"
+       ],
+       "what": "Zroni digsite 5 planet"
+      }
+     ],
+     "sure": false,
+     "evidence": "Each digsite is created on a new planet by zroni_digsite_spawn_effect (00_scripted_effects.txt:7851; ancrel.1 creates digsite_1 at ancient_relics_arcsite_events_1.txt:94) and the site-to-event mapping is in 01_precursor_arc_sites.txt:31-204; the From.GetName vs From.Planet.GetName merge for digsite_5 rests on its description text, so it is less certain."
+    },
+    {
+     "case": 220,
+     "clusters": [
+      {
+       "members": [
+        "grand_archive.2405 this.GetName",
+        "grand_archive.2425 this.GetName"
+       ],
+       "what": "the player's empire (Root country)"
+      }
+     ],
+     "sure": true,
+     "evidence": "common/inline_scripts/grand_archive/voidworm_crisis_random_events.txt:23 and :75 both fire the events via owner = { country_event }, so This is the same owner country."
+    },
+    {
+     "case": 221,
+     "clusters": [
+      {
+       "members": [
+        "first_contact.250 This.ContactCountry.GetName",
+        "first_contact.260 This.ContactCountry.GetName",
+        "first_contact.285 This.ContactCountry.GetName",
+        "first_contact.290 This.ContactCountry.GetName",
+        "first_contact.295 This.ContactCountry.GetName"
+       ],
+       "what": "the contacted other empire of this first contact"
+      }
+     ],
+     "sure": true,
+     "evidence": "All are first_contact_events staged in common/first_contact/00_first_contact.txt:1200-1416; ContactCountry is the single contact country of the one first contact."
+    },
+    {
+     "case": 222,
+     "clusters": [
+      {
+       "members": [
+        "first_contact.250 This.ContactCountry.GetName",
+        "first_contact.270 This.ContactCountry.GetName",
+        "first_contact.285 This.ContactCountry.GetName",
+        "first_contact.290 This.ContactCountry.GetName",
+        "first_contact.295 This.ContactCountry.GetName",
+        "first_contact.320 This.ContactCountry.GetName",
+        "first_contact.321 This.ContactCountry.GetName",
+        "first_contact.330 This.ContactCountry.GetName"
+       ],
+       "what": "the contacted other empire of this first contact"
+      }
+     ],
+     "sure": true,
+     "evidence": "Same first-contact stage chain (00_first_contact.txt:1262-1532); all events use This.ContactCountry of one first contact, so one country."
+    },
+    {
+     "case": 223,
+     "clusters": [
+      {
+       "members": [
+        "first_contact.280 This.ContactCountry.GetName",
+        "first_contact.320 This.ContactCountry.GetName",
+        "first_contact.321 This.ContactCountry.GetName",
+        "first_contact.330 This.ContactCountry.GetName"
+       ],
+       "what": "the contacted other empire of this first contact"
+      }
+     ],
+     "sure": true,
+     "evidence": "first_contact_events.txt:3551,4064,4560,4632 are stages of the same first contact (00_first_contact.txt:1316-1532) sharing one ContactCountry."
+    },
+    {
+     "case": 224,
+     "clusters": [
+      {
+       "members": [
+        "origin.7321 from.GetName",
+        "origin.7328 from.GetName"
+       ],
+       "what": "the player's seeded/newly colonized planet"
+      },
+      {
+       "members": [
+        "origin.7710 from.GetName"
+       ],
+       "what": "the planet with the invasive xenoflora project, owned by another empire"
+      }
+     ],
+     "sure": false,
+     "evidence": "origin_events_5.txt:753 fires 7321 from the planet colonized after the seed pods opened; 7328 (:968) triggers on that seeded planet's modifier but its From in on_colonization_started is unconfirmed; 7710 (00_projects_plantoids.txt:78) is fired only to a different owner of the WEEDS_ARMY_PROJECT planet."
+    },
+    {
+     "case": 225,
+     "clusters": [
+      {
+       "members": [
+        "colony.185 From.GetName",
+        "colony.185 Target.GetName",
+        "planet_destruction.610 From.GetName",
+        "situations:situation_terravore_consume_planet Target.GetName"
+       ],
+       "what": "the planet being consumed by the terravore situation"
+      }
+     ],
+     "sure": true,
+     "evidence": "The situation targets the planet (02_special_decisions.txt:1802), colony.185 uses Target and its tooltip uses From for that same planet (colony_events_1.txt:4551, loc 1237), and planet_destruction.605/610 are fired from the planet in that event's immediate (colony_events_1.txt:4578, planet_destruction_events.txt:1674)."
+    },
+    {
+     "case": 226,
+     "clusters": [
+      {
+       "members": [
+        "war_in_heaven.4 From.GetName",
+        "war_in_heaven.4 from.GetName",
+        "war_in_heaven.7 From.GetName"
+       ],
+       "what": "the second awakened empire (opponent of FirstSleeper)"
+      },
+      {
+       "members": [
+        "war_in_heaven.19 From.GetName",
+        "war_in_heaven.20 From.GetName",
+        "war_in_heaven.21 From.GetName",
+        "war_in_heaven.22 From.GetName"
+       ],
+       "what": "the Non-Aligned League leader empire"
+      }
+     ],
+     "sure": true,
+     "evidence": "Events 4/7 are fired from war_in_heaven.3 (root declares war on FirstSleeper) at war_in_heaven_events.txt:341-350, while 19/22 are fired by league leader's event 13 (1586-1597) and 20/21 by event 15 back to that same leader (1721, 1861, desc loc: 'accepted by the From')."
+    },
+    {
+     "case": 227,
+     "clusters": [
+      {
+       "members": [
+        "nomads.4710 From.GetName",
+        "origin-intro:origin_doomsday Root.Capital.GetName",
+        "origin.61 Root.GetName",
+        "origin.65 Root.GetName",
+        "origin.70 Root.GetName",
+        "origin.75 Root.GetName",
+        "origin.76 Root.GetName",
+        "origin.80 Root.GetName",
+        "origin.81 From.GetName",
+        "origin.90 From.GetName",
+        "origin.90 from.GetName",
+        "origin.91 From.GetName",
+        "origin.91 from.GetName"
+       ],
+       "what": "the doomed original homeworld (Doomsday planet)"
+      },
+      {
+       "members": [
+        "origin.85 Root.GetName"
+       ],
+       "what": "the first newly colonized planet after the homeworld is lost"
+      }
+     ],
+     "sure": true,
+     "evidence": "origin_events_1.txt:2147-2404 chain the carrier events on the capital planet, 81/90/91 get scopes from=planet (2571, 2907-2928), nomads.4710 is fired from that planet's scope (2420) and its text says it burns behind us, whereas origin.85 fires from origin.84 on a newly colonized planet (2689-2700, loc 3050 'other than Root.Owner.Capital')."
+    },
+    {
+     "case": 228,
+     "clusters": [
+      {
+       "members": [
+        "astral_rift.691 From.GetName",
+        "astral_rift.696 From.GetName"
+       ],
+       "what": "the rescued tower leader (original and its clone, same person)"
+      }
+     ],
+     "sure": true,
+     "evidence": "astral_rifts_0_events.txt:2717 sends the exiled tower citizen as From to 691; option b clone_leader (2756) copies that leader with flag tower_rift_leader, and 695 (2777-2792) passes the flagged clone as From to 696, which describes the same person who joined from the Rift; the clone copies the original's name."
+    },
+    {
+     "case": 229,
+     "clusters": [
+      {
+       "members": [
+        "anomaly.4038 Root.GetLeaderName"
+       ],
+       "what": "leader of the ship that completed the star-power special project"
+      },
+      {
+       "members": [
+        "anomaly.4040 Root.GetLeaderName"
+       ],
+       "what": "leader of the ship that surveyed the Sins of a Sun anomaly"
+      }
+     ],
+     "sure": false,
+     "evidence": "4038 is fired from a special project (00_projects_3.txt:112) on its own ship, 4040 is a separate anomaly outcome (02_anomaly_categories.txt:195) with Root being the surveying ship, and nothing ties the two ships to each other."
+    },
+    {
+     "case": 230,
+     "clusters": [
+      {
+       "members": [
+        "federations2.6 Root.Leader.GetName",
+        "federations2.7 Root.Leader.GetName"
+       ],
+       "what": "leader of the dig ship firing the gatekeeper outcome (alternative branches)"
+      },
+      {
+       "members": [
+        "federations2.4 Root.Leader.GetName"
+       ],
+       "what": "leader of the ship at the earlier dig stage (possibly a different ship)"
+      }
+     ],
+     "sure": false,
+     "evidence": "events/federations_events_2.txt:281-298 fires 2.6/2.7 with fleet_event from the same ship in 2.5, but 2.4 (line 222) is a separate earlier site stage whose ship/leader may differ."
+    },
+    {
+     "case": 231,
+     "clusters": [
+      {
+       "members": [
+        "distar.6 From.GetStarName",
+        "special_projects:SUPERFLARE_PROJECT From.GetStarName"
+       ],
+       "what": "the star of the flare system"
+      }
+     ],
+     "sure": true,
+     "evidence": "common/solar_system_initializers/distant_stars_initializers.txt:1790 and 1819 put the DISTAR_FLARE_CAT anomaly planet and the superflare_planet moon in the same system."
+    },
+    {
+     "case": 232,
+     "clusters": [
+      {
+       "members": [
+        "first_contact.5080 Leader.GetName",
+        "first_contact.5085 Leader.GetName",
+        "first_contact.5090 Leader.GetName",
+        "first_contact.5095 Leader.GetName"
+       ],
+       "what": "the first contact's leader"
+      }
+     ],
+     "sure": true,
+     "evidence": "common/first_contact/00_first_contact.txt:764 and 2476 chain the trial stage events 5080 to 5085 and on, all within one first contact scope whose Leader is the same."
+    },
+    {
+     "case": 233,
+     "clusters": [
+      {
+       "members": [
+        "origin.3210 From.GetName"
+       ],
+       "what": "the attacking empire that took the capital"
+      },
+      {
+       "members": [
+        "origin.3265 From.GetName"
+       ],
+       "what": "the bombarded former capital planet"
+      }
+     ],
+     "sure": true,
+     "evidence": "common/on_actions/00_on_actions.txt:906-908 gives From as the attack leader country for 3210, while events/on_action_events_1.txt:7349 fires 3265 from the planet and its desc (localisation/english/overlord_l_english.yml:53) says '[From.GetName] has fallen ... our former capital'."
+    },
+    {
+     "case": 234,
+     "clusters": [
+      {
+       "members": [
+        "archaeological_site_types:site_georadiation_terraforming from.Planet.GetName",
+        "event_chains:georadiation_terraforming_chain from.Planet.GetName",
+        "extreme_frontiers.1500 from.Planet.GetName",
+        "extreme_frontiers.1505 from.Planet.GetName",
+        "extreme_frontiers.1510 from.Planet.GetName",
+        "special_projects:GEORADIATION_SIGNAL_1_PROJECT from.Planet.GetName",
+        "special_projects:GEORADIATION_SIGNAL_2_PROJECT from.Planet.GetName"
+       ],
+       "what": "the original georadiation dig-site planet"
+      }
+     ],
+     "sure": true,
+     "evidence": "events/extreme_frontiers_events.txt:4613 flags from.planet as georadiation_original_planet, and the project and chain texts (extreme_frontiers_l_english.yml:553-569) call from.Planet the device's planet, while the project location is another planet (scripted_effects/extreme_frontiers_scripted_effects.txt:349)."
+    },
+    {
+     "case": 235,
+     "clusters": [
+      {
+       "members": [
+        "anomaly.6915 Solar_System.GetName",
+        "special_projects:CRACK_THE_EGG Solar_System.GetName"
+       ],
+       "what": "the system of the egg anomaly planet"
+      }
+     ],
+     "sure": true,
+     "evidence": "anomaly.6905 enables CRACK_THE_EGG with location = from (events/anomaly_events_4.txt:3534), and the project fires anomaly.6915 on the same ship at the same system (00_projects_3.txt:1605-1620)."
+    },
+    {
+     "case": 236,
+     "clusters": [
+      {
+       "members": [
+        "anomaly.4055 From.From.GetName",
+        "anomaly.4055 From.GetName",
+        "anomaly.4075 From.GetName",
+        "anomaly.4076 From.From.GetName",
+        "anomaly.4077 From.From.GetName",
+        "anomaly.4120 From.GetName",
+        "anomaly.4140 From.GetName",
+        "anomaly.4141 From.From.From.GetName",
+        "anomaly_failure.4136 From.From.From.GetName"
+       ],
+       "what": "the anomaly planet"
+      }
+     ],
+     "sure": true,
+     "evidence": "The category fires 4055, 4075, 4120 and 4140 with From = the anomaly planet (02_anomaly_categories.txt:247-274). 4075 fires 4076/4077 from the ship, so From.From is the planet (anomaly_events_3.txt:2365). 4140 enables the project, which fires 4141 and failure 4136, and their text says the documents were found on that planet (00_projects_3.txt:391,416)."
+    },
+    {
+     "case": 237,
+     "clusters": [
+      {
+       "members": [
+        "situation.1125 Target.capital_scope.Solar_System.GetName",
+        "situation.1170 Target.GetName",
+        "situation.1170 target.GetName",
+        "situations:situation_stellarite_infested_star Target.GetName"
+       ],
+       "what": "the victim's capital star and system"
+      },
+      {
+       "members": [
+        "situation.1125 Target.GetName"
+       ],
+       "what": "the targeted empire (country)"
+      }
+     ],
+     "sure": true,
+     "evidence": "The situation starts with target = root.capital_star (situation_events.txt:5561), and the 1170 text calls the target 'our capital star' (situations_l_english.yml:868). In the espionage event 1125, Target is the target country, as shown by target.capital_star and Target.GetSpeciesAdj (situation_events.txt:5387-5415)."
+    },
+    {
+     "case": 238,
+     "clusters": [
+      {
+       "members": [
+        "anomaly.3035 From.GetName",
+        "anomaly.3060 From.GetName",
+        "anomaly.3135 From.GetName"
+       ],
+       "what": "the desert anomaly planet"
+      }
+     ],
+     "sure": true,
+     "evidence": "GEN_DESERT_CAT fires 3035, 3135 and 3060 directly as anomaly events on the ship, so From is the anomaly planet (01_anomaly_categories.txt:993-996)."
+    },
+    {
+     "case": 239,
+     "clusters": [
+      {
+       "members": [
+        "anomaly.110 From.GetName",
+        "anomaly.3130 From.GetName",
+        "anomaly.85 From.GetName",
+        "anomaly.90 From.GetName"
+       ],
+       "what": "the lush anomaly planet"
+      }
+     ],
+     "sure": true,
+     "evidence": "HBL_LUSH_PLANET_1_CAT fires 85, 90, 110 and 3130 directly as anomaly events with From = the anomaly planet (01_anomaly_categories.txt:203-230)."
+    },
+    {
+     "case": 240,
+     "clusters": [
+      {
+       "members": [
+        "anomaly.6855 Root.GetName"
+       ],
+       "what": "the ship that found the anomaly"
+      },
+      {
+       "members": [
+        "special_projects:RESCUE_STORM Root.GetName"
+       ],
+       "what": "the science ship researching the project"
+      }
+     ],
+     "sure": false,
+     "evidence": "anomaly_events_4.txt:3005-3009 enables the project with location=this, but the project (00_projects_3.txt:1515-1527, event_scope ship_event) fires its event with the assigned science ship as Root, which need not be the anomaly ship."
+    },
+    {
+     "case": 241,
+     "clusters": [
+      {
+       "members": [
+        "distar.45 Root.GetLeaderName"
+       ],
+       "what": "leader of the ship that surveyed the anomaly"
+      },
+      {
+       "members": [
+        "distar.46 Root.GetLeaderName"
+       ],
+       "what": "leader of the ship researching the Dark Flow project"
+      }
+     ],
+     "sure": false,
+     "evidence": "distar.45 is the anomaly on_success (95_anomaly_categories_distant_stars.txt:145), while distar.46 is fired by DARK_FLOW_PROJECT (00_projects_distant_stars.txt:105) on whatever science ship is assigned, with a gateway as location."
+    },
+    {
+     "case": 242,
+     "clusters": [
+      {
+       "members": [
+        "anomalies:STORMS_COSMIC_SLUDGE from.solar_system.GetName",
+        "cstorms.5060 from.solar_system.GetName"
+       ],
+       "what": "the system of the anomaly planet"
+      }
+     ],
+     "sure": true,
+     "evidence": "The category on_success = cstorms.5060 (102_anomaly_categories_cosmic_storms.txt:277) fires it directly, so From is the same anomaly planet, and cstorms.5060 sets location = FROM (anomaly_events_cosmic_storms.txt:545)."
     }
    ]
   },
   {
-   "case": 70,
-   "sure": true,
-   "evidence": "owner/root/target are the player's own empire in these country/situation events (unplugged_events.txt:2608, 2666, 2829, 2918 target = root), while creator_species is a separately created random species saved at unplugged_events.txt:2352-2360.",
-   "clusters": [
+   "answers": [
     {
-     "members": [
-      "unplugged.2010 owner.GetSpeciesNamePlural",
-      "unplugged.3005 owner.GetSpeciesNamePlural",
-      "unplugged.3010 owner.GetSpeciesNamePlural",
-      "unplugged.3105 target.GetSpeciesNamePlural",
-      "unplugged.3107 target.GetSpeciesNamePlural",
-      "unplugged.3090 owner.GetSpeciesNamePlural",
-      "unplugged.3115 target.GetSpeciesNamePlural",
-      "unplugged.3116 target.GetSpeciesNamePlural",
-      "unplugged.3117 target.GetSpeciesNamePlural",
-      "unplugged.3110 target.GetSpeciesNamePlural",
-      "unplugged.3112 target.GetSpeciesNamePlural",
-      "unplugged.3000 root.GetSpeciesNamePlural",
-      "unplugged.3100 root.GetSpeciesNamePlural",
-      "unplugged.2445 root.GetSpeciesNamePlural",
-      "unplugged.3206 root.GetSpeciesNamePlural",
-      "unplugged.3205 root.GetSpeciesNamePlural",
-      "unplugged.3250 root.GetSpeciesNamePlural",
-      "unplugged.4005 root.GetSpeciesNamePlural"
+     "case": 204,
+     "clusters": [
+      {
+       "members": [
+        "infernals.105 FromFromFrom.GetName",
+        "infernals.110 FromFromFrom.GetName",
+        "infernals.115 FromFromFrom.GetName",
+        "infernals.115 FromFromFromFrom.Target.solar_system.GetName"
+       ],
+       "what": "the red giant triangulation system (project location and situation target)"
+      }
      ],
-     "what": "the player's own species"
-    },
-    {
-     "members": [
-      "unplugged.2445 creator_species.GetNamePlural"
-     ],
-     "what": "the extinct Creator species"
+     "sure": true,
+     "evidence": "events/infernals_1_events.txt:1769-1778 enables the project at red_giant_triangulation_planet, 1855-1870 comments FromFromFrom = special project and FromFromFromFrom = situation, 1916-1930 uses FromFromFromFrom.Target; all three triangulation events share one project/planet but it is unverified that FromFromFrom.GetName resolves to the system name. (Coordinator: two independent checks, cases 62 and 204, both found one system; applied.)"
     }
    ]
-  },
-  {
-   "case": 71,
-   "sure": true,
-   "evidence": "paragon_events_4.txt:2307 and 2407 are leader_events in the same renowned leader story; Root is the leader in both.",
-   "clusters": [
-    {
-     "members": [
-      "paragon.40410 Root.GetFirstName",
-      "paragon.40410 Root.GetName",
-      "paragon.40420 Root.GetName"
-     ],
-     "what": "the renowned leader (Gia Zumon)"
-    }
-   ]
-  },
-  {
-   "case": 72,
-   "sure": true,
-   "evidence": "paragon_events_4.txt:1870 and 1984 are leader_events of one story; Root is the leader.",
-   "clusters": [
-    {
-     "members": [
-      "paragon.40110 Root.GetFirstName",
-      "paragon.40120 Root.GetFirstName",
-      "paragon.40110 Root.GetName",
-      "paragon.40120 Root.GetName"
-     ],
-     "what": "the renowned leader (Lysator Syng)"
-    }
-   ]
-  },
-  {
-   "case": 73,
-   "sure": true,
-   "evidence": "paragon_events_4.txt:3619 saves planet_governed for the leader in 41520; both keys are the same event target.",
-   "clusters": [
-    {
-     "members": [
-      "paragon.41520 event_target:planet_governed.GetName",
-      "paragon.41520 planet_governed.GetName"
-     ],
-     "what": "the planet the leader governs"
-    }
-   ]
-  },
-  {
-   "case": 74,
-   "sure": true,
-   "evidence": "paragon_events_4.txt:3283 and 3309 are leader_events of one story; Root is the leader.",
-   "clusters": [
-    {
-     "members": [
-      "paragon.41210 Root.GetName",
-      "paragon.41220 Root.GetFirstName",
-      "paragon.41220 Root.GetName"
-     ],
-     "what": "the renowned leader (Vas the Gilded)"
-    }
-   ]
-  },
-  {
-   "case": 75,
-   "sure": true,
-   "evidence": "paragon_events_4.txt:2892 and 2988 are leader_events of one story; Root is the leader.",
-   "clusters": [
-    {
-     "members": [
-      "paragon.40910 Root.GetName",
-      "paragon.40920 Root.GetFirstName",
-      "paragon.40920 Root.GetName"
-     ],
-     "what": "the renowned leader (Xondar)"
-    }
-   ]
-  },
-  {
-   "case": 76,
-   "clusters": [
-    {
-     "members": [
-      "astral_rift.2225 astral_rift_dimensional_dump_leader_loc.GetName",
-      "astral_rift.2225 event_target:astral_rift_dimensional_dump_leader_loc.GetName"
-     ],
-     "what": "the newly created rescued alien leader"
-    },
-    {
-     "members": [
-      "astral_rift.2220 Leader.GetName"
-     ],
-     "what": "the scientist leader killed on the explorer ship (failure branch)"
-    }
-   ],
-   "sure": true,
-   "evidence": "astral_rifts_2_events.txt:773/820 saves the created leader as the loc target in 2225, while 2220 (line 716-735, reached via on_roll_failed at 603, not via 2215->2225) kills the ship's existing scientist."
-  },
-  {
-   "case": 77,
-   "clusters": [
-    {
-     "members": [
-      "astral_rift.2790 This.GetName",
-      "astral_rift.2790 this.GetName"
-     ],
-     "what": "the leader who brokered the agreement"
-    }
-   ],
-   "sure": true,
-   "evidence": "astral_rifts_2_events.txt:3926-3935 fires 2790 as a leader_event on fleet.leader, so This is that leader; the two keys are the same scope."
-  },
-  {
-   "case": 78,
-   "clusters": [
-    {
-     "members": [
-      "enclave.5005 Root.GetName",
-      "enclave.5010 Root.GetName",
-      "enclave.5025 Root.GetName",
-      "enclave.5030 Root.GetName",
-      "enclave.5035 Root.GetName"
-     ],
-     "what": "the Lucid-drug colony planet"
-    },
-    {
-     "members": [
-      "enclave.5055 Root.GetName"
-     ],
-     "what": "the science ship lost to the Shroud (not a planet)"
-    },
-    {
-     "members": [
-      "enclave.5075 Root.GetName",
-      "enclave.5076 Root.GetName",
-      "enclave.5077 Root.GetName",
-      "enclave.5080 Root.GetName",
-      "enclave.5081 Root.GetName",
-      "enclave.5082 Root.GetName"
-     ],
-     "what": "the rogue shaman colony planet"
-    },
-    {
-     "members": [
-      "enclave.5106 Root.GetName",
-      "enclave.5110 Root.GetName",
-      "enclave.5115 Root.GetName"
-     ],
-     "what": "the Reformers colony planet"
-    },
-    {
-     "members": [
-      "enclave.5195 Root.GetName"
-     ],
-     "what": "the Hero Redivivus capital planet"
-    },
-    {
-     "members": [
-      "enclave.5500 shattered_frontier_planet.GetName",
-      "special_projects:SHATTERED_FRONTIER_ANOMALY shattered_frontier_planet.GetName",
-      "enclave.5504 root.GetName",
-      "enclave.5510 root.GetName",
-      "enclave.5551 shattered_frontier_planet.GetName",
-      "enclave.5540 shattered_frontier_planet.GetName",
-      "enclave.5516 shattered_frontier_planet.GetName",
-      "enclave.5526 shattered_frontier_planet.GetName",
-      "enclave.5520 shattered_frontier_planet.GetName",
-      "enclave.5531 shattered_frontier_planet.GetName",
-      "enclave.5506 root.GetName",
-      "enclave.5501 root.GetName",
-      "enclave.5502 root.GetName",
-      "enclave.5503 root.GetName"
-     ],
-     "what": "the Shattered Frontier anomaly colony planet"
-    },
-    {
-     "members": [
-      "enclave.5520 root.GetName",
-      "enclave.5531 root.GetName"
-     ],
-     "what": "Root of country events (the empire), not the planet"
-    }
-   ],
-   "sure": false,
-   "evidence": "overlord_enclaves_events.txt:10361 saves shattered_frontier_planet and 5501-5510 are carrier events on it (Root = that planet); each other divination (5000, 5050, 5070, 5105, 5190) picks its own planet/ship; 5520/5531 are country events (11207, 11413) so Root is the country, which I did not verify in their text."
-  },
-  {
-   "case": 79,
-   "clusters": [
-    {
-     "members": [
-      "ancrel.11015 Root.System.GetName",
-      "ancrel.11020 From.System.GetName",
-      "ancrel.11020 eldritch_location.GetName",
-      "ancrel.11035 eldritch_location.GetName",
-      "ancrel.11025 eldritch_location.GetName"
-     ],
-     "what": "the dig site's star system"
-    }
-   ],
-   "sure": true,
-   "evidence": "ancient_relics_arcsite_events_2.txt:7797-7799 saves from.solar_system as eldritch_location in 11015 and fires 11020 from the same fleet, so Root.System and From.System are the same system."
-  },
-  {
-   "case": 80,
-   "clusters": [
-    {
-     "members": [
-      "action.94 From.GetStarName",
-      "action.94 Root.Fleet.GetStarName"
-     ],
-     "what": "the star system of the discovery"
-    }
-   ],
-   "sure": true,
-   "evidence": "on_action_events_1.txt:8010/8029 fire action.94 with from = the planet/object holding the resource, found by the ship at that location; the ship is in the same system as From."
-  },
-  {
-   "case": 81,
-   "clusters": [
-    {
-     "members": [
-      "situation.1050 Target.Solar_System.GetName",
-      "situation.1065 Target.Solar_System.GetName",
-      "situation.1080 Target.Solar_System.GetName",
-      "situation.1100 Target.Solar_System.GetName"
-     ],
-     "what": "the system of the celebration's target planet"
-    },
-    {
-     "members": [
-      "situation.1120 dead_stellarite.solar_system.GetName",
-      "situation.1120 dead_stellarite.system.GetName"
-     ],
-     "what": "the system where the Stellar Devourer died"
-    }
-   ],
-   "sure": true,
-   "evidence": "situation_events.txt:5339-5353 sets dead_stellarite from a random system with star flag stellarite_slain (the kill site), while 1050/1065/1080/1100 use the situation Target (the parade planet's system); the two dead_stellarite keys are the same object."
-  },
-  {
-   "case": 82,
-   "clusters": [
-    {
-     "members": [
-      "special_projects:BREACHING_SHROUD_PROJECT Root.Capital.GetName",
-      "utopia.3100 Root.Capital.GetName",
-      "utopia.3020 Root.Capital.GetName",
-      "utopia.3021 Root.Capital.GetName",
-      "special_projects:FORM_COVENANT_PROJECT Root.Capital.GetName",
-      "utopia.3320 former_capital.GetName"
-     ],
-     "what": "the player's capital"
-    },
-    {
-     "members": [
-      "utopia.3401 From.Capital.GetName"
-     ],
-     "what": "the capital of the other empire that crowned the Chosen One"
-    },
-    {
-     "members": [
-      "utopia.3336 planet_target.GetName",
-      "utopia.3343 planet_target.GetName"
-     ],
-     "what": "a random owned planet that loses pops"
-    },
-    {
-     "members": [
-      "utopia.3337 planet_target.GetName",
-      "utopia.3337 shrouded_planet.GetName"
-     ],
-     "what": "the planet turned into a Shrouded world"
-    },
-    {
-     "members": [
-      "utopia.3346 devolved_species_planet.GetName"
-     ],
-     "what": "the planet whose pops devolve"
-    }
-   ],
-   "sure": false,
-   "evidence": "utopia_shroud_events.txt:7659/7669 saves planet_target and shrouded_planet in the same scope; shroud_shadows_scripted_effects.txt:2478 saves capital_scope as former_capital; 3401 is fired to other countries (8778) so From is the crowning empire; capital identity across routes and 3336 vs 3343 being one cluster are inferred."
-  },
-  {
-   "case": 83,
-   "clusters": [
-    {
-     "members": [
-      "utopia.3190 leader_1.GetName",
-      "utopia.2681 leader_1.GetName"
-     ],
-     "what": "first Chosen One candidate (the ruler)"
-    },
-    {
-     "members": [
-      "utopia.3190 leader_2.GetName",
-      "utopia.2681 leader_2.GetName"
-     ],
-     "what": "second candidate"
-    },
-    {
-     "members": [
-      "utopia.3190 leader_3.GetName",
-      "utopia.2681 leader_3.GetName"
-     ],
-     "what": "third candidate"
-    },
-    {
-     "members": [
-      "utopia.3190 leader_4.GetName",
-      "utopia.2681 leader_4.GetName"
-     ],
-     "what": "fourth candidate"
-    },
-    {
-     "members": [
-      "utopia.3331 leader_target.GetName",
-      "utopia.3332 leader_target.GetName"
-     ],
-     "what": "a random leader sacrificed or targeted"
-    },
-    {
-     "members": [
-      "utopia.3335 devoured_leader.GetName"
-     ],
-     "what": "the devoured leader"
-    }
-   ],
-   "sure": false,
-   "evidence": "utopia_shroud_events.txt:4494-4590 and utopia_on_action_events.txt:3570-3630 pick leader_1..4 with the same logic (distinct slots per event); 7119/7196 and 7472 save separate random leaders in alternative branches, whose sameness I did not trace."
-  },
-  {
-   "case": 84,
-   "clusters": [
-    {
-     "members": [
-      "utopia.3191 chosen_leader.GetName",
-      "utopia.3192 chosen_leader.GetName",
-      "utopia.3193 chosen_leader.GetName",
-      "utopia.2682 chosen_leader.GetName"
-     ],
-     "what": "the Chosen One"
-    },
-    {
-     "members": [
-      "utopia.3350 lavish_leader.GetName"
-     ],
-     "what": "the leader of the lavish event"
-    },
-    {
-     "members": [
-      "utopia.3302 leader_to_kill.GetName"
-     ],
-     "what": "the leader to be killed"
-    },
-    {
-     "members": [
-      "utopia.2682 chosen_leader_lost_patron.GetName"
-     ],
-     "what": "the leader who lost their patron"
-    },
-    {
-     "members": [
-      "utopia.2682 previous_chosen_leader.GetName"
-     ],
-     "what": "the previous Chosen One"
-    }
-   ],
-   "sure": false,
-   "evidence": "utopia_on_action_events.txt:3662-3689 saves chosen_leader from leader_1..4, 3743-3758 saves lost_patron (not the same as chosen_leader) and previous_chosen_leader separately; lavish_leader (shroud_events:8583) and leader_to_kill (5726) are separate random picks."
-  },
-  {
-   "case": 85,
-   "clusters": [
-    {
-     "members": [
-      "war_in_heaven.4 From.GetName",
-      "war_in_heaven.7 From.GetName",
-      "war_in_heaven.4 from.GetName"
-     ],
-     "what": "the rival awakened empire (the other elder empire in the war)"
-    },
-    {
-     "members": [
-      "war_in_heaven.19 From.GetName",
-      "war_in_heaven.20 From.GetName",
-      "war_in_heaven.21 From.GetName",
-      "war_in_heaven.22 From.GetName"
-     ],
-     "what": "the Non-Aligned League leader empire"
-    }
-   ],
-   "sure": true,
-   "evidence": "events/war_in_heaven_events.txt:341-357 fires .4/.7 from the awakened empire's scope (desc uses From.GetSpeciesName as the rival of FirstSleeper); :1586/:1597 fire .19/.22 from the league leader, and .20/.21 are fired from event .15 (:1721,:1861) whose From is that same leader, so these are a different empire."
-  },
-  {
-   "case": 86,
-   "clusters": [
-    {
-     "members": [
-      "ancrel.1 From.Planet.GetName",
-      "ancrel.4 From.Planet.GetName"
-     ],
-     "what": "first Zroni planet (intro site, digsite_1 created on it)"
-    },
-    {
-     "members": [
-      "ancrel.5 From.Planet.GetName"
-     ],
-     "what": "second Zroni digsite planet"
-    },
-    {
-     "members": [
-      "archaeological_site_types:zroni_digsite_3 From.Planet.GetName"
-     ],
-     "what": "third Zroni digsite planet (temple)"
-    },
-    {
-     "members": [
-      "ancrel.9 From.Planet.GetName"
-     ],
-     "what": "fourth Zroni digsite planet"
-    },
-    {
-     "members": [
-      "ancrel.11 From.Planet.GetName",
-      "archaeological_site_types:zroni_digsite_5 From.GetName",
-      "archaeological_site_types:zroni_digsite_5 From.Planet.GetName"
-     ],
-     "what": "fifth Zroni digsite planet (core world)"
-    }
-   ],
-   "sure": true,
-   "evidence": "events/ancient_relics_arcsite_events_1.txt:94 creates digsite_1 on the intro planet (ancrel.1/.4 share it), while common/scripted_effects/00_scripted_effects.txt:7851-7907 spawns each later digsite in a different system/planet; the digsite_5 desc (localisation ancient_relics_events_l_english.yml:202) uses From.Planet.GetName and From.GetName for the same site planet, as ancrel.11 does."
   }
- ],
- "failed": []
+ ]
 }

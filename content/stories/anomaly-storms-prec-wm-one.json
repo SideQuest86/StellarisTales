@@ -185,19 +185,26 @@
    },
    "From.Planet.GetName": {
     "zh": "这颗",
-    "en": "planet"
+    "en": "planet",
+    "referent": "c217-1-the-ancient-storm-shelter-planet-anomaly"
    }
   },
   "cstorms.140": {
    "wm_storm_shelter_planet.GetName": {
     "zh": "庇护所所在星球",
     "en": "the shelter planet"
+   },
+   "From.Planet.GetName": {
+    "referent": "c217-2-the-coordinates-a-digsite-planet"
    }
   },
   "cstorms.150": {
    "wm_storm_shelter_planet.GetName": {
     "zh": "庇护所所在星球",
     "en": "the shelter planet"
+   },
+   "From.Planet.GetName": {
+    "referent": "c217-2-the-coordinates-a-digsite-planet"
    }
   },
   "cstorms.155": {
@@ -215,7 +222,33 @@
   "cstorms.181": {
    "From.Planet.GetName": {
     "zh": "这颗星球",
-    "en": "on this planet"
+    "en": "on this planet",
+    "referent": "c217-3-the-storm-formation-digsite-planet"
+   }
+  },
+  "anomalies:STORMS_PREC_WM_ONE": {
+   "From.Planet.GetName": {
+    "referent": "c217-1-the-ancient-storm-shelter-planet-anomaly"
+   }
+  },
+  "archaeological_site_types:site_weathermanipulators_CoordinatesA_Residential_Planet": {
+   "From.Planet.GetName": {
+    "referent": "c217-2-the-coordinates-a-digsite-planet"
+   }
+  },
+  "cstorms.110": {
+   "From.Planet.GetName": {
+    "referent": "c217-1-the-ancient-storm-shelter-planet-anomaly"
+   }
+  },
+  "cstorms.130": {
+   "From.Planet.GetName": {
+    "referent": "c217-1-the-ancient-storm-shelter-planet-anomaly"
+   }
+  },
+  "cstorms.190": {
+   "From.Planet.GetName": {
+    "referent": "c217-4-the-last-storm-shelter-planet"
    }
   }
  }

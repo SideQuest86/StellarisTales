@@ -131,13 +131,40 @@
   "special_projects:GEORADIATION_SIGNAL_1_PROJECT": {
    "from.Planet.GetName": {
     "zh": "先前那颗星球",
-    "en": "the earlier planet"
+    "en": "the earlier planet",
+    "referent": "c234-1-the-original-georadiation-dig-site-plane"
    }
   },
   "special_projects:GEORADIATION_SIGNAL_2_PROJECT": {
    "from.Planet.GetName": {
     "zh": "先前那颗星球",
-    "en": "the earlier planet"
+    "en": "the earlier planet",
+    "referent": "c234-1-the-original-georadiation-dig-site-plane"
+   }
+  },
+  "archaeological_site_types:site_georadiation_terraforming": {
+   "from.Planet.GetName": {
+    "referent": "c234-1-the-original-georadiation-dig-site-plane"
+   }
+  },
+  "event_chains:georadiation_terraforming_chain": {
+   "from.Planet.GetName": {
+    "referent": "c234-1-the-original-georadiation-dig-site-plane"
+   }
+  },
+  "extreme_frontiers.1500": {
+   "from.Planet.GetName": {
+    "referent": "c234-1-the-original-georadiation-dig-site-plane"
+   }
+  },
+  "extreme_frontiers.1505": {
+   "from.Planet.GetName": {
+    "referent": "c234-1-the-original-georadiation-dig-site-plane"
+   }
+  },
+  "extreme_frontiers.1510": {
+   "from.Planet.GetName": {
+    "referent": "c234-1-the-original-georadiation-dig-site-plane"
    }
   }
  }

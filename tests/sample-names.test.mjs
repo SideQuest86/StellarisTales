@@ -237,3 +237,21 @@ test("names agree: a saved target is one name, an empire's species and ruler are
   assert.ok(n("e.2", "Root.GetName").en.startsWith(n("e.2", "Root.System.GetName").en + " "));
   assert.ok(n("e.2", "Root.GetName").zh.startsWith(n("e.2", "Root.System.GetName").zh));
 });
+
+test("an empire the game names its own way keeps its phrases with its kin; a named empire's other names follow it", () => {
+  const ch = (id, names) => ({ id, texts: [{ en: Object.keys(names).map((k) => `[${k}]`).join(" "), zh: "" }], names });
+  // War in Heaven: the sleepers are awakened empires; "the rival empire" is one too (the story's empires are special)
+  const wih = [ch("w.1", { "FirstSleeper.GetName": { zh: "先醒的帝国", en: "the first empire", note: { en: "the first awakened empire" } },
+    "FirstSleeper.GetSpeciesName": { zh: "先醒种族", en: "the first species" }, "From.GetName": { zh: "宿敌帝国", en: "the rival empire" } })];
+  const w = storySampler(pools, "wih", own, wih);
+  for (const k of Object.keys(wih[0].names)) assert.equal(w(k, wih[0].names[k]), null, k);
+  // a crisis country is no ready-made empire, whatever the phrase
+  const crisis = [ch("c.1", { "crisis_country.GetName": { zh: "另一个帝国", en: "the other empire" }, "From.GetName": { zh: "另一个帝国", en: "the other empire" },
+    "Root.Owner.GetName": { zh: "那个帝国", en: "that empire" } })];
+  const c = storySampler(pools, "crisis", own, crisis);
+  assert.equal(c("crisis_country.GetName", crisis[0].names["crisis_country.GetName"]), null);
+  // the real name of a named empire is its name
+  const fc = [ch("f.1", { "This.ContactCountry.GetName": { zh: "那个帝国", en: "other empire" }, "This.ContactCountry.GetRealName": { zh: "这个文明", en: "the civilisation" } })];
+  const f = storySampler(pools, "fc", own, fc);
+  assert.equal(f("This.ContactCountry.GetRealName", fc[0].names["This.ContactCountry.GetRealName"]).en, f("This.ContactCountry.GetName", fc[0].names["This.ContactCountry.GetName"]).en);
+});

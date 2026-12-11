@@ -39,5 +39,15 @@
  "retired": {
   "date": "2026-12-09",
   "reason": "Nomad contract objective card, not a story (several show only script keys)"
+ },
+ "placeholderDocs": {
+  "event_chains:contract_prisoner_disposal_chain": {
+   "from.GetName": {
+    "referent": "c210-1-the-contract-issuer-empire"
+   },
+   "fromfrom.GetName": {
+    "referent": "c210-2-the-contract-location-pickup-system"
+   }
+  }
  }
 }

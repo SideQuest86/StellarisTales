@@ -154,7 +154,8 @@
     "note": {
      "zh": "游戏里这里会出现这颗恒星的名称。",
      "en": "In the game, the star's name appears here."
-    }
+    },
+    "referent": "c231-1-the-star-of-the-flare-system"
    }
   },
   "distar.7": {
@@ -178,6 +179,11 @@
      "zh": "游戏里这里会出现这颗星球的名称。",
      "en": "In the game, the planet's name appears here."
     }
+   }
+  },
+  "special_projects:SUPERFLARE_PROJECT": {
+   "From.GetStarName": {
+    "referent": "c231-1-the-star-of-the-flare-system"
    }
   }
  }

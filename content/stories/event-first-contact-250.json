@@ -400,7 +400,7 @@
     }
    },
    "This.ContactCountry.GetName": {
-    "referent": "c33-1-the-contacted-victim-empire"
+    "referent": "c221-1-the-contacted-other-empire-of-this-first"
    }
   },
   "first_contact.290": {
@@ -437,7 +437,7 @@
     }
    },
    "This.ContactCountry.GetName": {
-    "referent": "c33-1-the-contacted-victim-empire"
+    "referent": "c221-1-the-contacted-other-empire-of-this-first"
    }
   },
   "first_contact.295": {
@@ -450,7 +450,7 @@
     }
    },
    "This.ContactCountry.GetName": {
-    "referent": "c33-1-the-contacted-victim-empire"
+    "referent": "c221-1-the-contacted-other-empire-of-this-first"
    }
   },
   "first_contact.320": {
@@ -460,7 +460,8 @@
     "note": {
      "zh": "游戏里这里会出现那个帝国的名称。",
      "en": "In the game, the name of the other empire appears here."
-    }
+    },
+    "referent": "c221-1-the-contacted-other-empire-of-this-first"
    },
    "This.Owner.GetGovernmentName": {
     "zh": "政府",
@@ -497,7 +498,8 @@
     "note": {
      "zh": "游戏里这里会出现那个帝国的名称。",
      "en": "In the game, the name of the other empire appears here."
-    }
+    },
+    "referent": "c221-1-the-contacted-other-empire-of-this-first"
    },
    "abduction_planet.System.GetName": {
     "referent": "c35-1-the-abducted-from-system-planet-s-system"
@@ -607,7 +609,7 @@
   },
   "first_contact.250": {
    "This.ContactCountry.GetName": {
-    "referent": "c33-1-the-contacted-victim-empire"
+    "referent": "c221-1-the-contacted-other-empire-of-this-first"
    }
   },
   "first_contact.253": {
@@ -628,7 +630,7 @@
   },
   "first_contact.260": {
    "This.ContactCountry.GetName": {
-    "referent": "c34-1-the-contacted-victim-empire"
+    "referent": "c221-1-the-contacted-other-empire-of-this-first"
    }
   },
   "first_contact.262": {
@@ -639,7 +641,20 @@
     "referent": "c34-2-the-aggressor-empire-site-owner"
    }
   },
+  "first_contact.270": {
+   "This.ContactCountry.GetName": {
+    "referent": "c221-1-the-contacted-other-empire-of-this-first"
+   }
+  },
+  "first_contact.280": {
+   "This.ContactCountry.GetName": {
+    "referent": "c221-1-the-contacted-other-empire-of-this-first"
+   }
+  },
   "first_contact.321": {
+   "This.ContactCountry.GetName": {
+    "referent": "c221-1-the-contacted-other-empire-of-this-first"
+   },
    "abduction_planet.System.GetName": {
     "referent": "c35-1-the-abducted-from-system-planet-s-system"
    }

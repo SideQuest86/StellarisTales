@@ -115,6 +115,11 @@ def name_lists(game: Path, loc):
                     else:
                         people.append(f)
             ships = [t for k in names_in(find(top['v'], 'ship_names', 'generic')) if (t := text(loc, k))]
+            if not ships:
+                # (no generic names, as HUMAN1: the ship classes' own, corvettes first)
+                for g in find(top['v'], 'ship_names') or []:
+                    if isinstance(g['v'], list) and g['k'] in ('corvette', 'destroyer', 'cruiser', 'battleship', 'science', 'constructor', 'colonizer'):
+                        ships += [t for k in names_in(g['v']) if (t := text(loc, k))]
             # Interleave the two genders' lists so a short slice holds both.
             if people:
                 lists[key] = {'characters': dedupe(people)[:CHARACTERS_PER_LIST], 'ships': dedupe(ships)[:SHIPS_PER_LIST],

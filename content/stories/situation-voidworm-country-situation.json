@@ -241,7 +241,8 @@
     "note": {
      "zh": "游戏里这里会出现你的帝国的名称。",
      "en": "In the game, your empire's name appears here."
-    }
+    },
+    "referent": "c220-1-the-player-s-empire-root-country"
    }
   },
   "grand_archive.2420": {
@@ -319,6 +320,11 @@
      "zh": "游戏里这里会出现被攻击目标的名称。",
      "en": "In the game, the name of the attacked target appears here."
     }
+   }
+  },
+  "grand_archive.2425": {
+   "this.GetName": {
+    "referent": "c220-1-the-player-s-empire-root-country"
    }
   }
  },

@@ -60,7 +60,8 @@
     "note": {
      "zh": "游戏里这里会出现这颗星球的名称。",
      "en": "In the game, this planet's name appears here."
-    }
+    },
+    "referent": "c238-1-the-desert-anomaly-planet"
    },
    "Root.GetLeaderName": {
     "zh": "该科学家",
@@ -79,6 +80,9 @@
      "zh": "游戏里这里会出现这位科学家的名字。",
      "en": "In the game, the scientist's name appears here."
     }
+   },
+   "From.GetName": {
+    "referent": "c238-1-the-desert-anomaly-planet"
    }
   },
   "anomaly.3135": {
@@ -89,6 +93,9 @@
      "zh": "游戏里这里会出现这位科学家的名字。",
      "en": "In the game, the scientist's name appears here."
     }
+   },
+   "From.GetName": {
+    "referent": "c238-1-the-desert-anomaly-planet"
    }
   }
  }

@@ -746,9 +746,9 @@ class Compiler:
         out = {}
         for key, wording in names.items():
             chosen = doc.get(key) or story.get(key) or doc_ci.get(key.lower()) or story_ci.get(key.lower())
-            # A per-document entry that only says which referent the key names ({"referent": "the anomaly planet"}, for the
-            # reader's sample names) keeps the story's wording.
-            if chosen and set(chosen) == {'referent'}:
+            # A per-document entry that only says which referent the key names ({"referent": "the anomaly planet"}) or whose
+            # name it is ({"sample": "own" | "other" | "none"}), for the reader's sample names, keeps the story's wording.
+            if chosen and set(chosen) <= {'referent', 'sample'}:
                 chosen = {**(story.get(key) or story_ci.get(key.lower()) or {}), **chosen}
             if chosen:
                 omit = chosen.get('omit') or []
@@ -763,6 +763,8 @@ class Compiler:
                     merged['note'] = note
                 if chosen.get('referent'):
                     merged['referent'] = chosen['referent']
+                if chosen.get('sample') in ('own', 'other', 'none'):
+                    merged['sample'] = chosen['sample']
                 out[key] = merged
             else:
                 out[key] = wording

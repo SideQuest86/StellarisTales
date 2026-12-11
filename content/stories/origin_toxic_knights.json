@@ -780,7 +780,7 @@
     }
    },
    "questing_knight_X.GetName": {
-    "referent": "c63-2-knight-x-later-re-saved-as-knight-8"
+    "referent": "c214-1-the-holy-visitor-knight-leader"
    }
   },
   "toxoids.7080": {
@@ -1046,7 +1046,7 @@
      "zh": "游戏里这里会出现这位骑士的称呼。",
      "en": "In the game, this knight's form of address appears here."
     },
-    "referent": "c63-2-knight-x-later-re-saved-as-knight-8"
+    "referent": "c214-1-the-holy-visitor-knight-leader"
    },
    "questing_knight_8.GetSXX": {
     "zh": "",
@@ -1075,10 +1075,10 @@
     }
    },
    "questing_knight_8.GetFirstName": {
-    "referent": "c63-2-knight-x-later-re-saved-as-knight-8"
+    "referent": "c214-1-the-holy-visitor-knight-leader"
    },
    "questing_knight_8.GetName": {
-    "referent": "c63-2-knight-x-later-re-saved-as-knight-8"
+    "referent": "c214-1-the-holy-visitor-knight-leader"
    }
   },
   "toxoids.7300": {
@@ -1097,7 +1097,7 @@
      "zh": "游戏里这里会出现这位骑士的名字。",
      "en": "In the game, the knight's name appears here."
     },
-    "referent": "c64-1-the-returned-knight-knight-8-same-person"
+    "referent": "c214-1-the-holy-visitor-knight-leader"
    },
    "questing_knight_8.GetName": {
     "zh": "归来的骑士",
@@ -1106,7 +1106,7 @@
      "zh": "游戏里这里会出现这位骑士的名字。",
      "en": "In the game, the knight's name appears here."
     },
-    "referent": "c64-1-the-returned-knight-knight-8-same-person"
+    "referent": "c214-1-the-holy-visitor-knight-leader"
    }
   },
   "toxoids.7315": {
@@ -1180,20 +1180,12 @@
   },
   "toxoids.7055": {
    "questing_knight_X.GetName": {
-    "referent": "c63-2-knight-x-later-re-saved-as-knight-8"
+    "referent": "c214-1-the-holy-visitor-knight-leader"
    }
   },
   "toxoids.7065": {
    "questing_knight_X.GetName": {
-    "referent": "c63-2-knight-x-later-re-saved-as-knight-8"
-   }
-  },
-  "toxoids.7255": {
-   "questing_knight_8.GetFirstName": {
-    "referent": "c63-2-knight-x-later-re-saved-as-knight-8"
-   },
-   "questing_knight_8.GetName": {
-    "referent": "c63-2-knight-x-later-re-saved-as-knight-8"
+    "referent": "c214-1-the-holy-visitor-knight-leader"
    }
   },
   "toxoids.7110": {
@@ -1210,14 +1202,6 @@
    }
   },
   "toxoids.7145": {
-   "questing_knight_6.GetFirstName": {
-    "referent": "c63-5-knight-6"
-   },
-   "questing_knight_6.GetName": {
-    "referent": "c63-5-knight-6"
-   }
-  },
-  "toxoids.7165": {
    "questing_knight_6.GetFirstName": {
     "referent": "c63-5-knight-6"
    },
@@ -1260,8 +1244,24 @@
     "referent": "c63-5-knight-6"
    }
   },
+  "toxoids.7165": {
+   "questing_knight_6.GetFirstName": {
+    "referent": "c63-5-knight-6"
+   },
+   "questing_knight_6.GetName": {
+    "referent": "c63-5-knight-6"
+   }
+  },
   "toxoids.7205": {
    "questing_knight_15.GetFirstName": {
+    "referent": "c63-6-knight-15"
+   }
+  },
+  "toxoids.7210": {
+   "questing_knight_15.GetFirstName": {
+    "referent": "c63-6-knight-15"
+   },
+   "questing_knight_15.GetName": {
     "referent": "c63-6-knight-15"
    }
   },
@@ -1273,12 +1273,12 @@
     "referent": "c63-6-knight-15"
    }
   },
-  "toxoids.7210": {
-   "questing_knight_15.GetFirstName": {
-    "referent": "c63-6-knight-15"
+  "toxoids.7255": {
+   "questing_knight_8.GetFirstName": {
+    "referent": "c214-1-the-holy-visitor-knight-leader"
    },
-   "questing_knight_15.GetName": {
-    "referent": "c63-6-knight-15"
+   "questing_knight_8.GetName": {
+    "referent": "c214-1-the-holy-visitor-knight-leader"
    }
   }
  }
