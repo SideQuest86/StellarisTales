@@ -1,70 +1,126 @@
 # Stellaris Tales v5 — onboarding prompt
 
-（把下面整段作为新 session 的第一条消息。新 session 最好以 `D:/Saving/Living/CodexProjects/StellarisTales`
-为工作目录启动；如果它在别的目录启动，那个目录的 CLAUDE.md 与本项目无关，忽略即可。）
+Paste this as the first message of the new session. Start that session with
+`D:/Saving/Living/CodexProjects/StellarisTales` as its working directory. If it starts somewhere else, the CLAUDE.md of
+that folder belongs to another project; ignore it.
 
 ---
 
-你接手 Stellaris Tales：一个沉浸式的中英双语《群星》故事档案网站，所有正文、选项、美术和原声都来自本地游戏文件。
+You are taking over Stellaris Tales. It is an immersive bilingual (Chinese / English) archive of every story in the
+game Stellaris. All game text, choices, art and soundtrack come from the local game files.
 
-- 仓库：`D:/Saving/Living/CodexProjects/StellarisTales`（GitHub `SideQuest86/StellarisTales`，只用 `main` 分支）
-- 线上：https://sidequest86.github.io/StellarisTales/ （当前 v4.18.0）
-- 游戏源文件（只读，权威来源）：`D:/Living/Steam/steamapps/common/Stellaris`
+- Repository: `D:/Saving/Living/CodexProjects/StellarisTales` (GitHub `SideQuest86/StellarisTales`, branch `main` only)
+- Live site: https://sidequest86.github.io/StellarisTales/ (currently v4.18.0)
+- Game files: `D:/Living/Steam/steamapps/common/Stellaris`. They are read-only and they are the authority.
 
-这一版叫 **v5**：发布前最后一轮完整 review（故事 + UI），然后彻底地重新本地部署和测试，做到可以发布。具体目标会单独给你。
+This release is **v5**: the last full review of the stories and the UI before release, then a thorough local redeploy
+and test pass that leaves the site ready to publish. Your goal will be given separately.
 
-## 先读（按顺序，不要通读全部历史）
+## Read first, in this order (do not load the whole history)
 
-1. `HANDOFF.md`：开头的产品契约和 "Current status" 一节。注意里面的测试数字是旧的，现在是 Node 149、Python 45。
-2. `docs/RUNBOOK.md`：构建、内容流水线、验证、发布。
-3. `docs/STORY-MODEL-V4.md` 和 `docs/REVIEW-GUIDE.md`：故事树怎么从片段编译出来、"reviewed" 是什么意思。
-4. `docs/refine/RULES.md`、`docs/refine/UI-COPY.md`：多 agent 协作规则和界面文案约定。
-5. `docs/refine/compress/README.md` 和 `RELEASE` 顶部几条：v4.18.0 刚把书架从 1,388 个故事压到 802 个。
-6. 之前几轮 review 的记录在 `docs/refine/round4` 到 `round7`，按需查，不必全读。
+1. `HANDOFF.md`: the product contract and the "Current status" section. Its test counts are stale: today there are
+   149 Node and 45 Python tests.
+2. `docs/RUNBOOK.md`: building, the content pipeline, verification and release.
+3. `docs/STORY-MODEL-V4.md` and `docs/REVIEW-GUIDE.md`: how story trees are compiled from fragments, and what "reviewed"
+   means.
+4. `docs/refine/RULES.md` and `docs/refine/UI-COPY.md`: rules for agents working in parallel, and the interface wording.
+5. `docs/refine/README.md`, section "Placeholders": how engine-filled names (`[Root.GetName]` and the like) are shown
+   today.
+6. `docs/refine/compress/README.md` and the top entries of `RELEASE`. v4.18.0 cut the shelves from 1,388 stories to 802.
+7. Earlier review rounds are in `docs/refine/round4` to `round7`. Consult them as needed; don't read them all.
 
-## 工具（不在 PATH 上）
+## Tools
 
-- node：`C:/Users/wangp/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node.exe`
-- python：`C:/Users/wangp/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe`
-- git：`C:/Users/wangp/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/git/cmd/git.exe`（仓库内已配好身份）
-- Playwright：环境变量 `STELLARIS_PLAYWRIGHT_PATH=C:/Users/wangp/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright/index.mjs`，再加 `STELLARIS_BROWSER_CHANNEL=chrome`
-- 有界面的浏览器窗口开在用户的左屏（`STELLARIS_WINDOW_POSITION=-1900,20`），否则用 headless。
+Node, Python and Git are not on PATH:
 
-## 流水线要点
+| Tool | Path |
+| --- | --- |
+| node | `C:/Users/wangp/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node.exe` |
+| python | `C:/Users/wangp/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe` |
+| git | `C:/Users/wangp/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/git/cmd/git.exe` |
 
-- 故事的权威数据是 `content/stories/<id>.json`（一个故事一个片段）和 `public/summaries/<id>.md`（导读）。
-  `public/stories/*.json`、`index.json`、`records.json` 由 `python scripts/compile-stories.py` 生成，**不要手改**。
-  CI 会重新编译，生成结果与提交的不一致就失败。
-- 构建：`node scripts/build.mjs`；预览：`node scripts/serve.mjs --dist`（默认 4173 端口，占用就加 `--port <n>`）。
-- 审计：`node scripts/audit-content.mjs --strict`、`audit-guides.mjs --strict`、`audit-categories.mjs`。审计会改写
-  `verification/` 下的报告；不打算提交这些报告时，跑完 `git restore verification`。
-- 测试：`node --test tests/*.test.mjs`，`python -m unittest discover -s tests`。
-- 浏览器检查：`scripts/smoke.mjs`（15 项，也是发布闸门），以及 `scripts/verify-*.mjs`（清单见 HANDOFF）。
-- v4.18.0 的机制：片段上的 `retired` 让故事下架（不进书架和搜索，但链接仍能打开）；`absorbed` 编译成
-  `index.json` 的 `aliases`，让被合并故事的旧地址和旧阅读进度仍然有效；一条路线读完时，先提示"另一个入口"，
-  再提示书架上的下一个故事。合并工具：`scripts/merge-stories.py`。
+The git identity is already configured in the repository.
 
-## 用户长期的决定和偏好（一直有效）
+For Playwright, set these environment variables:
+- `STELLARIS_PLAYWRIGHT_PATH=C:/Users/wangp/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright/index.mjs`
+- `STELLARIS_BROWSER_CHANNEL=chrome`
 
-- 沉浸式阅读，尽量少系统味的文字。界面中英双语，改动文案时两种语言都要改。
-- **游戏原文一个字都不改**，原文里的错误也照原样保留。项目自己写的文字（导读、衔接文字、审定的名称、合并后故事的标题）可以改。
-- 只用原版游戏的文字、美术和原声；不用生成式美术；不把游戏资源上传到第三方服务；不编造 Wiki 内容。
-- 下载任何东西前要先问用户；不用付费服务。
-- 时间用美国太平洋时间报告（12 月是 PST，UTC-8）。
-- subagent：精修故事细节（片段、导读、双语文字、出处）用 Haiku，effort 设 low，分批并行，每个故事只归一个 agent，
-  走 `scripts/review-copies.py` 的私有副本；其余 subagent 一律 Sonnet，effort 设 low。Haiku 的产出由你抽查后再合并。
-  用户开了 ultracode，大任务用 Workflow 编排。
-- 用量：5 小时窗口用到 95% 就停下等重置；每周额度到 95% 就停。
-- 提交：小步提交到 `main` 并立即 push；提交信息结尾加 `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`。
-  不要 `git clean`/`reset` 掉工作区。
-- 发布：GitHub Pages 只在 push 到 `main` 时 `RELEASE` 文件有变化才部署。**v5 期间不要改 `RELEASE`**，
-  等用户明确说"发布"再改。平时的 push 只跑 Archive CI，不会部署。
-  发布后的核对方式：线上内容里能看到新版本的标记、对线上跑 smoke、看 CI 徽章；不要轮询 GitHub API。
-- 测试平时"敏捷、轻量"；但 v5 是例外，用户这次明确要充分的重新部署和测试（见目标）。
+Open headed browser windows on the user's left monitor (`STELLARIS_WINDOW_POSITION=-1900,20`), or run headless.
 
-## 已知的限制和遗留
+## Pipeline essentials
 
-- Firefox 的 Playwright 版本在这台机器上起不来；WebKit 只是近似 Safari；没有真机、没有低端 GPU；没有母语者校对。
-- `scripts/verify-gpu.mjs` 在 GPU 提示收成小标签以后点击会超时（测试本身的问题）。
-- `scripts/verify-reader-v4.mjs` 还在用一个已经下架的故事 `anomaly-crystal-lava-lakes-category`（仍能编译和打开）。
-- 工作区里有 4 个 2026-10-19 的未跟踪文件，在 `verification/museum/` 下，是旧的检查产物，不要提交。
+- **Source data.** Stories come from `content/stories/<id>.json` (one fragment per story) and `public/summaries/<id>.md`
+  (the guide). `python scripts/compile-stories.py` generates `public/stories/*.json`, `index.json` and `records.json`.
+  **Never hand-edit generated files.** CI recompiles and fails if the output differs from what is committed.
+- **Build and preview.** Build with `node scripts/build.mjs`. Preview with `node scripts/serve.mjs --dist`, which uses
+  port 4173; add `--port <n>` if that port is taken.
+- **Audits.**
+  - Run `node scripts/audit-content.mjs --strict`, `audit-guides.mjs --strict` and `audit-categories.mjs`.
+  - The audits rewrite reports under `verification/`. If you don't mean to commit them, run `git restore verification`
+    afterwards.
+- **Tests.**
+  - `node --test tests/*.test.mjs`
+  - `python -m unittest discover -s tests`
+- **Browser checks.**
+  - `scripts/smoke.mjs`: 15 checks, and also the release gate.
+  - The `scripts/verify-*.mjs` suites listed in HANDOFF.
+- **How v4.18.0 works.**
+  - `retired` on a fragment takes a story off the shelves and out of search; links to it still open.
+  - `absorbed` compiles into `aliases` in `index.json`, so old addresses and saved progress of merged stories still work.
+  - When a route ends, the reader first offers "another way in" (另一个入口), then the next story on the shelf.
+  - The merge tool is `scripts/merge-stories.py`.
+
+## Standing decisions and preferences of the user (always in force)
+
+### Content and wording
+
+- Reading should feel immersive, with as little system-like text as possible.
+- The interface is bilingual. Every wording change updates both languages, including `src/i18n.js`.
+- **Never change a word of the game's own text.** Errors in the game's text are kept as shipped.
+- The project's own wording can change: guides, glue text, reviewed names and the titles of merged stories.
+- Use only the game's original text, art and soundtrack. No generated art, no invented wiki content, and no uploading of
+  game assets to third-party services.
+
+### Working rules
+
+- Ask before downloading anything. No paid services.
+- Report times of day in US Pacific time (PST, UTC-8, in December).
+- **Subagents:**
+  - Story-detail refinement (fragments, guides, bilingual text, sources) uses Haiku at low effort.
+    - Split stories into disjoint parallel batches: each story belongs to exactly one agent.
+    - Each agent works in a private copy made with `scripts/review-copies.py`.
+    - You spot-check their output against the game files before merging.
+  - Every other subagent uses Sonnet at low effort.
+  - The user has ultracode on: use Workflow to orchestrate large tasks.
+- **Usage:** pause when the 5-hour window reaches 95% and wait for it to reset. Stop when the weekly limit reaches 95%.
+- **Commits:**
+  - Make small commits on `main` and push them at once.
+  - End each commit message with `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`.
+  - Never `git clean` or `git reset` the working tree.
+
+### Publishing and testing
+
+- **Publishing:**
+  - GitHub Pages deploys only when a push to `main` changes the `RELEASE` file. An ordinary push only runs Archive CI.
+  - **Do not edit `RELEASE` during v5** until the user says to publish.
+  - After a publish, verify three things:
+    - the new version's marker in the live content;
+    - smoke run against the live site;
+    - the CI badges.
+  - Do not poll the GitHub API.
+- **Testing:** testing is normally agile and light. v5 is the exception: the user explicitly asked for a thorough
+  redeploy and test pass (see the goal).
+
+## Known limits and leftovers
+
+- **Browsers:**
+  - Playwright's Firefox does not start on this machine.
+  - WebKit only approximates Safari.
+  - Nothing has been tested on a physical phone or a low-end GPU.
+- **Proofreading:** no native speaker has proofread the text.
+- **verify-gpu:** `scripts/verify-gpu.mjs` times out clicking the GPU notice once it has collapsed to its chip. The
+  problem is in the test, not the site.
+- **verify-reader-v4:** `scripts/verify-reader-v4.mjs` still uses the retired story
+  `anomaly-crystal-lava-lakes-category`, which still compiles and opens.
+- **Stray files:** four untracked files from 2026-10-19 in `verification/museum/` are old check output. Do not commit
+  them.

@@ -1,71 +1,133 @@
 # Stellaris Tales v5 — goal prompt
 
-（读完 onboarding 后，用 `/goal` 发给新 session。）
+Send this with `/goal` after the onboarding.
 
 ---
 
-v5：发布前最后一轮完整 review（故事 + UI），然后彻底地重新本地部署和测试，把网站带到"可以发布"的状态。
-项目背景和规则见 `docs/refine/v5/ONBOARDING.md`。所有记录写到 `docs/refine/v5/`。
+v5 is the last full review of the stories and the UI before release, followed by a thorough local redeploy and test
+pass. At the end the site is ready to publish. Background and rules are in `docs/refine/v5/ONBOARDING.md`. Write all
+records in `docs/refine/v5/`.
 
-1. **从头重新部署本地。**
-   - 重新编译故事，确认结果与仓库一致（`git diff` 没有变化）。
-   - 检查字体子集：`scripts/fonts/build-subsets.py --check`。
-   - 完整构建 `dist`（包括搜索索引），用 `serve.mjs --dist` 起本地预览。
-   - 依赖已经装好；如果真的需要重装或下载，先问用户。
+## 1. Redeploy locally from scratch
 
-2. **故事 review（全部 8 个栏目、书架上的 802 个故事）。**
-   - **还该压缩的：** 继续找过碎、可以下架的故事，和本来是同一个事件、应该合并的故事。用
-     `scripts/merge-stories.py` 和 `docs/refine/compress/decisions.json` 的格式。起源和银河天灾不合并。
-   - **合并后的故事：** 读起来要像一个故事。标题、栏目、开篇、导读和章节顺序要一致；导读里不能再提到已经删掉的
-     id，也不能有重复段落。
-   - **原始脚本键：** 找出所有露出来的原始键，例如 `[GetXxx]`、`$xxx$`、`£`。能用项目自己的措辞（placeholder）
-     解决的就解决，不能的记下来。
-   - **断链：** 查找坏掉的跨故事链接，以及不可达的章节。
-   - **标题和说明：** 每个故事都要有像样的标题和简介，中英两种语言都要有。
-   - **分工：** 故事细节的精修按 onboarding 的 subagent 规则来，即 Haiku 并行、各自在私有副本里改；你负责抽查、
-     对照游戏源文件，再合并。
-   - **底线：** 游戏原文不改。
+- Recompile the stories and confirm that the output matches the repository (`git diff` is empty).
+- Check the font subsets with `scripts/fonts/build-subsets.py --check`.
+- Run a full build of `dist`, including the search index, and serve it with `serve.mjs --dist`.
+- Dependencies are already installed. If anything must be reinstalled or downloaded, ask the user first.
 
-3. **UI review（所有界面和状态）。** 这一版可以打开浏览器：可以用 Playwright 截图，也可以用内置浏览器。
-   - **要看的界面：**
-     - 首页的档案长列和目录
-     - 打开卡片、阅读器、选项、返回
-     - 流程图（剧情地图）
-     - 结局和"另一个入口"
-     - 搜索
-     - 博物天枢（含 3D）
-     - 原声播放器
-     - 语言切换和帝国档案
-     - 加载、出错和离线状态
-   - **要试的尺寸和模式：** 390 px 手机、844×390 横屏手机、平板、1366、1920，以及大屏缩放；减少动态模式；
-     纯键盘操作；无障碍。
-   - **目标：** 修掉不好看、不好读、太系统味或出错的地方；每处界面文字的改动都同时更新中英两种语言。
+## 2. Review the stories (all 8 shelves, the 802 stories on them)
 
-4. **充分测试（这一版用户明确要求，不用"轻量"）。**
-   - **基础测试和审计：**
-     - Node 测试和 Python 测试
-     - 三个审计（`--strict`）
-   - **本地 Chrome 浏览器检查：** 对本地构建跑 smoke 15/15，以及 HANDOFF 里列出的全部 V4 `verify-*` 套件：
-     - prewarm、progress、search
-     - museum、museum-viewer、effects
-     - a11y
-     - refine-reader、refine-chrome、refine-audio
-     - reader-v4、reading-walk、all-docs
-     - layout、layout-sweep
-     - 在独立 GPU 上跑 ui-perf
-   - **其他浏览器引擎：** 用 WebKit 跑一遍 smoke。
-   - **处理结果：** 因为 v4.18.0 的压缩而过时的测试，改成测当前的数据。真正的失败就修掉。跑不了的检查写明原因。
+- **More compression.**
+  - Keep looking for fragments too small to stand alone; retire them.
+  - Merge stories that really tell one event. Use `scripts/merge-stories.py` and the format of
+    `docs/refine/compress/decisions.json`.
+  - Origins and crises are not merged.
+- **Merged stories.** Each must read as one story:
+  - the title, shelf, opening, guide and chapter order agree;
+  - the guide does not mention removed ids or repeat sections.
+- **Raw script keys.** Find every one that shows through, such as `[GetXxx]`, `$xxx$` or `£`. Fix it with project
+  wording where you can; list the rest.
+- **Links and chapters.** Find broken links between stories and chapters that cannot be reached.
+- **Titles and summaries.** Every story has a good title and summary in both languages.
+- **Who does what.** Story-detail work follows the subagent rules in the onboarding: Haiku agents in parallel, each in a
+  private copy. You spot-check their output against the game files and merge it.
+- **The game's own text stays untouched.**
 
-5. **收尾。**
-   - **文档：** 把 HANDOFF 的 "Current status" 更新为 v5（版本、故事数、测试数、限制）。
-   - **记录：** 在 `docs/refine/v5/REPORT.md` 写清改了什么、每项检查的实际结果（命令和通过数）、还剩什么风险。
-   - **发布说明：** 把 v5.0.0 的发布说明草稿写进 `docs/refine/v5/RELEASE-DRAFT.md`，不要改 `RELEASE` 文件本身。
-   - **提交：** 全部提交并 push 到 `main`，确认 Archive CI 通过。
+## 3. Sample names for placeholders (the user's immersion request)
 
-**完成条件：**
-- 1 到 5 都做完，并有证据记在 `REPORT.md`。
-- `main` 上 CI 通过。
-- 本地完整测试全部通过；跑不了的检查已写明原因。
-- 向用户报告，并问用户是否发布。
+The reader now shows engine-filled references as neutral phrases. For example, Horizon Signal reads 前一位科学家
+("the previous scientist"). Replace these with sample names wherever a placeholder stands for one specific person,
+ship, planet, star system, species or empire.
 
-**用户说"发布"之前，不要改 `RELEASE`，不要部署。**
+- **Where names come from.** Take every name from the game's own name lists:
+  - `common/name_lists/*.txt`, together with `localisation/<lang>/name_lists/` for Chinese and English pairs;
+  - `common/random_names` for planets, systems and empires.
+  - Never invent a name.
+  - Match the list to the referent where the source tells you what it is: for example a machine name for a machine
+    character, or a ship name for a ship.
+- **Stable and consistent.**
+  - The same referent gets the same name in every chapter of a story, in both languages, on every visit. Seed the
+    choice from the story id and the placeholder key, never from chance at runtime.
+  - Things that belong to the reader's own empire use one archive-wide sample, the same in every story: the empire, its
+    capital, its species and its ruler. If it fits, make that sample part of the existing empire profile.
+- **Marked as samples.**
+  - Show each sample name with the existing quiet underline.
+  - Its tooltip says, in both languages, that the name is an example and that in the game it is decided by your game
+    (your scientist, your capital and so on).
+  - Add an option to switch back to the neutral phrases. A setting is enough.
+- **Kept as they are.**
+  - Generic or plural roles stay as their reviewed phrases.
+  - Where the reviewed wording deliberately avoids a name, keep it.
+  - The stored game text and its tokens do not change: names are applied at display time, like today's placeholder
+    wording.
+  - Search and share cards must not index or show sample names as if they were game text.
+- **Done means:**
+  - the feature is covered by unit tests;
+  - the compiler or reader changes are documented in `docs/refine/README.md`;
+  - you have spot-checked about 20 stories of different kinds in both languages.
+
+## 4. Review the UI (every surface and state)
+
+You may open browsers in this release: Playwright screenshots and the built-in browser are both fine.
+
+- **Surfaces to check:**
+  - the archive rows and catalogue on the home page;
+  - opening a card, the reader, choices and Back;
+  - the story map;
+  - endings and "another way in";
+  - search;
+  - the Grand Archive (museum), including 3D;
+  - the soundtrack player;
+  - the language switch and the empire profile;
+  - loading, error and offline states.
+- **Sizes and modes to try:**
+  - a 390 px phone;
+  - an 844×390 landscape phone;
+  - a tablet;
+  - 1366 and 1920 px;
+  - large-screen zoom;
+  - reduced motion;
+  - keyboard only;
+  - accessibility.
+- **What to fix:** anything that looks wrong, reads badly, feels system-like or breaks. Every change to interface text
+  updates both languages.
+
+## 5. Test thoroughly (the user asked for this; light testing does not apply here)
+
+- **Unit tests and audits:**
+  - Node and Python tests;
+  - the three audits with `--strict`.
+- **Browser suites in local Chrome**, against the local build:
+  - smoke, 15/15;
+  - every V4 `verify-*` suite listed in HANDOFF:
+    - prewarm, progress, search;
+    - museum, museum-viewer, effects;
+    - a11y;
+    - refine-reader, refine-chrome, refine-audio;
+    - reader-v4, reading-walk, all-docs;
+    - layout, layout-sweep;
+    - ui-perf on the discrete GPU.
+- **Other engine:** run smoke once in WebKit.
+- **Results:**
+  - Update tests that went stale with the v4.18.0 compression so they test today's data.
+  - Fix real failures.
+  - For any check that cannot run, record the reason.
+
+## 6. Wrap up
+
+- Update the "Current status" section of HANDOFF for v5: version, story count, test counts and limits.
+- In `docs/refine/v5/REPORT.md`, record:
+  - what changed;
+  - the actual result of every check (the command and its pass count);
+  - the remaining risks.
+- Draft the v5.0.0 release notes in `docs/refine/v5/RELEASE-DRAFT.md`. Do not edit `RELEASE` itself.
+- Commit and push everything to `main`, and confirm that Archive CI passes.
+
+## Done when
+
+- Steps 1–6 are complete, with evidence in `REPORT.md`.
+- CI is green on `main`.
+- Every local check passes, or the reason it cannot run is recorded.
+- You have reported to the user and asked whether to publish.
+
+**Until the user says "publish", do not edit `RELEASE` and do not deploy.**
