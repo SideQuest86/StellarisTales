@@ -212,3 +212,28 @@ test("a merged story's openings name their own planets; the route's opening deci
   assert.equal(name("b", "c"), name("b", "b"));
   assert.equal(name(null, "c"), name("a", "a"), "opened on its own: the first opening's");
 });
+
+test("names agree: a saved target is one name, an empire's species and ruler are its own, a planet is named after its star", () => {
+  const ch = (id, names) => ({ id, texts: [{ en: Object.keys(names).map((k) => `[${k}]`).join(" "), zh: "" }], names });
+  const chapters = [
+    ch("e.1", { "intemporal_leader.GetName": { zh: "科学家", en: "the scientist" }, "From.GetName": { zh: "另一个帝国", en: "the other empire" },
+      "From.GetSpeciesName": { zh: "这个物种", en: "this species" }, "From.Ruler.GetName": { zh: "他们的统治者", en: "their ruler" } }),
+    ch("e.2", { "intemporal_leader.GetName": { zh: "探险家", en: "the explorer" }, "Root.GetName": { zh: "这颗星球", en: "this planet" },
+      "Root.System.GetName": { zh: "这个星系", en: "this system" }, "Root.Owner.GetName": { zh: "那个帝国", en: "that empire" } }),
+  ];
+  const s = storySampler(pools, "agree", own, chapters);
+  const n = (c, k) => s(k, chapters.find((x) => x.id === c).names[k]);
+  // a saved event target: one person, whatever the review called it in each chapter
+  assert.equal(n("e.1", "intemporal_leader.GetName").en, n("e.2", "intemporal_leader.GetName").en);
+  // an empire, its species and its ruler: one ready-made empire
+  const empire = pools.empires.find((e) => e.empire.en === n("e.1", "From.GetName").en);
+  assert.ok(empire && empire.key !== own.key);
+  assert.equal(n("e.1", "From.GetSpeciesName").en, empire.species.en);
+  const ruler = n("e.1", "From.Ruler.GetName").en;
+  assert.ok(ruler === empire.ruler?.en || pools.lists[empire.list].characters.some((c) => c.en === ruler), ruler);
+  // two empires in a story are two ready-made empires
+  assert.notEqual(n("e.2", "Root.Owner.GetName").en, empire.empire.en);
+  // a planet is named after its own system's star
+  assert.ok(n("e.2", "Root.GetName").en.startsWith(n("e.2", "Root.System.GetName").en + " "));
+  assert.ok(n("e.2", "Root.GetName").zh.startsWith(n("e.2", "Root.System.GetName").zh));
+});

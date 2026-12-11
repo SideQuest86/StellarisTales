@@ -16,6 +16,7 @@ declare -A CMD=(
   [audit-guides]="node scripts/audit-guides.mjs --strict"
   [audit-categories]="node scripts/audit-categories.mjs"
   [audit-display]="node scripts/audit-display.mjs --json verification/v5/display-audit.json"
+  [audit-sample-names]="node scripts/audit-sample-names.mjs --json verification/v5/sample-names-audit.json"
   [smoke]="node scripts/smoke.mjs"
   [smoke-webkit]="env STELLARIS_ENGINE=webkit node scripts/smoke.mjs"
   [map-follow]="env MAP_JSON=verification/v5/map-follow/after.json node scripts/verify-map-follow.mjs"
@@ -38,7 +39,7 @@ declare -A CMD=(
   [gpu]="node scripts/verify-gpu.mjs"
   [ui-perf]="node scripts/verify-ui-perf.mjs"
 )
-ORDER=(node-tests python-tests audit-content audit-guides audit-categories audit-display smoke smoke-webkit map-follow reading-journey prewarm progress search museum museum-viewer effects a11y refine-reader refine-chrome refine-audio reader-v4 reading-walk all-docs layout layout-sweep gpu ui-perf)
+ORDER=(node-tests python-tests audit-content audit-guides audit-categories audit-display audit-sample-names smoke smoke-webkit map-follow reading-journey prewarm progress search museum museum-viewer effects a11y refine-reader refine-chrome refine-audio reader-v4 reading-walk all-docs layout layout-sweep gpu ui-perf)
 [ $# -gt 0 ] && ORDER=("$@")
 for name in "${ORDER[@]}"; do
   start=$(date +%s)

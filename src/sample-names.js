@@ -116,77 +116,68 @@ function chapterStrings(c) {
   return out.filter(Boolean);
 }
 
+// The game's scope words: a key that starts with one names something relative to the event (From is whoever fired it); any
+// other start is a saved event target (gray_homeworld, intemporal_leader), one object for the whole chain.
+const SCOPE_WORDS = /^(?:root|this|from|fromfrom|fromfromfrom|fromfromfromfrom|prev|prevprev|prevprevprev|prevprevprevprev|owner|controller|space_owner|solar_system|system|star|planet|leader|ruler|heir|capital|capital_scope|species|fleet|ship|country|empire|overlord|federation|pop|army|orbit|galactic_object|starbase|scope|first_contact|contact_country|target)$/;
+const chainOf = (key) => {
+  const parts = String(key).split("|")[0].replace(/^event_target:/i, "").toLowerCase().split(".");
+  parts.pop();
+  if (parts[0] === "this") parts[0] = "root";
+  return parts;
+};
+// What an empire's people, ruler and ships hang off: "From.Ruler" and "From.Species" belong to the empire at "From".
+const ownerChain = (chain) => (/^(?:ruler|leader|heir|species|capital|capital_scope|home_planet)$/.test(chain.at(-1) || "") ? chain.slice(0, -1) : chain);
+
 /**
  * Sample names for one story: a function (key, entry, context) -> { zh, en, kind, own } | null.
  * pools: public/data/sample-names.json; storyId: the story; own: ownEmpire(...); chapters: the story's chapters (their
- * `names` and texts); tree: the story map (story.tree), opening: the doc the reader's route began at (a story's opening). Every name of the story is assigned when the sampler is made, from the whole story in a fixed order
- * (chapter ids, then keys), so the reader's order (the map before the text, a chapter opened from a link) never changes a
- * name: the same story always gives the same name, on every visit. What a placeholder names is read from its first
- * occurrence in that order, with the text right before it ("our " makes a person or a ruler one of ours, "military unit " a
- * machine). Whatever it names is one referent per reviewed phrase in a story ("the dark knight", "this planet"), whatever key
- * the game reaches it by: an anomaly's planet is [From.GetName] in one event and [gray_homeworld.GetName] in the next, and the
- * reader sees one name. Only two placeholders in one chapter with the same phrase are two referents (the second, and any key
- * seen with it, takes a name of its own), and where the phrase is not enough the review names the referent itself: a
- * chapter's placeholder entry with `referent` (content/stories placeholderDocs) is the same as every other entry of the story
- * with that label. Names do not repeat within a story while the pool lasts.
+ * `names` and texts); tree: the story map (story.tree), opening: the doc the reader's route began at (a story's opening).
+ *
+ * Every name of the story is assigned when the sampler is made, from the whole story in a fixed order (openings, chapter ids,
+ * keys), so the reader's order (the map before the text, a chapter opened from a link) never changes a name: the same story
+ * always gives the same name, on every visit. What a placeholder names is read from its first occurrence, with the text right
+ * before it ("our " makes a person or a ruler one of ours, "military unit " a machine).
+ *
+ * One referent, one name, within each opening's routes (a merged story's other openings are readings of their own):
+ * - a reviewed phrase ("the dark knight", "this planet") is one referent whatever key the game reaches it by; two keys with
+ *   one phrase in one chapter are two;
+ * - a saved event target (gray_homeworld, intemporal_leader) is one referent in every chapter, whatever its phrase;
+ * - a chapter's placeholder entry with `referent` (content/stories placeholderDocs) is one referent with every entry of the
+ *   story with that label (the review's word, where the phrase is not enough).
+ * And names agree with each other: an empire, its species, people, ruler, homeworld and ships come from one of the game's
+ * ready-made empires (linked in a chapter by their keys: [From.GetName], [From.GetSpeciesName], [From.Ruler.GetName]); a planet
+ * is named after its system's star ([From.GetName] and [From.System.GetName]; or the one system the opening names). Names do
+ * not repeat within a story while the pool lasts.
  */
 export function storySampler(pools, storyId, own, chapters = [], { tree = null, opening = null } = {}) {
   if (!pools || !own) return () => null;
   const others = pools.empires.filter((e) => e.key !== own.key);
   const ownList = pools.lists[own.list];
   const machineLists = Object.keys(pools.lists).filter((k) => pools.lists[k].machine).sort();
-  const taken = new Set();
-  const pick = (pool, seed, label = (x) => x.en) => {
+  const taken = new Set(), takenEmpires = new Set();
+  const pick = (pool, seed, label = (x) => x.en, used = taken) => {
     if (!pool?.length) return null;
     const start = hashString(seed) % pool.length;
     for (let i = 0; i < pool.length; i++) {
       const item = pool[(start + i) % pool.length];
-      if (!taken.has(label(item))) return item;
+      if (!used.has(label(item))) return item;
     }
     return pool[start];
   };
   const shipPool = (list) => (list?.ships?.length ? list.ships : Object.keys(pools.lists).sort().flatMap((k) => pools.lists[k].ships).slice(0, 200));
-  const planet = (seed) => {
-    const star = pick(pools.stars, seed + "|star");
-    const numeral = ROMAN[hashString(seed + "|n") % ROMAN.length];
-    const fmt = pools.planetFormat || { zh: "$PARENT$$NUMERAL$", en: "$PARENT$ $NUMERAL$" };
-    return star && { zh: fmt.zh.replace("$PARENT$", star.zh).replace("$NUMERAL$", numeral), en: fmt.en.replace("$PARENT$", star.en).replace("$NUMERAL$", numeral) };
-  };
-  const nameFor = (ref, entry) => {
-    const { kind, mine, machine, id } = ref;
-    const seed = `${storyId}|${id}`;
-    if (mine && kind === "empire") return own.empire;
-    if (mine && kind === "capital") return own.capital;
-    if (mine && kind === "system") return own.system;
-    if (mine && kind === "species") return own.species;
-    if (mine && kind === "plural") return own.plural;
-    if (mine && kind === "ruler") return own.ruler || pick(ownList?.characters, seed);
-    if (kind === "empire") return pick(others, seed, (e) => e.empire.en)?.empire;
-    if (kind === "species") return pick(others, seed, (e) => e.species.en)?.species;
-    if (kind === "plural") return pick(others, seed, (e) => e.plural.en)?.plural;
-    if (kind === "system") return pick(pools.stars, seed);
-    if (kind === "planet") return planet(seed);
-    if (kind === "ship") return pick(shipPool(mine ? ownList : pools.lists[pick(others, seed + "|list", (e) => e.key)?.list]), seed);
-    if (kind === "person") {
-      // A machine character takes a machine name; one of another empire, a name of that empire's people.
-      const list = machine && !ownList?.machine ? pools.lists[machineLists[hashString(storyId) % machineLists.length]]
-        : mine ? ownList : pools.lists[pick(others, seed + "|list", (e) => e.key)?.list];
-      return pick(list?.characters, seed);
+  const fmt = pools.planetFormat || { zh: "$PARENT$$NUMERAL$", en: "$PARENT$ $NUMERAL$" };
+  const planetOf = (star, seed) => {
+    const start = hashString(seed + "|n") % ROMAN.length;
+    let name = null;
+    for (let i = 0; i < ROMAN.length && (!name || taken.has(name.en)); i++) {
+      const n = ROMAN[(start + i) % ROMAN.length];
+      name = { zh: fmt.zh.replace("$PARENT$", star.zh).replace("$NUMERAL$", n), en: fmt.en.replace("$PARENT$", star.en).replace("$NUMERAL$", n) };
     }
-    return null;
+    return name;
   };
-  const given = new Map(); // ref id -> name
-  const give = (ref, entry) => {
-    if (given.has(ref.id)) return given.get(ref.id);
-    const name = nameFor(ref, entry);
-    const out = name ? { zh: name.zh, en: name.en, kind: ref.kind, own: ref.mine } : null;
-    if (out) taken.add(out.en);
-    given.set(ref.id, out);
-    return out;
-  };
+
+  // 1. The referents: one per (opening, chapter, key), grouped by phrase, label and saved target.
   const byId = new Map(chapters.map((c) => [c.id, c]));
-  // Each opening is a reading of its own: its routes name their planet, scientist or ship, another opening (a merged story's
-  // second anomaly) names its own. An opening's scope is the chapters its routes reach in the story map.
   const scopes = routeScopes(tree, byId);
   const chapterOf = new WeakMap(); // a chapter's names entry -> its chapter id
   for (const c of chapters) for (const entry of Object.values(c.names || {})) if (entry && typeof entry === "object") chapterOf.set(entry, c.id);
@@ -206,9 +197,8 @@ export function storySampler(pools, storyId, own, chapters = [], { tree = null, 
           const i = (t.en || "").indexOf(token), iZh = (t.zh || "").indexOf(token);
           if (i >= 0 || iZh >= 0) { before = i >= 0 ? t.en.slice(Math.max(0, i - 30), i) : t.zh.slice(Math.max(0, iZh - 8), iZh); break; }
         }
-        const ref = refOf(key, entry, before);
+        const ref = { ...refOf(key, entry, before), scope, chapter: c.id, chain: chainOf(key), tail: String(key).split("|")[0].split(".").at(-1), entry };
         if (entry.referent) {
-          // the review's word on what the key names (placeholderDocs: {"referent": ...}): one referent in the whole story
           ref.id = `@${entry.referent}`;
         } else {
           // one referent per phrase in this opening's routes, unless the chapter already has the phrase under another key
@@ -223,13 +213,111 @@ export function storySampler(pools, storyId, own, chapters = [], { tree = null, 
           if (n) ref.id += `#${n + 1}`;
         }
         at.set(`${scope}|${c.id}|${key}`, ref);
-        refs.push([ref, entry]);
+        refs.push(ref);
       }
     }
   }
-  // Own names first (they are fixed), then the rest by id: the order of assignment is the story's, never the reader's.
-  refs.sort(([a], [b]) => (a.mine !== b.mine ? (a.mine ? -1 : 1) : a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
-  for (const [ref, entry] of refs) give(ref, entry);
+  const unionFind = () => {
+    const up = new Map();
+    const find = (x) => { while (up.has(x) && up.get(x) !== x) x = up.get(x); return x; };
+    const union = (a, b) => { const [x, y] = [find(a), find(b)].sort(); if (x !== y) up.set(y, x); };
+    return { find, union };
+  };
+  const same = unionFind();
+  const targets = new Map();
+  for (const r of refs) {
+    if (r.id.startsWith("@") || !r.chain.length || SCOPE_WORDS.test(r.chain[0])) continue;
+    const k = `${r.scope}|${r.kind}|${r.mine}|${r.key}`;
+    if (targets.has(k)) same.union(targets.get(k), r.id);
+    else targets.set(k, r.id);
+  }
+  const root = (r) => same.find(r.id);
+
+  // 2. How names agree: empires with their species, people, rulers, homeworlds and ships; planets with their systems.
+  const family = unionFind(); // over referents: one ready-made empire per family
+  const EMPIRE_KINDS = /^(?:empire|species|plural)$/;
+  const starOf = new Map(); // planet referent -> system referent
+  const homeOf = new Set(); // planet referents that are an empire's homeworld
+  const byChapter = new Map();
+  for (const r of refs) (byChapter.get(`${r.scope}|${r.chapter}`) || byChapter.set(`${r.scope}|${r.chapter}`, []).get(`${r.scope}|${r.chapter}`)).push(r);
+  for (const list of byChapter.values()) {
+    const owners = new Map();
+    for (const r of list) {
+      if (r.mine) continue;
+      const home = r.kind === "planet" && (r.tail === "GetHomeWorldName" || /^(?:capital|capital_scope|home_planet)$/.test(r.chain.at(-1) || ""));
+      if (!/^(?:empire|species|plural|person|ruler|ship)$/.test(r.kind) && !home) continue;
+      const k = ownerChain(r.chain).join(".");
+      (owners.get(k) || owners.set(k, []).get(k)).push([r, home]);
+    }
+    for (const group of owners.values()) {
+      if (!group.some(([r]) => EMPIRE_KINDS.test(r.kind))) continue; // (people of one scope are not an empire by themselves)
+      for (const [r, home] of group) { family.union(root(group[0][0]), root(r)); if (home) homeOf.add(root(r)); }
+    }
+    for (const p of list) {
+      if (p.kind !== "planet" || p.mine) continue;
+      const here = p.chain.join(".");
+      const sys = list.find((s) => s.kind === "system" && !s.mine && (s.tail === "GetStarName" ? s.chain.join(".") === here : /^(?:system|solar_system|star)$/.test(s.chain.at(-1) || "") && s.chain.slice(0, -1).join(".") === here));
+      if (sys && !starOf.has(root(p))) starOf.set(root(p), root(sys));
+    }
+  }
+  // (a planet with no system of its own is in the one system its opening names, if it names one)
+  for (const [scope] of scopes) {
+    const systems = [...new Set(refs.filter((r) => r.scope === scope && r.kind === "system" && !r.mine).map(root))];
+    if (systems.length !== 1) continue;
+    for (const p of refs) if (p.scope === scope && p.kind === "planet" && !p.mine && !homeOf.has(root(p)) && !starOf.has(root(p))) starOf.set(root(p), systems[0]);
+  }
+
+  // 3. The names, referent by referent: own names first (they are fixed), systems before their planets, then by id.
+  const given = new Map(); // referent -> name
+  const empires = new Map(); // family -> ready-made empire
+  const empireOf = (id) => {
+    const f = family.find(id);
+    if (!empires.has(f)) {
+      const named = refs.some((r) => family.find(root(r)) === f && EMPIRE_KINDS.test(r.kind));
+      empires.set(f, pick(others, `${storyId}|empire|${f}`, (e) => e.key, named ? takenEmpires : new Set()));
+      if (named) takenEmpires.add(empires.get(f).key);
+    }
+    return empires.get(f);
+  };
+  const nameFor = (ref, id) => {
+    const { kind, mine, machine } = ref;
+    const seed = `${storyId}|${id}`;
+    if (mine && kind === "empire") return own.empire;
+    if (mine && kind === "capital") return own.capital;
+    if (mine && kind === "system") return own.system;
+    if (mine && kind === "species") return own.species;
+    if (mine && kind === "plural") return own.plural;
+    if (mine && kind === "ruler") return own.ruler || pick(ownList?.characters, seed);
+    if (kind === "system") return pick(pools.stars, seed);
+    if (kind === "planet") {
+      if (homeOf.has(id) && !taken.has(empireOf(id).capital.en)) return empireOf(id).capital;
+      const star = starOf.has(id) ? given.get(starOf.get(id)) : pick(pools.stars, seed + "|star");
+      return star && planetOf(star, seed);
+    }
+    if (mine && kind === "ship") return pick(shipPool(ownList), seed);
+    if (mine && kind === "person") return pick(machine && !ownList?.machine ? pools.lists[machineLists[hashString(storyId) % machineLists.length]]?.characters : ownList?.characters, seed);
+    const e = empireOf(id);
+    if (kind === "empire") return e.empire;
+    if (kind === "species") return e.species;
+    if (kind === "plural") return e.plural;
+    if (kind === "ship") return pick(shipPool(pools.lists[e.list]), seed);
+    if (kind === "ruler" && e.ruler && !taken.has(e.ruler.en)) return e.ruler;
+    // a machine character takes a machine name; anyone else, a name of their empire's people
+    const list = machine && !pools.lists[e.list]?.machine ? pools.lists[machineLists[hashString(storyId) % machineLists.length]] : pools.lists[e.list];
+    return pick(list?.characters, seed);
+  };
+  const give = (ref) => {
+    const id = root(ref);
+    if (given.has(id)) return given.get(id);
+    const name = nameFor(ref, id);
+    const out = name ? { zh: name.zh, en: name.en, kind: ref.kind, own: ref.mine } : null;
+    if (out) taken.add(out.en);
+    given.set(id, out);
+    return out;
+  };
+  const rank = (r) => (r.mine ? 0 : r.kind === "system" ? 1 : 2);
+  for (const r of [...refs].sort((a, b) => rank(a) - rank(b) || (root(a) < root(b) ? -1 : root(a) > root(b) ? 1 : 0))) give(r);
+
   const home = opening && scopes.has(opening) ? opening : null;
   return (key, entry, context = {}) => {
     const chapter = chapterOf.get(entry);
@@ -237,13 +325,14 @@ export function storySampler(pools, storyId, own, chapters = [], { tree = null, 
       // the reader's opening if its routes reach the chapter, else the first opening that does
       const scope = home && scopes.get(home).has(chapter) ? home : [...scopes.keys()].find((s) => scopes.get(s).has(chapter));
       const ref = at.get(`${scope}|${chapter}|${key}`);
-      if (ref) return give(ref, entry);
+      if (ref) return give(ref);
     }
     // (a wording outside the chapters, a title's: what the same phrase names in the reader's opening)
     const ref = refOf(key, entry, String(context.before || ""));
     if (!ref) return null;
-    const scoped = `${home ?? [...scopes.keys()][0]}|${ref.id}`;
-    return given.has(scoped) ? given.get(scoped) : give(ref, entry);
+    const scoped = { ...ref, id: `${home ?? [...scopes.keys()][0]}|${ref.id}` };
+    if (given.has(same.find(scoped.id))) return given.get(same.find(scoped.id));
+    return give({ ...ref, id: `${storyId}|loose|${ref.id}` });
   };
 }
 
