@@ -1,0 +1,44 @@
+{
+ "summary": {
+  "stories": 16,
+  "changes": 720,
+  "hard": 4,
+  "soft": 0,
+  "changeMs": {
+   "p50": 36,
+   "p95": 65,
+   "max": 113
+  }
+ },
+ "hard": [
+  {
+   "size": "desktop",
+   "lang": "zh",
+   "story": "event-anomaly-5007",
+   "doc": "anomaly.5007",
+   "issue": "stuck: no choice, continuation or Back"
+  },
+  {
+   "size": "desktop",
+   "lang": "en",
+   "story": "event-anomaly-5007",
+   "doc": "anomaly.5007",
+   "issue": "stuck: no choice, continuation or Back"
+  },
+  {
+   "size": "phone",
+   "lang": "zh",
+   "story": "event-anomaly-5007",
+   "doc": "anomaly.5007",
+   "issue": "stuck: no choice, continuation or Back"
+  },
+  {
+   "size": "phone",
+   "lang": "en",
+   "story": "event-anomaly-5007",
+   "doc": "anomaly.5007",
+   "issue": "stuck: no choice, continuation or Back"
+  }
+ ],
+ "soft": []
+}

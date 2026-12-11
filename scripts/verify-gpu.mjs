@@ -120,11 +120,15 @@ async function run(name, { force, query = "", expect }) {
   // Graphics notice: shown only for integrated / software adapters, bilingual, dismissible, remembered.
   const hint = page.locator("#gpu-hint");
   // The notice starts as its "i" chip (src/gpu.js): open it from the chip first.
-  const openHint = async () => {
+  // (the card folds back into its chip when the visitor returns to browsing: its close button is hidden until it is opened)
+  const expandHint = async () => {
     if (await hint.evaluate((h) => h.classList.contains("is-chip"))) {
       await hint.locator(".gpu-hint-chip").click();
       await page.waitForFunction(() => document.querySelector("#gpu-hint.show:not(.is-chip)"), null, { timeout: 3000 });
     }
+  };
+  const openHint = async () => {
+    await expandHint();
     await hint.locator("summary").click();
   };
   const shown = await hint.isVisible().catch(() => false);
@@ -150,6 +154,7 @@ async function run(name, { force, query = "", expect }) {
     await page.keyboard.press("Escape");
     await page.waitForTimeout(800);
     // Keyboard: focus the close button, Escape dismisses.
+    await expandHint();
     await page.locator(".gpu-hint-close").focus();
     await page.keyboard.press("Escape");
     check(name, "Escape dismisses the notice", (await hint.count()) === 0, null);
@@ -170,6 +175,7 @@ async function run(name, { force, query = "", expect }) {
     await page.screenshot({ path: `${out}/hint-${name}-390.png` });
     await openHint();
     await page.screenshot({ path: `${out}/hint-${name}-390-open.png` });
+    await expandHint();
     await page.locator(".gpu-hint-close").click();
   }
   // Reduced motion: hovering never starts the breathing loop.

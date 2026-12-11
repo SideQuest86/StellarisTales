@@ -92,6 +92,9 @@ async function step(page, ctx, n) {
   } else if (await page.locator("#reading-back, .route-back").first().isVisible().catch(() => false)) {
     target = page.locator("#reading-back, .route-back").first();
     how = "back";
+  } else if (await page.locator(".chapter-document .ending-next").filter({ visible: true }).count()) {
+    // A route's end at the story's first chapter: the way on is the next story (a reader goes there, or picks another choice).
+    return "end";
   } else return false;
   await target.scrollIntoViewIfNeeded();
   await page.evaluate(() => { window.__shift = 0; window.__po?.disconnect(); window.__po = new PerformanceObserver((l) => { for (const e of l.getEntries()) if (!e.hadRecentInput) window.__shift += e.value; }); window.__po.observe({ type: "layout-shift" }); });
@@ -133,7 +136,11 @@ for (const size of Object.keys(SIZES)) {
       await page.reload({ waitUntil: "domcontentloaded" });
       await page.waitForSelector("#reader:not([hidden]):not(.prewarm) .chapter-document", { timeout: 30000 });
       await page.waitForTimeout(1200);
-      for (let n = 0; n < steps; n++) if (!(await step(page, ctx, n * 3 + 1))) { hard.push({ ...ctx, doc: await doc(page), issue: "stuck: no choice, continuation or Back" }); break; }
+      for (let n = 0; n < steps; n++) {
+        const went = await step(page, ctx, n * 3 + 1);
+        if (went === "end") break;
+        if (!went) { hard.push({ ...ctx, doc: await doc(page), issue: "stuck: no choice, continuation or Back" }); break; }
+      }
       await page.evaluate(() => localStorage.removeItem("st-progress"));
     }
     await context.close();

@@ -1242,10 +1242,15 @@ function renderChapter(preservePosition = false) {
     const dialogue = (c.responses || []).map(text => `<p class="dialogue-reply">${paragraph(local(text))}</p>`).join('');
     const tooltips = (c.tooltips || []).map(text => `<p class="choice-tooltip">${paragraph(local(text))}</p>`).join('');
     const cards = shared.length ? "" : listButtons(ownLists.get(c));
-    if (cards || dialogue || tooltips) return dialogue + tooltips + cards;
+    // A choice that ends the route (anomaly.5007's "Absolutely not"): after its reply the reader is told so and offered the
+    // way on that a route's end offers, another way into this story or the next story of the shelf, not left at a reply with
+    // nothing under it.
+    const ends = !cards && !outgoingOf(c).length && !chapter.ending && !groupGoesOn && !nextReading.includes("data-dialogue-status");
+    const tail = ends ? `<span class="reading-complete">${esc(T("此后再无记载。", "Nothing further is recorded."))}</span>${otherOpening(r.id) || endingNext(story)}` : "";
+    if (cards || dialogue || tooltips) return dialogue + tooltips + cards + tail;
     if (nextReading.includes("data-dialogue-status")) return nextReading;
     // Nothing of its own to add: its continuation (or the ending) follows the choices.
-    return outgoingOf(c).length || chapter.ending || groupGoesOn ? "" : `<span class="reading-complete">${esc(T("此后再无记载。", "Nothing further is recorded."))}</span>`;
+    return tail;
   };
   // A condition is noted only when it can be named (describe returns "" otherwise). One that every option shares (or nearly
   // every one, in a list of 6+: at most one exception per four) is said once under the heading, not under each option: the
