@@ -210,6 +210,10 @@ export class FlowSurface {
     // An expanded map belongs to its story: another story opens on its chapter, not under the last one's map.
     if (this.expanded && this.story && this.story.id !== story.id) this.setExpanded(false, { focus: false });
     const languageChanged = this.language !== language;
+    // A new chapter (a choice, a continuation, Back, a map node, a restore) brings the map back to the reader, even after
+    // they dragged or zoomed it away: their own view is respected only until the next chapter change.
+    const chapterChanged = !storyChanged && this.current !== current;
+    if (chapterChanged) this.followCurrent = true;
     Object.assign(this, { story, chapters, current, visited, language, prose, trail, sourceKey: key });
     this.element.hidden = !story.tree && !story.flow && !dossier?.tree;
     if (this.element.hidden) return;
@@ -238,7 +242,12 @@ export class FlowSurface {
     this.collapsed = next;
     if (!this.built || foldsChanged || languageChanged) this.render(storyChanged, storyChanged && !!options.progressive);
     else this.paintState();
-    if (this.followCurrent) this.focusCurrent(!storyChanged);
+    if (this.followCurrent) this.focusCurrent(!storyChanged, { gentle: !storyChanged });
+  }
+  /** The words of the map changed without a change of story or language (the sample names were switched): the next update
+   *  draws it again. */
+  wordsChanged() {
+    this.built = false;
   }
   show(force) {
     const open = force ?? !this.element.classList.contains("mobile-open");
@@ -394,8 +403,9 @@ export class FlowSurface {
       // Keep the anchor fixed on screen while folds change.
       const moved = this.layout.nodes.get(this.currentNode);
       if (moved) {
-        this.view.x += anchorScreen.x - (moved.x - this.origin.x) * this.view.k;
-        this.view.y += anchorScreen.y - (moved.y - this.origin.y) * this.view.k;
+        // (an assignment: adding to the old offset doubled it on every rebuild after a drag, which flung the map away)
+        this.view.x = anchorScreen.x - (moved.x - this.origin.x) * this.view.k;
+        this.view.y = anchorScreen.y - (moved.y - this.origin.y) * this.view.k;
         this.applyView(false);
       }
     } else if (rebuilt && this.view.placed) this.applyView(false);
@@ -1019,13 +1029,42 @@ export class FlowSurface {
     else this.centerOn(this.currentNode, false, this.expanded ? 1 : 0.92);
     return true;
   }
-  focusCurrent(animate = true) {
+  /** `gentle`: a chapter change leaves the view alone when the chapter (and the row it leads to, where that fits) is already
+   *  well inside it, so the map never jumps under a reader who can see where they are; otherwise it pans there. */
+  focusCurrent(animate = true, { gentle = false } = {}) {
     if (!this.currentNode || this.image || !this.layout) return;
     if (!this.view.placed) {
       this.view.placed = this.fitOrFocus();
       return;
     }
+    if (gentle && this.wellInView(this.currentNode)) {
+      this.updateLocator();
+      return;
+    }
     this.centerOn(this.currentNode, animate);
+  }
+  /** The node's box, and the boxes of its children when they fit together with it, lie inside the viewport less a margin. */
+  wellInView(id) {
+    const b = this.layout?.nodes.get(id);
+    const { w, h } = this.viewSize();
+    if (!b || !w || !h) return false;
+    const k = this.view.k;
+    // Overview scales (boxes only) are not a reading view: the chapter is brought back to reading scale.
+    if (k < LOD_K) return false;
+    const mx = Math.min(48, w * 0.08), my = Math.min(48, h * 0.08);
+    const inside = (l, t, r, btm) => {
+      const a = this.toScreen(l, t), c = this.toScreen(r, btm);
+      return a.x >= mx && a.y >= my && c.x <= w - mx && c.y <= h - my;
+    };
+    if (!inside(b.x - b.w / 2, b.y, b.x + b.w / 2, b.y + b.h)) return false;
+    const node = this.tree.nodes.get(id);
+    const kids = this.collapsed?.has(id) ? [] : (node?.children || []).map((c) => this.layout.nodes.get(c)).filter((c) => c?.x !== undefined);
+    if (!kids.length) return true;
+    const l = Math.min(b.x - b.w / 2, ...kids.map((c) => c.x - c.w / 2)), r = Math.max(b.x + b.w / 2, ...kids.map((c) => c.x + c.w / 2));
+    const btm = Math.max(...kids.map((c) => c.y + Math.min(c.h, 60)));
+    // Children that could not fit the viewport with the chapter at this scale do not count against it.
+    if ((r - l) * k > w - 2 * mx || (btm - b.y) * k > h - 2 * my) return true;
+    return inside(l, b.y, r, btm);
   }
 
   // ---------------------------------------------------------------- input
