@@ -96,6 +96,10 @@
      "zh": "游戏里这里会出现本次行动的名称。",
      "en": "In the game, the operation's name appears here."
     }
+   },
+   "from.target.capital_scope.GetName": {
+    "sample": "other",
+    "referent": "f156-the-target-s-capital-planet"
    }
   },
   "preftl_operation.3030": {
@@ -114,6 +118,14 @@
      "zh": "游戏里这里会出现那个帝国的名称。",
      "en": "In the game, the name of the other empire appears here."
     }
+   },
+   "from.target.GetSpeciesAdj": {
+    "sample": "other",
+    "referent": "f155-the-target-s-species-adjective~adj"
+   },
+   "from.target.capital_scope.GetName": {
+    "sample": "other",
+    "referent": "f156-the-target-s-capital-planet"
    }
   },
   "preftl_operation.3100": {
@@ -132,6 +144,14 @@
      "zh": "游戏里这里会出现那个帝国的名称。",
      "en": "In the game, the name of the other empire appears here."
     }
+   },
+   "from.target.GetSpeciesAdj": {
+    "sample": "other",
+    "referent": "f155-the-target-s-species-adjective~adj"
+   },
+   "from.target.capital_scope.GetName": {
+    "sample": "other",
+    "referent": "f156-the-target-s-capital-planet"
    }
   },
   "preftl_operation.3105": {
@@ -157,6 +177,46 @@
      "zh": "游戏里这里会出现这些生物的肢体名称。",
      "en": "In the game, the name of their limbs appears here."
     }
+   }
+  },
+  "preftl_operation.3040": {
+   "from.target.capital_scope.GetName": {
+    "sample": "other",
+    "referent": "f156-the-target-s-capital-planet"
+   }
+  },
+  "preftl_operation.3041": {
+   "from.target.GetSpeciesAdj": {
+    "sample": "other",
+    "referent": "f155-the-target-s-species-adjective~adj"
+   }
+  },
+  "preftl_operation.3043": {
+   "from.target.GetSpeciesAdj": {
+    "sample": "other",
+    "referent": "f155-the-target-s-species-adjective~adj"
+   },
+   "from.target.capital_scope.GetName": {
+    "sample": "other",
+    "referent": "f156-the-target-s-capital-planet"
+   }
+  },
+  "preftl_operation.3044": {
+   "from.target.GetSpeciesAdj": {
+    "sample": "other",
+    "referent": "f155-the-target-s-species-adjective~adj"
+   }
+  },
+  "preftl_operation.3045": {
+   "from.target.capital_scope.GetName": {
+    "sample": "other",
+    "referent": "f156-the-target-s-capital-planet"
+   }
+  },
+  "preftl_operation.3046": {
+   "from.target.capital_scope.GetName": {
+    "sample": "other",
+    "referent": "f156-the-target-s-capital-planet"
    }
   }
  },

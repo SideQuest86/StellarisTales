@@ -737,7 +737,8 @@
     "note": {
      "zh": "游戏里这里会出现这颗恒星的名字。",
      "en": "In the game, this star's name appears here."
-    }
+    },
+    "referent": "f76-the-black-hole-system-of-the-horizon-sig"
    }
   },
   "akx.9319": {
@@ -771,7 +772,179 @@
     "note": {
      "zh": "游戏里这里会出现这颗星球的名称。",
      "en": "In the game, this planet's name appears here."
-    }
+    },
+    "referent": "f82-the-waiting-world-colony"
+   }
+  },
+  "akx.9001": {
+   "Root.GetLeaderName": {
+    "referent": "f77-the-first-science-officer"
+   }
+  },
+  "akx.9005": {
+   "horizonsignal_firstleader.GetName": {
+    "referent": "f77-the-first-science-officer"
+   }
+  },
+  "akx.9006": {
+   "horizonsignal_firstleader.GetName": {
+    "referent": "f77-the-first-science-officer"
+   }
+  },
+  "akx.9010": {
+   "horizonsignal_firstleader.GetName": {
+    "referent": "f77-the-first-science-officer"
+   },
+   "horizonsignal_system.GetName": {
+    "referent": "f76-the-black-hole-system-of-the-horizon-sig"
+   }
+  },
+  "akx.9020": {
+   "horizonsignal_firstleader.GetName": {
+    "referent": "f77-the-first-science-officer"
+   },
+   "horizonsignal_system.GetName": {
+    "referent": "f76-the-black-hole-system-of-the-horizon-sig"
+   }
+  },
+  "akx.9201": {
+   "researchingscientist.GetName": {
+    "referent": "f78-the-researching-scientist"
+   }
+  },
+  "akx.9210": {
+   "researchingscientist.GetName": {
+    "referent": "f78-the-researching-scientist"
+   }
+  },
+  "akx.9211": {
+   "researchingscientist.GetName": {
+    "referent": "f78-the-researching-scientist"
+   }
+  },
+  "akx.9220": {
+   "researchingscientist9220.GetName": {
+    "referent": "f78-the-researching-scientist"
+   }
+  },
+  "akx.9221": {
+   "researchingscientist9220.GetName": {
+    "referent": "f78-the-researching-scientist"
+   }
+  },
+  "akx.9300": {
+   "mirrored_syzygy_admiral.GetName": {
+    "referent": "f79-the-mirrored-syzygy-captain"
+   }
+  },
+  "akx.9310": {
+   "mirrored_syzygy_admiral.GetName": {
+    "referent": "f79-the-mirrored-syzygy-captain"
+   }
+  },
+  "akx.9312": {
+   "mirrored_syzygy_admiral.GetName": {
+    "referent": "f79-the-mirrored-syzygy-captain"
+   }
+  },
+  "akx.9320": {
+   "mirrored_syzygy_admiral.GetName": {
+    "referent": "f79-the-mirrored-syzygy-captain"
+   }
+  },
+  "akx.9321": {
+   "mirrored_syzygy_admiral.GetName": {
+    "referent": "f79-the-mirrored-syzygy-captain"
+   }
+  },
+  "akx.9330": {
+   "From.GetName": {
+    "referent": "f79-the-mirrored-syzygy-captain"
+   }
+  },
+  "akx.9400": {
+   "coils_planet.GetName": {
+    "referent": "f81-the-native-coils-of-god-planet"
+   }
+  },
+  "akx.9410": {
+   "coils_planet.GetName": {
+    "referent": "f81-the-native-coils-of-god-planet"
+   }
+  },
+  "akx.9420": {
+   "coils_planet.GetName": {
+    "referent": "f81-the-native-coils-of-god-planet"
+   }
+  },
+  "akx.9450": {
+   "coils_planet.GetName": {
+    "referent": "f81-the-native-coils-of-god-planet"
+   }
+  },
+  "akx.9460": {
+   "coils_planet.GetName": {
+    "referent": "f81-the-native-coils-of-god-planet"
+   }
+  },
+  "akx.9465": {
+   "coils_planet.GetName": {
+    "referent": "f81-the-native-coils-of-god-planet"
+   }
+  },
+  "akx.9470": {
+   "coils_planet.GetName": {
+    "referent": "f81-the-native-coils-of-god-planet"
+   }
+  },
+  "akx.9490": {
+   "coils_planet.GetName": {
+    "referent": "f81-the-native-coils-of-god-planet"
+   }
+  },
+  "akx.9510": {
+   "waiting_world.GetName": {
+    "referent": "f82-the-waiting-world-colony"
+   }
+  },
+  "akx.9520": {
+   "waiting_world.GetName": {
+    "referent": "f82-the-waiting-world-colony"
+   }
+  },
+  "akx.9525": {
+   "waiting_world.GetName": {
+    "referent": "f82-the-waiting-world-colony"
+   }
+  },
+  "akx.9530": {
+   "waiting_world.GetName": {
+    "referent": "f82-the-waiting-world-colony"
+   }
+  },
+  "akx.9535": {
+   "waiting_world.GetName": {
+    "referent": "f82-the-waiting-world-colony"
+   }
+  },
+  "akx.9540": {
+   "waiting_world.GetName": {
+    "referent": "f82-the-waiting-world-colony"
+   }
+  },
+  "akx.9541": {
+   "waiting_world.GetName": {
+    "referent": "f82-the-waiting-world-colony"
+   }
+  },
+  "akx.9600": {
+   "Root.GetStarName": {
+    "referent": "f76-the-black-hole-system-of-the-horizon-sig"
+   }
+  },
+  "special_projects:HORIZON_SIGNAL_PROJECT": {
+   "Root.GetStarName": {
+    "referent": "f76-the-black-hole-system-of-the-horizon-sig"
    }
   }
  }

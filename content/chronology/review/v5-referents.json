@@ -1,5 +1,5 @@
 {
- "note": "v5 sample-name referents: Sonnet checks against the game scripts, applied in order by scripts/refine/apply_referents.py",
+ "note": "v5 sample-name referents and overrides: Sonnet checks against the game scripts (rounds) and of 87 stories in context (fixes), applied in order by scripts/refine/apply_referents.py",
  "rounds": [
   {
    "answers": [
@@ -3135,6 +3135,2463 @@
      "evidence": "events/infernals_1_events.txt:1769-1778 enables the project at red_giant_triangulation_planet, 1855-1870 comments FromFromFrom = special project and FromFromFromFrom = situation, 1916-1930 uses FromFromFromFrom.Target; all three triangulation events share one project/planet but it is unverified that FromFromFrom.GetName resolves to the system name. (Coordinator: two independent checks, cases 62 and 204, both found one system; applied.)"
     }
    ]
+  }
+ ],
+ "fixes": [
+  {
+   "story": "event-operation-5045",
+   "members": [
+    "operation.5045 from.target.GetName",
+    "operation.5045 from.target.GetAdj"
+   ],
+   "what": "the target empire (Krijdex / Certeran)",
+   "why": "Name and adjective of the same foreign empire show two different empires.",
+   "sample": "other"
+  },
+  {
+   "story": "event-operation-5045",
+   "members": [
+    "espionage.1070 hostile_infiltration_country.GetName",
+    "espionage.1070 hostile_infiltration_country.GetAdj",
+    "espionage.1070 hostile_infiltration_country.species.GetName"
+   ],
+   "what": "the hostile infiltrating empire",
+   "why": "Name, adjective and species of one empire were three different names.",
+   "sample": "other"
+  },
+  {
+   "story": "event-operation-5045",
+   "members": [
+    "espionage.1081 insidious_plot_country.GetName",
+    "espionage.1081 insidious_plot_country.GetAdj",
+    "espionage.1082 insidious_plot_country.GetName"
+   ],
+   "what": "the empire plotting to deceive us",
+   "why": "Name and adjective differ (Oracularity vs Yatunan) and the follow-up chapter 1082 names the same plotter.",
+   "sample": "other"
+  },
+  {
+   "story": "event-operation-5045",
+   "members": [
+    "espionage.1081 insidious_plot_spynetwork.GetSpeciesName",
+    "espionage.1081 insidious_plot_spynetwork.GetAdj"
+   ],
+   "what": "the empire whose spy network leaked the plot",
+   "why": "Species and adjective of the same network owner show different empires (Nyrr / Lacertan).",
+   "sample": "other"
+  },
+  {
+   "story": "event-operation-5045",
+   "members": [
+    "operation.5000 from.spynetwork.target.GetName",
+    "operation.5001 fromfrom.target.GetName",
+    "operation.5002 fromfrom.target.GetName",
+    "operation.5002 fromfrom.target.GetAdj"
+   ],
+   "what": "the Voor Technocracy spy target (lost contact chain)",
+   "why": "Name and adjective (Voor vs Pashartian) disagree within 5002, and the three chapters are one operation.",
+   "sample": "other"
+  },
+  {
+   "story": "event-operation-5045",
+   "members": [
+    "operation.5000 from.spynetwork.leader.GetName",
+    "operation.5001 fromfrom.spynetwork.leader.GetName",
+    "operation.5002 fromfrom.spynetwork.leader.GetName"
+   ],
+   "what": "the spymaster of the lost-contact operation",
+   "why": "One spymaster across the linked chapters."
+  },
+  {
+   "story": "event-operation-5045",
+   "members": [
+    "operation.5035 from.spynetwork.leader.GetName",
+    "operation.5036 fromfrom.spynetwork.leader.GetName"
+   ],
+   "what": "the spymaster of the lost team operation",
+   "why": "5035 and 5036 are the same operation."
+  },
+  {
+   "story": "event-operation-5045",
+   "members": [
+    "operation.5035 snuffedout_country.GetName",
+    "operation.5035 snuffedout_country.GetAdj",
+    "operation.5037 snuffedout_country.GetName",
+    "operation.5037 snuffedout_country.GetAdj",
+    "operation.5036 snuffedout_country.GetName",
+    "operation.5036 snuffedout_country.GetAdj"
+   ],
+   "what": "the empire that snuffed out our team",
+   "why": "Name and adjective were different empires (Lokken, Hazbuzan, Human) for one empire in a linked operation.",
+   "sample": "other"
+  },
+  {
+   "story": "event-operation-5045",
+   "members": [
+    "operation.5010 from.spynetwork.leader.GetName",
+    "operation.5011 fromfrom.spynetwork.leader.GetName"
+   ],
+   "what": "the spymaster of the patrol drone operation",
+   "why": "Same operation, same spymaster."
+  },
+  {
+   "story": "event-operation-5045",
+   "members": [
+    "operation.5015 from.target.GetName",
+    "operation.5015 from.target.GetAdj",
+    "operation.5016 fromfrom.target.GetName",
+    "operation.5016 fromfrom.target.GetAdj",
+    "operation.5016 fromfrom.target.GetSpeciesName"
+   ],
+   "what": "the target of the lost-contact operation (5015/5016)",
+   "why": "5016 follows 5015 for the same target but names differed, and adjective and species did not match their empire.",
+   "sample": "other"
+  },
+  {
+   "story": "event-operation-5045",
+   "members": [
+    "operation.5020 from.target.GetName",
+    "operation.5020 from.target.GetSpeciesName"
+   ],
+   "what": "the Kel-Azaan empire",
+   "why": "Name and species of one empire kept together.",
+   "sample": "other"
+  },
+  {
+   "story": "event-operation-5045",
+   "members": [
+    "operation.5025 from.target.GetName",
+    "special_projects:TOXIC_OPERATION_PROJECT toxic_field_country.GetAdj",
+    "operation.5026 toxic_field_country.GetName",
+    "operation.5027 toxic_field_country.GetName"
+   ],
+   "what": "the toxic-habitat empire",
+   "why": "The toxic operation chain names one empire in name and adjective.",
+   "sample": "other"
+  },
+  {
+   "story": "event-operation-5045",
+   "members": [
+    "operation.5030 excess_noise_country.GetAdj",
+    "special_projects:NOISE_OPERATION_PROJECT excess_noise_country.GetName",
+    "operation.5031 excess_noise_country.GetName",
+    "operation.5032 excess_noise_country.GetName"
+   ],
+   "what": "the noisy-environment empire",
+   "why": "Adjective (Galmari) and name (Blorg Commonality) of one empire disagreed.",
+   "sample": "other"
+  },
+  {
+   "story": "event-operation-5045",
+   "members": [
+    "operation.5040 from.target.GetName",
+    "operation.5040 from.target.GetAdj",
+    "operation.5041 fromfrom.target.GetName",
+    "operation.5042 fromfrom.target.GetAdj"
+   ],
+   "what": "the target of the skimming-operatives chain",
+   "why": "Chapters 5040-5042 are one operation but named three different empires (Gundersen, Pyrrag'Thul, Yondarim, Yondar).",
+   "sample": "other"
+  },
+  {
+   "story": "event-operation-5045",
+   "members": [
+    "operation.5040 from.spynetwork.leader.GetName",
+    "operation.5042 fromfrom.spynetwork.leader.GetName"
+   ],
+   "what": "the spymaster of the skimming operation",
+   "why": "Same spymaster in linked chapters."
+  },
+  {
+   "story": "event-operation-5045",
+   "members": [
+    "operation.5050 from.target.owner.GetName",
+    "operation.5050 from.target.owner.GetAdj"
+   ],
+   "what": "the owner of the local starbase",
+   "why": "Name and adjective of one empire were different empires.",
+   "sample": "other"
+  },
+  {
+   "story": "event-operation-5045",
+   "members": [
+    "operation.5055 target_country.GetName",
+    "operation.5056 target_country.GetName",
+    "operation.5057 target_country.GetName",
+    "operation.5057 target_country.GetAdj"
+   ],
+   "what": "the empire of the auxiliary operatives",
+   "why": "The three chapters are one chain; adjective Kilik did not match Tebrid Homolog.",
+   "sample": "other"
+  },
+  {
+   "story": "event-operation-5045",
+   "members": [
+    "operation.5055 operation.leader.GetName",
+    "operation.5056 operation.leader.GetName",
+    "operation.5057 operation.leader.GetName"
+   ],
+   "what": "the spymaster of the auxiliary operation",
+   "why": "One spymaster across linked chapters."
+  },
+  {
+   "story": "event-espionage-20",
+   "members": [
+    "espionage.18 from.target.GetName",
+    "espionage.18 from.target.GetSpeciesNamePlural"
+   ],
+   "what": "the foreign empire hosting our first spy network (Voor)",
+   "why": "Empire name and its species plural must match one empire.",
+   "sample": "other"
+  },
+  {
+   "story": "event-espionage-20",
+   "members": [
+    "espionage.10 from.target.GetName",
+    "espionage.10 from.target.GetAdj"
+   ],
+   "what": "the spied-upon empire (Hazbuzan Syndicate / Yondar)",
+   "why": "Name and adjective were different empires.",
+   "sample": "other"
+  },
+  {
+   "story": "event-espionage-20",
+   "members": [
+    "espionage.11 from.target.GetName",
+    "espionage.11 from.target.GetAdj"
+   ],
+   "what": "the spied-upon empire (Xanid / Gorthikan)",
+   "why": "Name and adjective were different empires.",
+   "sample": "other"
+  },
+  {
+   "story": "event-terra-10",
+   "members": [
+    "terra.80 From.GetName",
+    "terra.85 FromFromFrom.GetName"
+   ],
+   "what": "the terraformed planet Ruchbah VI",
+   "why": "Same planet across the chain."
+  },
+  {
+   "story": "event-terra-10",
+   "members": [
+    "strange_worlds.1050 event_target:junk_moon_planet.GetName",
+    "strange_worlds.1060 event_target:junk_moon_planet.GetName"
+   ],
+   "what": "the junk moon planet",
+   "why": "Same planet across two chapters."
+  },
+  {
+   "story": "event-terra-10",
+   "members": [
+    "strange_worlds.1010 From.GetName",
+    "strange_worlds.1035 event_target:hibernator_planet.GetName"
+   ],
+   "what": "the hibernator planet",
+   "why": "Same planet in the hibernator chain."
+  },
+  {
+   "story": "event-terra-10",
+   "members": [
+    "terra.90 From.GetName",
+    "archaeological_site_types:site_tombworld_weapon_cache From.Planet.GetName",
+    "terra.95 From.Planet.GetName"
+   ],
+   "what": "the tomb world with the weapon cache",
+   "why": "Same planet across the chain."
+  },
+  {
+   "story": "event-envoy-events-7",
+   "members": [
+    "envoy_events.210 envoy_country.Capital.GetName"
+   ],
+   "what": "the Ix'Idar capital planet",
+   "why": "The capital was shown as the empire's own name rather than a planet.",
+   "sample": "other"
+  },
+  {
+   "story": "event-envoy-events-7",
+   "members": [
+    "envoy_events.7 third_party.GetName",
+    "envoy_events.7 third_party.GetSpeciesNamePlural"
+   ],
+   "what": "the third-party empire (Theian)",
+   "why": "Empire name and species plural of one empire.",
+   "sample": "other"
+  },
+  {
+   "story": "event-envoy-events-7",
+   "members": [
+    "envoy_events.11 From.GetName",
+    "envoy_events.11 From.GetAdj"
+   ],
+   "what": "the envoy's partner empire in chapter 11",
+   "why": "Tebrid Homolog was paired with the adjective Basidrix Ecclesiastic.",
+   "sample": "other"
+  },
+  {
+   "story": "event-envoy-events-7",
+   "members": [
+    "envoy_events.13 From.GetName",
+    "envoy_events.13 From.GetAdj"
+   ],
+   "what": "the envoy's partner empire in chapter 13",
+   "why": "Tebrid Homolog was paired with the adjective Nyrrian.",
+   "sample": "other"
+  },
+  {
+   "story": "event-envoy-events-7",
+   "members": [
+    "envoy_events.2 From.GetName",
+    "envoy_events.2 From.GetSpeciesNamePlural",
+    "envoy_events.2 From.GetAdj"
+   ],
+   "what": "the Jehetma empire",
+   "why": "Name, species plural and adjective must match one empire.",
+   "sample": "other"
+  },
+  {
+   "story": "event-envoy-events-7",
+   "members": [
+    "envoy_events.14 From.GetAdj",
+    "envoy_events.14 From.GetSpeciesNamePlural"
+   ],
+   "what": "the empire in chapter 14",
+   "why": "Adjective (Djunnetic) and species plural (Pashartians) were different empires.",
+   "sample": "other"
+  },
+  {
+   "story": "event-envoy-events-7",
+   "members": [
+    "envoy_events.205 envoy_country.GetSpeciesNamePlural",
+    "envoy_events.205 envoy_country.GetAdj"
+   ],
+   "what": "the Ix'Idar envoy empire in chapter 205",
+   "why": "Species plural and adjective (Yorphian) disagreed.",
+   "sample": "other"
+  },
+  {
+   "story": "event-envoy-events-7",
+   "members": [
+    "envoy_events.210 envoy_country.GetName",
+    "envoy_events.210 envoy_country.GetAdj",
+    "envoy_events.210 envoy_country.GetSpeciesAdj",
+    "envoy_events.210 envoy_country.GetSpeciesNamePlural"
+   ],
+   "what": "the envoy's empire in chapter 210",
+   "why": "Name, adjective (Oracular), species adjective (Rototavuul) and plural must match one empire.",
+   "sample": "other"
+  },
+  {
+   "story": "event-envoy-events-7",
+   "members": [
+    "envoy_events.215 provider_country.GetName",
+    "envoy_events.215 provider_country.GetSpeciesNamePlural"
+   ],
+   "what": "the provider empire",
+   "why": "Name and species plural of one empire.",
+   "sample": "other"
+  },
+  {
+   "story": "event-envoy-events-7",
+   "members": [
+    "envoy_events.225 scandal_empire.GetName",
+    "envoy_events.225 scandal_empire.GetAdj",
+    "envoy_events.225 scandal_empire.GetSpeciesNamePlural"
+   ],
+   "what": "the scandal empire",
+   "why": "Name (Sathyrelian Bliss), adjective (Blorg) and plural (Sathyrels) were three different empires.",
+   "sample": "other"
+  },
+  {
+   "story": "the-shroud",
+   "members": [
+    "utopia.3325 Root.GetName"
+   ],
+   "what": "the planet consumed by the Shroud",
+   "why": "Root is the planet here but showed the reader's empire name."
+  },
+  {
+   "story": "the-shroud",
+   "members": [
+    "utopia.3190 leader_1.GetName",
+    "utopia.2681 leader_1.GetName",
+    "utopia.3191 chosen_leader.GetName",
+    "utopia.3192 chosen_leader.GetName",
+    "utopia.3193 chosen_leader.GetName",
+    "utopia.2682 chosen_leader.GetName"
+   ],
+   "what": "the chosen leader (first candidate)",
+   "why": "The chosen leader is one of the four candidates offered in 3190/2681, so it must be the same person."
+  },
+  {
+   "story": "the-shroud",
+   "members": [
+    "utopia.3190 leader_2.GetName",
+    "utopia.2681 leader_2.GetName"
+   ],
+   "what": "the second leader candidate",
+   "why": "Same candidate in both candidate chapters."
+  },
+  {
+   "story": "the-shroud",
+   "members": [
+    "utopia.3190 leader_3.GetName",
+    "utopia.2681 leader_3.GetName"
+   ],
+   "what": "the third leader candidate",
+   "why": "Same candidate in both candidate chapters."
+  },
+  {
+   "story": "the-shroud",
+   "members": [
+    "utopia.3190 leader_4.GetName",
+    "utopia.2681 leader_4.GetName"
+   ],
+   "what": "the fourth leader candidate",
+   "why": "Same candidate in both candidate chapters."
+  },
+  {
+   "story": "the-shroud",
+   "members": [
+    "utopia.3024 shroud_spawn_system.GetName",
+    "utopia.3026 shroud_spawn_system.GetName",
+    "shroud.11255 solar_system.Star.GetStarName"
+   ],
+   "what": "the Shroud spawn system",
+   "why": "Same system named across the chain."
+  },
+  {
+   "story": "cetana",
+   "members": [
+    "crisis.8035 event_target:synth_queen_system.GetName",
+    "crisis.8020 synth_queen_lost_system.GetName",
+    "crisis.8025 From.GetName"
+   ],
+   "what": "the Synthetic Queen's storm system",
+   "why": "Named Algol in two chapters and Hasseleh in the third."
+  },
+  {
+   "story": "cetana",
+   "members": [
+    "crisis.20200 this.solar_system.GetName"
+   ],
+   "what": "the star system of the Sleeping Army beacon planet",
+   "why": "It shared the Queen's system name Hasseleh though it is a different system."
+  },
+  {
+   "story": "cetana",
+   "members": [
+    "special_projects:THE_SYNTH_QUEENS_DATABANK Root.GetName",
+    "crisis.8085 event_target:synth_queen_databank_location.GetName",
+    "crisis.8130 event_target:synth_queen_databank_location.GetName",
+    "crisis.8105 event_target:synth_queen_databank_location.GetName",
+    "special_projects:THE_SYNTH_QUEENS_DATABANK_COUNTDOWN event_target:synth_queen_databank_location.GetName",
+    "crisis.8125 event_target:synth_queen_databank_location.GetName"
+   ],
+   "what": "the databank planet",
+   "why": "The databank project showed Mirzam II but the chain calls the same planet Talandra V."
+  },
+  {
+   "story": "cetana",
+   "members": [
+    "special_projects:THE_SYNTH_QUEENS_INVESTIGATION this.GetName",
+    "special_projects:THE_SYNTH_QUEENS_INVESTIGATION_FAKE this.GetName"
+   ],
+   "what": "the first beacon planet of the investigation",
+   "why": "It shared the name Mirzam II with the digitized colony and databank planets."
+  },
+  {
+   "story": "cetana",
+   "members": [
+    "crisis.24110 event_target:synth_queen_animator_of_clay_planet_price.GetName"
+   ],
+   "what": "the planet offered for the doll",
+   "why": "It shared a name with unrelated Mirzam II planets."
+  },
+  {
+   "story": "cetana",
+   "members": [
+    "crisis.24110 event_target:synth_queen_animator_of_clay_leader_price.GetName"
+   ],
+   "what": "our ruler (doll)",
+   "why": "The doll is of our ruler but showed another leader.",
+   "sample": "own"
+  },
+  {
+   "story": "cetana",
+   "members": [
+    "special_projects:THE_SYNTH_QUEENS_INVESTIGATION_PARAGON apostate_site_planet.GetName",
+    "crisis.20400 fromfrom.GetName",
+    "crisis.20400 apostate_site_planet.GetName"
+   ],
+   "what": "the last beacon planet",
+   "why": "One planet across the last-beacon chapters."
+  },
+  {
+   "story": "event-planet-destruction-100",
+   "members": [
+    "situations:situation_terravore_consume_planet Target.GetName",
+    "colony.185 Target.GetName"
+   ],
+   "what": "the planet being consumed by terravores",
+   "why": "Same planet in the consume situation and its follow-up."
+  },
+  {
+   "story": "event-planet-destruction-100",
+   "members": [
+    "fallen_empires_awakening.2 From.GetSpeciesName"
+   ],
+   "what": "the awakening fallen empire's species",
+   "why": "A fallen empire is special; the species name should keep its phrase.",
+   "sample": "none"
+  },
+  {
+   "story": "event-operation-3000",
+   "members": [
+    "operation.3001 smear_campaign_recipient.GetName",
+    "operation.3001 smear_campaign_recipient.GetAdj",
+    "operation.3001 smear_campaign_recipient.species.GetAdj",
+    "operation.3001 smear_campaign_recipient.species.GetName",
+    "operation.3002 smear_campaign_recipient.GetName",
+    "operation.3005 smear_campaign_recipient.GetAdj",
+    "operation.3005 smear_campaign_recipient.GetName",
+    "operation.3020 smear_campaign_recipient.GetName",
+    "operation.3020 smear_campaign_recipient.GetAdj"
+   ],
+   "what": "the smear campaign recipient empire",
+   "why": "Name, adjective, species and later chapters named several different empires (Tzynn, Pyrrag'Thul, Glebsigan, Jahetman, Blorg) for one recipient.",
+   "sample": "other"
+  },
+  {
+   "story": "event-operation-3000",
+   "members": [
+    "operation.3001 smear_campaign_recipient.leader.GetName"
+   ],
+   "what": "the recipient's ruler",
+   "why": "A person's name slot showed the empire name.",
+   "sample": "other"
+  },
+  {
+   "story": "event-operation-3000",
+   "members": [
+    "operation.3001 Root.SpyNetwork.leader.GetName",
+    "operation.3001 root.spynetwork.leader.GetName"
+   ],
+   "what": "our spymaster (smear team)",
+   "why": "One spymaster across the chapter's variants."
+  },
+  {
+   "story": "event-operation-3000",
+   "members": [
+    "operation.3000 event_target:smear_option_1.GetName",
+    "operation.3000 smear_option_1.GetName"
+   ],
+   "what": "the first smear option empire",
+   "why": "Same empire under two key spellings.",
+   "sample": "other"
+  },
+  {
+   "story": "event-operation-3000",
+   "members": [
+    "operation.3010 from.GetName",
+    "operation.3011 from.GetName",
+    "operation.3012 from.GetName",
+    "operation.3012 from.GetAdj"
+   ],
+   "what": "the empire framing us (enemy of the target)",
+   "why": "Name in 3010-3012 and adjective Rototavuul must be one empire.",
+   "sample": "other"
+  },
+  {
+   "story": "event-operation-3000",
+   "members": [
+    "espionage.1070 hostile_infiltration_country.GetName",
+    "espionage.1070 hostile_infiltration_country.GetAdj",
+    "espionage.1070 hostile_infiltration_country.species.GetName"
+   ],
+   "what": "the hostile infiltrating empire",
+   "why": "Name, adjective and species were different empires.",
+   "sample": "other"
+  },
+  {
+   "story": "event-operation-3000",
+   "members": [
+    "espionage.1081 insidious_plot_country.GetName",
+    "espionage.1081 insidious_plot_country.GetAdj",
+    "espionage.1082 insidious_plot_country.GetName"
+   ],
+   "what": "the empire plotting to deceive us",
+   "why": "Name and adjective differ and 1082 follows the same plot.",
+   "sample": "other"
+  },
+  {
+   "story": "event-operation-3000",
+   "members": [
+    "espionage.1081 insidious_plot_spynetwork.GetSpeciesName",
+    "espionage.1081 insidious_plot_spynetwork.GetAdj"
+   ],
+   "what": "the empire whose spy network leaked the plot",
+   "why": "Species and adjective must be one empire.",
+   "sample": "other"
+  },
+  {
+   "story": "event-operation-3000",
+   "members": [
+    "envoy_events.100 scandalous_insult_country.GetName",
+    "envoy_events.100 scandalous_insult_country.GetAdj"
+   ],
+   "what": "the empire that insulted us",
+   "why": "Its adjective was Human (our own) while its name was another empire.",
+   "sample": "other"
+  },
+  {
+   "story": "origin_unplugged",
+   "members": [
+    "archaeological_site_types:pre_ftl_remains_site From.Planet.GetName",
+    "unplugged.3300 From.Planet.GetName",
+    "unplugged.3315 from.planet.GetName",
+    "unplugged.2022 from.planet.GetName",
+    "unplugged.2030 fromfrom.planet.GetName",
+    "unplugged.2036 origin_unplugged_taken_planet.GetName",
+    "special_projects:MACHINE_LEGACY_TAKEN_UNPLUGGED from.GetName",
+    "unplugged.2100 fromfrom.GetName",
+    "unplugged.2110 from.planet.GetName",
+    "unplugged.2115 from.planet.GetName",
+    "unplugged.2125 from.planet.GetName",
+    "unplugged.2121 from.planet.GetName",
+    "anomalies:MACHINE_LEGACY_TAKEN_CAT root.GetName",
+    "unplugged.2105 planet.GetName",
+    "unplugged.2037 origin_unplugged_taken_planet.GetName",
+    "unplugged.2038 origin_unplugged_taken_planet.GetName",
+    "unplugged.2430 machine_legacy_taken_planet.GetName"
+   ],
+   "what": "the taken (medieval) planet",
+   "why": "The taken planet had different names across chapters (Acrux IV, Almach VI, Gemma III)."
+  },
+  {
+   "story": "origin_unplugged",
+   "members": [
+    "anomalies:MACHINE_LEGACY_MAKERS_UNPLUGGED_CAT from.GetName",
+    "unplugged.2005 fromfrom.GetName",
+    "unplugged.2010 from.planet.GetName",
+    "anomalies:MACHINE_LEGACY_MAKERS_CAT from.GetName",
+    "unplugged.2006 from.GetName",
+    "unplugged.2037 origin_unplugged_maker_planet.GetName",
+    "unplugged.2038 origin_unplugged_maker_planet.GetName"
+   ],
+   "what": "the maker planet (factory world)",
+   "why": "The maker planet shared a name with the taken planet in the same chapters."
+  },
+  {
+   "story": "origin_unplugged",
+   "members": [
+    "special_projects:MACHINE_LEGACY_CREATORS_UNPLUGGED fromfrom.GetName",
+    "unplugged.2200 fromfrom.GetName",
+    "archaeological_site_types:machine_legacy_creators_site from.planet.GetName",
+    "archaeological_site_types:machine_legacy_unplugged_site from.planet.GetName",
+    "unplugged.2210 from.planet.GetName",
+    "unplugged.2205 origin_unplugged_creators_planet.GetName"
+   ],
+   "what": "the creators' planet with the monitoring station",
+   "why": "One planet across the creators chain, shown as both Acrux IV and Minchir IV."
+  },
+  {
+   "story": "origin_unplugged",
+   "members": [
+    "unplugged.3206 fromfrom.GetName"
+   ],
+   "what": "the battle-stricken planet in the fear discussion",
+   "why": "Kept apart from the taken planet it shared a name with."
+  },
+  {
+   "story": "origin_unplugged",
+   "members": [
+    "unplugged.2401 origin_unplugged_machine_legacy_core_planet.GetName",
+    "unplugged.2420 origin_unplugged_machine_legacy_core_planet.GetName",
+    "unplugged.2430 origin_unplugged_machine_legacy_core_planet.GetName",
+    "unplugged.2435 origin_unplugged_machine_legacy_core_planet.GetName",
+    "unplugged.2440 origin_unplugged_machine_legacy_core_planet.GetName",
+    "unplugged.2425 origin_unplugged_machine_legacy_core_planet.GetName",
+    "unplugged.2402 origin_unplugged_machine_legacy_core_planet.GetName",
+    "unplugged.2403 origin_unplugged_machine_legacy_core_planet.GetName"
+   ],
+   "what": "the Machine Nexus core planet",
+   "why": "One planet across the core chain, distinct from the taken planet."
+  },
+  {
+   "story": "origin_unplugged",
+   "members": [
+    "unplugged.2411 unplugged_empire.GetName",
+    "unplugged.3205 fromfrom.GetName",
+    "unplugged.3250 fromfrom.GetName",
+    "unplugged.3255 fromfrom.GetName"
+   ],
+   "what": "the Machine empire we spoke with",
+   "why": "It showed a planet name Acrux IV in some chapters and Certeran Covenant in another.",
+   "sample": "other"
+  },
+  {
+   "story": "origin_unplugged",
+   "members": [
+    "unplugged.3107 target.GetSpeciesName",
+    "unplugged.3115 target.GetAdj",
+    "unplugged.3115 target.GetSpeciesNamePlural"
+   ],
+   "what": "our own people (target species)",
+   "why": "They speak of our bodies and our society but showed Basidrix and Nyrrian.",
+   "sample": "own"
+  },
+  {
+   "story": "origin_toxic_knights",
+   "members": [
+    "toxoids.7055 questing_knight_X.GetName",
+    "toxoids.7060 questing_knight_X.GetName",
+    "toxoids.7065 questing_knight_X.GetName"
+   ],
+   "what": "the knight sent into the Shroud",
+   "why": "Two different knights shared the name James Murphy."
+  },
+  {
+   "story": "origin_toxic_knights",
+   "members": [
+    "toxoids.7255 questing_knight_8.GetFirstName",
+    "toxoids.7260 questing_knight_8.GetName",
+    "toxoids.7295 questing_knight_8.GetFirstName",
+    "toxoids.7300 questing_knight_8.GetFirstName",
+    "toxoids.7300 questing_knight_8.GetName"
+   ],
+   "what": "the long-dead founding knight",
+   "why": "Kept apart from the Shroud knight that shared his name."
+  },
+  {
+   "story": "origin_toxic_knights",
+   "members": [
+    "toxoids.7310 from.GetName",
+    "toxoids.7311 from.GetName",
+    "toxoids.7312 from.GetName",
+    "toxoids.7510 toxic_god_system.GetName",
+    "toxoids.7515 toxic_god_system.GetName"
+   ],
+   "what": "the Toxic God's system",
+   "why": "The same system was Mira in one chain and Mirach in the other."
+  },
+  {
+   "story": "origin_toxic_knights",
+   "members": [
+    "toxoids.7110 Owner.Capital.System.GetName"
+   ],
+   "what": "our capital system",
+   "why": "It must be the reader's capital system, not the Toxic God's system.",
+   "sample": "own"
+  },
+  {
+   "story": "shroudwalker-divination",
+   "members": [
+    "enclave.5500 shattered_frontier_planet.GetName",
+    "special_projects:SHATTERED_FRONTIER_ANOMALY shattered_frontier_planet.GetName",
+    "enclave.5550 shattered_frontier_planet.GetName",
+    "enclave.5551 shattered_frontier_planet.GetName",
+    "enclave.5540 shattered_frontier_planet.GetName",
+    "enclave.5516 shattered_frontier_planet.GetName",
+    "enclave.5526 shattered_frontier_planet.GetName",
+    "enclave.5520 shattered_frontier_planet.GetName",
+    "enclave.5522 shattered_frontier_planet.GetName",
+    "enclave.5531 shattered_frontier_planet.GetName",
+    "enclave.5504 root.GetName",
+    "enclave.5505 root.GetName",
+    "enclave.5510 root.GetName",
+    "enclave.5506 root.GetName",
+    "enclave.5501 root.GetName",
+    "enclave.5502 root.GetName",
+    "enclave.5503 root.GetName"
+   ],
+   "what": "the Shattered Frontier colony planet with the gravity well",
+   "why": "Same planet is Menkar VI in the shattered_frontier_planet chapters but Minchir IV in the root.GetName chapters (the gravity well orbits this colony)."
+  },
+  {
+   "story": "shroudwalker-divination",
+   "members": [
+    "enclave.5525 shattered_frontier_planet.solar_system.GetName",
+    "enclave.5521 shattered_frontier_planet.solar_system.GetName",
+    "enclave.5504 root.GetStarName",
+    "enclave.5505 root.solar_system.GetName",
+    "enclave.5506 root.solar_system.GetName"
+   ],
+   "what": "the system of the Shattered Frontier colony planet",
+   "why": "Shown as Tau Cygni in 5525/5521 but Minchir in 5504-5506 though it is the same system, and it must not collide with the floating shell system."
+  },
+  {
+   "story": "shroudwalker-divination",
+   "members": [
+    "enclave.5540 root.GetName",
+    "enclave.5520 root.GetName",
+    "enclave.5531 root.GetName"
+   ],
+   "what": "the colonists' old home (the reader's own empire/homeland, 'the ...')",
+   "why": "The colonists speak of the home they left behind; it is the reader's own, shown as Haldus VII instead of the reader's sample.",
+   "sample": "own"
+  },
+  {
+   "story": "shroudwalker-divination",
+   "members": [
+    "enclave.5130 floating_shell_system.GetName",
+    "special_projects:FLOATING_PARTS_PROJECT_00 floating_shell_system.GetName",
+    "enclave.5135 floating_shell_system.GetName"
+   ],
+   "what": "the system with the floating shell",
+   "why": "Separate system from the engine and core systems and from the gravity-well colony system; shown as Minchir, which clashes with the colony's system."
+  },
+  {
+   "story": "shroudwalker-divination",
+   "members": [
+    "enclave.5136 floating_engine_system.GetName"
+   ],
+   "what": "the system with the floating engine",
+   "why": "Third ship part lies in its own system; keep it distinct from the shell and core systems."
+  },
+  {
+   "story": "shroudwalker-divination",
+   "members": [
+    "enclave.5140 floating_core_system.GetName",
+    "special_projects:FLOATING_PARTS_PROJECT_01 floating_core_system.GetName"
+   ],
+   "what": "the system with the floating core",
+   "why": "Own system distinct from the shell and engine systems."
+  },
+  {
+   "story": "horizon-signal",
+   "members": [
+    "special_projects:HORIZON_SIGNAL_PROJECT Root.GetStarName",
+    "akx.9010 horizonsignal_system.GetName",
+    "akx.9020 horizonsignal_system.GetName",
+    "akx.9600 Root.GetStarName",
+    "akx.10010 Root.GetStarName"
+   ],
+   "what": "the black hole system of the Horizon Signal",
+   "why": "One system referred to by both GetStarName and horizonsignal_system keys; must be one name."
+  },
+  {
+   "story": "horizon-signal",
+   "members": [
+    "akx.9001 Root.GetLeaderName",
+    "akx.9005 horizonsignal_firstleader.GetName",
+    "akx.9010 horizonsignal_firstleader.GetName",
+    "akx.9020 horizonsignal_firstleader.GetName",
+    "akx.9006 horizonsignal_firstleader.GetName"
+   ],
+   "what": "the first science officer",
+   "why": "Walter Conroy in 9001 and Carter Lowell later, but it is the same officer."
+  },
+  {
+   "story": "horizon-signal",
+   "members": [
+    "akx.9201 researchingscientist.GetName",
+    "akx.9210 researchingscientist.GetName",
+    "akx.9211 researchingscientist.GetName",
+    "akx.9220 researchingscientist9220.GetName",
+    "akx.9221 researchingscientist9220.GetName"
+   ],
+   "what": "the researching scientist",
+   "why": "researchingscientist9220 is a saved copy of researchingscientist (Andrew Nash vs Inic Inaverta) - same person."
+  },
+  {
+   "story": "horizon-signal",
+   "members": [
+    "akx.9300 mirrored_syzygy_admiral.GetName",
+    "akx.9310 mirrored_syzygy_admiral.GetName",
+    "akx.9312 mirrored_syzygy_admiral.GetName",
+    "akx.9320 mirrored_syzygy_admiral.GetName",
+    "akx.9321 mirrored_syzygy_admiral.GetName",
+    "akx.9330 From.GetName"
+   ],
+   "what": "the mirrored Syzygy captain",
+   "why": "akx.9330 refers to the same captain via From.GetName."
+  },
+  {
+   "story": "horizon-signal",
+   "members": [
+    "akx.9100 Root.GetName"
+   ],
+   "what": "the reader's own colony with the Loop temple",
+   "why": "Its own colony; it must not share the name of the native Coils planet or the Waiting World."
+  },
+  {
+   "story": "horizon-signal",
+   "members": [
+    "akx.9400 coils_planet.GetName",
+    "akx.9410 coils_planet.GetName",
+    "akx.9420 coils_planet.GetName",
+    "akx.9450 coils_planet.GetName",
+    "akx.9460 coils_planet.GetName",
+    "akx.9465 coils_planet.GetName",
+    "akx.9470 coils_planet.GetName",
+    "akx.9490 coils_planet.GetName"
+   ],
+   "what": "the native Coils of God planet",
+   "why": "Distinct from the Waiting World and from the reader's temple colony, but they share a name."
+  },
+  {
+   "story": "horizon-signal",
+   "members": [
+    "special_projects:WAITING_WORLD_PURGE Root.GetName",
+    "akx.9510 waiting_world.GetName",
+    "akx.9520 waiting_world.GetName",
+    "akx.9525 waiting_world.GetName",
+    "akx.9530 waiting_world.GetName",
+    "akx.9535 waiting_world.GetName",
+    "akx.9540 waiting_world.GetName",
+    "akx.9541 waiting_world.GetName"
+   ],
+   "what": "the Waiting World colony",
+   "why": "The purge project's Root is the Waiting World planet but showed the coils/temple planet name."
+  },
+  {
+   "story": "origin_treasure_hunters",
+   "members": [
+    "grand_archive.8000 this.GetHomeWorldName",
+    "grand_archive.8015 this.GetHomeWorldName"
+   ],
+   "what": "the reader's capital",
+   "why": "Reader's own homeworld.",
+   "sample": "own"
+  },
+  {
+   "story": "origin_treasure_hunters",
+   "members": [
+    "grand_archive.8100 From.GetName",
+    "special_projects:BLACK_NEEDLE_BASE_HACK FromFrom.GetName",
+    "grand_archive.8103 FromFrom.GetName",
+    "grand_archive.8125 FromFromFromFrom.GetName",
+    "special_projects:BLACK_NEEDLE_BASE_BOMBARD This.GetName",
+    "special_projects:BLACK_NEEDLE_BASE_BOMBARD_REINFORCEMENTS_KILLED This.GetName",
+    "special_projects:BLACK_NEEDLE_BASE_DEPLOY_ARMIES FromFrom.GetName",
+    "grand_archive.8090 fromfrom.GetName",
+    "grand_archive.8245 black_needle_base.GetName"
+   ],
+   "what": "the Black Needle underground base planet",
+   "why": "One planet shown as Zempek IV in most chapters and Baham III in 8245; also shares a name with the Smeegibb planet."
+  },
+  {
+   "story": "origin_treasure_hunters",
+   "members": [
+    "grand_archive.8200 FROM.GetName",
+    "grand_archive.8210 from.GetName",
+    "archaeological_site_types:smeegibb_digsite fromfrom.planet.GetName",
+    "grand_archive.8241 smeegibb_shelter.GetName",
+    "special_projects:TREASURE_HUNTERS_CHART_PIECE_3_PROJECT this.GetName",
+    "grand_archive.8270 from.GetName"
+   ],
+   "what": "Smeegibb's shelter planet",
+   "why": "The shelter planet is Zempek IV in some chapters and Homam II in 8241, and collides with the Black Needle base planet."
+  },
+  {
+   "story": "origin_treasure_hunters",
+   "members": [
+    "grand_archive.8205 FROM.GetName",
+    "grand_archive.8236 smeegibb_system.GetName"
+   ],
+   "what": "Smeegibb's hidden system",
+   "why": "Rigel in 8205 but Zempek when returning to it in 8236."
+  },
+  {
+   "story": "origin_treasure_hunters",
+   "members": [
+    "grand_archive.8103 FromFrom.System.GetName"
+   ],
+   "what": "the system of the Black Needle base",
+   "why": "Separate from the gateway and Smeegibb systems that are also called Zempek."
+  },
+  {
+   "story": "origin_treasure_hunters",
+   "members": [
+    "special_projects:GATEWAY_VOIDWORMS_KILL_PROJECT this.solar_system.GetName",
+    "grand_archive.8315 FromFromFrom.System.GetName",
+    "special_projects:RESEARCH_GATEWAY_ACTIVATION_PROJECT FromFromFrom.System.GetName",
+    "special_projects:ACTIVATE_GATEWAY_PROJECT_NOMADS this.solar_system.GetName",
+    "special_projects:ACTIVATE_GATEWAY_PROJECT this.solar_system.GetName",
+    "special_projects:GATEWAY_VOIDWORMS_DEBRIS_PROJECT this.solar_system.GetName",
+    "grand_archive.8325 gateway_to_ness_treasure_system.GetName"
+   ],
+   "what": "the system with the ancient Gateway",
+   "why": "Same gateway system shown as Zempek in most chapters and Muphrid in 8325; it also collides with Smeegibb's system."
+  },
+  {
+   "story": "origin_treasure_hunters",
+   "members": [
+    "grand_archive.8400 ness_treasure_system.GetName",
+    "grand_archive.8405 ness_treasure_system.GetName",
+    "grand_archive.8550 hoard_system.GetName"
+   ],
+   "what": "the Ness treasure system",
+   "why": "hoard_system is the same system as ness_treasure_system but shows Alphard instead of Rantor."
+  },
+  {
+   "story": "origin_treasure_hunters",
+   "members": [
+    "grand_archive.8290 from.GetName"
+   ],
+   "what": "the Treasure Vault planet",
+   "why": "The vault planet is not the Black Needle base planet but shows the same name."
+  },
+  {
+   "story": "origin_treasure_hunters",
+   "members": [
+    "grand_archive.5015 event_target:treasure_planet_candidate_1.GetName"
+   ],
+   "what": "first Treasure Vault candidate planet",
+   "why": "A separate candidate planet that shares a name with the base and Smeegibb planets."
+  },
+  {
+   "story": "event-diplomatic-1000",
+   "members": [
+    "diplomatic.1000 exercise_neighbor.GetName",
+    "special_projects:FLEET_MANEUVERS_1_PROJECT exercise_neighbor.GetName",
+    "special_projects:FLEET_MANEUVERS_2_PROJECT exercise_neighbor.GetName",
+    "special_projects:FLEET_MANEUVERS_3_PROJECT exercise_neighbor.GetName",
+    "diplomatic.1026 From.Owner.GetName",
+    "diplomatic.1006 From.Owner.GetName",
+    "diplomatic.1020 From.Owner.GetName",
+    "diplomatic.1021 From.GetName",
+    "diplomatic.1022 From.GetName",
+    "diplomatic.1023 From.GetName",
+    "diplomatic.1024 From.GetName"
+   ],
+   "what": "the neighboring empire (Lokken Mechanists)",
+   "why": "diplomatic.1022 From.GetName shows the reader's own empire although it is the other empire.",
+   "sample": "other"
+  },
+  {
+   "story": "event-diplomatic-1000",
+   "members": [
+    "diplomatic.1022 Root.GetName"
+   ],
+   "what": "the reader's own empire addressed in the reply",
+   "why": "In 1022 Root is the reader's empire while From is the other one, but both show United Nations of Earth.",
+   "sample": "own"
+  },
+  {
+   "story": "event-federations2-50",
+   "members": [
+    "federations2.50 Root.Capital.GetName",
+    "special_projects:hegemony_joint_project_leader This.GetName",
+    "federations2.58 FromFrom.GetName"
+   ],
+   "what": "the reader's own capital with the monument",
+   "why": "The reader is the leader; the monument/delegation planet is their own capital but 58 and the project show Freedom's Landing.",
+   "sample": "own"
+  },
+  {
+   "story": "event-federations2-50",
+   "members": [
+    "special_projects:hegemony_joint_project_member This.GetName",
+    "federations2.56 From.Capital.GetName",
+    "federations2.57 FromFrom.GetName",
+    "federations2.70 FromFrom.GetName",
+    "federations2.71 FromFrom.GetName",
+    "federations2.72 FromFrom.GetName",
+    "federations2.59 FromFrom.GetName",
+    "federations2.60 FromFrom.GetName",
+    "federations2.61 FromFrom.GetName",
+    "federations2.62 FromFrom.GetName"
+   ],
+   "what": "the federation leader's capital with the monument",
+   "why": "Someone else's capital, kept apart from the reader's own capital.",
+   "sample": "other"
+  },
+  {
+   "story": "event-federations2-50",
+   "members": [
+    "federations2.56 From.GetName",
+    "federations2.56 From.GetAdj",
+    "federations2.56 From.GetSpeciesNamePlural",
+    "federations2.54 From.GetAdj",
+    "federations2.57 FromFrom.Owner.GetName",
+    "federations2.70 FromFrom.Owner.GetName",
+    "federations2.59 FromFrom.Owner.GetName",
+    "federations2.60 FromFrom.Owner.GetName",
+    "federations2.60 FromFrom.Owner.GetAdj",
+    "federations2.61 FromFrom.Owner.GetName",
+    "federations2.61 FromFrom.Owner.GetAdj",
+    "federations2.61 FromFrom.Owner.GetSpeciesNamePlural",
+    "federations2.62 FromFrom.Owner.GetAdj"
+   ],
+   "what": "the federation leader empire (Free Peoples of the Fall)",
+   "why": "Same empire shown with unrelated name, adjective (Certeran, Custodian, Rototavuul, FPF) and species.",
+   "sample": "other"
+  },
+  {
+   "story": "origin_here_be_dragons",
+   "members": [
+    "origin-intro:origin_here_be_dragons GetHomeWorldName",
+    "aquatics.150 Root.GetName",
+    "aquatics.155 Root.GetName",
+    "aquatics.170 Root.GetName",
+    "aquatics.105 dragon_planet.GetName",
+    "aquatics.110 dragon_planet.GetName"
+   ],
+   "what": "the reader's home world the dragon orbits",
+   "why": "Home world is Earth in the intro but Algol VI in the dragon chapters.",
+   "sample": "own"
+  },
+  {
+   "story": "origin_here_be_dragons",
+   "members": [
+    "aquatics.110 From.GetName"
+   ],
+   "what": "the empire that slew the dragon",
+   "why": "Someone else killed the dragon, but it shows the reader's own empire.",
+   "sample": "other"
+  },
+  {
+   "story": "origin_mindwardens",
+   "members": [
+    "shroud.6110 This.ContactCountry.GetName"
+   ],
+   "what": "the code-name of the unknown creators",
+   "why": "A provisional designation shown as an ordinary empire name (Yorphian Extractorate) while the same empire is Kingdom of Yondarim.",
+   "sample": "none"
+  },
+  {
+   "story": "contingency",
+   "members": [
+    "crisis.2300 Root.GetName",
+    "crisis.2473 Root.GetName",
+    "special_projects:SYNTH_INFILTRATION_PROJECT Root.GetName"
+   ],
+   "what": "the reader's own empire",
+   "why": "Root is the reader's empire in these chapters but shows the planet name Pentarum IV.",
+   "sample": "own"
+  },
+  {
+   "story": "contingency",
+   "members": [
+    "crisis.2030 From.solar_system.GetName"
+   ],
+   "what": "the first Machine World system",
+   "why": "Each Machine World lies in a different system but all show Pentarum, also the infiltrated colony's name."
+  },
+  {
+   "story": "contingency",
+   "members": [
+    "crisis.2031 From.solar_system.GetName"
+   ],
+   "what": "the second Machine World system",
+   "why": "Different system from the others."
+  },
+  {
+   "story": "contingency",
+   "members": [
+    "crisis.2032 From.solar_system.GetName"
+   ],
+   "what": "the third Machine World system",
+   "why": "Different system from the others."
+  },
+  {
+   "story": "contingency",
+   "members": [
+    "crisis.2033 From.solar_system.GetName"
+   ],
+   "what": "the fourth Machine World system",
+   "why": "Different system from the others."
+  },
+  {
+   "story": "contingency",
+   "members": [
+    "crisis.2037 From.GetName"
+   ],
+   "what": "the destroyed Machine World planet",
+   "why": "A Machine World, not the reader's infiltrated colony Pentarum IV."
+  },
+  {
+   "story": "contingency",
+   "members": [
+    "crisis.2037 From.solar_system.GetName"
+   ],
+   "what": "the system of the destroyed Machine World",
+   "why": "Separate from the other Machine World systems and from the colony."
+  },
+  {
+   "story": "contingency",
+   "members": [
+    "crisis.2042 From.From.GetName"
+   ],
+   "what": "the conquered Machine World planet",
+   "why": "A Machine World, not the reader's infiltrated colony."
+  },
+  {
+   "story": "event-colony-3005",
+   "members": [
+    "colony.3020 Root.Owner.Leader.GetName",
+    "colony.3021 Root.Owner.Leader.GetName"
+   ],
+   "what": "the reader's own ruler",
+   "why": "Shown as Paul Cavanaugh instead of the reader's ruler.",
+   "sample": "own"
+  },
+  {
+   "story": "event-colony-3005",
+   "members": [
+    "colony.3033 Root.Owner.GetName"
+   ],
+   "what": "the reader's own empire",
+   "why": "Root.Owner is the reader's empire like in 3020-3024.",
+   "sample": "own"
+  },
+  {
+   "story": "event-colony-3005",
+   "members": [
+    "colony.3033 Root.Owner.Capital.GetName"
+   ],
+   "what": "the reader's own capital",
+   "why": "A capital planet shown with the empire name Krijdex Wardenship.",
+   "sample": "own"
+  },
+  {
+   "story": "event-colony-3005",
+   "members": [
+    "colony.3033 Root.Owner.Species.GetName"
+   ],
+   "what": "the reader's own species",
+   "why": "A species shown with the empire name Krijdex Wardenship.",
+   "sample": "own"
+  },
+  {
+   "story": "event-colony-3005",
+   "members": [
+    "colony.9815 Root.GetName"
+   ],
+   "what": "the reader's own empire ('the greatest minds of the ...')",
+   "why": "Root is the empire here (as in 9810) but shows a planet name.",
+   "sample": "own"
+  },
+  {
+   "story": "event-colony-3005",
+   "members": [
+    "colony.9810 Root.Capital.GetStarName"
+   ],
+   "what": "the star system of the reader's capital",
+   "why": "The capital's system should follow the reader's own capital.",
+   "sample": "own"
+  },
+  {
+   "story": "event-preftl-espionage-2",
+   "members": [
+    "preftl_espionage.1001 rogue_agent_planet.GetName",
+    "preftl_espionage.1002 rogue_agent_planet.GetName",
+    "preftl_espionage.1003 rogue_agent_planet.GetName",
+    "preftl_espionage.1005 rogue_agent_planet.GetName",
+    "preftl_espionage.1006 rogue_agent_planet.GetName",
+    "preftl_espionage.1007 rogue_agent_planet.GetName",
+    "preftl_espionage.1010 rogue_agent_planet.GetName",
+    "preftl_espionage.1021 rogue_agent_planet.GetName",
+    "preftl_espionage.1023 rogue_agent_planet.GetName",
+    "preftl_espionage.1022 rogue_agent_planet.GetName",
+    "preftl_espionage.1020 rogue_agent_planet.GetName",
+    "special_projects:ROGUE_BOMBARDMENT_PROJECT From.GetName"
+   ],
+   "what": "the planet of the rogue agent",
+   "why": "The bombardment project refers to the same planet through From.GetName."
+  },
+  {
+   "story": "event-preftl-espionage-2",
+   "members": [
+    "preftl_espionage.1003 rogue_agent_country.GetName",
+    "preftl_espionage.1003 rogue_agent_country.GetAdj",
+    "preftl_espionage.1003 rogue_agent_country.GetSpeciesName",
+    "preftl_espionage.1006 rogue_agent_country.GetName",
+    "preftl_espionage.1001 rogue_agent_country.GetSpeciesName",
+    "preftl_espionage.1005 rogue_agent_country.GetSpeciesName",
+    "preftl_espionage.1021 rogue_agent_country.GetSpeciesName",
+    "preftl_espionage.1020 rogue_agent_country.GetSpeciesName"
+   ],
+   "what": "the pre-FTL nation of the rogue agent",
+   "why": "A primitive nation given an empire-style name, with unrelated adjective and species.",
+   "sample": "none"
+  },
+  {
+   "story": "event-preftl-espionage-2",
+   "members": [
+    "preftl_espionage.1110 prelude_to_war_planet.GetName",
+    "preftl_espionage.1110 From.GetName",
+    "preftl_espionage.1120 From.From.GetName",
+    "preftl_espionage.1120 From.from.GetName",
+    "special_projects:AVERT_PRIMITIVE_WAR_PROJECT prelude_to_war_planet.GetName",
+    "preftl_espionage.1115 prelude_to_war_planet.GetName"
+   ],
+   "what": "the pre-FTL planet of the war scare",
+   "why": "One planet shown as Propus V and Almach IV in the same chapters."
+  },
+  {
+   "story": "event-first-contact-250",
+   "members": [
+    "first_contact.250 This.ContactCountry.GetName",
+    "first_contact.285 This.ContactCountry.GetRealName",
+    "first_contact.1110 This.ContactCountry.GetRealName",
+    "first_contact.295 This.ContactCountry.GetRealName",
+    "first_contact.260 This.ContactCountry.GetName",
+    "first_contact.270 This.ContactCountry.GetName",
+    "first_contact.280 This.ContactCountry.GetName",
+    "first_contact.290 This.ContactCountry.GetName",
+    "first_contact.290 This.ContactCountry.GetSpeciesNamePlural",
+    "first_contact.320 This.ContactCountry.GetName",
+    "first_contact.321 This.ContactCountry.GetName",
+    "first_contact.330 This.ContactCountry.GetName",
+    "first_contact.1100 contact_country.GetSpeciesNamePlural",
+    "first_contact.1105 contact_country.GetSpeciesNamePlural",
+    "first_contact.1105 contact_country.GetAdj"
+   ],
+   "what": "the foreign contact country whose ship was captured",
+   "why": "Its species shows as Humans (the reader's own species) and its adjective is unrelated to its name.",
+   "sample": "other"
+  },
+  {
+   "story": "event-first-contact-250",
+   "members": [
+    "first_contact.285 This.ContactCountry.GetName",
+    "first_contact.295 This.ContactCountry.GetName"
+   ],
+   "what": "the provisional designation of the captured aliens",
+   "why": "Before they are identified (next sentence gives the real name) so the phrase must stay.",
+   "sample": "none"
+  },
+  {
+   "story": "event-first-contact-250",
+   "members": [
+    "first_contact.320 abduction_system.GetName",
+    "first_contact.322 abduction_system.GetName",
+    "first_contact.330 abduction_system.GetName",
+    "first_contact.332 abduction_system.GetName"
+   ],
+   "what": "the system where the cargo vessel was intercepted",
+   "why": "A different system from the colony's system and the same in all chapters, but both show Baham."
+  },
+  {
+   "story": "event-first-contact-250",
+   "members": [
+    "first_contact.320 abduction_planet.System.GetName",
+    "first_contact.321 abduction_planet.System.GetName",
+    "first_contact.330 abduction_planet.System.GetName"
+   ],
+   "what": "the system of the colony that was raided",
+   "why": "Distinct from the cargo-vessel system."
+  },
+  {
+   "story": "event-first-contact-250",
+   "members": [
+    "first_contact.322 abduction_planet.GetName",
+    "first_contact.332 abduction_planet.GetName"
+   ],
+   "what": "the raided planet",
+   "why": "Keep the planet's name with its own system rather than the cargo system."
+  },
+  {
+   "story": "event-colony-3005",
+   "members": [
+    "colony.3020 Root.Owner.Leader.GetName",
+    "colony.3021 Root.Owner.Leader.GetName"
+   ],
+   "what": "the reader's own ruler",
+   "why": "Paul Cavanaugh is shown; the speaker is the reader's own empire ruler.",
+   "sample": "own"
+  },
+  {
+   "story": "event-colony-3005",
+   "members": [
+    "colony.3020 Root.Owner.GetName"
+   ],
+   "what": "the reader's own empire",
+   "why": "Root.Owner is the reader's empire.",
+   "sample": "own"
+  },
+  {
+   "story": "event-colony-3005",
+   "members": [
+    "colony.3021 Root.Owner.Species.GetNamePlural",
+    "colony.3024 Root.Owner.Species.GetNamePlural"
+   ],
+   "what": "the reader's own species",
+   "why": "Root.Owner's species is the reader's own.",
+   "sample": "own"
+  },
+  {
+   "story": "event-colony-3005",
+   "members": [
+    "colony.3022 Root.Owner.Capital.GetName"
+   ],
+   "what": "the reader's own capital",
+   "why": "Root.Owner's capital is the reader's own capital.",
+   "sample": "own"
+  },
+  {
+   "story": "event-colony-3005",
+   "members": [
+    "colony.9810 Root.Capital.GetStarName"
+   ],
+   "what": "the reader's capital star system",
+   "why": "The own capital's star was shown as the portal planet's system name Helam; it is the reader's capital system.",
+   "sample": "own"
+  },
+  {
+   "story": "event-colony-3005",
+   "members": [
+    "colony.9815 Root.GetName"
+   ],
+   "what": "the reader's own empire (the greatest minds of ...)",
+   "why": "Root there is the empire; it showed the planet Helam III.",
+   "sample": "own"
+  },
+  {
+   "story": "event-colony-3005",
+   "members": [
+    "colony.3033 Root.Owner.Capital.GetName"
+   ],
+   "what": "the mirror empire's capital planet",
+   "why": "A capital planet was given the empire name Krijdex Wardenship.",
+   "sample": "own"
+  },
+  {
+   "story": "event-colony-3005",
+   "members": [
+    "colony.3033 Root.Owner.GetName"
+   ],
+   "what": "the mirror empire",
+   "why": "Gets its own empire name apart from the capital and species.",
+   "sample": "own"
+  },
+  {
+   "story": "event-colony-3005",
+   "members": [
+    "colony.3033 Root.Owner.Species.GetName"
+   ],
+   "what": "the mirror empire's species",
+   "why": "A species was given the empire name Krijdex Wardenship.",
+   "sample": "own"
+  },
+  {
+   "story": "event-first-contact-250",
+   "members": [
+    "first_contact.1100 contact_country.GetSpeciesNamePlural",
+    "first_contact.1105 contact_country.GetSpeciesNamePlural",
+    "first_contact.290 This.ContactCountry.GetSpeciesNamePlural"
+   ],
+   "what": "the contacted empire's species",
+   "why": "It showed Humans, the reader's own species, for the foreign captured aliens.",
+   "sample": "other"
+  },
+  {
+   "story": "event-first-contact-250",
+   "members": [
+    "first_contact.1105 contact_country.GetAdj"
+   ],
+   "what": "the contacted empire's adjective",
+   "why": "Foreign empire's adjective.",
+   "sample": "other"
+  },
+  {
+   "story": "event-first-contact-250",
+   "members": [
+    "first_contact.321 abduction_planet.System.GetName",
+    "first_contact.320 abduction_planet.System.GetName",
+    "first_contact.320 abduction_system.GetName",
+    "first_contact.330 abduction_planet.System.GetName",
+    "first_contact.330 abduction_system.GetName"
+   ],
+   "what": "the foreign colony system raided",
+   "why": "The foreign system Baham shared its name with the reader's own raided system (322, 332); they are two systems.",
+   "sample": "other"
+  },
+  {
+   "story": "event-first-contact-250",
+   "members": [
+    "first_contact.320 This.Leader.GetName",
+    "first_contact.330 This.Leader.GetName"
+   ],
+   "what": "the reader's own raid leader",
+   "why": "The leader is the reader's own.",
+   "sample": "own"
+  },
+  {
+   "story": "event-first-contact-250",
+   "members": [
+    "first_contact.322 This.Owner.GetSpeciesName"
+   ],
+   "what": "the reader's own species",
+   "why": "The hostages are the reader's own species.",
+   "sample": "own"
+  },
+  {
+   "story": "event-first-contact-250",
+   "members": [
+    "first_contact.282 ship_to_seize.GetName"
+   ],
+   "what": "the reader's own survey ship",
+   "why": "It is the reader's own vessel.",
+   "sample": "own"
+  },
+  {
+   "story": "event-preftl-espionage-2",
+   "members": [
+    "preftl_espionage.1110 prelude_to_war_planet.GetName",
+    "preftl_espionage.1110 From.GetName",
+    "special_projects:AVERT_PRIMITIVE_WAR_PROJECT prelude_to_war_planet.GetName",
+    "preftl_espionage.1120 From.From.GetName",
+    "preftl_espionage.1120 From.from.GetName",
+    "preftl_espionage.1115 prelude_to_war_planet.GetName"
+   ],
+   "what": "the pre-FTL planet on the brink of war",
+   "why": "One planet shown as Propus V in some places and Almach IV in others.",
+   "sample": "none"
+  },
+  {
+   "story": "event-preftl-espionage-2",
+   "members": [
+    "preftl_espionage.1003 rogue_agent_country.GetName",
+    "preftl_espionage.1006 rogue_agent_country.GetName",
+    "preftl_espionage.1003 rogue_agent_country.GetAdj"
+   ],
+   "what": "the pre-FTL nation of the rogue agent",
+   "why": "A primitive nation got an empire-style name and an unrelated adjective; keep the phrase.",
+   "sample": "none"
+  },
+  {
+   "story": "great-khan",
+   "members": [
+    "marauder.502 raider_khanate.Ruler.GetName",
+    "marauder.506 great_khan.GetName",
+    "marauder.513 great_khan.GetName"
+   ],
+   "what": "the Great Khan",
+   "why": "The Great Khan showed the reader's own ruler name in 502 and Jack Goodwin elsewhere.",
+   "sample": "other"
+  },
+  {
+   "story": "great-khan",
+   "members": [
+    "marauder.506 khan_destroyer.GetName",
+    "marauder.510 khan_destroyer.GetName",
+    "marauder.508 khan_destroyer.GetRealName"
+   ],
+   "what": "the empire that defeated the Khan",
+   "why": "One empire shown as Dingo and as Anthony Watts.",
+   "sample": "other"
+  },
+  {
+   "story": "great-khan",
+   "members": [
+    "marauder.517 planet_former_owner.GetName"
+   ],
+   "what": "the liberated planet's former owner",
+   "why": "It showed the reader's own empire although the reader is the liberator.",
+   "sample": "other"
+  },
+  {
+   "story": "great-khan",
+   "members": [
+    "marauder.553 capital_star.GetName",
+    "marauder.670 Root.Capital.solar_system.GetName"
+   ],
+   "what": "the reader's capital system",
+   "why": "One system shown as Roganoin and as Sol.",
+   "sample": "own"
+  },
+  {
+   "story": "event-preftl-operation-1015",
+   "members": [
+    "preftl_operation.1015 target.GetSpeciesAdj",
+    "preftl_operation.1017 from.target.GetSpeciesAdj",
+    "preftl_operation.1018 from.target.GetSpeciesAdj",
+    "preftl_operation.1016 from.target.GetSpeciesAdj",
+    "preftl_operation.1020 from.target.GetSpeciesAdj",
+    "preftl_operation.1021 from.target.GetSpeciesAdj",
+    "preftl_operation.1019 from.target.GetSpeciesAdj"
+   ],
+   "what": "the target's species adjective",
+   "why": "One species shown with seven different adjectives (Tebridean, Yorphian, Ixidar...) next to Voor.",
+   "sample": "other"
+  },
+  {
+   "story": "event-preftl-operation-1015",
+   "members": [
+    "preftl_operation.1016 from.target.GetAdj",
+    "preftl_operation.1019 from.target.GetAdj"
+   ],
+   "what": "the target's empire adjective",
+   "why": "The same empire is Sunbuilt in one chapter and Human (the reader's species) in another.",
+   "sample": "other"
+  },
+  {
+   "story": "event-unrest-50",
+   "members": [
+    "unrest.4060 From.GetAdj",
+    "unrest.4060 from.GetAdj"
+   ],
+   "what": "the interfering empire's adjective (Certeran Covenant)",
+   "why": "The adjective differs (Chinorran, Oracular) from the empire it belongs to.",
+   "sample": "other"
+  },
+  {
+   "story": "event-unrest-50",
+   "members": [
+    "unrest.4300 Root.GetName",
+    "unrest.4300 target.GetName"
+   ],
+   "what": "the planet where order is restored",
+   "why": "Same planet shown as Sabik VI and Sheliak V in variants of one chapter.",
+   "sample": "none"
+  },
+  {
+   "story": "event-distar-230",
+   "members": [
+    "distar.230 ratling_planet_tar.GetName",
+    "anomalies:DISTAR_RAT_CAT From.GetName",
+    "distar.231 From.GetName",
+    "distar.233 notif_planet.GetName",
+    "distar.234 From.From.GetName",
+    "distar.235 From.From.GetName"
+   ],
+   "what": "the Ketling homeworld planet",
+   "why": "The planet with the Ketlings was Rigel III in some chapters and Rigel II in 233.",
+   "sample": "none"
+  },
+  {
+   "story": "event-distar-230",
+   "members": [
+    "special_projects:KETLING_PROJECT_3 ratling_planet_3.GetName"
+   ],
+   "what": "the third Ketling project planet",
+   "why": "Shares the name Rigel V with a different planet (project 6).",
+   "sample": "none"
+  },
+  {
+   "story": "event-distar-230",
+   "members": [
+    "special_projects:KETLING_PROJECT_6 ratling_planet_6.GetName"
+   ],
+   "what": "the sixth Ketling project planet",
+   "why": "Shares the name Rigel V with a different planet (project 3).",
+   "sample": "none"
+  },
+  {
+   "story": "event-distar-230",
+   "members": [
+    "special_projects:KETLING_PROJECT_5 ratling_planet_5.GetName"
+   ],
+   "what": "the fifth Ketling project planet",
+   "why": "Shares the name Rigel II with a different planet.",
+   "sample": "none"
+  },
+  {
+   "story": "event-namarian-3",
+   "members": [
+    "namarian.522 other_empire.GetAdj",
+    "namarian.523 other_empire.GetAdj"
+   ],
+   "what": "the nomad empire's adjective",
+   "why": "The same empire is Rototavuul in one chapter and Gorthikan in another.",
+   "sample": "other"
+  },
+  {
+   "story": "event-namarian-3",
+   "members": [
+    "namarian.530 Root.Capital.GetStarName"
+   ],
+   "what": "the reader's capital star system",
+   "why": "It is the reader's own capital star.",
+   "sample": "own"
+  },
+  {
+   "story": "event-operation-2000",
+   "members": [
+    "operation.2000 target.owner.GetAdj",
+    "operation.2000 root.target.owner.GetAdj",
+    "operation.2001 root.target.owner.GetAdj",
+    "operation.2002 root.target.owner.GetAdj",
+    "operation.2005 sabotaged_starbase_owner.GetAdj",
+    "operation.2006 sabotaged_starbase_owner.GetAdj"
+   ],
+   "what": "the target empire's adjective",
+   "why": "One empire (Scyldari Confederacy) with six different adjectives.",
+   "sample": "other"
+  },
+  {
+   "story": "event-operation-2000",
+   "members": [
+    "operation.2000 target.solar_system.GetName",
+    "operation.2005 sabotaged_starbase_system.GetName",
+    "operation.2010 sabotaged_starbase_system.GetName",
+    "operation.2006 sabotaged_starbase_system.GetName"
+   ],
+   "what": "the sabotaged starbase system",
+   "why": "One system shown as Markab and as Cyteen.",
+   "sample": "other"
+  },
+  {
+   "story": "event-preftl-operation-3040",
+   "members": [
+    "preftl_operation.3041 from.target.GetSpeciesAdj",
+    "preftl_operation.3043 from.target.GetSpeciesAdj",
+    "preftl_operation.3044 from.target.GetSpeciesAdj",
+    "preftl_operation.3030 from.target.GetSpeciesAdj",
+    "preftl_operation.3100 from.target.GetSpeciesAdj"
+   ],
+   "what": "the target's species adjective",
+   "why": "Species adjectives showed empire names (Basidrix Ecclesiastic, Lacertan Techno-Protectorate) and differed per chapter.",
+   "sample": "other"
+  },
+  {
+   "story": "event-preftl-operation-3040",
+   "members": [
+    "preftl_operation.3040 from.target.capital_scope.GetName",
+    "preftl_operation.3043 from.target.capital_scope.GetName",
+    "preftl_operation.3045 from.target.capital_scope.GetName",
+    "preftl_operation.3046 from.target.capital_scope.GetName",
+    "preftl_operation.3020 from.target.capital_scope.GetName",
+    "preftl_operation.3030 from.target.capital_scope.GetName",
+    "preftl_operation.3100 from.target.capital_scope.GetName"
+   ],
+   "what": "the target's capital planet",
+   "why": "Capital shown as Naridixis, Fomalhaut III, Blorg (a species name) and Tellon in the one story.",
+   "sample": "other"
+  },
+  {
+   "story": "event-operation-1020",
+   "members": [
+    "operation.1020 root.target.GetName",
+    "operation.1020 root.target.GetAdj",
+    "operation.1020 target.GetAdj",
+    "operation.1027 from.target.GetName",
+    "operation.1027 from.target.GetAdj",
+    "operation.1021 root.target.GetAdj",
+    "operation.1022 root.target.GetAdj",
+    "operation.1026 fromfrom.target.GetAdj"
+   ],
+   "what": "the targeted empire",
+   "why": "One espionage target is shown as Keepers of Ave'brenn, Human, Kilik, Custodian, Khennet'na and Theian. Human is also the reader's own species.",
+   "sample": "other"
+  },
+  {
+   "story": "event-operation-1020",
+   "members": [
+    "operation.1026 fromfrom.target.GetSpeciesAdj",
+    "operation.1026 fromfrom.target.GetSpeciesName"
+   ],
+   "what": "the target's species",
+   "why": "One species is shown as both Orbisic and Ix'Idar.",
+   "sample": "other"
+  },
+  {
+   "story": "event-operation-1020",
+   "members": [
+    "operation.1020 spynetwork.leader.GetName",
+    "operation.1027 from.spynetwork.leader.GetName",
+    "operation.1022 root.spynetwork.leader.GetName"
+   ],
+   "what": "the spymaster",
+   "why": "The same spymaster is shown as Wayne Hines and as Nicholas Hood."
+  },
+  {
+   "story": "origin_endbringers",
+   "members": [
+    "shroud.8610 former_capital.GetName",
+    "shroud.8100 Owner.GetHomeWorldName",
+    "shroud.8600 Root.GetHomeWorldName"
+   ],
+   "what": "the reader's capital and homeworld",
+   "why": "The former capital is shown as Tethell VII, but it is the reader's own homeworld, which the other chapters call Earth.",
+   "sample": "own"
+  },
+  {
+   "story": "origin_endbringers",
+   "members": [
+    "shroud.8010 shrouded_planet.GetName",
+    "archaeological_site_types:the_shrouded_world_site planet.GetName",
+    "shroud.8100 shrouded_planet.GetName",
+    "shroud.8105 shrouded_planet.GetName",
+    "shroud.8110 shrouded_planet.GetName",
+    "shroud.8115 shrouded_planet.GetName",
+    "special_projects:ENDBRINGERS_RESEARCH_PSIONIC_THEORY shrouded_planet.GetName",
+    "special_projects:ENDBRINGERS_ADOPT_PSIONICS_TRADITION shrouded_planet.GetName",
+    "shroud.8710 shrouded_planet.GetName"
+   ],
+   "what": "the Shrouded World",
+   "why": "The one shrouded planet should carry one name in every chapter."
+  },
+  {
+   "story": "origin_endbringers",
+   "members": [
+    "shroud.8100 Leader.GetName",
+    "shroud.8110 Leader.GetName",
+    "shroud.8120 Leader.GetName"
+   ],
+   "what": "the landing expedition leader",
+   "why": "The expedition leader and the leader who blinds himself (shroud.8320) both show as Adam Lewis. They are different people."
+  },
+  {
+   "story": "origin_endbringers",
+   "members": [
+    "shroud.8320 blinded_leader.GetName"
+   ],
+   "what": "the leader who blinds himself",
+   "why": "He is a different person from the expedition leader. They need separate names."
+  },
+  {
+   "story": "anomaly-distar-wreck-cat",
+   "members": [
+    "distar.2 wreckage_owner.Capital.GetName"
+   ],
+   "what": "the wreck owner's capital planet",
+   "why": "The capital is shown as the empire name Rototavuul High Suzerainty. It should be another empire's capital planet.",
+   "sample": "other"
+  },
+  {
+   "story": "anomaly-distar-wreck-cat",
+   "members": [
+    "distar.1 wreckage_owner.GetAdj",
+    "distar.2 wreckage_owner.GetAdj",
+    "distar.2 wreckage_owner.GetName",
+    "distar.3 wreckage_owner.GetAdj"
+   ],
+   "what": "the supply ship's owner empire",
+   "why": "The owner is shown as Human, Gorthikan and Rototavuul. Human is the reader's own species.",
+   "sample": "other"
+  },
+  {
+   "story": "event-bio-3100",
+   "members": [
+    "bio.3210 root.GetName"
+   ],
+   "what": "the planet the Fallen Empire modified",
+   "why": "A planet is shown as the reader's empire name, United Nations of Earth."
+  },
+  {
+   "story": "origin_fear_of_the_dark",
+   "members": [
+    "origin.6005 fotd_habitants.capital_scope.GetName",
+    "origin.6006 fotd_habitants.Capital.GetName",
+    "origin.6180 Target.GetName",
+    "situations:situation_last_gift Target.GetName"
+   ],
+   "what": "the other people's capital planet",
+   "why": "The same capital is shown as Zempek IV in one chapter and Sasin VII in another."
+  },
+  {
+   "story": "origin_fear_of_the_dark",
+   "members": [
+    "origin.6065 home_planet.GetStarName"
+   ],
+   "what": "the reader's home star",
+   "why": "It is the star of the reader's own homeworld.",
+   "sample": "own"
+  },
+  {
+   "story": "origin_fear_of_the_dark",
+   "members": [
+    "origin.6060 FromFrom.solar_system.GetName"
+   ],
+   "what": "the system of the monster sighting",
+   "why": "It shares the name Syrma with the starbase system in origin.6045 to 6047, which is a different system."
+  },
+  {
+   "story": "event-fedel-900",
+   "members": [
+    "fedel.1506 ruler.GetRegnalName"
+   ],
+   "what": "the reader's own ruler",
+   "why": "The reader's ruler is shown as Vub D'Dhenn, but the other chapters show Dolores Muwanga.",
+   "sample": "own"
+  },
+  {
+   "story": "event-fedel-900",
+   "members": [
+    "fedel.1506 winning_thesis.ruler.GetRegnalName"
+   ],
+   "what": "the rival group's ruler",
+   "why": "It must stay a different person from the reader's ruler.",
+   "sample": "other"
+  },
+  {
+   "story": "event-grand-archive-3010",
+   "members": [
+    "grand_archive.3016 this.GetName",
+    "special_projects:HIDDEN_CUTHOLOID_CAPTURE_PROJECT this.GetName",
+    "event_chains:cutholoid_discovered_chain this.GetName",
+    "grand_archive.3020 from.GetName"
+   ],
+   "what": "the lost science ship",
+   "why": "One ship is shown as Beagle, Aardvark and Cheetah.",
+   "sample": "own"
+  },
+  {
+   "story": "event-grand-archive-3010",
+   "members": [
+    "grand_archive.3011 cutholoid_under_radar.solar_system.GetName",
+    "grand_archive.3016 fromfrom.GetName",
+    "event_chains:cutholoid_discovered_chain cutholoid_under_radar.solar_system.GetName",
+    "grand_archive.3018 current_system.GetName"
+   ],
+   "what": "the system where the science ship was lost",
+   "why": "One system is shown as Kleeia and Propus."
+  },
+  {
+   "story": "prethoryn-scourge",
+   "members": [
+    "crisis.101 queen_system.GetName",
+    "special_projects:CAPTURE_QUEEN queen_system.GetName",
+    "crisis.107 queen_system_1.GetName"
+   ],
+   "what": "the system of the injured Prethoryn Queen",
+   "why": "One system is shown as Chertan and Nashira."
+  },
+  {
+   "story": "event-action-1",
+   "members": [
+    "action.1 contact_empire.GetName"
+   ],
+   "what": "the contacted alien empire",
+   "sample": "other",
+   "why": "The empire speaking to us is shown as the reader's own United Nations of Earth."
+  },
+  {
+   "story": "event-action-1",
+   "members": [
+    "action.1 contact_empire.GetRulerName"
+   ],
+   "what": "the contacted empire's ruler",
+   "sample": "other",
+   "why": "The alien ruler is shown as the reader's own ruler Dolores Muwanga."
+  },
+  {
+   "story": "event-action-1",
+   "members": [
+    "action.1 contact_empire.GetSpeciesName",
+    "action.1 contact_empire.GetSpeciesNamePlural"
+   ],
+   "what": "the contacted empire's species",
+   "sample": "other",
+   "why": "The aliens call themselves Human/Humans, the reader's own species."
+  },
+  {
+   "story": "event-action-1",
+   "members": [
+    "action.1 From.GetSpeciesNamePlural"
+   ],
+   "what": "the species of the empire we contact (From)",
+   "sample": "other",
+   "why": "From is the Iferyx Amalgamated Fleets, but its species is shown as Humans."
+  },
+  {
+   "story": "event-action-1",
+   "members": [
+    "action.1 From.GetRulerName"
+   ],
+   "what": "the ruler of the empire we contact (From)",
+   "sample": "other",
+   "why": "The other empire's ruler is shown as the reader's ruler Dolores Muwanga."
+  },
+  {
+   "story": "event-action-1",
+   "members": [
+    "action.1 From.GetHomeWorldName"
+   ],
+   "what": "the homeworld of the empire we contact (From)",
+   "sample": "other",
+   "why": "The other empire's homeworld is shown as the reader's Earth."
+  },
+  {
+   "story": "event-cara-2010",
+   "members": [
+    "cara.2020 Root.Capital.GetStarName"
+   ],
+   "what": "the reader's capital star system",
+   "sample": "own",
+   "why": "The capital's system is shown as Onab, while the capital planet is Earth and Onab III is a separate planet."
+  },
+  {
+   "story": "event-utopia-2500",
+   "members": [
+    "utopia.2505 From.Capital.GetName"
+   ],
+   "what": "the foreign empire's capital planet",
+   "sample": "other",
+   "why": "The capital planet is shown with the empire's name, Basidrix Cyber Ecclesia."
+  },
+  {
+   "story": "event-utopia-2500",
+   "members": [
+    "cyber.410 Owner.Species.GetName"
+   ],
+   "what": "the reader's own species",
+   "sample": "own",
+   "why": "The species is shown as the empire name United Nations of Earth instead of Human."
+  },
+  {
+   "story": "salvager-enclave",
+   "members": [
+    "enclave.310 salvager_enclave_system.GetName",
+    "enclave.330 salvager_enclave_system.GetName",
+    "enclave.375 salvager_system.GetName",
+    "enclave.380 salvager_system.GetName"
+   ],
+   "what": "the Salvager Enclave's system",
+   "why": "The enclave's starbase system is Dabih in one chapter and Roolan in the other, but it is one system (the destroyed enclave is that same station)."
+  },
+  {
+   "story": "event-first-contact-1",
+   "members": [
+    "first_contact.4000 MSI_country.GetName"
+   ],
+   "what": "Minamar Specialized Industries, the former invaders",
+   "sample": "none",
+   "why": "It is a special empire that the next paragraph names as Minamar Specialized Industries; a sample empire name contradicts it."
+  },
+  {
+   "story": "origin_primal_calling",
+   "members": [
+    "grand_archive.1002 capital_scope.GetName",
+    "grand_archive.1105 frenzied_voidworms_target.GetName",
+    "grand_archive.1200 frenzied_voidworms_target.GetName",
+    "grand_archive.1170 frenzied_voidworms_target.GetName",
+    "grand_archive.1220 frenzied_voidworms_target.GetName",
+    "grand_archive.1165 frenzied_voidworms_target.GetName",
+    "grand_archive.1205 this.GetName",
+    "grand_archive.1210 avenged_homeworld.GetName"
+   ],
+   "what": "the reader's homeworld the frenzied Voidworms attack and destroy",
+   "sample": "own",
+   "why": "The target is the reader's own home planet. It is Zaurak VII in some chapters, Gamma Draconis IV in the destruction, and Earth when avenged. It is one planet."
+  },
+  {
+   "story": "origin_primal_calling",
+   "members": [
+    "grand_archive.1105 frenzied_voidworms_target.solar_system.GetName",
+    "grand_archive.1200 frenzied_voidworms_target.solar_system.GetName"
+   ],
+   "what": "the system of the reader's homeworld",
+   "sample": "own",
+   "why": "Same system as the attacked home planet, so it should use the reader's own system."
+  },
+  {
+   "story": "origin_primal_calling",
+   "members": [
+    "grand_archive.1210 From.GetName",
+    "grand_archive.1220 frenzied_home_system.GetName"
+   ],
+   "what": "the mutated Voidworms' home system",
+   "why": "It is shown as Sabik in the avenged chapter but as Spica in the cooperation chapter, though both are the same home system. It also shares the name of the carrion system."
+  },
+  {
+   "story": "origin_primal_calling",
+   "members": [
+    "grand_archive.1060 fromfrom.GetName",
+    "special_projects:CARRION_DEBRIS_PROJECT contact_system.GetName",
+    "grand_archive.1065 contact_system.GetName"
+   ],
+   "what": "the system holding the space fauna carcass",
+   "why": "The same carcass system is reached by three different keys that should share one name."
+  },
+  {
+   "story": "event-action-48",
+   "members": [
+    "action.37 From.GetName",
+    "action.37 This.GetName"
+   ],
+   "what": "the defeated Pyrrag'Thul empire",
+   "sample": "other",
+   "why": "This is the defeated enemy speaking of its own nation, but it showed the reader's empire; it is the same empire as From."
+  },
+  {
+   "story": "event-action-48",
+   "members": [
+    "action.38 From.GetName",
+    "action.38 This.GetName"
+   ],
+   "what": "the victorious Guardianship of Nyrr",
+   "sample": "other",
+   "why": "The victor speaks of its own rule, but This showed the reader's United Nations of Earth, which is also the defeated Root; it is the same empire as From."
+  },
+  {
+   "story": "event-action-48",
+   "members": [
+    "action.39 This.GetSpeciesName",
+    "action.39 This.GetAdj"
+   ],
+   "what": "the Kingdom of Yondarim's own species",
+   "sample": "other",
+   "why": "The rival kingdom's species showed as Human, the reader's species, which Root also names (the species it plans to eradicate)."
+  },
+  {
+   "story": "event-cara-3010",
+   "members": [
+    "cara.3200 fleet3deal7planet.GetName",
+    "cara.3251 fleet3deal7planet.GetName"
+   ],
+   "what": "the mining-station planet of the first deal",
+   "why": "Two different deal planets in one offer both showed as Aldib III."
+  },
+  {
+   "story": "event-cara-3010",
+   "members": [
+    "cara.3200 fleet3deal8planet.GetName",
+    "cara.3251 fleet3deal8planet.GetName"
+   ],
+   "what": "the generator-district planet of the second deal",
+   "why": "A separate deal planet shared the name of the mining-station planet; it needs its own name."
+  },
+  {
+   "story": "event-marauder-1",
+   "members": [
+    "marauder.50 Root.GetName",
+    "marauder.71 Root.GetName",
+    "marauder.76 Root.GetName"
+   ],
+   "what": "the mercenary fleet (marauder outfit)",
+   "sample": "none",
+   "why": "Root is the hired mercenary fleet, a special marauder empire, not the reader's empire, yet it showed United Nations of Earth."
+  },
+  {
+   "story": "origin_fruitful",
+   "members": [
+    "origin.7328 from.GetName",
+    "origin.7321 from.GetName",
+    "origin.7710 from.GetName",
+    "origin.7326 this.GetName",
+    "origin.7327 this.GetName",
+    "origin.7201 this.GetName",
+    "special_projects:OPEN_SEED_PODS_PROJECT this.GetName",
+    "special_projects:WEEDS_ARMY_PROJECT this.GetName"
+   ],
+   "what": "the seed-pod planet",
+   "why": "The same seed-pod planet showed as Duhr V in origin.7328 but Duhr VI elsewhere."
+  },
+  {
+   "story": "origin_shoulders_of_giants",
+   "members": [
+    "origin.1205 Leader.GetName",
+    "origin.1210 Leader.GetName",
+    "origin.1225 Leader.GetName",
+    "origin.1230 Leader.GetName",
+    "origin.1235 Leader.GetName",
+    "origin.1265 Leader.GetName",
+    "origin.1270 Leader.GetName",
+    "origin.1285 Leader.GetName",
+    "origin.1295 Leader.GetName",
+    "origin.1305 Leader.GetName",
+    "origin.1310 Leader.GetName"
+   ],
+   "what": "the scientist leading the dig",
+   "why": "The same leader showed as Earl Elliott, James Murphy, and in 1210/1310 as the empire name United Nations of Earth."
+  },
+  {
+   "story": "site-rubricator-digsite",
+   "members": [
+    "ancrel.4121 From.Root.GetName"
+   ],
+   "what": "the empire that slew the dragon",
+   "sample": "other",
+   "why": "The dragon's destroyer is another empire but showed the reader's United Nations of Earth."
+  },
+  {
+   "story": "site-rubricator-digsite",
+   "members": [
+    "ancrel.4026 from.solar_system.GetName",
+    "ancrel.40182 Root.System.GetName"
+   ],
+   "what": "the Rubricator dragon's system",
+   "why": "The system the Shard guards showed as Dastamon but is Menkar in ancrel.40182."
+  },
+  {
+   "story": "site-zevox-digsite",
+   "members": [
+    "archaeological_site_types:zevox_digsite Root.Planet.Orbit.GetName",
+    "unique.60 From.Planet.Orbit.GetName",
+    "unique.65 From.Planet.Orbit.GetName"
+   ],
+   "what": "the parent planet of the crashed ship's moon (rift site)",
+   "why": "Shown as Navi V in the site chapter but Fomalhaut V in unique.60/65, though it is the same planet."
+  },
+  {
+   "story": "anomaly-distar-brainslug-cat",
+   "members": [
+    "distar.170 Root.GetLeaderName",
+    "distar.171 Root.GetLeaderName",
+    "distar.172 brainslug_scientist.GetName"
+   ],
+   "what": "the science officer who joins the symbiont",
+   "why": "distar.172 shows Owen Irwin but distar.170/171 show Benjamin McCormick; it is the same saved leader."
+  },
+  {
+   "story": "anomaly-distar-flare-cat",
+   "members": [
+    "anomalies:DISTAR_FLARE_CAT From.GetName",
+    "distar.6 From.GetName",
+    "distar.7 frozen_in_time_planet.GetName",
+    "special_projects:SUPERFLARE_PROJECT From.From.GetName"
+   ],
+   "what": "the frozen ruined planet",
+   "why": "Hoedus II in the anomaly and distar.6 but a different name in distar.7 and the project; one planet needs one name."
+  },
+  {
+   "story": "anomaly-distar-flare-cat",
+   "members": [
+    "distar.9 Root.GetName",
+    "distar.10 fromfromfrom.GetName"
+   ],
+   "what": "the threatened colony planet",
+   "why": "The colony planet showed Hoedus II (the frozen planet's name) in distar.9 but Cebelrai V in distar.10; it must be its own planet, separate from the frozen one."
+  },
+  {
+   "story": "anomaly-distar-flare-cat",
+   "members": [
+    "distar.7 Root.GetStarName",
+    "special_projects:SUPERFLARE_PROJECT From.GetStarName",
+    "distar.10 fromfromfrom.GetStarName",
+    "distar.6 From.GetStarName"
+   ],
+   "what": "the star of the threatened colony",
+   "why": "Cebelrai in distar.7/10 but Hoedus in the project text; the project's star is the colony's star, not the frozen planet's star. (Coordinator: one superflare_system holds the frozen planet and the colonised moon, distant_stars_initializers.txt:1740-1827, so the star is one.)"
+  },
+  {
+   "story": "anomaly-distar-flare-cat",
+   "members": [],
+   "what": "the star of the frozen ruined planet",
+   "why": "This star must stay distinct from the colony's star (Cebelrai)."
+  },
+  {
+   "story": "anomaly-distar-lost-cat",
+   "members": [
+    "anomalies:DISTAR_LOST_CAT From.GetName",
+    "distar.50 From.GetName",
+    "distar.51 From.From.GetName",
+    "distar.52 From.From.GetName"
+   ],
+   "what": "the planet where the amoeba was found",
+   "why": "Sterope IV in the anomaly and distar.50 but a different name in distar.51/52; one planet."
+  },
+  {
+   "story": "anomaly-distar-lost-cat",
+   "members": [
+    "distar.50 Root.GetLeaderName",
+    "distar.340 amoeba_finding_scientist.GetName",
+    "special_projects:REANIMATE_LOST_AMOEBA amoeba_finding_scientist.GetName",
+    "distar.59 amoeba_finding_scientist.GetName",
+    "distar.57 amoeba_finding_scientist.GetName"
+   ],
+   "what": "the science officer who found the amoeba",
+   "why": "Robert Wells in distar.50 but Earl Elliott in the later chapters; the saved amoeba_finding_scientist is the same officer."
+  },
+  {
+   "story": "anomaly-distar-lost-cat",
+   "members": [
+    "distar.57 Root.GetName"
+   ],
+   "what": "the reader's own empire (news rippled through it)",
+   "why": "Shown as the ship name Alligator, but the same sentence in distar.340 names the empire; here Root is the country.",
+   "sample": "own"
+  },
+  {
+   "story": "anomaly-gen-desert-cat",
+   "members": [
+    "anomalies:GEN_DESERT_CAT Root.GetName",
+    "anomaly.3035 From.GetName",
+    "anomaly.3135 From.GetName",
+    "anomaly.3060 From.GetName",
+    "anomaly.3061 From.From.GetName"
+   ],
+   "what": "the desert anomaly planet",
+   "why": "Kochab IV in the anomaly and 3061 but Izar VII in 3035/3135/3060; it is the same planet."
+  },
+  {
+   "story": "anomaly-gen-desert-cat",
+   "members": [
+    "anomaly.3035 Root.GetLeaderName",
+    "anomaly.3035 Root.Leader.GetName",
+    "anomaly.3135 Root.GetLeaderName",
+    "anomaly.3060 Root.GetLeaderName"
+   ],
+   "what": "the science officer of the desert survey ship",
+   "why": "Jack Goodwin appears in anomaly.3035's second variant for the same officer shown as Matthew Turner."
+  },
+  {
+   "story": "anomaly-hbl-lush-planet-1-cat",
+   "members": [
+    "anomalies:HBL_LUSH_PLANET_1_CAT Root.GetName",
+    "anomaly.85 From.GetName",
+    "anomaly.90 From.GetName",
+    "anomaly.91 From.From.GetName",
+    "anomaly.110 From.GetName",
+    "anomaly.3130 From.GetName"
+   ],
+   "what": "the lush anomaly planet",
+   "why": "Gamma Draconis IV in the anomaly entry and anomaly.91 but Tarazed III elsewhere; one planet."
+  },
+  {
+   "story": "anomaly-irregular-energy-cat",
+   "members": [
+    "distar.1070 Root.GetLeaderName",
+    "special_projects:STAR_CRAZY Root.GetLeaderName",
+    "distar.1072 From.GetLeaderName",
+    "distar.1073 crazy_science_officer.GetName",
+    "distar.1071 Root.GetLeaderName"
+   ],
+   "what": "the science officer of the crazy-star chain",
+   "why": "distar.1072 shows Adam Lewis but every other chapter shows Carter Lowell; same officer."
+  },
+  {
+   "story": "anomaly-irregular-energy-cat",
+   "members": [
+    "distar.1070 Root.GetName",
+    "distar.1073 From.GetName"
+   ],
+   "what": "the officer's science ship",
+   "why": "Dolphin in distar.1070 but Alligator in distar.1073; the same ship."
+  },
+  {
+   "story": "anomaly-wenkwort-cat",
+   "members": [
+    "event_chains:wenkwort_chain from.System.GetName",
+    "federations3.121 root.System.GetName"
+   ],
+   "what": "the Wenkwort garden system",
+   "why": "The chain says Keid but the Keeper chapter (121) says Wiertham; it is the same system."
+  },
+  {
+   "story": "anomaly-wenkwort-cat",
+   "members": [
+    "federations3.115 From.GetName",
+    "federations3.121 root.Planet.GetName",
+    "federations3.131 root.Planet.GetName"
+   ],
+   "what": "the Wenkwort garden planet with the beacon and Keeper (wenkwort_artem)",
+   "why": "The beacon planet is Keid IV in 115 but Wiertham IV in 121/131; the game's wenkwort_artem is the same planet, and the neighbouring Keid V (wenkwort_rellrait) stays a separate planet."
+  },
+  {
+   "story": "cosmogenesis",
+   "members": [
+    "crisis.7505 capital_scope.GetName",
+    "crisis.7506 capital_scope.GetName"
+   ],
+   "what": "our capital planet",
+   "why": "capital_scope is the reader's own capital but shows the empire name United Nations of Earth, mixing planet and empire.",
+   "sample": "own"
+  },
+  {
+   "story": "event-anomaly-142",
+   "members": [
+    "anomaly.142 Root.GetName",
+    "anomaly.143 Root.GetName",
+    "anomaly.144 Root.GetName",
+    "anomaly.167 Root.GetName",
+    "anomaly.166 Root.GetName"
+   ],
+   "what": "the survey ship",
+   "why": "Root is the reader's ship, shown as the empire name United Nations of Earth in 142/143/144 but as the ship Adder in 167; one ship, one name. (Coordinator: anomaly.166 is the same ship.)",
+   "sample": "own"
+  },
+  {
+   "story": "event-leviathans-140",
+   "members": [
+    "leviathans.141 From.GetName"
+   ],
+   "what": "the destroyed trader enclave (Free Peoples of the Fall)",
+   "why": "A trader enclave is a special empire and should keep its phrase, not an ordinary empire name.",
+   "sample": "none"
+  },
+  {
+   "story": "event-leviathans-140",
+   "members": [
+    "leviathans.142 From.GetName"
+   ],
+   "what": "the destroyed trader enclave (XuraCorp)",
+   "why": "The enclave shows as Earth Custodianship, an ordinary name echoing the reader's Earth; keep the phrase.",
+   "sample": "none"
+  },
+  {
+   "story": "event-leviathans-140",
+   "members": [
+    "leviathans.143 From.GetName"
+   ],
+   "what": "the destroyed trader enclave (Riggan Commerce Exchange)",
+   "why": "A trader enclave shown as an ordinary empire name; keep the phrase.",
+   "sample": "none"
+  },
+  {
+   "story": "event-leviathans-140",
+   "members": [
+    "leviathans.144 From.GetName"
+   ],
+   "what": "the destroyed trader enclave (Muutagan Merchant Guild)",
+   "why": "A trader enclave shown as an ordinary empire name; keep the phrase.",
+   "sample": "none"
+  },
+  {
+   "story": "origin_broken_shackles",
+   "members": [
+    "origin.5080 MSI_country.GetName",
+    "origin.5142 MSI_country.GetName",
+    "origin.5140 From.GetName",
+    "origin.5145 From.GetName"
+   ],
+   "what": "the slaver empire",
+   "why": "The same slaver empire is Glebsig Foundation in 5080/5142 but Gorthikan Alliance in 5140/5145.",
+   "sample": "other"
+  },
+  {
+   "story": "origin_broken_shackles",
+   "members": [
+    "origin.5510 Root.GetName"
+   ],
+   "what": "the new colony planet",
+   "why": "The new colony shares the name Marfark II with the former home world of the pre-FTL people; they are two different planets."
+  },
+  {
+   "story": "origin_doomsday",
+   "members": [
+    "origin.90 From.GetName",
+    "origin.90 from.GetName",
+    "origin.91 From.GetName",
+    "origin.91 from.GetName"
+   ],
+   "what": "the other empire's exploding homeworld",
+   "why": "These chapters are about a foreign empire's homeworld but show the reader's own homeworld name Earth.",
+   "sample": "other"
+  },
+  {
+   "story": "origin_doomsday",
+   "members": [
+    "origin.90 doomsday_owner.GetSpeciesNamePlural",
+    "origin.91 doomsday_owner.GetSpeciesNamePlural"
+   ],
+   "what": "the other empire's species",
+   "why": "The foreign owner's species shows the reader's own species Humans, so the foreign homeworld and empire read as the reader's people.",
+   "sample": "other"
+  },
+  {
+   "story": "event-colony-100",
+   "members": [
+    "colony.100 Root.GetName",
+    "event_chains:abandoned_terraforming_chain Root.GetName",
+    "special_projects:ABANDONED_TERRAFORMING_1_PROJECT From.GetName",
+    "colony.104 Root.GetName",
+    "colony.105 Root.GetName",
+    "colony.106 Root.GetName",
+    "colony.107 Root.GetName",
+    "colony.101 Root.GetName",
+    "colony.102 Root.GetName",
+    "colony.103 Root.GetName",
+    "special_projects:ABANDONED_TERRAFORMING_2_PROJECT From.GetName",
+    "colony.109 Root.GetName",
+    "special_projects:MUTANT_STALKER_PROJECT From.GetName",
+    "colony.111 Root.GetName",
+    "colony.112 Root.GetName",
+    "colony.108 From.From.GetName",
+    "colony.110 From.From.GetName",
+    "colony.113 From.From.GetName",
+    "colony.114 From.From.GetName"
+   ],
+   "what": "the terraformed colony planet",
+   "why": "The same colony is Bunda III in most chapters but Ushakaron VI in colony.108/110/113/114 (From.From is the same planet in the game's script)."
   }
  ]
 }

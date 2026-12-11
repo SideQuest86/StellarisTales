@@ -133,7 +133,9 @@
     "note": {
      "zh": "游戏里这里会出现该帝国的形容词形式。",
      "en": "In the game, that empire's adjective appears here."
-    }
+    },
+    "sample": "other",
+    "referent": "f1-the-hostile-infiltrating-empire~adj"
    },
    "hostile_infiltration_country.GetName": {
     "zh": "那个敌对帝国",
@@ -141,13 +143,23 @@
     "note": {
      "zh": "游戏里这里会出现这个敌对帝国的名称。",
      "en": "In the game, the name of this hostile empire appears here."
-    }
+    },
+    "sample": "other",
+    "referent": "f1-the-hostile-infiltrating-empire"
+   },
+   "hostile_infiltration_country.species.GetName": {
+    "sample": "other",
+    "referent": "f1-the-hostile-infiltrating-empire"
    }
   },
   "espionage.1082": {
    "insidious_plot_spymaster.GetName": {
     "zh": "本人",
     "en": "the spymaster"
+   },
+   "insidious_plot_country.GetName": {
+    "sample": "other",
+    "referent": "f2-the-empire-plotting-to-deceive-us"
    }
   },
   "operation.5000": {
@@ -164,7 +176,8 @@
    },
    "from.spynetwork.leader.GetName": {
     "zh": "本人",
-    "en": "the spymaster"
+    "en": "the spymaster",
+    "referent": "f5-the-spymaster-of-the-lost-contact-operat"
    },
    "from.spynetwork.target.GetName": {
     "zh": "那个帝国",
@@ -172,13 +185,16 @@
     "note": {
      "zh": "游戏里这里会出现行动目标帝国的名称。",
      "en": "In the game, the name of the target empire appears here."
-    }
+    },
+    "sample": "other",
+    "referent": "f4-the-voor-technocracy-spy-target-lost-con"
    }
   },
   "operation.5001": {
    "fromfrom.spynetwork.leader.GetName": {
     "zh": "本人",
-    "en": "the spymaster"
+    "en": "the spymaster",
+    "referent": "f5-the-spymaster-of-the-lost-contact-operat"
    },
    "fromfrom.target.GetName": {
     "zh": "那个帝国",
@@ -186,7 +202,9 @@
     "note": {
      "zh": "游戏里这里会出现行动目标帝国的名称。",
      "en": "In the game, the name of the target empire appears here."
-    }
+    },
+    "sample": "other",
+    "referent": "f4-the-voor-technocracy-spy-target-lost-con"
    }
   },
   "operation.5002": {
@@ -203,7 +221,8 @@
    },
    "fromfrom.spynetwork.leader.GetName": {
     "zh": "本人",
-    "en": "the spymaster"
+    "en": "the spymaster",
+    "referent": "f5-the-spymaster-of-the-lost-contact-operat"
    },
    "fromfrom.target.GetAdj": {
     "zh": "该国",
@@ -211,7 +230,9 @@
     "note": {
      "zh": "游戏里这里会出现该帝国的形容词形式。",
      "en": "In the game, that empire's adjective appears here."
-    }
+    },
+    "sample": "other",
+    "referent": "f4-the-voor-technocracy-spy-target-lost-con~adj"
    },
    "fromfrom.target.GetName": {
     "zh": "那个帝国",
@@ -219,7 +240,9 @@
     "note": {
      "zh": "游戏里这里会出现行动目标帝国的名称。",
      "en": "In the game, the name of the target empire appears here."
-    }
+    },
+    "sample": "other",
+    "referent": "f4-the-voor-technocracy-spy-target-lost-con"
    }
   },
   "operation.5005": {
@@ -261,11 +284,14 @@
    },
    "from.spynetwork.leader.GetName": {
     "zh": "本人",
-    "en": "the spymaster"
+    "en": "the spymaster",
+    "referent": "f6-the-spymaster-of-the-lost-team-operation"
    },
    "snuffedout_country.GetAdj": {
     "zh": "该国",
-    "en": "rival"
+    "en": "rival",
+    "sample": "other",
+    "referent": "f7-the-empire-that-snuffed-out-our-team~adj"
    },
    "snuffedout_country.GetName": {
     "zh": "那个敌国",
@@ -273,17 +299,22 @@
     "note": {
      "zh": "游戏里这里会出现那个敌国的名称。",
      "en": "In the game, the name of that rival empire appears here."
-    }
+    },
+    "sample": "other",
+    "referent": "f7-the-empire-that-snuffed-out-our-team"
    }
   },
   "operation.5036": {
    "fromfrom.spynetwork.leader.GetName": {
     "zh": "本人",
-    "en": "the spymaster"
+    "en": "the spymaster",
+    "referent": "f6-the-spymaster-of-the-lost-team-operation"
    },
    "snuffedout_country.GetAdj": {
     "zh": "该国",
-    "en": "rival"
+    "en": "rival",
+    "sample": "other",
+    "referent": "f7-the-empire-that-snuffed-out-our-team~adj"
    },
    "snuffedout_country.GetName": {
     "zh": "那个敌国",
@@ -291,7 +322,9 @@
     "note": {
      "zh": "游戏里这里会出现那个敌国的名称。",
      "en": "In the game, the name of that rival empire appears here."
-    }
+    },
+    "sample": "other",
+    "referent": "f7-the-empire-that-snuffed-out-our-team"
    }
   },
   "operation.5037": {
@@ -308,7 +341,9 @@
    },
    "snuffedout_country.GetAdj": {
     "zh": "该国",
-    "en": "rival"
+    "en": "rival",
+    "sample": "other",
+    "referent": "f7-the-empire-that-snuffed-out-our-team~adj"
    },
    "snuffedout_country.GetName": {
     "zh": "那个敌国",
@@ -316,7 +351,9 @@
     "note": {
      "zh": "游戏里这里会出现那个敌国的名称。",
      "en": "In the game, the name of that rival empire appears here."
-    }
+    },
+    "sample": "other",
+    "referent": "f7-the-empire-that-snuffed-out-our-team"
    }
   },
   "espionage.1072": {
@@ -364,7 +401,8 @@
    },
    "from.spynetwork.leader.GetName": {
     "zh": "本人",
-    "en": "the spymaster"
+    "en": "the spymaster",
+    "referent": "f8-the-spymaster-of-the-patrol-drone-operat"
    },
    "patrol_drone.GetNamePlural": {
     "zh": "巡逻无人机",
@@ -382,7 +420,8 @@
   "operation.5011": {
    "fromfrom.spynetwork.leader.GetName": {
     "zh": "本人",
-    "en": "the spymaster"
+    "en": "the spymaster",
+    "referent": "f8-the-spymaster-of-the-patrol-drone-operat"
    },
    "fromfrom.target.GetName": {
     "zh": "那个目标",
@@ -411,11 +450,19 @@
     "note": {
      "zh": "游戏里这里会出现目标帝国的名称。",
      "en": "In the game, the target empire's name appears here."
-    }
+    },
+    "sample": "other",
+    "referent": "f9-the-target-of-the-lost-contact-operation~adj"
    },
    "fromfrom.target.GetName": {
     "zh": "目标帝国",
-    "en": "the target empire"
+    "en": "the target empire",
+    "sample": "other",
+    "referent": "f9-the-target-of-the-lost-contact-operation"
+   },
+   "fromfrom.target.GetSpeciesName": {
+    "sample": "other",
+    "referent": "f9-the-target-of-the-lost-contact-operation~species"
    }
   },
   "operation.5015": {
@@ -425,7 +472,9 @@
     "note": {
      "zh": "游戏里这里会出现该帝国的形容词形式。",
      "en": "In the game, that empire's adjective appears here."
-    }
+    },
+    "sample": "other",
+    "referent": "f9-the-target-of-the-lost-contact-operation~adj"
    },
    "from.target.GetName": {
     "zh": "那个帝国",
@@ -433,13 +482,17 @@
     "note": {
      "zh": "游戏里这里会出现行动所在帝国的名称。",
      "en": "In the game, the name of the empire where the operation takes place appears here."
-    }
+    },
+    "sample": "other",
+    "referent": "f9-the-target-of-the-lost-contact-operation"
    }
   },
   "operation.5020": {
    "from.target.GetSpeciesName": {
     "zh": "异星",
-    "en": "alien"
+    "en": "alien",
+    "sample": "other",
+    "referent": "f10-the-kel-azaan-empire~species"
    },
    "from.target.GetName": {
     "zh": "那个帝国",
@@ -447,7 +500,9 @@
     "note": {
      "zh": "游戏里这里会出现该帝国的名称。",
      "en": "In the game, the name of that empire appears here."
-    }
+    },
+    "sample": "other",
+    "referent": "f10-the-kel-azaan-empire"
    }
   },
   "operation.5025": {
@@ -474,7 +529,8 @@
      "zh": "游戏里这里会出现该帝国的名称。",
      "en": "In the game, the name of that empire appears here."
     },
-    "referent": "c218-1-the-target-empire-of-the-toxic-field-ope"
+    "sample": "other",
+    "referent": "f11-the-toxic-habitat-empire"
    }
   },
   "operation.5026": {
@@ -493,7 +549,8 @@
    "toxic_field_country.GetName": {
     "zh": "那个帝国",
     "en": "the other empire's",
-    "referent": "c218-1-the-target-empire-of-the-toxic-field-ope"
+    "sample": "other",
+    "referent": "f11-the-toxic-habitat-empire"
    }
   },
   "operation.5027": {
@@ -515,7 +572,8 @@
      "zh": "游戏里这里会出现该帝国的名称。",
      "en": "In the game, the name of that empire appears here."
     },
-    "referent": "c218-1-the-target-empire-of-the-toxic-field-ope"
+    "sample": "other",
+    "referent": "f11-the-toxic-habitat-empire"
    }
   },
   "special_projects:TOXIC_OPERATION_PROJECT": {
@@ -525,7 +583,9 @@
     "note": {
      "zh": "游戏里这里会出现该帝国的形容词形式。",
      "en": "In the game, that empire's adjective appears here."
-    }
+    },
+    "sample": "other",
+    "referent": "f11-the-toxic-habitat-empire~adj"
    }
   },
   "operation.5030": {
@@ -546,7 +606,9 @@
     "note": {
      "zh": "游戏里这里会出现该帝国的形容词形式。",
      "en": "In the game, that empire's adjective appears here."
-    }
+    },
+    "sample": "other",
+    "referent": "f12-the-noisy-environment-empire~adj"
    },
    "excess_noise_country.GetName": {
     "zh": "那个帝国",
@@ -575,7 +637,9 @@
     "note": {
      "zh": "游戏里这里会出现该帝国的名称。",
      "en": "In the game, the name of that empire appears here."
-    }
+    },
+    "sample": "other",
+    "referent": "f12-the-noisy-environment-empire"
    }
   },
   "operation.5032": {
@@ -596,7 +660,9 @@
     "note": {
      "zh": "游戏里这里会出现该帝国的名称。",
      "en": "In the game, the name of that empire appears here."
-    }
+    },
+    "sample": "other",
+    "referent": "f12-the-noisy-environment-empire"
    }
   },
   "special_projects:NOISE_OPERATION_PROJECT": {
@@ -606,7 +672,9 @@
     "note": {
      "zh": "游戏里这里会出现该帝国的名称。",
      "en": "In the game, the name of that empire appears here."
-    }
+    },
+    "sample": "other",
+    "referent": "f12-the-noisy-environment-empire"
    }
   },
   "operation.5040": {
@@ -631,7 +699,8 @@
    },
    "from.spynetwork.leader.GetName": {
     "zh": "本人",
-    "en": "the spymaster"
+    "en": "the spymaster",
+    "referent": "f14-the-spymaster-of-the-skimming-operation"
    },
    "from.target.GetAdj": {
     "zh": "该国",
@@ -639,7 +708,9 @@
     "note": {
      "zh": "游戏里这里会出现该帝国的形容词形式。",
      "en": "In the game, that empire's adjective appears here."
-    }
+    },
+    "sample": "other",
+    "referent": "f13-the-target-of-the-skimming-operatives-ch~adj"
    },
    "from.target.GetName": {
     "zh": "那个帝国",
@@ -647,19 +718,24 @@
     "note": {
      "zh": "游戏里这里会出现该帝国的名称。",
      "en": "In the game, the name of that empire appears here."
-    }
+    },
+    "sample": "other",
+    "referent": "f13-the-target-of-the-skimming-operatives-ch"
    }
   },
   "operation.5041": {
    "fromfrom.target.GetName": {
     "zh": "目标帝国",
-    "en": "the target empire"
+    "en": "the target empire",
+    "sample": "other",
+    "referent": "f13-the-target-of-the-skimming-operatives-ch"
    }
   },
   "operation.5042": {
    "fromfrom.spynetwork.leader.GetName": {
     "zh": "本人",
-    "en": "the spymaster"
+    "en": "the spymaster",
+    "referent": "f14-the-spymaster-of-the-skimming-operation"
    },
    "fromfrom.target.GetName": {
     "zh": "那个目标",
@@ -671,7 +747,9 @@
     "note": {
      "zh": "游戏里这里会出现该帝国的形容词形式。",
      "en": "In the game, that empire's adjective appears here."
-    }
+    },
+    "sample": "other",
+    "referent": "f13-the-target-of-the-skimming-operatives-ch~adj"
    }
   },
   "operation.5050": {
@@ -700,7 +778,9 @@
     "note": {
      "zh": "游戏里这里会出现该帝国的形容词形式。",
      "en": "In the game, that empire's adjective appears here."
-    }
+    },
+    "sample": "other",
+    "referent": "f15-the-owner-of-the-local-starbase~adj"
    },
    "from.target.owner.GetName": {
     "zh": "那个帝国",
@@ -708,7 +788,9 @@
     "note": {
      "zh": "游戏里这里会出现该帝国的名称。",
      "en": "In the game, the name of that empire appears here."
-    }
+    },
+    "sample": "other",
+    "referent": "f15-the-owner-of-the-local-starbase"
    }
   },
   "operation.5055": {
@@ -729,7 +811,8 @@
    },
    "operation.leader.GetName": {
     "zh": "此人",
-    "en": "the spymaster"
+    "en": "the spymaster",
+    "referent": "f17-the-spymaster-of-the-auxiliary-operation"
    },
    "target_country.GetName": {
     "zh": "那个帝国",
@@ -737,13 +820,16 @@
     "note": {
      "zh": "游戏里这里会出现该帝国的名称。",
      "en": "In the game, the name of that empire appears here."
-    }
+    },
+    "sample": "other",
+    "referent": "f16-the-empire-of-the-auxiliary-operatives"
    }
   },
   "operation.5056": {
    "operation.leader.GetName": {
     "zh": "本人",
-    "en": "the spymaster"
+    "en": "the spymaster",
+    "referent": "f17-the-spymaster-of-the-auxiliary-operation"
    },
    "target_country.GetName": {
     "zh": "那个帝国",
@@ -751,17 +837,22 @@
     "note": {
      "zh": "游戏里这里会出现该帝国的名称。",
      "en": "In the game, the name of that empire appears here."
-    }
+    },
+    "sample": "other",
+    "referent": "f16-the-empire-of-the-auxiliary-operatives"
    }
   },
   "operation.5057": {
    "operation.leader.GetName": {
     "zh": "本人",
-    "en": "the spymaster"
+    "en": "the spymaster",
+    "referent": "f17-the-spymaster-of-the-auxiliary-operation"
    },
    "target_country.GetAdj": {
     "zh": "该国",
-    "en": "rival"
+    "en": "rival",
+    "sample": "other",
+    "referent": "f16-the-empire-of-the-auxiliary-operatives~adj"
    },
    "target_country.GetName": {
     "zh": "那个帝国",
@@ -769,7 +860,37 @@
     "note": {
      "zh": "游戏里这里会出现该帝国的名称。",
      "en": "In the game, the name of that empire appears here."
-    }
+    },
+    "sample": "other",
+    "referent": "f16-the-empire-of-the-auxiliary-operatives"
+   }
+  },
+  "espionage.1081": {
+   "insidious_plot_country.GetAdj": {
+    "sample": "other",
+    "referent": "f2-the-empire-plotting-to-deceive-us~adj"
+   },
+   "insidious_plot_country.GetName": {
+    "sample": "other",
+    "referent": "f2-the-empire-plotting-to-deceive-us"
+   },
+   "insidious_plot_spynetwork.GetAdj": {
+    "sample": "other",
+    "referent": "f3-the-empire-whose-spy-network-leaked-the-~adj"
+   },
+   "insidious_plot_spynetwork.GetSpeciesName": {
+    "sample": "other",
+    "referent": "f3-the-empire-whose-spy-network-leaked-the-~species"
+   }
+  },
+  "operation.5045": {
+   "from.target.GetAdj": {
+    "sample": "other",
+    "referent": "f0-the-target-empire-krijdex-certeran~adj"
+   },
+   "from.target.GetName": {
+    "sample": "other",
+    "referent": "f0-the-target-empire-krijdex-certeran"
    }
   }
  },

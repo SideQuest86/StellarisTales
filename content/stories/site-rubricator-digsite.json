@@ -180,6 +180,9 @@
      "zh": "游戏里这里会出现这颗星球的名称。",
      "en": "In the game, this planet's name appears here."
     }
+   },
+   "Root.System.GetName": {
+    "referent": "f199-the-rubricator-dragon-s-system"
    }
   },
   "anomalies:ANCREL_RUBRICATOR_CAT": {
@@ -190,6 +193,16 @@
      "zh": "游戏里这里会出现这颗星球的名称。",
      "en": "In the game, this planet's name appears here."
     }
+   }
+  },
+  "ancrel.4121": {
+   "From.Root.GetName": {
+    "sample": "other"
+   }
+  },
+  "ancrel.4026": {
+   "from.solar_system.GetName": {
+    "referent": "f199-the-rubricator-dragon-s-system"
    }
   }
  },

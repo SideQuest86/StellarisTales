@@ -77,14 +77,31 @@ Documented in `docs/refine/README.md`, "Sample names (v5)". In short:
   `verification/v5/samples-spotcheck.txt`; four problems found there and fixed (a machine unit given a human name, "our
   ruler" reached from another scope, one knight with two names, notes without their article) plus one found in the browser
   (names depended on the reading order; now assigned for the whole story at once).
-- **One referent, one name** (found in the user's review, 2026-12-11: Gray's planet read "Homam IV" in the anomaly and "Naos
-  V" in Gray's call, being [From.GetName] there and [gray_homeworld.GetName] here). A story's reviewed phrase now names the
-  referent whatever key reaches it, within each opening's routes (a merged story's second anomaly names its own planet; the
-  route's opening decides a chapter two openings share); two keys with one phrase in one chapter stay two. 87 phrases still
-  naming two or more things in one opening were checked against the game scripts by Sonnet agents: 72 settled and written
-  as `referent` labels in placeholderDocs (366 placeholders, 59 stories; record `content/chronology/review/v5-referents.json`,
-  spot-checked: the vault planet, the dead god's moon and natives, the atomic clock planet), 15 left as they were where the
-  scripts do not settle it. Tests: 12 in `tests/sample-names.test.mjs`.
+- **One referent, one name, and names that agree** (the user's review, 2026-12-11: Gray's planet read "Homam IV" in the
+  anomaly and "Naos V" in Gray's call; then "make all generated names consistent"). Within each opening's routes (a merged
+  story's openings are readings of their own):
+  - a reviewed phrase names one referent whatever key reaches it ("this", "the" and "that planet" alike); two keys with one
+    phrase in one chapter are two; a saved event target (gray_homeworld, a knight slot) is one name in every chapter and
+    opening, and two saved targets are never merged by a phrase;
+  - the key says what is named over a vague phrase (Root.Capital is a planet, From.Species a species, Owner.Leader a person);
+  - the event's Root and its owner are the reader's own unless the phrase says another's ("rival", "their") or marks it
+    special; our capital, home system, species and ruler use the reader's sample empire;
+  - an empire's name, real name, species, plural, adjective, ruler, people, homeworld and ships come from one ready-made
+    empire of another people (never a second human empire beside the reader's humans); a planet is named after its own
+    system's star;
+  - fallen, awakened, crisis, enclave and pre-FTL empires keep their phrases with all their kin, and so does every other
+    empire of a story where such empires are as many as the rest (War in Heaven); a provisional "unknown" designation stays.
+  Where rules cannot tell, the review decides per placeholder in placeholderDocs: `referent` (these are one thing) and
+  `sample` ("own", "other" for a rival speaking of "our empire", "none"). Sonnet agents checked against the game scripts
+  130 ambiguous groups (100 settled, 470 placeholders) and then read 87 stories' names in context (227 fixes; 1,052
+  placeholders labelled in 115 stories; record `content/chronology/review/v5-referents.json`); the coordinator fixed in code
+  what the review showed (adjectives outside their empire's family, our capital as a random planet, a scientist named as an
+  empire) and spot-checked Superflare (one superflare_system, distant_stars_initializers.txt:1740-1827), the vault planet,
+  the dead god and the first contact against the game. Ship names now come from every list (HUMAN1 keeps them under its
+  ship classes). `scripts/audit-sample-names.mjs` (in the v5 runner) fails on an empire whose names come from two
+  ready-made empires (0) and lists what still shows two names for review: 57 phrases and 41 keys, read through: distinct
+  saved targets (four covenant candidates, treasure candidates), exclusive branches, and 15 groups the scripts do not settle.
+  Browser check: `verification/v5/samples-consistency-probe.txt`. Tests: 15 in `tests/sample-names.test.mjs`.
 
 ## 4. Reading
 

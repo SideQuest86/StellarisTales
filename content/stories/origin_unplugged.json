@@ -1014,7 +1014,8 @@
     "note": {
      "zh": "游戏里这里会出现这颗星球的名称。",
      "en": "In the game, this planet's name appears here."
-    }
+    },
+    "referent": "f59-the-taken-medieval-planet"
    }
   },
   "unplugged.2000": {
@@ -1037,13 +1038,17 @@
       "before": "Old ",
       "text": "world"
      }
-    ]
+    ],
+    "referent": "f59-the-taken-medieval-planet"
    }
   },
   "unplugged.2115": {
    "owner.GetSpeciesAdj": {
     "zh": "该族",
     "en": "our species'"
+   },
+   "from.planet.GetName": {
+    "referent": "f59-the-taken-medieval-planet"
    }
   },
   "unplugged.2300": {
@@ -1136,9 +1141,215 @@
     "en": "target-species people"
    }
   },
+  "unplugged.2411": {
+   "unplugged_empire.GetName": {
+    "sample": "other",
+    "referent": "f64-the-machine-empire-we-spoke-with"
+   }
+  },
+  "unplugged.3107": {
+   "target.GetSpeciesName": {
+    "sample": "own",
+    "referent": "f65-our-own-people-target-species~species"
+   },
+   "target.GetSpeciesNamePlural": {
+    "referent": "c70-1-the-player-s-own-species"
+   }
+  },
+  "unplugged.3115": {
+   "target.GetAdj": {
+    "sample": "own",
+    "referent": "f65-our-own-people-target-species~adj"
+   },
+   "target.GetSpeciesNamePlural": {
+    "sample": "own",
+    "referent": "f65-our-own-people-target-species~plural"
+   }
+  },
+  "unplugged.3205": {
+   "fromfrom.GetName": {
+    "sample": "other",
+    "referent": "f64-the-machine-empire-we-spoke-with"
+   },
+   "root.GetSpeciesNamePlural": {
+    "referent": "c70-1-the-player-s-own-species"
+   }
+  },
+  "unplugged.3250": {
+   "fromfrom.GetName": {
+    "sample": "other",
+    "referent": "f64-the-machine-empire-we-spoke-with"
+   },
+   "root.GetSpeciesNamePlural": {
+    "referent": "c70-1-the-player-s-own-species"
+   }
+  },
+  "unplugged.3255": {
+   "fromfrom.GetName": {
+    "sample": "other",
+    "referent": "f64-the-machine-empire-we-spoke-with"
+   }
+  },
+  "anomalies:MACHINE_LEGACY_MAKERS_CAT": {
+   "from.GetName": {
+    "referent": "f60-the-maker-planet-factory-world"
+   }
+  },
+  "anomalies:MACHINE_LEGACY_MAKERS_UNPLUGGED_CAT": {
+   "from.GetName": {
+    "referent": "f60-the-maker-planet-factory-world"
+   }
+  },
+  "archaeological_site_types:machine_legacy_creators_site": {
+   "from.planet.GetName": {
+    "referent": "f61-the-creators-planet-with-the-monitoring-"
+   }
+  },
+  "archaeological_site_types:machine_legacy_unplugged_site": {
+   "from.planet.GetName": {
+    "referent": "f61-the-creators-planet-with-the-monitoring-"
+   }
+  },
+  "archaeological_site_types:pre_ftl_remains_site": {
+   "From.Planet.GetName": {
+    "referent": "f59-the-taken-medieval-planet"
+   }
+  },
+  "special_projects:MACHINE_LEGACY_CREATORS_UNPLUGGED": {
+   "fromfrom.GetName": {
+    "referent": "f61-the-creators-planet-with-the-monitoring-"
+   }
+  },
+  "special_projects:MACHINE_LEGACY_TAKEN_UNPLUGGED": {
+   "from.GetName": {
+    "referent": "f59-the-taken-medieval-planet"
+   }
+  },
+  "unplugged.2005": {
+   "fromfrom.GetName": {
+    "referent": "f60-the-maker-planet-factory-world"
+   }
+  },
+  "unplugged.2006": {
+   "from.GetName": {
+    "referent": "f60-the-maker-planet-factory-world"
+   }
+  },
   "unplugged.2010": {
+   "from.planet.GetName": {
+    "referent": "f60-the-maker-planet-factory-world"
+   },
    "owner.GetSpeciesNamePlural": {
     "referent": "c70-1-the-player-s-own-species"
+   }
+  },
+  "unplugged.2030": {
+   "fromfrom.planet.GetName": {
+    "referent": "f59-the-taken-medieval-planet"
+   }
+  },
+  "unplugged.2036": {
+   "origin_unplugged_taken_planet.GetName": {
+    "referent": "f59-the-taken-medieval-planet"
+   }
+  },
+  "unplugged.2037": {
+   "origin_unplugged_maker_planet.GetName": {
+    "referent": "f60-the-maker-planet-factory-world"
+   },
+   "origin_unplugged_taken_planet.GetName": {
+    "referent": "f59-the-taken-medieval-planet"
+   }
+  },
+  "unplugged.2038": {
+   "origin_unplugged_maker_planet.GetName": {
+    "referent": "f60-the-maker-planet-factory-world"
+   },
+   "origin_unplugged_taken_planet.GetName": {
+    "referent": "f59-the-taken-medieval-planet"
+   }
+  },
+  "unplugged.2100": {
+   "fromfrom.GetName": {
+    "referent": "f59-the-taken-medieval-planet"
+   }
+  },
+  "unplugged.2105": {
+   "planet.GetName": {
+    "referent": "f59-the-taken-medieval-planet"
+   }
+  },
+  "unplugged.2110": {
+   "from.planet.GetName": {
+    "referent": "f59-the-taken-medieval-planet"
+   }
+  },
+  "unplugged.2121": {
+   "from.planet.GetName": {
+    "referent": "f59-the-taken-medieval-planet"
+   }
+  },
+  "unplugged.2125": {
+   "from.planet.GetName": {
+    "referent": "f59-the-taken-medieval-planet"
+   }
+  },
+  "unplugged.2200": {
+   "fromfrom.GetName": {
+    "referent": "f61-the-creators-planet-with-the-monitoring-"
+   }
+  },
+  "unplugged.2205": {
+   "origin_unplugged_creators_planet.GetName": {
+    "referent": "f61-the-creators-planet-with-the-monitoring-"
+   }
+  },
+  "unplugged.2210": {
+   "from.planet.GetName": {
+    "referent": "f61-the-creators-planet-with-the-monitoring-"
+   }
+  },
+  "unplugged.2401": {
+   "origin_unplugged_machine_legacy_core_planet.GetName": {
+    "referent": "f63-the-machine-nexus-core-planet"
+   }
+  },
+  "unplugged.2402": {
+   "origin_unplugged_machine_legacy_core_planet.GetName": {
+    "referent": "f63-the-machine-nexus-core-planet"
+   }
+  },
+  "unplugged.2403": {
+   "origin_unplugged_machine_legacy_core_planet.GetName": {
+    "referent": "f63-the-machine-nexus-core-planet"
+   }
+  },
+  "unplugged.2420": {
+   "origin_unplugged_machine_legacy_core_planet.GetName": {
+    "referent": "f63-the-machine-nexus-core-planet"
+   }
+  },
+  "unplugged.2425": {
+   "origin_unplugged_machine_legacy_core_planet.GetName": {
+    "referent": "f63-the-machine-nexus-core-planet"
+   }
+  },
+  "unplugged.2430": {
+   "machine_legacy_taken_planet.GetName": {
+    "referent": "f59-the-taken-medieval-planet"
+   },
+   "origin_unplugged_machine_legacy_core_planet.GetName": {
+    "referent": "f63-the-machine-nexus-core-planet"
+   }
+  },
+  "unplugged.2435": {
+   "origin_unplugged_machine_legacy_core_planet.GetName": {
+    "referent": "f63-the-machine-nexus-core-planet"
+   }
+  },
+  "unplugged.2440": {
+   "origin_unplugged_machine_legacy_core_planet.GetName": {
+    "referent": "f63-the-machine-nexus-core-planet"
    }
   },
   "unplugged.2445": {
@@ -1174,22 +1385,12 @@
     "referent": "c70-1-the-player-s-own-species"
    }
   },
-  "unplugged.3107": {
-   "target.GetSpeciesNamePlural": {
-    "referent": "c70-1-the-player-s-own-species"
-   }
-  },
   "unplugged.3110": {
    "target.GetSpeciesNamePlural": {
     "referent": "c70-1-the-player-s-own-species"
    }
   },
   "unplugged.3112": {
-   "target.GetSpeciesNamePlural": {
-    "referent": "c70-1-the-player-s-own-species"
-   }
-  },
-  "unplugged.3115": {
    "target.GetSpeciesNamePlural": {
     "referent": "c70-1-the-player-s-own-species"
    }
@@ -1204,19 +1405,19 @@
     "referent": "c70-1-the-player-s-own-species"
    }
   },
-  "unplugged.3205": {
-   "root.GetSpeciesNamePlural": {
-    "referent": "c70-1-the-player-s-own-species"
-   }
-  },
   "unplugged.3206": {
    "root.GetSpeciesNamePlural": {
     "referent": "c70-1-the-player-s-own-species"
    }
   },
-  "unplugged.3250": {
-   "root.GetSpeciesNamePlural": {
-    "referent": "c70-1-the-player-s-own-species"
+  "unplugged.3300": {
+   "From.Planet.GetName": {
+    "referent": "f59-the-taken-medieval-planet"
+   }
+  },
+  "unplugged.3315": {
+   "from.planet.GetName": {
+    "referent": "f59-the-taken-medieval-planet"
    }
   },
   "unplugged.4005": {

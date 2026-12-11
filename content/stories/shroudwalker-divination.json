@@ -307,7 +307,10 @@
      "zh": "游戏里这里会出现这颗星球的名称。",
      "en": "In the game, the planet's name appears here."
     },
-    "referent": "c213-6-the-shattered-frontier-planet"
+    "referent": "f70-the-shattered-frontier-colony-planet-wit"
+   },
+   "root.solar_system.GetName": {
+    "referent": "f71-the-system-of-the-shattered-frontier-col"
    }
   },
   "enclave.5521": {
@@ -317,7 +320,8 @@
     "note": {
      "zh": "游戏里这里会出现这个星系的名称。",
      "en": "In the game, the system's name appears here."
-    }
+    },
+    "referent": "f71-the-system-of-the-shattered-frontier-col"
    }
   },
   "enclave.5522": {
@@ -335,7 +339,8 @@
     "note": {
      "zh": "游戏里这里会出现你的某个殖民地的名称。",
      "en": "In the game, the name of one of your colonies appears here."
-    }
+    },
+    "referent": "f70-the-shattered-frontier-colony-planet-wit"
    }
   },
   "enclave.5525": {
@@ -345,7 +350,8 @@
     "note": {
      "zh": "游戏里这里会出现这个星系的名称。",
      "en": "In the game, the system's name appears here."
-    }
+    },
+    "referent": "f71-the-system-of-the-shattered-frontier-col"
    }
   },
   "enclave.5540": {
@@ -356,7 +362,8 @@
      "zh": "游戏里这里会出现这颗星球的名称。",
      "en": "In the game, the planet's name appears here."
     },
-    "referent": "c213-7-the-player-s-own-empire-country-event-ro"
+    "sample": "own",
+    "referent": "f72-the-colonists-old-home-the-reader-s-own-"
    },
    "shattered_frontier_planet.GetName": {
     "zh": "这颗星球",
@@ -372,7 +379,8 @@
       "before": "不是这个",
       "text": ""
      }
-    ]
+    ],
+    "referent": "f70-the-shattered-frontier-colony-planet-wit"
    }
   },
   "enclave.5550": {
@@ -394,7 +402,26 @@
       "before": "尽管那不是你的",
       "text": "星球"
      }
-    ]
+    ],
+    "referent": "f70-the-shattered-frontier-colony-planet-wit"
+   }
+  },
+  "enclave.5520": {
+   "root.GetName": {
+    "sample": "own",
+    "referent": "f72-the-colonists-old-home-the-reader-s-own-"
+   },
+   "shattered_frontier_planet.GetName": {
+    "referent": "f70-the-shattered-frontier-colony-planet-wit"
+   }
+  },
+  "enclave.5531": {
+   "root.GetName": {
+    "sample": "own",
+    "referent": "f72-the-colonists-old-home-the-reader-s-own-"
+   },
+   "shattered_frontier_planet.GetName": {
+    "referent": "f70-the-shattered-frontier-colony-planet-wit"
    }
   },
   "enclave.5005": {
@@ -467,44 +494,90 @@
     "referent": "c213-4-the-reformers-schism-colony-planet"
    }
   },
+  "enclave.5130": {
+   "floating_shell_system.GetName": {
+    "referent": "f73-the-system-with-the-floating-shell"
+   }
+  },
+  "enclave.5135": {
+   "floating_shell_system.GetName": {
+    "referent": "f73-the-system-with-the-floating-shell"
+   }
+  },
+  "enclave.5140": {
+   "floating_core_system.GetName": {
+    "referent": "f75-the-system-with-the-floating-core"
+   }
+  },
+  "enclave.5500": {
+   "shattered_frontier_planet.GetName": {
+    "referent": "f70-the-shattered-frontier-colony-planet-wit"
+   }
+  },
   "enclave.5501": {
    "root.GetName": {
-    "referent": "c213-6-the-shattered-frontier-planet"
+    "referent": "f70-the-shattered-frontier-colony-planet-wit"
    }
   },
   "enclave.5502": {
    "root.GetName": {
-    "referent": "c213-6-the-shattered-frontier-planet"
+    "referent": "f70-the-shattered-frontier-colony-planet-wit"
    }
   },
   "enclave.5503": {
    "root.GetName": {
-    "referent": "c213-6-the-shattered-frontier-planet"
+    "referent": "f70-the-shattered-frontier-colony-planet-wit"
    }
   },
   "enclave.5504": {
    "root.GetName": {
-    "referent": "c213-6-the-shattered-frontier-planet"
+    "referent": "f70-the-shattered-frontier-colony-planet-wit"
+   },
+   "root.GetStarName": {
+    "referent": "f71-the-system-of-the-shattered-frontier-col"
    }
   },
   "enclave.5506": {
    "root.GetName": {
-    "referent": "c213-6-the-shattered-frontier-planet"
+    "referent": "f70-the-shattered-frontier-colony-planet-wit"
+   },
+   "root.solar_system.GetName": {
+    "referent": "f71-the-system-of-the-shattered-frontier-col"
    }
   },
   "enclave.5510": {
    "root.GetName": {
-    "referent": "c213-6-the-shattered-frontier-planet"
+    "referent": "f70-the-shattered-frontier-colony-planet-wit"
    }
   },
-  "enclave.5520": {
-   "root.GetName": {
-    "referent": "c213-7-the-player-s-own-empire-country-event-ro"
+  "enclave.5516": {
+   "shattered_frontier_planet.GetName": {
+    "referent": "f70-the-shattered-frontier-colony-planet-wit"
    }
   },
-  "enclave.5531": {
-   "root.GetName": {
-    "referent": "c213-7-the-player-s-own-empire-country-event-ro"
+  "enclave.5526": {
+   "shattered_frontier_planet.GetName": {
+    "referent": "f70-the-shattered-frontier-colony-planet-wit"
+   }
+  },
+  "enclave.5551": {
+   "shattered_frontier_planet.GetName": {
+    "referent": "f70-the-shattered-frontier-colony-planet-wit"
+   }
+  },
+  "special_projects:FLOATING_PARTS_PROJECT_00": {
+   "floating_shell_system.GetName": {
+    "referent": "f73-the-system-with-the-floating-shell"
+   }
+  },
+  "special_projects:FLOATING_PARTS_PROJECT_01": {
+   "floating_core_system.GetName": {
+    "referent": "f75-the-system-with-the-floating-core"
+   }
+  },
+  "special_projects:SHATTERED_FRONTIER_ANOMALY": {
+   "shattered_frontier_planet.GetName": {
+    "referent": "f70-the-shattered-frontier-colony-planet-wit"
    }
   }
  }

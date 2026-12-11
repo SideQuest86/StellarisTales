@@ -67,10 +67,11 @@
     "note": {
      "zh": "游戏里这里会出现这个星系的名称。",
      "en": "In the game, the system's name appears here."
-    }
+    },
+    "referent": "f214-the-wenkwort-garden-system"
    },
    "root.Planet.GetName": {
-    "referent": "c9-1-the-wenkwort-planet-wenkwort-artem"
+    "referent": "f215-the-wenkwort-garden-planet-with-the-beac"
    }
   },
   "federations3.131": {
@@ -84,7 +85,17 @@
     "referent": "c9-1-the-wenkwort-planet-wenkwort-artem"
    },
    "root.Planet.GetName": {
-    "referent": "c9-1-the-wenkwort-planet-wenkwort-artem"
+    "referent": "f215-the-wenkwort-garden-planet-with-the-beac"
+   }
+  },
+  "event_chains:wenkwort_chain": {
+   "from.System.GetName": {
+    "referent": "f214-the-wenkwort-garden-system"
+   }
+  },
+  "federations3.115": {
+   "From.GetName": {
+    "referent": "f215-the-wenkwort-garden-planet-with-the-beac"
    }
   }
  },

@@ -85,7 +85,9 @@
   "preftl_operation.1016": {
    "from.target.GetAdj": {
     "zh": "那个帝国的",
-    "en": "the other empire"
+    "en": "the other empire",
+    "sample": "other",
+    "referent": "f144-the-target-s-empire-adjective~adj"
    },
    "from.target.GetName": {
     "zh": "那个帝国",
@@ -107,7 +109,9 @@
       "before": "enlightened ",
       "text": "natives"
      }
-    ]
+    ],
+    "sample": "other",
+    "referent": "f143-the-target-s-species-adjective~adj"
    },
    "from.target.GetSpeciesNamePlural": {
     "zh": "土著",
@@ -142,7 +146,9 @@
       "before": "enlightened ",
       "text": "natives"
      }
-    ]
+    ],
+    "sample": "other",
+    "referent": "f143-the-target-s-species-adjective~adj"
    }
   },
   "preftl_operation.1018": {
@@ -166,13 +172,17 @@
       "before": "enlightened ",
       "text": "natives"
      }
-    ]
+    ],
+    "sample": "other",
+    "referent": "f143-the-target-s-species-adjective~adj"
    }
   },
   "preftl_operation.1019": {
    "from.target.GetAdj": {
     "zh": "那个帝国的",
-    "en": "the other empire"
+    "en": "the other empire",
+    "sample": "other",
+    "referent": "f144-the-target-s-empire-adjective~adj"
    },
    "from.target.GetName": {
     "zh": "那个帝国",
@@ -194,7 +204,9 @@
       "before": "enlightened ",
       "text": "natives"
      }
-    ]
+    ],
+    "sample": "other",
+    "referent": "f143-the-target-s-species-adjective~adj"
    },
    "from.target.GetSpeciesNamePlural": {
     "zh": "土著",
@@ -229,7 +241,9 @@
       "before": "enlightened ",
       "text": "natives"
      }
-    ]
+    ],
+    "sample": "other",
+    "referent": "f143-the-target-s-species-adjective~adj"
    }
   },
   "preftl_operation.1021": {
@@ -253,7 +267,15 @@
       "before": "enlightened ",
       "text": "natives"
      }
-    ]
+    ],
+    "sample": "other",
+    "referent": "f143-the-target-s-species-adjective~adj"
+   }
+  },
+  "preftl_operation.1015": {
+   "target.GetSpeciesAdj": {
+    "sample": "other",
+    "referent": "f143-the-target-s-species-adjective~adj"
    }
   }
  }

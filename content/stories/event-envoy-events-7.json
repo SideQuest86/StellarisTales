@@ -101,6 +101,14 @@
   "envoy_events.11": {
    "event_envoy.GetName": {
     "en": "envoy"
+   },
+   "From.GetAdj": {
+    "sample": "other",
+    "referent": "f27-the-envoy-s-partner-empire-in-chapter-11~adj"
+   },
+   "From.GetName": {
+    "sample": "other",
+    "referent": "f27-the-envoy-s-partner-empire-in-chapter-11"
    }
   },
   "envoy_events.12": {
@@ -111,17 +119,41 @@
   "envoy_events.13": {
    "event_envoy.GetName": {
     "en": "envoy"
+   },
+   "From.GetAdj": {
+    "sample": "other",
+    "referent": "f28-the-envoy-s-partner-empire-in-chapter-13~adj"
+   },
+   "From.GetName": {
+    "sample": "other",
+    "referent": "f28-the-envoy-s-partner-empire-in-chapter-13"
    }
   },
   "envoy_events.14": {
    "event_envoy.GetName": {
     "en": "the fugitive"
+   },
+   "From.GetAdj": {
+    "sample": "other",
+    "referent": "f30-the-empire-in-chapter-14~adj"
+   },
+   "From.GetSpeciesNamePlural": {
+    "sample": "other",
+    "referent": "f30-the-empire-in-chapter-14~plural"
    }
   },
   "envoy_events.7": {
    "event_envoy.GetName": {
     "zh": "此人",
     "en": "the envoy"
+   },
+   "third_party.GetName": {
+    "sample": "other",
+    "referent": "f26-the-third-party-empire-theian"
+   },
+   "third_party.GetSpeciesNamePlural": {
+    "sample": "other",
+    "referent": "f26-the-third-party-empire-theian~plural"
    }
   },
   "envoy_events.8": {
@@ -187,7 +219,9 @@
     "note": {
      "zh": "游戏里这里会出现对方的形容词。",
      "en": "In the game, the adjective for the other side appears here."
-    }
+    },
+    "sample": "other",
+    "referent": "f29-the-jehetma-empire~adj"
    },
    "From.GetName": {
     "zh": "那个帝国",
@@ -195,7 +229,9 @@
     "note": {
      "zh": "游戏里这里会出现那个帝国的名称。",
      "en": "In the game, the name of the other empire appears here."
-    }
+    },
+    "sample": "other",
+    "referent": "f29-the-jehetma-empire"
    },
    "Root.GetAdj": {
     "zh": "我方",
@@ -212,6 +248,10 @@
      "zh": "游戏里这里会出现对方物种的侮辱性称呼。",
      "en": "In the game, an insulting name for their species appears here."
     }
+   },
+   "From.GetSpeciesNamePlural": {
+    "sample": "other",
+    "referent": "f29-the-jehetma-empire~plural"
    }
   },
   "envoy_events.200": {
@@ -223,7 +263,9 @@
   "envoy_events.205": {
    "envoy_country.GetSpeciesNamePlural": {
     "zh": "该物种",
-    "en": "people"
+    "en": "people",
+    "sample": "other",
+    "referent": "f31-the-ix-idar-envoy-empire-in-chapter-205~plural"
    },
    "event_envoy.GetAmbassadorOrNot": {
     "zh": "大使",
@@ -270,7 +312,9 @@
     "note": {
      "zh": "游戏里这里会出现使者所属国家的形容词。",
      "en": "In the game, the adjective for the envoy's home empire appears here."
-    }
+    },
+    "sample": "other",
+    "referent": "f31-the-ix-idar-envoy-empire-in-chapter-205~adj"
    },
    "envoy_country.GetName": {
     "zh": "那个帝国",
@@ -332,7 +376,8 @@
     "note": {
      "zh": "游戏里这里会出现那个帝国首都的名称。",
      "en": "In the game, the name of the foreign capital appears here."
-    }
+    },
+    "sample": "other"
    },
    "envoy_country.GetAdj": {
     "zh": "外国",
@@ -340,7 +385,9 @@
     "note": {
      "zh": "游戏里这里会出现使者所属国家的形容词。",
      "en": "In the game, the adjective for the envoy's home empire appears here."
-    }
+    },
+    "sample": "other",
+    "referent": "f32-the-envoy-s-empire-in-chapter-210~adj"
    },
    "envoy_country.GetName": {
     "zh": "那个帝国",
@@ -348,7 +395,9 @@
     "note": {
      "zh": "游戏里这里会出现那个帝国的名称。",
      "en": "In the game, the name of the other empire appears here."
-    }
+    },
+    "sample": "other",
+    "referent": "f32-the-envoy-s-empire-in-chapter-210"
    },
    "envoy_country.GetSpeciesAdj": {
     "zh": "异族",
@@ -356,7 +405,9 @@
     "note": {
      "zh": "游戏里这里会出现那个物种的形容词。",
      "en": "In the game, the adjective for that species appears here."
-    }
+    },
+    "sample": "other",
+    "referent": "f32-the-envoy-s-empire-in-chapter-210~adj"
    },
    "envoy_country.GetSpeciesNamePluralCompliment": {
     "zh": "姑娘",
@@ -373,6 +424,10 @@
      "zh": "游戏里这里会出现使者的名字。",
      "en": "In the game, the envoy's name appears here."
     }
+   },
+   "envoy_country.GetSpeciesNamePlural": {
+    "sample": "other",
+    "referent": "f32-the-envoy-s-empire-in-chapter-210~plural"
    }
   },
   "envoy_events.215": {
@@ -411,7 +466,9 @@
     "note": {
      "zh": "游戏里这里会出现那个帝国的名称。",
      "en": "In the game, the name of the other empire appears here."
-    }
+    },
+    "sample": "other",
+    "referent": "f33-the-provider-empire"
    },
    "provider_country.GetSpeciesNamePlural": {
     "zh": "其他物种",
@@ -419,7 +476,9 @@
     "note": {
      "zh": "游戏里这里会出现那个帝国所属物种的复数名称。",
      "en": "In the game, the plural name of that empire's species appears here."
-    }
+    },
+    "sample": "other",
+    "referent": "f33-the-provider-empire~plural"
    }
   },
   "envoy_events.220": {
@@ -487,7 +546,9 @@
     "note": {
      "zh": "游戏里这里会出现那个国家的形容词。",
      "en": "In the game, the adjective for that empire appears here."
-    }
+    },
+    "sample": "other",
+    "referent": "f34-the-scandal-empire~adj"
    },
    "scandal_empire.GetName": {
     "zh": "那个帝国",
@@ -495,7 +556,13 @@
     "note": {
      "zh": "游戏里这里会出现那个帝国的名称。",
      "en": "In the game, the name of the other empire appears here."
-    }
+    },
+    "sample": "other",
+    "referent": "f34-the-scandal-empire"
+   },
+   "scandal_empire.GetSpeciesNamePlural": {
+    "sample": "other",
+    "referent": "f34-the-scandal-empire~plural"
    }
   },
   "envoy_events.3": {

@@ -626,6 +626,9 @@
    "Root.GetSpeciesName": {
     "zh": "该物种",
     "en": "member of our species"
+   },
+   "fotd_habitants.capital_scope.GetName": {
+    "referent": "f167-the-other-people-s-capital-planet"
    }
   },
   "origin.6006": {
@@ -647,6 +650,9 @@
    "fotd_Leader.GetSheHeCap": {
     "zh": "此人",
     "en": "Their"
+   },
+   "fotd_habitants.Capital.GetName": {
+    "referent": "f167-the-other-people-s-capital-planet"
    }
   },
   "origin.6011": {
@@ -691,7 +697,8 @@
   "origin.6065": {
    "home_planet.GetStarName": {
     "zh": "母星",
-    "en": "our home system"
+    "en": "our home system",
+    "sample": "own"
    }
   },
   "origin.6085": {
@@ -772,6 +779,16 @@
    "Root.GetSpeciesName": {
     "zh": "该物种",
     "en": "our people"
+   }
+  },
+  "origin.6180": {
+   "Target.GetName": {
+    "referent": "f167-the-other-people-s-capital-planet"
+   }
+  },
+  "situations:situation_last_gift": {
+   "Target.GetName": {
+    "referent": "f167-the-other-people-s-capital-planet"
    }
   }
  }

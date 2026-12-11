@@ -253,7 +253,8 @@
     "note": {
      "zh": "游戏里这里会出现这个星系的名称。",
      "en": "In the game, this system's name appears here."
-    }
+    },
+    "referent": "f184-the-salvager-enclave-s-system"
    },
    "FROM.GetName": {
     "zh": "打捞者",
@@ -271,7 +272,8 @@
     "note": {
      "zh": "游戏里这里会出现这个星系的名称。",
      "en": "In the game, this system's name appears here."
-    }
+    },
+    "referent": "f184-the-salvager-enclave-s-system"
    },
    "FROM.GetName": {
     "zh": "打捞者",
@@ -280,6 +282,16 @@
      "zh": "游戏里这里会出现打捞者城邦的名称。",
      "en": "In the game, the salvager enclave's name appears here."
     }
+   }
+  },
+  "enclave.310": {
+   "salvager_enclave_system.GetName": {
+    "referent": "f184-the-salvager-enclave-s-system"
+   }
+  },
+  "enclave.330": {
+   "salvager_enclave_system.GetName": {
+    "referent": "f184-the-salvager-enclave-s-system"
    }
   }
  },

@@ -83,18 +83,40 @@ def main(*pairs, fixes=()):
         assign.update(here)
     stories = {}
     samples = {}  # (story, member) -> own | other | none, from fixes files
+    compiled = {}
+    dropped = []
     for path in fixes:
         for n, f in enumerate(json.loads(Path(path).read_text(encoding='utf-8'))['fixes']):
             sid = f['story']
-            if len(f['members']) > 1:
-                node = ('fix', path, n)
-                up[node] = node
-                names[node] = f"f{n}-{slug(f.get('what') or 'referent')}"
-                for m in f['members']:
-                    assign[(sid, m)] = node
+            if sid not in compiled:
+                p = ROOT / 'public/stories' / f'{sid}.json'
+                compiled[sid] = {c['id']: c.get('names') or {} for c in json.loads(p.read_text(encoding='utf-8'))['chapters']} if p.exists() else {}
+            members = []
+            for m in f['members']:
+                chapter, _, key = m.rpartition(' ')
+                (members if key in compiled[sid].get(chapter, {}) else dropped).append(m if key in compiled[sid].get(chapter, {}) else (sid, m))
+            f['members'] = members
+            # One thing named several ways (an empire's name, adjective, species): one label per way, joined by `~`
+            # (the sampler keeps their family together; each way gets its own word).
+            ways = {}
+            for m in members:
+                tail = m.rsplit('.', 1)[-1]
+                way = 'adj' if tail.endswith('Adj') else 'plural' if tail.endswith('Plural') else 'species' if tail == 'GetSpeciesName' else ''
+                ways.setdefault(way, []).append(m)
+            if len(members) > 1:
+                base = f"f{n}-{slug(f.get('what') or 'referent')}"
+                for way, group in ways.items():
+                    node = ('fix', path, n, way)
+                    up[node] = node
+                    names[node] = base + (f'~{way}' if way else '')
+                    for m in group:
+                        assign[(sid, m)] = node
             if f.get('sample') in ('own', 'other', 'none'):
                 for m in f['members']:
                     samples[(sid, m)] = f['sample']
+                if len(members) == 1:
+                    # (judged on its own, in its context: it leaves any earlier group)
+                    assign.pop((sid, members[0]), None)
     for (sid, m), value in sorted(samples.items()):
         frag = stories.setdefault(sid, json.loads((ROOT / 'content/stories' / f'{sid}.json').read_text(encoding='utf-8')))
         chapter, key = m.rsplit(' ', 1)
@@ -106,6 +128,8 @@ def main(*pairs, fixes=()):
     for sid, frag in stories.items():
         (ROOT / 'content/stories' / f'{sid}.json').write_text(json.dumps(frag, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     print(f'{len(assign)} placeholders labelled in {len(stories)} stories')
+    for sid, m in dropped:
+        print(f'  dropped {sid}: {m} (no such chapter or key)')
     for case, why in skipped:
         print(f'  skipped case {case}: {why}')
 

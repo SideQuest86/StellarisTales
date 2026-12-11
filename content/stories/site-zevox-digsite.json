@@ -116,11 +116,22 @@
     "note": {
      "zh": "这里会出现这颗卫星所绕行的母星的名称。",
      "en": "In the game, the name of this moon's parent planet appears here."
-    }
+    },
+    "referent": "f200-the-parent-planet-of-the-crashed-ship-s-"
    },
    "Root.solar_system.GetName": {
     "zh": "这个",
     "en": "star"
+   }
+  },
+  "unique.60": {
+   "From.Planet.Orbit.GetName": {
+    "referent": "f200-the-parent-planet-of-the-crashed-ship-s-"
+   }
+  },
+  "unique.65": {
+   "From.Planet.Orbit.GetName": {
+    "referent": "f200-the-parent-planet-of-the-crashed-ship-s-"
    }
   }
  }

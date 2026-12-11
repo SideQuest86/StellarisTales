@@ -191,7 +191,8 @@
     "note": {
      "zh": "游戏里这里会出现这位科学专员的名字。",
      "en": "In the game, the science officer's name appears here."
-    }
+    },
+    "referent": "f207-the-science-officer-who-found-the-amoeba"
    }
   },
   "distar.57": {
@@ -208,7 +209,44 @@
     "note": {
      "zh": "游戏里这里会出现这位科学专员的名字。",
      "en": "In the game, the science officer's name appears here."
-    }
+    },
+    "referent": "f207-the-science-officer-who-found-the-amoeba"
+   },
+   "Root.GetName": {
+    "sample": "own"
+   }
+  },
+  "anomalies:DISTAR_LOST_CAT": {
+   "From.GetName": {
+    "referent": "f206-the-planet-where-the-amoeba-was-found"
+   }
+  },
+  "distar.50": {
+   "From.GetName": {
+    "referent": "f206-the-planet-where-the-amoeba-was-found"
+   },
+   "Root.GetLeaderName": {
+    "referent": "f207-the-science-officer-who-found-the-amoeba"
+   }
+  },
+  "distar.51": {
+   "From.From.GetName": {
+    "referent": "f206-the-planet-where-the-amoeba-was-found"
+   }
+  },
+  "distar.52": {
+   "From.From.GetName": {
+    "referent": "f206-the-planet-where-the-amoeba-was-found"
+   }
+  },
+  "distar.59": {
+   "amoeba_finding_scientist.GetName": {
+    "referent": "f207-the-science-officer-who-found-the-amoeba"
+   }
+  },
+  "special_projects:REANIMATE_LOST_AMOEBA": {
+   "amoeba_finding_scientist.GetName": {
+    "referent": "f207-the-science-officer-who-found-the-amoeba"
    }
   }
  }

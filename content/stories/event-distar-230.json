@@ -124,12 +124,20 @@
      "zh": "游戏里这里会出现这个星系的名字。",
      "en": "In the game, this system's name appears here."
     }
+   },
+   "ratling_planet_tar.GetName": {
+    "sample": "none",
+    "referent": "f147-the-ketling-homeworld-planet"
    }
   },
   "distar.233": {
    "Root.Capital.GetName": {
     "zh": "我们的首都",
     "en": "our capital"
+   },
+   "notif_planet.GetName": {
+    "sample": "none",
+    "referent": "f147-the-ketling-homeworld-planet"
    }
   },
   "distar.235": {
@@ -139,13 +147,48 @@
     "note": {
      "zh": "游戏里这里会出现这颗星球的名称。",
      "en": "In the game, this planet's name appears here."
-    }
+    },
+    "sample": "none",
+    "referent": "f147-the-ketling-homeworld-planet"
    }
   },
   "distar.237": {
    "sensor_ratling_system.GetName": {
     "zh": "这个星系",
     "en": "this"
+   }
+  },
+  "anomalies:DISTAR_RAT_CAT": {
+   "From.GetName": {
+    "sample": "none",
+    "referent": "f147-the-ketling-homeworld-planet"
+   }
+  },
+  "distar.231": {
+   "From.GetName": {
+    "sample": "none",
+    "referent": "f147-the-ketling-homeworld-planet"
+   }
+  },
+  "distar.234": {
+   "From.From.GetName": {
+    "sample": "none",
+    "referent": "f147-the-ketling-homeworld-planet"
+   }
+  },
+  "special_projects:KETLING_PROJECT_3": {
+   "ratling_planet_3.GetName": {
+    "sample": "none"
+   }
+  },
+  "special_projects:KETLING_PROJECT_5": {
+   "ratling_planet_5.GetName": {
+    "sample": "none"
+   }
+  },
+  "special_projects:KETLING_PROJECT_6": {
+   "ratling_planet_6.GetName": {
+    "sample": "none"
    }
   }
  }

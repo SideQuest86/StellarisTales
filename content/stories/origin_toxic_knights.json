@@ -780,7 +780,7 @@
     }
    },
    "questing_knight_X.GetName": {
-    "referent": "c214-1-the-holy-visitor-knight-leader"
+    "referent": "f66-the-knight-sent-into-the-shroud"
    }
   },
   "toxoids.7080": {
@@ -1046,7 +1046,7 @@
      "zh": "游戏里这里会出现这位骑士的称呼。",
      "en": "In the game, this knight's form of address appears here."
     },
-    "referent": "c214-1-the-holy-visitor-knight-leader"
+    "referent": "f67-the-long-dead-founding-knight"
    },
    "questing_knight_8.GetSXX": {
     "zh": "",
@@ -1075,7 +1075,7 @@
     }
    },
    "questing_knight_8.GetFirstName": {
-    "referent": "c214-1-the-holy-visitor-knight-leader"
+    "referent": "f67-the-long-dead-founding-knight"
    },
    "questing_knight_8.GetName": {
     "referent": "c214-1-the-holy-visitor-knight-leader"
@@ -1097,7 +1097,7 @@
      "zh": "游戏里这里会出现这位骑士的名字。",
      "en": "In the game, the knight's name appears here."
     },
-    "referent": "c214-1-the-holy-visitor-knight-leader"
+    "referent": "f67-the-long-dead-founding-knight"
    },
    "questing_knight_8.GetName": {
     "zh": "归来的骑士",
@@ -1106,7 +1106,7 @@
      "zh": "游戏里这里会出现这位骑士的名字。",
      "en": "In the game, the knight's name appears here."
     },
-    "referent": "c214-1-the-holy-visitor-knight-leader"
+    "referent": "f67-the-long-dead-founding-knight"
    }
   },
   "toxoids.7315": {
@@ -1140,13 +1140,15 @@
   "toxoids.7510": {
    "toxic_god_system.GetName": {
     "zh": "这个",
-    "en": "this system"
+    "en": "this system",
+    "referent": "f68-the-toxic-god-s-system"
    }
   },
   "toxoids.7515": {
    "toxic_god_system.GetName": {
     "zh": "这个",
-    "en": "this system"
+    "en": "this system",
+    "referent": "f68-the-toxic-god-s-system"
    }
   },
   "toxoids.8020": {
@@ -1161,6 +1163,17 @@
      "zh": "游戏里这里会显示骑士的类型图标。",
      "en": "In the game, the knight type's icon appears here."
     }
+   }
+  },
+  "toxoids.7110": {
+   "Owner.Capital.System.GetName": {
+    "sample": "own"
+   },
+   "questing_knight_10.GetFirstName": {
+    "referent": "c63-4-knight-10"
+   },
+   "questing_knight_10.GetName": {
+    "referent": "c63-4-knight-10"
    }
   },
   "toxoids.7007": {
@@ -1180,20 +1193,12 @@
   },
   "toxoids.7055": {
    "questing_knight_X.GetName": {
-    "referent": "c214-1-the-holy-visitor-knight-leader"
+    "referent": "f66-the-knight-sent-into-the-shroud"
    }
   },
   "toxoids.7065": {
    "questing_knight_X.GetName": {
-    "referent": "c214-1-the-holy-visitor-knight-leader"
-   }
-  },
-  "toxoids.7110": {
-   "questing_knight_10.GetFirstName": {
-    "referent": "c63-4-knight-10"
-   },
-   "questing_knight_10.GetName": {
-    "referent": "c63-4-knight-10"
+    "referent": "f66-the-knight-sent-into-the-shroud"
    }
   },
   "toxoids.7115": {
@@ -1275,10 +1280,25 @@
   },
   "toxoids.7255": {
    "questing_knight_8.GetFirstName": {
-    "referent": "c214-1-the-holy-visitor-knight-leader"
+    "referent": "f67-the-long-dead-founding-knight"
    },
    "questing_knight_8.GetName": {
     "referent": "c214-1-the-holy-visitor-knight-leader"
+   }
+  },
+  "toxoids.7310": {
+   "from.GetName": {
+    "referent": "f68-the-toxic-god-s-system"
+   }
+  },
+  "toxoids.7311": {
+   "from.GetName": {
+    "referent": "f68-the-toxic-god-s-system"
+   }
+  },
+  "toxoids.7312": {
+   "from.GetName": {
+    "referent": "f68-the-toxic-god-s-system"
    }
   }
  }

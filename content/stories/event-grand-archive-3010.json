@@ -203,7 +203,12 @@
   "grand_archive.3016": {
    "fromfrom.GetName": {
     "zh": "那个星系",
-    "en": "that system"
+    "en": "that system",
+    "referent": "f173-the-system-where-the-science-ship-was-lo"
+   },
+   "this.GetName": {
+    "sample": "own",
+    "referent": "f172-the-lost-science-ship"
    }
   },
   "special_projects:HIDDEN_CUTHOLOID_ATTACK_PROJECT": {
@@ -271,6 +276,37 @@
      "zh": "游戏里这里会出现你的物种的所属名称。",
      "en": "In the game, the name of your species' space appears here."
     }
+   }
+  },
+  "event_chains:cutholoid_discovered_chain": {
+   "this.GetName": {
+    "sample": "own",
+    "referent": "f172-the-lost-science-ship"
+   },
+   "cutholoid_under_radar.solar_system.GetName": {
+    "referent": "f173-the-system-where-the-science-ship-was-lo"
+   }
+  },
+  "grand_archive.3020": {
+   "from.GetName": {
+    "sample": "own",
+    "referent": "f172-the-lost-science-ship"
+   }
+  },
+  "special_projects:HIDDEN_CUTHOLOID_CAPTURE_PROJECT": {
+   "this.GetName": {
+    "sample": "own",
+    "referent": "f172-the-lost-science-ship"
+   }
+  },
+  "grand_archive.3011": {
+   "cutholoid_under_radar.solar_system.GetName": {
+    "referent": "f173-the-system-where-the-science-ship-was-lo"
+   }
+  },
+  "grand_archive.3018": {
+   "current_system.GetName": {
+    "referent": "f173-the-system-where-the-science-ship-was-lo"
    }
   }
  },

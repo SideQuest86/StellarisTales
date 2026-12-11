@@ -294,18 +294,36 @@
      "en": "In the game, the name of the operation's target empire appears here."
     },
     "referent": "c206-1-the-inciting-empire-that-ran-the-smear-c"
+   },
+   "hostile_infiltration_country.GetAdj": {
+    "sample": "other",
+    "referent": "f55-the-hostile-infiltrating-empire~adj"
+   },
+   "hostile_infiltration_country.GetName": {
+    "sample": "other",
+    "referent": "f55-the-hostile-infiltrating-empire"
+   },
+   "hostile_infiltration_country.species.GetName": {
+    "sample": "other",
+    "referent": "f55-the-hostile-infiltrating-empire"
    }
   },
   "espionage.1082": {
    "insidious_plot_spymaster.GetName": {
     "zh": "本人",
     "en": "the spymaster"
+   },
+   "insidious_plot_country.GetName": {
+    "sample": "other",
+    "referent": "f56-the-empire-plotting-to-deceive-us"
    }
   },
   "operation.3000": {
    "smear_option_1.GetName": {
     "zh": "第一种手段",
-    "en": "first approach"
+    "en": "first approach",
+    "sample": "other",
+    "referent": "f53-the-first-smear-option-empire"
    },
    "smear_option_2.GetName": {
     "zh": "第二种手段",
@@ -314,16 +332,22 @@
    "smear_option_3.GetName": {
     "zh": "第三种手段",
     "en": "third approach"
+   },
+   "event_target:smear_option_1.GetName": {
+    "sample": "other",
+    "referent": "f53-the-first-smear-option-empire"
    }
   },
   "operation.3001": {
    "Root.SpyNetwork.leader.GetName": {
     "zh": "本人",
-    "en": "the spymaster"
+    "en": "the spymaster",
+    "referent": "f52-our-spymaster-smear-team"
    },
    "root.spynetwork.leader.GetName": {
     "zh": "本人",
-    "en": "the spymaster"
+    "en": "the spymaster",
+    "referent": "f52-our-spymaster-smear-team"
    },
    "root.target.GetAdj": {
     "zh": "敌方",
@@ -335,11 +359,14 @@
     "note": {
      "zh": "游戏里这里会出现被我们挑拨的那个帝国的名称。",
      "en": "In the game, the name of the empire we are turning against the target appears here."
-    }
+    },
+    "sample": "other",
+    "referent": "f50-the-smear-campaign-recipient-empire~adj"
    },
    "smear_campaign_recipient.leader.GetName": {
     "zh": "本人",
-    "en": "in question"
+    "en": "in question",
+    "sample": "other"
    },
    "smear_campaign_recipient.species.GetAdj": {
     "zh": "该族",
@@ -354,34 +381,59 @@
       "before": "Fabricated news that ",
       "text": "the other empire's"
      }
-    ]
+    ],
+    "sample": "other",
+    "referent": "f50-the-smear-campaign-recipient-empire~adj"
+   },
+   "smear_campaign_recipient.GetName": {
+    "sample": "other",
+    "referent": "f50-the-smear-campaign-recipient-empire"
+   },
+   "smear_campaign_recipient.species.GetName": {
+    "sample": "other",
+    "referent": "f50-the-smear-campaign-recipient-empire"
    }
   },
   "operation.3005": {
    "from.target.GetName": {
     "zh": "被指控方",
     "en": "the accused empire"
+   },
+   "smear_campaign_recipient.GetAdj": {
+    "sample": "other",
+    "referent": "f50-the-smear-campaign-recipient-empire~adj"
+   },
+   "smear_campaign_recipient.GetName": {
+    "sample": "other",
+    "referent": "f50-the-smear-campaign-recipient-empire"
    }
   },
   "operation.3010": {
    "from.GetName": {
     "zh": "那个指控方",
     "en": "the accusing empire",
-    "referent": "c206-1-the-inciting-empire-that-ran-the-smear-c"
+    "sample": "other",
+    "referent": "f54-the-empire-framing-us-enemy-of-the-targe"
    }
   },
   "operation.3011": {
    "from.GetName": {
     "zh": "那个指控方",
     "en": "the accusing empire",
-    "referent": "c206-1-the-inciting-empire-that-ran-the-smear-c"
+    "sample": "other",
+    "referent": "f54-the-empire-framing-us-enemy-of-the-targe"
    }
   },
   "operation.3012": {
    "from.GetName": {
     "zh": "那个指控方",
     "en": "the accusing empire",
-    "referent": "c206-1-the-inciting-empire-that-ran-the-smear-c"
+    "sample": "other",
+    "referent": "f54-the-empire-framing-us-enemy-of-the-targe"
+   },
+   "from.GetAdj": {
+    "sample": "other",
+    "referent": "f54-the-empire-framing-us-enemy-of-the-targe~adj"
    }
   },
   "operation.3020": {
@@ -395,7 +447,47 @@
    },
    "smear_campaign_recipient.GetAdj": {
     "zh": "该国",
-    "en": "the other empire's"
+    "en": "the other empire's",
+    "sample": "other",
+    "referent": "f50-the-smear-campaign-recipient-empire~adj"
+   },
+   "smear_campaign_recipient.GetName": {
+    "sample": "other",
+    "referent": "f50-the-smear-campaign-recipient-empire"
+   }
+  },
+  "envoy_events.100": {
+   "scandalous_insult_country.GetAdj": {
+    "sample": "other",
+    "referent": "f58-the-empire-that-insulted-us~adj"
+   },
+   "scandalous_insult_country.GetName": {
+    "sample": "other",
+    "referent": "f58-the-empire-that-insulted-us"
+   }
+  },
+  "espionage.1081": {
+   "insidious_plot_country.GetAdj": {
+    "sample": "other",
+    "referent": "f56-the-empire-plotting-to-deceive-us~adj"
+   },
+   "insidious_plot_country.GetName": {
+    "sample": "other",
+    "referent": "f56-the-empire-plotting-to-deceive-us"
+   },
+   "insidious_plot_spynetwork.GetAdj": {
+    "sample": "other",
+    "referent": "f57-the-empire-whose-spy-network-leaked-the-~adj"
+   },
+   "insidious_plot_spynetwork.GetSpeciesName": {
+    "sample": "other",
+    "referent": "f57-the-empire-whose-spy-network-leaked-the-~species"
+   }
+  },
+  "operation.3002": {
+   "smear_campaign_recipient.GetName": {
+    "sample": "other",
+    "referent": "f50-the-smear-campaign-recipient-empire"
    }
   }
  }

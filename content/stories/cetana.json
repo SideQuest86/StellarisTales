@@ -3690,10 +3690,10 @@
      "zh": "游戏里这里会出现信标所在星球的名称。",
      "en": "In the game, the name of the beacon's planet appears here."
     },
-    "referent": "c13-6-the-apostate-site-planet-paragon-investi"
+    "referent": "f47-the-last-beacon-planet"
    },
    "fromfrom.GetName": {
-    "referent": "c13-6-the-apostate-site-planet-paragon-investi"
+    "referent": "f47-the-last-beacon-planet"
    }
   },
   "special_projects:THE_SYNTH_QUEENS_INVESTIGATION_PARAGON": {
@@ -3703,7 +3703,8 @@
     "note": {
      "zh": "游戏里这里会出现该星球的名称。",
      "en": "In the game, the name of that planet appears here."
-    }
+    },
+    "referent": "f47-the-last-beacon-planet"
    }
   },
   "special_projects:THE_SYNTH_QUEENS_OUTPOST_AMBUSH": {
@@ -3714,6 +3715,11 @@
      "zh": "游戏里这里会出现该恒星系的名称。",
      "en": "In the game, the name of that system appears here."
     }
+   }
+  },
+  "crisis.24110": {
+   "event_target:synth_queen_animator_of_clay_leader_price.GetName": {
+    "sample": "own"
    }
   },
   "crisis.20100": {
@@ -3739,6 +3745,61 @@
   "crisis.20600": {
    "fromfrom.GetName": {
     "referent": "c13-5-the-fake-other-investigation-site-planet"
+   }
+  },
+  "crisis.8020": {
+   "synth_queen_lost_system.GetName": {
+    "referent": "f41-the-synthetic-queen-s-storm-system"
+   }
+  },
+  "crisis.8025": {
+   "From.GetName": {
+    "referent": "f41-the-synthetic-queen-s-storm-system"
+   }
+  },
+  "crisis.8035": {
+   "event_target:synth_queen_system.GetName": {
+    "referent": "f41-the-synthetic-queen-s-storm-system"
+   }
+  },
+  "crisis.8085": {
+   "event_target:synth_queen_databank_location.GetName": {
+    "referent": "f43-the-databank-planet"
+   }
+  },
+  "crisis.8105": {
+   "event_target:synth_queen_databank_location.GetName": {
+    "referent": "f43-the-databank-planet"
+   }
+  },
+  "crisis.8125": {
+   "event_target:synth_queen_databank_location.GetName": {
+    "referent": "f43-the-databank-planet"
+   }
+  },
+  "crisis.8130": {
+   "event_target:synth_queen_databank_location.GetName": {
+    "referent": "f43-the-databank-planet"
+   }
+  },
+  "special_projects:THE_SYNTH_QUEENS_DATABANK": {
+   "Root.GetName": {
+    "referent": "f43-the-databank-planet"
+   }
+  },
+  "special_projects:THE_SYNTH_QUEENS_DATABANK_COUNTDOWN": {
+   "event_target:synth_queen_databank_location.GetName": {
+    "referent": "f43-the-databank-planet"
+   }
+  },
+  "special_projects:THE_SYNTH_QUEENS_INVESTIGATION": {
+   "this.GetName": {
+    "referent": "f44-the-first-beacon-planet-of-the-investiga"
+   }
+  },
+  "special_projects:THE_SYNTH_QUEENS_INVESTIGATION_FAKE": {
+   "this.GetName": {
+    "referent": "f44-the-first-beacon-planet-of-the-investiga"
    }
   }
  }

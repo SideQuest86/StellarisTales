@@ -333,7 +333,9 @@
     "note": {
      "zh": "游戏里这里会出现外国的形容词。",
      "en": "In the game, the adjective for the foreign power appears here."
-    }
+    },
+    "sample": "other",
+    "referent": "f145-the-interfering-empire-s-adjective-certe~adj"
    },
    "from.GetGovernmentName": {
     "zh": "政府",
@@ -360,6 +362,10 @@
      "en": "In the game, the name of that planet appears here."
     },
     "referent": "c55-1-the-revolting-planet-the-situation-s-tar"
+   },
+   "From.GetAdj": {
+    "sample": "other",
+    "referent": "f145-the-interfering-empire-s-adjective-certe~adj"
    },
    "From.GetName": {
     "referent": "c56-1-the-foreign-empire-backing-the-revolt"
@@ -413,7 +419,12 @@
      "zh": "游戏里这里会出现那颗星球的名称。",
      "en": "In the game, the name of that planet appears here."
     },
-    "referent": "c55-1-the-revolting-planet-the-situation-s-tar"
+    "sample": "none",
+    "referent": "f146-the-planet-where-order-is-restored"
+   },
+   "Root.GetName": {
+    "sample": "none",
+    "referent": "f146-the-planet-where-order-is-restored"
    }
   },
   "unrest.55": {

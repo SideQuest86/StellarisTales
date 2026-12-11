@@ -50,7 +50,8 @@
     "note": {
      "zh": "游戏里这里会出现这颗星球的名称。",
      "en": "In the game, this planet's name appears here."
-    }
+    },
+    "referent": "f209-the-desert-anomaly-planet"
    }
   },
   "anomaly.3035": {
@@ -61,7 +62,7 @@
      "zh": "游戏里这里会出现这颗星球的名称。",
      "en": "In the game, this planet's name appears here."
     },
-    "referent": "c238-1-the-desert-anomaly-planet"
+    "referent": "f209-the-desert-anomaly-planet"
    },
    "Root.GetLeaderName": {
     "zh": "该科学家",
@@ -69,7 +70,11 @@
     "note": {
      "zh": "游戏里这里会出现这位科学家的名字。",
      "en": "In the game, the scientist's name appears here."
-    }
+    },
+    "referent": "f210-the-science-officer-of-the-desert-survey"
+   },
+   "Root.Leader.GetName": {
+    "referent": "f210-the-science-officer-of-the-desert-survey"
    }
   },
   "anomaly.3060": {
@@ -79,10 +84,11 @@
     "note": {
      "zh": "游戏里这里会出现这位科学家的名字。",
      "en": "In the game, the scientist's name appears here."
-    }
+    },
+    "referent": "f210-the-science-officer-of-the-desert-survey"
    },
    "From.GetName": {
-    "referent": "c238-1-the-desert-anomaly-planet"
+    "referent": "f209-the-desert-anomaly-planet"
    }
   },
   "anomaly.3135": {
@@ -92,10 +98,16 @@
     "note": {
      "zh": "游戏里这里会出现这位科学家的名字。",
      "en": "In the game, the scientist's name appears here."
-    }
+    },
+    "referent": "f210-the-science-officer-of-the-desert-survey"
    },
    "From.GetName": {
-    "referent": "c238-1-the-desert-anomaly-planet"
+    "referent": "f209-the-desert-anomaly-planet"
+   }
+  },
+  "anomaly.3061": {
+   "From.From.GetName": {
+    "referent": "f209-the-desert-anomaly-planet"
    }
   }
  }

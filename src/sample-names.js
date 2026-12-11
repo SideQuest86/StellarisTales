@@ -22,7 +22,7 @@ export function hashString(s) {
 
 const NAME_TAIL = /^Get(?:Name|FullName|LeaderName|RulerName|RegnalName|FirstName|StarName|HomeWorldName|SpeciesName|SpeciesNamePlural|NamePlural|RealName)$/;
 const PERSON = /\b(?:leader|officer|scientist|admiral|general|governor|envoy|knight|spymaster|captain|commander|agent|explorer|researcher|pilot|official|emissary|champion|hero|heir|delegate|operative|diplomat|ruler|navigator|engineer|archaeologist|doctor|priest|prophet|warlord)$/;
-const SHIP = /\b(?:ship|vessel|probe|starship|cruiser|corvette|destroyer|battleship|titan|arkship|freighter|constructor|colony ship|science ship|survey ship)$/;
+const SHIP = /\b(?:ship|vessel|probe|starship|cruiser|corvette|destroyer|battleship|titan|arkship|freighter|constructor|colony ship|science ship|survey ship|fleet)$/;
 const PLANET = /\b(?:planet|world|moon|colony|homeworld)$/;
 const SYSTEM = /\b(?:system|star)$/;
 const EMPIRE = /\b(?:empire|nation|civilization|civilisation|country|state)$/;
@@ -165,7 +165,8 @@ const ownerKey = (chain) => ownerChain(chain).join(".") || "root"; // (Ruler.Get
  */
 export function storySampler(pools, storyId, own, chapters = [], { tree = null, opening = null } = {}) {
   if (!pools || !own) return () => null;
-  const others = pools.empires.filter((e) => e.key !== own.key);
+  // (another empire is of another people: a second human empire beside the reader's humans reads as the reader's own)
+  const others = pools.empires.filter((e) => e.key !== own.key && e.species.en !== own.species.en);
   const ownList = pools.lists[own.list];
   const machineLists = Object.keys(pools.lists).filter((k) => pools.lists[k].machine).sort();
   const taken = new Set(), takenEmpires = new Set();
@@ -217,10 +218,13 @@ export function storySampler(pools, storyId, own, chapters = [], { tree = null, 
         if (entry?.sample === "none") continue; // (the review keeps the phrase)
         const tail = String(key).split("|")[0].split(".").at(-1);
         const empireish = EMPIRE_TAIL.test(tail) && entry && !OWN.test(String(entry.en || "").trim().toLowerCase());
-        if (empireish && (entry.sample === "own" || (entry.sample !== "other" && ours.has(ownerKey(chainOf(key))))) && !sampleKind(key, entry) && !entry.default && !entry.omit?.length
+        const atEmpire = ownerChain(chainOf(key)).length === chainOf(key).length; // (not a leader's or a planet's name)
+        if (empireish && atEmpire && (entry.sample === "own" || (entry.sample !== "other" && ours.has(ownerKey(chainOf(key))))) && !sampleKind(key, entry) && !entry.default && !entry.omit?.length
           && !OTHERS.test(String(entry.en || "").toLowerCase()) && !SPECIAL_WORDS.test(`${entry.en || ""} ${entry.zh || ""} ${entry.note?.en || ""}`)) {
           // (a name of the reader's own empire the phrase alone does not sample: "members of our species")
-          const kind = /Adj$/.test(tail) ? "adjective" : /Plural$/.test(tail) ? "plural" : tail === "GetSpeciesName" ? "species" : /^Get(?:Name|RealName)$/.test(tail) && !/\b(?:people|species|kind)\b/.test(String(entry.en || "").toLowerCase()) ? "empire" : null;
+          const phrase = `${entry.en || ""} ${entry.note?.en || ""}`.toLowerCase();
+          const kind = /Adj$/.test(tail) ? "adjective" : /Plural$/.test(tail) ? "plural" : tail === "GetSpeciesName" ? "species"
+            : /^Get(?:Name|RealName)$/.test(tail) && /\b(?:empire|nation|civili[sz]ation|country|realm|state|government|polity)\b/.test(phrase) && !/\b(?:people|species|kind|fleet|ship|planet|world|leader)\b/.test(String(entry.en || "").toLowerCase()) ? "empire" : null;
           if (kind) {
             const ref = { kind, mine: true, machine: false, key: norm(key), id: `${kind}|own|${scope}|${c.id}|${key}`, scope, chapter: c.id, chain: chainOf(key), tail, entry };
             at.set(`${scope}|${c.id}|${key}`, ref);
@@ -232,9 +236,18 @@ export function storySampler(pools, storyId, own, chapters = [], { tree = null, 
           const chain = chainOf(key);
           const special = SPECIAL_WORDS.test(`${entry.en || ""} ${entry.zh || ""} ${entry.note?.en || ""}`) || (chain.length && !SCOPE_WORDS.test(chain[0]) && SPECIAL_CHAIN.test(chain[0]));
           if (special) marks.push({ scope, chapter: c.id, chain, saved: chain.length && !SCOPE_WORDS.test(chain[0]) });
-          else if (!sampleKind(key, entry) && !entry.default && !entry.omit?.length && !/^(?:they|them|their|these|those)\b/i.test(entry.en || "")) {
+          else if (atEmpire && !sampleKind(key, entry) && !entry.default && !entry.omit?.length && !/^(?:they|them|their|these|those)\b/i.test(entry.en || "")) {
             loose.push({ scope, chapter: c.id, key, entry, chain, tail });
           }
+        }
+        // (the reader's capital or homeworld under a bare phrase, "capital": the review's note says whose)
+        const homeKey = /^Get(?:Name|HomeWorldName)$/.test(tail) && (tail === "GetHomeWorldName" || /^(?:capital|capital_scope|home_planet)$/.test(chainOf(key).at(-1) || ""));
+        if (homeKey && !sampleKind(key, entry) && !entry.default && !entry.omit?.length && entry.sample !== "other"
+          && (entry.sample === "own" || ours.has(ownerKey(chainOf(key)))) && !OTHERS.test(String(entry.en || "").toLowerCase()) && /\bcapital|homeworld|home world|首都|母星/i.test(`${entry.en || ""} ${entry.zh || ""}`)) {
+          const ref = { kind: "capital", mine: true, machine: false, key: norm(key), id: "capital|own", scope, chapter: c.id, chain: chainOf(key), tail, entry };
+          at.set(`${scope}|${c.id}|${key}`, ref);
+          refs.push(ref);
+          continue;
         }
         if (!sampleKind(key, entry)) continue;
         const token = `[${key}]`;
@@ -304,6 +317,15 @@ export function storySampler(pools, storyId, own, chapters = [], { tree = null, 
     return { find, union };
   };
   const same = unionFind();
+  // (the review's own/other on a saved target holds in every chapter that names it)
+  const forced = new Map();
+  for (const r of refs) if (r.chain.length && !SCOPE_WORDS.test(r.chain[0]) && /^(?:own|other)$/.test(r.entry?.sample || "")) forced.set(r.key, r.entry.sample);
+  for (const r of refs) {
+    const f = forced.get(r.key);
+    if (!f || r.entry?.sample) continue;
+    if (f === "other") { r.mine = false; if (r.kind === "capital") r.kind = "planet"; if (r.kind === "ruler") r.kind = "person"; }
+    else r.mine = true;
+  }
   const targets = new Map();
   const labelsOf = new Map(); // saved-target key -> the review's labels for it
   for (const r of refs) if (r.id.startsWith("@")) (labelsOf.get(r.key) || labelsOf.set(r.key, new Set()).get(r.key)).add(r.id);
@@ -318,6 +340,9 @@ export function storySampler(pools, storyId, own, chapters = [], { tree = null, 
   // 2. How names agree: empires with their species, people, rulers, homeworlds and ships; planets with their systems.
   const family = unionFind(); // over referents: one ready-made empire per family
   const EMPIRE_KINDS = /^(?:empire|species|plural|adjective)$/;
+  // (one thing the review names several ways, "@f3-the-target" and "@f3-the-target~adj": one family)
+  const ways = new Map();
+  for (const r of refs) if (r.id.startsWith("@")) { const base = r.id.split("~")[0]; if (ways.has(base)) family.union(root(ways.get(base)), root(r)); else ways.set(base, r); }
   const starOf = new Map(); // planet referent -> system referent
   const homeOf = new Set(); // planet referents that are an empire's homeworld
   const byChapter = new Map();
@@ -329,8 +354,10 @@ export function storySampler(pools, storyId, own, chapters = [], { tree = null, 
     const owner = ownerChain(l.chain).join(".");
     // (in its chapter, or through a reviewed referent of its scope there: "unknown aliens" is the contact empire of the story)
     const labels = Object.entries(byId.get(l.chapter)?.names || {}).filter(([k, e]) => e?.referent && ownerChain(chainOf(k)).join(".") === owner).map(([, e]) => `@${e.referent}`);
-    const partner = list.find((r) => !r.mine && EMPIRE_KINDS.test(r.kind) && ownerChain(r.chain).join(".") === owner)
-      || refs.find((r) => !r.mine && EMPIRE_KINDS.test(r.kind) && labels.includes(r.id))
+    const here = list.find((r) => !r.mine && EMPIRE_KINDS.test(r.kind) && ownerChain(r.chain).join(".") === owner);
+    const labelled = refs.find((r) => !r.mine && EMPIRE_KINDS.test(r.kind) && labels.some((l) => l.split("~")[0] === r.id.split("~")[0]));
+    if (here && labelled) family.union(root(here), root(labelled)); // (one empire, however the review grouped its names)
+    const partner = labelled || here
       // (or, for a real name, a species or a plural, the one empire its opening names at that key: the contact empire of a
       // first contact; a GetName left as a phrase may be what the game shows before it knows the name, "unknown aliens")
       || (l.tail !== "GetName" && ((all) => (new Set(all.map(root)).size === 1 ? all[0] : null))(named.filter((r) => r.kind === "empire" && r.scope === l.scope && ownerChain(r.chain).join(".") === owner)));
@@ -348,7 +375,7 @@ export function storySampler(pools, storyId, own, chapters = [], { tree = null, 
     for (const r of list) {
       if (r.mine) continue;
       const home = r.kind === "planet" && (r.tail === "GetHomeWorldName" || /^(?:capital|capital_scope|home_planet)$/.test(r.chain.at(-1) || ""));
-      if (!/^(?:empire|species|plural|person|ruler|ship)$/.test(r.kind) && !home) continue;
+      if (!/^(?:empire|species|plural|adjective|person|ruler|ship)$/.test(r.kind) && !home) continue;
       const k = ownerChain(r.chain).join(".");
       (owners.get(k) || owners.set(k, []).get(k)).push([r, home]);
     }
@@ -441,6 +468,7 @@ export function storySampler(pools, storyId, own, chapters = [], { tree = null, 
 
   const home = opening && scopes.has(opening) ? opening : null;
   return (key, entry, context = {}) => {
+    if (entry?.sample === "none") return null;
     const chapter = chapterOf.get(entry);
     if (chapter !== undefined) {
       // the reader's opening if its routes reach the chapter, else the first opening that does

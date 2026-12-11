@@ -155,7 +155,10 @@
      "zh": "游戏里这里会出现这颗恒星的名称。",
      "en": "In the game, the star's name appears here."
     },
-    "referent": "c231-1-the-star-of-the-flare-system"
+    "referent": "f204-the-star-of-the-threatened-colony"
+   },
+   "From.GetName": {
+    "referent": "f202-the-frozen-ruined-planet"
    }
   },
   "distar.7": {
@@ -169,6 +172,12 @@
      "zh": "游戏里这里会出现你的帝国的称呼。",
      "en": "In the game, your empire's name appears here."
     }
+   },
+   "Root.GetStarName": {
+    "referent": "f204-the-star-of-the-threatened-colony"
+   },
+   "frozen_in_time_planet.GetName": {
+    "referent": "f202-the-frozen-ruined-planet"
    }
   },
   "distar.9": {
@@ -178,12 +187,29 @@
     "note": {
      "zh": "游戏里这里会出现这颗星球的名称。",
      "en": "In the game, the planet's name appears here."
-    }
+    },
+    "referent": "f203-the-threatened-colony-planet"
+   }
+  },
+  "anomalies:DISTAR_FLARE_CAT": {
+   "From.GetName": {
+    "referent": "f202-the-frozen-ruined-planet"
+   }
+  },
+  "distar.10": {
+   "fromfromfrom.GetName": {
+    "referent": "f203-the-threatened-colony-planet"
+   },
+   "fromfromfrom.GetStarName": {
+    "referent": "f204-the-star-of-the-threatened-colony"
    }
   },
   "special_projects:SUPERFLARE_PROJECT": {
+   "From.From.GetName": {
+    "referent": "f202-the-frozen-ruined-planet"
+   },
    "From.GetStarName": {
-    "referent": "c231-1-the-star-of-the-flare-system"
+    "referent": "f204-the-star-of-the-threatened-colony"
    }
   }
  }

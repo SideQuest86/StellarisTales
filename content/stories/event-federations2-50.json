@@ -196,6 +196,10 @@
      "zh": "游戏里这里会出现你的帝国名称。",
      "en": "In the game, your empire's name appears here."
     }
+   },
+   "Root.Capital.GetName": {
+    "sample": "own",
+    "referent": "f94-the-reader-s-own-capital-with-the-monume"
    }
   },
   "federations2.51": {
@@ -219,6 +223,130 @@
      "zh": "游戏里这里会出现你的帝国名称。",
      "en": "In the game, your empire's name appears here."
     }
+   },
+   "This.GetName": {
+    "sample": "other",
+    "referent": "f95-the-federation-leader-s-capital-with-the"
+   }
+  },
+  "federations2.54": {
+   "From.GetAdj": {
+    "sample": "other",
+    "referent": "f96-the-federation-leader-empire-free-people~adj"
+   }
+  },
+  "federations2.56": {
+   "From.Capital.GetName": {
+    "sample": "other",
+    "referent": "f95-the-federation-leader-s-capital-with-the"
+   },
+   "From.GetAdj": {
+    "sample": "other",
+    "referent": "f96-the-federation-leader-empire-free-people~adj"
+   },
+   "From.GetName": {
+    "sample": "other",
+    "referent": "f96-the-federation-leader-empire-free-people"
+   },
+   "From.GetSpeciesNamePlural": {
+    "sample": "other",
+    "referent": "f96-the-federation-leader-empire-free-people~plural"
+   }
+  },
+  "federations2.57": {
+   "FromFrom.GetName": {
+    "sample": "other",
+    "referent": "f95-the-federation-leader-s-capital-with-the"
+   },
+   "FromFrom.Owner.GetName": {
+    "sample": "other",
+    "referent": "f96-the-federation-leader-empire-free-people"
+   }
+  },
+  "federations2.58": {
+   "FromFrom.GetName": {
+    "sample": "own",
+    "referent": "f94-the-reader-s-own-capital-with-the-monume"
+   }
+  },
+  "federations2.59": {
+   "FromFrom.GetName": {
+    "sample": "other",
+    "referent": "f95-the-federation-leader-s-capital-with-the"
+   },
+   "FromFrom.Owner.GetName": {
+    "sample": "other",
+    "referent": "f96-the-federation-leader-empire-free-people"
+   }
+  },
+  "federations2.60": {
+   "FromFrom.GetName": {
+    "sample": "other",
+    "referent": "f95-the-federation-leader-s-capital-with-the"
+   },
+   "FromFrom.Owner.GetAdj": {
+    "sample": "other",
+    "referent": "f96-the-federation-leader-empire-free-people~adj"
+   },
+   "FromFrom.Owner.GetName": {
+    "sample": "other",
+    "referent": "f96-the-federation-leader-empire-free-people"
+   }
+  },
+  "federations2.61": {
+   "FromFrom.GetName": {
+    "sample": "other",
+    "referent": "f95-the-federation-leader-s-capital-with-the"
+   },
+   "FromFrom.Owner.GetAdj": {
+    "sample": "other",
+    "referent": "f96-the-federation-leader-empire-free-people~adj"
+   },
+   "FromFrom.Owner.GetName": {
+    "sample": "other",
+    "referent": "f96-the-federation-leader-empire-free-people"
+   },
+   "FromFrom.Owner.GetSpeciesNamePlural": {
+    "sample": "other",
+    "referent": "f96-the-federation-leader-empire-free-people~plural"
+   }
+  },
+  "federations2.62": {
+   "FromFrom.GetName": {
+    "sample": "other",
+    "referent": "f95-the-federation-leader-s-capital-with-the"
+   },
+   "FromFrom.Owner.GetAdj": {
+    "sample": "other",
+    "referent": "f96-the-federation-leader-empire-free-people~adj"
+   }
+  },
+  "federations2.70": {
+   "FromFrom.GetName": {
+    "sample": "other",
+    "referent": "f95-the-federation-leader-s-capital-with-the"
+   },
+   "FromFrom.Owner.GetName": {
+    "sample": "other",
+    "referent": "f96-the-federation-leader-empire-free-people"
+   }
+  },
+  "federations2.71": {
+   "FromFrom.GetName": {
+    "sample": "other",
+    "referent": "f95-the-federation-leader-s-capital-with-the"
+   }
+  },
+  "federations2.72": {
+   "FromFrom.GetName": {
+    "sample": "other",
+    "referent": "f95-the-federation-leader-s-capital-with-the"
+   }
+  },
+  "special_projects:hegemony_joint_project_leader": {
+   "This.GetName": {
+    "sample": "own",
+    "referent": "f94-the-reader-s-own-capital-with-the-monume"
    }
   }
  }

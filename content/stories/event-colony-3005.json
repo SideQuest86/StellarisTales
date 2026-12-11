@@ -257,6 +257,9 @@
    "Root.GetName": {
     "zh": "我们的帝国",
     "en": "our empire's"
+   },
+   "Root.Capital.GetStarName": {
+    "sample": "own"
    }
   },
   "colony.3031": {
@@ -308,7 +311,8 @@
     "note": {
      "zh": "游戏里这里会出现镜像次元里另一个首都的名称。",
      "en": "In the game, the name of the mirror capital appears here."
-    }
+    },
+    "sample": "own"
    },
    "Root.Owner.GetName": {
     "zh": "那个帝国",
@@ -316,7 +320,8 @@
     "note": {
      "zh": "游戏里这里会出现镜像次元里另一个帝国的名称。",
      "en": "In the game, the name of the mirror empire appears here."
-    }
+    },
+    "sample": "own"
    },
    "Root.Owner.Species.GetName": {
     "zh": "那个物种",
@@ -324,7 +329,8 @@
     "note": {
      "zh": "游戏里这里会出现镜像次元里另一个物种的名称。",
      "en": "In the game, the name of the mirror species appears here."
-    }
+    },
+    "sample": "own"
    }
   },
   "colony.3051": {
@@ -385,6 +391,41 @@
      "zh": "游戏里这里会出现这颗星球的名称。",
      "en": "In the game, the name of this planet appears here."
     }
+   }
+  },
+  "colony.3020": {
+   "Root.Owner.GetName": {
+    "sample": "own"
+   },
+   "Root.Owner.Leader.GetName": {
+    "sample": "own",
+    "referent": "f122-the-reader-s-own-ruler"
+   }
+  },
+  "colony.3021": {
+   "Root.Owner.Leader.GetName": {
+    "sample": "own",
+    "referent": "f122-the-reader-s-own-ruler"
+   },
+   "Root.Owner.Species.GetNamePlural": {
+    "sample": "own",
+    "referent": "f124-the-reader-s-own-species~plural"
+   }
+  },
+  "colony.3022": {
+   "Root.Owner.Capital.GetName": {
+    "sample": "own"
+   }
+  },
+  "colony.3024": {
+   "Root.Owner.Species.GetNamePlural": {
+    "sample": "own",
+    "referent": "f124-the-reader-s-own-species~plural"
+   }
+  },
+  "colony.9815": {
+   "Root.GetName": {
+    "sample": "own"
    }
   }
  },

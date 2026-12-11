@@ -1,0 +1,1644 @@
+{
+ "byPhrase": [
+  {
+   "story": "cetana",
+   "opening": "crisis.8035",
+   "phrase": "system|this system",
+   "names": {
+    "Hasseleh": [
+     "crisis.8295 event_target:gifted_system.GetName"
+    ],
+    "Davassa": [
+     "crisis.8300 event_target:gifted_habitable_system.GetName"
+    ]
+   }
+  },
+  {
+   "story": "cetana",
+   "opening": "crisis.8035",
+   "phrase": "system|that system",
+   "names": {
+    "Phact": [
+     "crisis.8295 event_target:gifted_system_2.GetName"
+    ],
+    "Alcor": [
+     "crisis.8300 event_target:gifted_habitable_system_2.GetName"
+    ]
+   }
+  },
+  {
+   "story": "cetana",
+   "opening": "crisis.8035",
+   "phrase": "planet|this planet",
+   "names": {
+    "Mirzam II": [
+     "crisis.10010 Root.GetName",
+     "crisis.24110 event_target:synth_queen_animator_of_clay_planet_price.GetName"
+    ],
+    "Nunki VI": [
+     "crisis.8080 event_target:synth_queen_databank_location.GetName",
+     "crisis.8115 event_target:synth_queen_databank_location.GetName"
+    ]
+   }
+  },
+  {
+   "story": "the-shroud",
+   "opening": "utopia.2655",
+   "phrase": "species|the species",
+   "names": {
+    "Human": [
+     "utopia.3100 Root.GetSpeciesName",
+     "utopia.3191 Root.Species.GetName"
+    ],
+    "Lacertan": [
+     "utopia.3400 chosen_one_species.GetName"
+    ]
+   }
+  },
+  {
+   "story": "the-shroud",
+   "opening": "utopia.2655",
+   "phrase": "person|leader",
+   "names": {
+    "Gene Rawson": [
+     "utopia.3331 leader_target.GetName",
+     "utopia.3332 leader_target.GetName"
+    ],
+    "Glen Dyson": [
+     "utopia.3335 devoured_leader.GetName"
+    ]
+   }
+  },
+  {
+   "story": "the-shroud",
+   "opening": "utopia.2655",
+   "phrase": "person|the leader",
+   "names": {
+    "Owen Irwin": [
+     "utopia.3350 lavish_leader.GetName"
+    ],
+    "Hugh Lloyd": [
+     "utopia.2682 chosen_leader_lost_patron.GetName"
+    ],
+    "Joshua Youngfellow": [
+     "utopia.2682 previous_chosen_leader.GetName"
+    ],
+    "Robert Wells": [
+     "utopia.3302 leader_to_kill.GetName"
+    ]
+   }
+  },
+  {
+   "story": "origin_unplugged",
+   "opening": "origin-intro:origin_unplugged",
+   "phrase": "system|this system",
+   "names": {
+    "Enif": [
+     "unplugged.2000 origin_unplugged_maker_planet.solar_system.GetName"
+    ],
+    "Sol": [
+     "unplugged.5003 Root.home_planet.System.GetName"
+    ],
+    "Gemma": [
+     "unplugged.2402 machine_legacy_machine_system.GetName"
+    ]
+   }
+  },
+  {
+   "story": "origin_treasure_hunters",
+   "opening": "origin-intro:origin_treasure_hunters",
+   "phrase": "planet|this planet",
+   "names": {
+    "Sadatoni IV": [
+     "grand_archive.5015 event_target:treasure_planet_candidate_1.GetName",
+     "grand_archive.8290 from.GetName",
+     "grand_archive.8105 FromFrom.GetName",
+     "grand_archive.8110 FromFromFrom.GetName"
+    ],
+    "Roganoin III": [
+     "grand_archive.5015 event_target:treasure_planet_candidate_2.GetName"
+    ],
+    "Impal Tov IV": [
+     "grand_archive.5015 event_target:treasure_planet_candidate_3.GetName"
+    ],
+    "Saiph III": [
+     "grand_archive.5015 event_target:treasure_planet_candidate_4.GetName"
+    ]
+   }
+  },
+  {
+   "story": "origin_shroud_forged",
+   "opening": "origin-intro:origin_shroud_forged",
+   "phrase": "planet|this planet",
+   "names": {
+    "Vega III": [
+     "shroud_forged.500 target_planet.GetName",
+     "shroud_forged.510 target_planet.GetName",
+     "shroud_forged.520 target_planet.GetName",
+     "shroud_forged.530 target_planet.GetName",
+     "shroud_forged.540 target_planet.GetName",
+     "shroud_forged.550 target_planet.GetName",
+     "shroud_forged.600 target_planet.GetName",
+     "shroud_forged.610 target_planet.GetName",
+     "shroud_forged.630 target_planet.GetName",
+     "shroud_forged.640 target_planet.GetName",
+     "shroud_forged.650 target_planet.GetName",
+     "shroud_forged.670 target_planet.GetName",
+     "shroud_forged.680 target_planet.GetName",
+     "shroud_forged.690 target_planet.GetName"
+    ],
+    "Vega II": [
+     "shroud_forged.320 From.Planet.GetName",
+     "shroud_forged.160 This.GetName",
+     "shroud_forged.220 this.GetName",
+     "shroud_forged.305 From.Planet.GetName",
+     "shroud_forged.225 this.GetName",
+     "shroud_forged.306 From.Planet.GetName",
+     "shroud_forged.307 From.Planet.GetName",
+     "shroud_forged.436 shroud_spawn_planet.GetName",
+     "shroud_forged.39 planet.GetName",
+     "special_projects:SHROUD_FORGED_MATERIALITY_ENGINE planet.GetName",
+     "shroud_forged.41 fromfrom.GetName",
+     "shroud_forged.42 fromfrom.GetName",
+     "shroud_forged.43 fromfrom.GetName",
+     "shroud_forged.44 fromfrom.GetName",
+     "shroud_forged.45 fromfrom.GetName",
+     "shroud_forged.46 fromfrom.GetName",
+     "shroud_forged.47 fromfrom.GetName",
+     "shroud_forged.48 planet.GetName"
+    ]
+   }
+  },
+  {
+   "story": "origin_shroud_forged",
+   "opening": "origin-intro:origin_shroud_forged",
+   "phrase": "system|this system",
+   "names": {
+    "Vega": [
+     "shroud_forged.305 From.System.GetName"
+    ],
+    "Sol": [
+     "shroud_forged.415 Root.Capital.System.GetName"
+    ]
+   }
+  },
+  {
+   "story": "event-utopia-2500",
+   "opening": "utopia.2500",
+   "phrase": "plural|cyborgs",
+   "names": {
+    "Humans": [
+     "utopia.2501 Root.GetSpeciesNamePlural"
+    ],
+    "Galmarans": [
+     "utopia.2505 From.GetSpeciesNamePlural"
+    ]
+   }
+  },
+  {
+   "story": "shroudwalker-divination",
+   "opening": "enclave.415",
+   "phrase": "system|this system",
+   "names": {
+    "Minchir": [
+     "enclave.5136 floating_engine_system.GetName"
+    ],
+    "Heka": [
+     "enclave.5575 wayward_pilgrims_system.GetName"
+    ]
+   }
+  },
+  {
+   "story": "origin_toxic_knights",
+   "opening": "origin-intro:origin_toxic_knights",
+   "phrase": "person|the other knight",
+   "names": {
+    "Logan Krüger": [
+     "toxoids.7295 questing_knight_6.GetName"
+    ],
+    "Vernon Bassett": [
+     "toxoids.7300 questing_knight_15.GetName"
+    ]
+   }
+  },
+  {
+   "story": "origin_toxic_knights",
+   "opening": "origin-intro:origin_toxic_knights",
+   "phrase": "system|this system",
+   "names": {
+    "Sol": [
+     "toxoids.7110 Owner.Capital.System.GetName"
+    ],
+    "Mira": [
+     "toxoids.7030 some_system.GetName"
+    ]
+   }
+  },
+  {
+   "story": "horizon-signal",
+   "opening": "akx.9000",
+   "phrase": "system|this system",
+   "names": {
+    "Zaurak": [
+     "akx.9022 horizonsignal_system.GetName",
+     "akx.9012 horizonsignal_system.GetName",
+     "akx.9100 horizonsignal_system.GetName"
+    ],
+    "Castor": [
+     "akx.9319 syzygy_location.GetStarName"
+    ]
+   }
+  },
+  {
+   "story": "origin_mindwardens",
+   "opening": "origin-intro:origin_mindwardens",
+   "phrase": "system|this system",
+   "names": {
+    "Sol": [
+     "origin-intro:origin_mindwardens capital_scope.System.GetName"
+    ],
+    "Electra": [
+     "shroud.6050 exiled_system_border.GetName",
+     "special_projects:EXPLORE_BORDER_SYSTEM exiled_system_border.GetName",
+     "shroud.6110 This.System.GetName",
+     "shroud.6115 This.System.GetName",
+     "shroud.6120 This.System.GetName",
+     "shroud.6200 exiled_system_border.GetName",
+     "special_projects:PSI_RADIATION_PROJECT exiled_system_border.GetName",
+     "shroud.6205 exiled_system_border.GetName",
+     "shroud.6215 exiled_system_border.GetName",
+     "event_chains:shroud_seal_construction_chain exiled_system_border.GetName",
+     "shroud.6505 exiled_system_border.GetName",
+     "shroud.6525 exiled_system_border.GetName",
+     "shroud.6550 exiled_system_border.GetName",
+     "shroud.6825 This.Solar_System.GetName",
+     "shroud.6500 exiled_system_border.GetName",
+     "shroud.6510 exiled_system_border.GetName",
+     "shroud.6220 exiled_system_border.GetName"
+    ],
+    "Maasym": [
+     "shroud.6205 exiled_center_system.GetName",
+     "event_chains:the_psionic_war_chain exiled_center_system.GetName",
+     "shroud.6580 exiled_center_system.GetName"
+    ]
+   }
+  },
+  {
+   "story": "origin_mindwardens",
+   "opening": "origin-intro:origin_mindwardens",
+   "phrase": "planet|this planet",
+   "names": {
+    "Sheratan VI": [
+     "shroud.6600 current_planet.GetName",
+     "shroud.6700 current_planet.GetName",
+     "shroud.6705 current_planet.GetName",
+     "shroud.6601 current_planet.GetName"
+    ],
+    "Mintaka VII": [
+     "special_projects:SANCTUM_OF_THE_LOST sanctum_of_the_lost_planet.GetName",
+     "shroud.6710 sanctum_of_the_lost_planet.GetName",
+     "shroud.6770 sanctum_of_the_lost_planet.GetName"
+    ]
+   }
+  },
+  {
+   "story": "contingency",
+   "opening": "crisis.2010",
+   "phrase": "planet|this planet",
+   "names": {
+    "Pentarum IV": [
+     "crisis.2011 Root.GetName",
+     "crisis.2015 Root.GetName",
+     "crisis.2016 Root.GetName",
+     "crisis.2012 Root.GetName",
+     "crisis.2502 Root.GetName",
+     "crisis.2503 Root.GetName",
+     "crisis.2091 Root.GetName",
+     "crisis.2092 Root.GetName",
+     "crisis.2093 Root.GetName"
+    ],
+    "Gemma V": [
+     "crisis.2301 space_port_hijacked_planet.GetName"
+    ]
+   }
+  },
+  {
+   "story": "galactic-nemesis",
+   "opening": "crisis.4140",
+   "phrase": "system|this system",
+   "names": {
+    "Cursa": [
+     "crisis.6000 sphere_system.GetName"
+    ],
+    "Rigel": [
+     "crisis.6182 destroyed_system.GetName"
+    ]
+   }
+  },
+  {
+   "story": "galactic-nemesis",
+   "opening": "crisis.4140",
+   "phrase": "system|star",
+   "names": {
+    "Rigel": [
+     "crisis.6180 destroyed_system.GetName",
+     "crisis.6181 destroyed_system.GetName"
+    ],
+    "Cebelrai": [
+     "crisis.6010 crisis_sphere_system.GetName",
+     "crisis.6015 crisis_sphere_system.GetName",
+     "crisis.6101 crisis_sphere_system.GetName",
+     "crisis.6200 crisis_sphere_system.GetName",
+     "crisis.6103 crisis_sphere_system.GetName",
+     "crisis.6102 crisis_sphere_system.GetName"
+    ]
+   }
+  },
+  {
+   "story": "origin_endbringers",
+   "opening": "origin-intro:origin_endbringers",
+   "phrase": "person|the leader",
+   "names": {
+    "Adam Lewis": [
+     "shroud.8320 blinded_leader.GetName"
+    ],
+    "Andrew Nash": [
+     "shroud.8330 forsaken_leader.GetName"
+    ]
+   }
+  },
+  {
+   "story": "curators",
+   "opening": "leviathans.502",
+   "phrase": "system|this system",
+   "names": {
+    "Saiph": [
+     "leviathans.558 toxic_god_system.GetName"
+    ],
+    "Duhr": [
+     "leviathans.511 curator_system.GetName"
+    ]
+   }
+  },
+  {
+   "story": "origin_sacred_path",
+   "opening": "origin-intro:origin_sacred_path",
+   "phrase": "person|the scientist",
+   "names": {
+    "Samuel Richardson": [
+     "nomads.2056 sacred_eye_scientist.GetName"
+    ],
+    "Kevin Samuels": [
+     "nomads.2072 mechsiah_plug_scientist.GetName"
+    ]
+   }
+  },
+  {
+   "story": "event-colony-3005",
+   "opening": "colony.3005",
+   "phrase": "planet|this planet",
+   "names": {
+    "Ynessa III": [
+     "colony.3005 Root.GetName",
+     "special_projects:DPORTAL_PROJECT Root.GetName",
+     "colony.3006 Root.GetName",
+     "colony.3050 root.GetName",
+     "colony.3060 root.GetName",
+     "colony.3055 Root.GetName",
+     "colony.3007 Root.GetName",
+     "colony.3008 Root.GetName",
+     "colony.3041 Root.GetName",
+     "colony.3009 Root.GetName",
+     "colony.9800 Root.GetName"
+    ],
+    "Rantor II": [
+     "colony.3040 Root.GetName"
+    ],
+    "Thabit VII": [
+     "colony.9815 Root.GetName"
+    ]
+   }
+  },
+  {
+   "story": "event-colony-50",
+   "opening": "colony.50",
+   "phrase": "planet|this planet",
+   "names": {
+    "Ferathon V": [
+     "colony.50 Root.GetName",
+     "event_chains:subterranean_civilization_chain Root.GetName",
+     "colony.69 Root.GetName",
+     "colony.70 Root.GetName",
+     "colony.71 Root.GetName",
+     "colony.72 Root.GetName",
+     "colony.73 Root.GetName",
+     "colony.75 Root.GetName",
+     "colony.74 Root.GetName",
+     "colony.52 Root.GetName",
+     "colony.64 Root.GetName",
+     "colony.66 Root.GetName",
+     "colony.67 Root.GetName",
+     "colony.68 Root.GetName",
+     "colony.54 Root.GetName",
+     "colony.60 Root.GetName",
+     "colony.61 Root.GetName",
+     "colony.62 Root.GetName",
+     "colony.63 Root.GetName"
+    ],
+    "Nekkar VI": [
+     "colony.65 Root.GetName"
+    ]
+   }
+  },
+  {
+   "story": "great-khan",
+   "opening": "marauder.501",
+   "phrase": "planet|this planet",
+   "names": {
+    "Benetnasch IV": [
+     "marauder.504 conquered_planet.GetName"
+    ],
+    "Benetnasch III": [
+     "marauder.516 liberated_planet.GetName",
+     "marauder.517 liberated_planet.GetName",
+     "marauder.519 liberated_planet.GetName",
+     "marauder.518 liberated_planet.GetName"
+    ]
+   }
+  },
+  {
+   "story": "event-nomads-150",
+   "opening": "nomads.255",
+   "phrase": "system|this system",
+   "names": {
+    "Sol": [
+     "nomads.255 capital_scope.solar_system.GetName"
+    ],
+    "Giedi": [
+     "nomads.270 event_target:champions_forge_enclave_system.GetName",
+     "nomads.295 event_target:champions_forge_enclave_system.GetName",
+     "nomads.290 event_target:champions_forge_enclave_system.GetName",
+     "nomads.285 event_target:champions_forge_enclave_system.GetName",
+     "nomads.305 event_target:champions_forge_enclave_system.GetName",
+     "nomads.306 event_target:champions_forge_enclave_system.GetName"
+    ]
+   }
+  },
+  {
+   "story": "origin_here_be_dragons",
+   "opening": "origin-intro:origin_here_be_dragons",
+   "phrase": "system|this system",
+   "names": {
+    "Arrakis": [
+     "aquatics.170 here_be_dragons_planet.System.GetName",
+     "aquatics.185 here_be_dragons_planet.System.GetName"
+    ],
+    "Serpess": [
+     "aquatics.105 dragon_system.GetName",
+     "special_projects:REANIMATE_ORIGIN_DRAGON dragon_system.GetName",
+     "aquatics.115 dragon_system.GetName"
+    ]
+   }
+  },
+  {
+   "story": "origin_here_be_dragons",
+   "opening": "origin-intro:origin_here_be_dragons",
+   "phrase": "planet|this planet",
+   "names": {
+    "Phact V": [
+     "aquatics.210 dragon_colony.GetName",
+     "aquatics.215 dragon_colony.GetName"
+    ],
+    "Arrakis VI": [
+     "aquatics.180 here_be_dragons_planet.GetName",
+     "aquatics.185 here_be_dragons_planet.GetName"
+    ]
+   }
+  },
+  {
+   "story": "the-sentinels",
+   "opening": "ancrel.4051",
+   "phrase": "planet|this planet",
+   "names": {
+    "Tyl VII": [
+     "ancrel.4051 Root.GetName",
+     "archaeological_site_types:sentinels_digsite From.Planet.GetName",
+     "ancrel.4053 From.Planet.GetName",
+     "ancrel.4056 event_target:sentinels_planet.GetName",
+     "ancrel.4076 event_target:sentinels_planet.GetName"
+    ],
+    "Wezen II": [
+     "ancrel.4063 sentinels_planet.GetName",
+     "ancrel.4064 sentinels_planet.GetName",
+     "ancrel.4075 sentinels_planet.GetName"
+    ]
+   }
+  },
+  {
+   "story": "galactic-hyperthermia",
+   "opening": "infernals.1000",
+   "phrase": "empire|that empire",
+   "names": {
+    "Blooms of Gaea": [
+     "situations:situation_galactic_hyperthermia event_target:hyperthermia_empire.GetName"
+    ],
+    "Tebrid Homolog": [
+     "infernals.1056 hyperthermia_empire.GetName",
+     "infernals.1045 hyperthermia_empire.GetName",
+     "infernals.1040 hyperthermia_empire.GetName"
+    ]
+   }
+  },
+  {
+   "story": "dessanu-consonance",
+   "opening": "graygoo.110",
+   "phrase": "system|star",
+   "names": {
+    "Keid": [
+     "graygoo.110 candidate_gateway_system.GetName"
+    ],
+    "Sym": [
+     "graygoo.115 lcluster_factory_system.GetName",
+     "graygoo.121 lcluster_factory_system.GetName",
+     "graygoo.162 lcluster_factory_system.GetName",
+     "graygoo.181 lcluster_factory_system.GetName",
+     "graygoo.182 lcluster_factory_system.GetName",
+     "graygoo.116 lcluster_factory_system.GetName"
+    ]
+   }
+  },
+  {
+   "story": "event-namarian-3",
+   "opening": "namarian.10",
+   "phrase": "system|the star",
+   "names": {
+    "Darep": [
+     "namarian.41 NomadMissionPlanet.GetStarName"
+    ],
+    "Sol": [
+     "namarian.530 Root.Capital.GetStarName"
+    ]
+   }
+  },
+  {
+   "story": "astral-formless",
+   "opening": "astral_planes.3000",
+   "phrase": "system|this system",
+   "names": {
+    "Skat": [
+     "astral_planes.50 crystal_sphere_system.GetName"
+    ],
+    "Menkar": [
+     "astral_planes.3165 event_target:formless_system.GetName"
+    ]
+   }
+  },
+  {
+   "story": "event-distar-13080",
+   "opening": "distar.13080",
+   "phrase": "system|this system",
+   "names": {
+    "Gamma Draconis": [
+     "distar.13080 gateway_system.GetName"
+    ],
+    "Beta Caeli": [
+     "distar.10905 candidate_gateway_system.GetName",
+     "special_projects:LCLUSTER_PROJECT candidate_gateway_system.GetName",
+     "distar.10951 candidate_gateway_system.GetName",
+     "distar.13030 From.GetName",
+     "special_projects:TAME_LDRAGON_PROJECT From.GetName"
+    ],
+    "Nembus": [
+     "distar.13011 disturbance_system.GetName"
+    ],
+    "Takhvan": [
+     "distar.13010 dragons_current_system.GetName"
+    ]
+   }
+  },
+  {
+   "story": "origin_starlit_citadel",
+   "opening": "origin-intro:origin_starlit_citadel",
+   "phrase": "system|this system",
+   "names": {
+    "Sol": [
+     "bio.2005 Root.Capital.System.GetName",
+     "bio.2015 Root.Capital.System.GetName",
+     "bio.2020 Root.Capital.System.GetName"
+    ],
+    "Enif": [
+     "bio.2025 event_target:starlit_sealed_system.GetName",
+     "event_chains:abandoned_hatchery_chain_3 event_target:starlit_sealed_system.GetName",
+     "bio.2040 event_target:starlit_sealed_system.GetName"
+    ],
+    "Acubens": [
+     "bio.2027 starlit_sealed_system.GetName",
+     "event_chains:abandoned_hatchery_chain_4 starlit_sealed_system.GetName"
+    ]
+   }
+  },
+  {
+   "story": "event-distar-230",
+   "opening": "distar.230",
+   "phrase": "planet|this planet",
+   "names": {
+    "Rigel III": [
+     "special_projects:KETLING_PROJECT_1 ratling_capital.GetName"
+    ],
+    "Rigel II": [
+     "special_projects:KETLING_PROJECT_2 ratling_planet_2.GetName"
+    ],
+    "Rigel IV": [
+     "special_projects:KETLING_PROJECT_4 ratling_planet_4.GetName"
+    ]
+   }
+  },
+  {
+   "story": "origin_doomsday",
+   "opening": "origin-intro:origin_doomsday",
+   "phrase": "plural|members of our species",
+   "names": {
+    "Noermers": [
+     "origin.80 doomsday_owner.GetSpeciesNamePlural"
+    ],
+    "Humans": [
+     "origin.85 Root.Owner.GetSpeciesNamePlural"
+    ]
+   }
+  },
+  {
+   "story": "project-whisperers-in-the-void-fc-project",
+   "opening": "shroud.4040",
+   "phrase": "system|this system",
+   "names": {
+    "Ruchbah": [
+     "special_projects:the_eater_of_worlds_REVENGE_PROJECT event_target:selected_planet_for_revenge.solar_system.GetName",
+     "special_projects:the_cradle_of_souls_REVENGE_PROJECT event_target:selected_planet_for_revenge.solar_system.GetName",
+     "special_projects:the_instrument_of_desire_REVENGE_PROJECT event_target:selected_planet_for_revenge.solar_system.GetName",
+     "special_projects:the_composer_of_strands_REVENGE_PROJECT event_target:selected_planet_for_revenge.solar_system.GetName"
+    ],
+    "Heka": [
+     "shroud.11130 event_target:spawn_system.GetName"
+    ]
+   }
+  },
+  {
+   "story": "astral-rift-in-space",
+   "opening": "astral_planes.100",
+   "phrase": "planet|this planet",
+   "names": {
+    "Arrakis V": [
+     "astral_situation.55 planet_rift_in_space.GetName"
+    ],
+    "Arrakis II": [
+     "astral_situation.60 rift_temporary_species_planet.GetName"
+    ],
+    "Arrakis VII": [
+     "astral_situation.65 rift_temporary_planet.GetName"
+    ]
+   }
+  },
+  {
+   "story": "event-action-1",
+   "opening": "action.11",
+   "phrase": "plural|you all",
+   "names": {
+    "Kiliki": [
+     "action.1 From.GetSpeciesNamePlural"
+    ],
+    "Humans": [
+     "anomaly.4017 Root.GetSpeciesNamePlural"
+    ]
+   }
+  },
+  {
+   "story": "event-nomads-3050",
+   "opening": "nomads.3060",
+   "phrase": "system|this system",
+   "names": {
+    "Beta Hydri": [
+     "nomads.3060 sightseeing_tour_destination_system.GetName"
+    ],
+    "Grumium": [
+     "nomads.3065 sightseeing_tour_end_system.GetName"
+    ]
+   }
+  },
+  {
+   "story": "event-utopia-2000",
+   "opening": "utopia.2000",
+   "phrase": "system|this system",
+   "names": {
+    "Haldus": [
+     "utopia.2000 From.From.GetName",
+     "utopia.2003 From.From.GetName",
+     "utopia.2002 ringworld_system.GetName"
+    ],
+    "Serpess": [
+     "utopia.2004 completed_ringworld_system.GetName",
+     "utopia.2005 completed_ringworld_system.GetName"
+    ]
+   }
+  },
+  {
+   "story": "hive-asteroids",
+   "opening": "leviathans.3202",
+   "phrase": "system|this system",
+   "names": {
+    "Haedus": [
+     "leviathans.3202 hiver_system.GetName",
+     "special_projects:EXPLOIT_HIVERS hiver_system.GetName",
+     "leviathans.3230 from.solar_system.GetName",
+     "leviathans.3201 hiver_system.GetName"
+    ],
+    "Beta Hydri": [
+     "leviathans.3204 hive_system.GetName",
+     "special_projects:HIVE_ASTEROID_PROJECT hive_system.GetName",
+     "leviathans.3205 hive_system.GetName"
+    ]
+   }
+  },
+  {
+   "story": "automated-dreadnought",
+   "opening": "leviathans.3100",
+   "phrase": "system|this system",
+   "names": {
+    "Brachium": [
+     "leviathans.3100 dreadnought_system.GetName"
+    ],
+    "Lesath": [
+     "leviathans.3102 guardians_dreadnought_system.GetName",
+     "special_projects:DISABLED_DREADNOUGHT_PROJECT guardians_dreadnought_system.GetName",
+     "leviathans.3103 guardians_dreadnought_system.GetName"
+    ]
+   }
+  },
+  {
+   "story": "dimensional-horror",
+   "opening": "leviathans.3001",
+   "phrase": "system|this system",
+   "names": {
+    "Homam": [
+     "leviathans.3001 horror_system.GetName"
+    ],
+    "Arcturus": [
+     "leviathans.3003 guardians_horror_system.GetName",
+     "special_projects:DIMENSIONAL_HORROR_PROJECT guardians_horror_system.GetName"
+    ]
+   }
+  },
+  {
+   "story": "anomaly-storms-prec-one",
+   "opening": "anomalies:STORMS_PREC_ONE",
+   "phrase": "system|this system",
+   "names": {
+    "Mirach": [
+     "cstorms.245 planet_windswept_fates.System.GetName"
+    ],
+    "Heze": [
+     "cstorms.2180 planet_assembling_the_past.System.GetName",
+     "special_projects:project_adakkaria_tracing_history planet_assembling_the_past.System.GetName",
+     "cstorms.2185 From.solar_system.GetName"
+    ]
+   }
+  },
+  {
+   "story": "event-unrest-50",
+   "opening": "unrest.55",
+   "phrase": "planet|this planet",
+   "names": {
+    "Sabik VI": [
+     "unrest.55 Root.GetName",
+     "unrest.161 revolt_planet.GetName",
+     "unrest.156 Root.GetName",
+     "unrest.115 Root.GetName",
+     "unrest.120 Root.GetName",
+     "unrest.125 Root.GetName",
+     "unrest.130 Root.GetName",
+     "unrest.135 Root.GetName",
+     "unrest.140 Root.GetName",
+     "unrest.145 Root.GetName",
+     "unrest.150 Root.GetName"
+    ],
+    "Takhvan II": [
+     "unrest.4055 revolt_situation.target.GetName"
+    ],
+    "Scheat V": [
+     "unrest.163 revolt_planet.Planet.GetName"
+    ]
+   }
+  },
+  {
+   "story": "event-federations2-50",
+   "opening": "federations2.50",
+   "phrase": "system|target star",
+   "names": {
+    "Sol": [
+     "federations2.50 Root.Capital.System.GetName"
+    ],
+    "Roolan": [
+     "federations2.51 From.Capital.System.GetName"
+    ]
+   }
+  },
+  {
+   "story": "rift-station",
+   "opening": "astral_rifts:station",
+   "phrase": "empire|the other empire",
+   "names": {
+    "Chinorr Combine": [
+     "astral_rift.1625 final_mirrored_empire.GetName",
+     "astral_rift.1620 final_mirrored_empire.GetName"
+    ],
+    "Krijdex Wardenship": [
+     "astral_rift.1610 mirrored_empire.GetName"
+    ]
+   }
+  },
+  {
+   "story": "event-colony-170",
+   "opening": "colony.170",
+   "phrase": "planet|this planet",
+   "names": {
+    "Hadar VII": [
+     "colony.170 Root.GetName",
+     "special_projects:ORBITAL_DEBRIS_PROJECT Root.GetName",
+     "colony.171 Root.GetName",
+     "colony.172 Root.GetName"
+    ],
+    "Terebellum IV": [
+     "colony.173 Root.GetName",
+     "colony.174 Root.GetName"
+    ]
+   }
+  },
+  {
+   "story": "anomaly-uhb-ancient-ruins-1-cat",
+   "opening": "anomalies:UHB_ANCIENT_RUINS_1_CAT",
+   "phrase": "planet|this planet",
+   "names": {
+    "Intham II": [
+     "anomalies:UHB_ANCIENT_RUINS_1_CAT Root.GetName",
+     "anomaly.120 From.GetName"
+    ],
+    "Hadar III": [
+     "anomaly.121 Root.GetName"
+    ]
+   }
+  },
+  {
+   "story": "event-envoy-events-16",
+   "opening": "envoy_events.17",
+   "phrase": "person|the envoy",
+   "names": {
+    "Andrew Nash": [
+     "envoy_events.17 dispute_loser_envoy.GetName"
+    ],
+    "George Burnett": [
+     "envoy_events.18 dispute_winner_envoy.GetName",
+     "envoy_events.19 dispute_winner_envoy.GetName"
+    ]
+   }
+  },
+  {
+   "story": "anomaly-ancrel-arc-cat",
+   "opening": "anomalies:ANCREL_ARC_CAT",
+   "phrase": "planet|this planet",
+   "names": {
+    "Gamma Draconis II": [
+     "ancrel.107 From.Planet.GetName"
+    ],
+    "Rastaban III": [
+     "ancrel.107 arc_site_planet.GetName"
+    ]
+   }
+  },
+  {
+   "story": "anomaly-tox-purple-rain-cat",
+   "opening": "anomalies:TOX_PURPLE_RAIN_CAT",
+   "phrase": "planet|this planet",
+   "names": {
+    "Caph VI": [
+     "anomalies:TOX_PURPLE_RAIN_CAT Root.GetName"
+    ],
+    "Bunda III": [
+     "anomaly.160 Root.GetName"
+    ]
+   }
+  },
+  {
+   "story": "event-ancrel-6499",
+   "opening": "ancrel.6500",
+   "phrase": "planet|this planet",
+   "names": {
+    "Yondarim": [
+     "ancrel.6500 planet.GetName"
+    ],
+    "Gemma V": [
+     "ancrel.6505 planet.GetName"
+    ]
+   }
+  },
+  {
+   "story": "event-pirate-24",
+   "opening": "pirate.25",
+   "phrase": "ship|the fleet",
+   "names": {
+    "Cheetah": [
+     "pirate.25 From.From.GetName"
+    ],
+    "Alligator": [
+     "pirate.25 pirate_slayers.GetName"
+    ]
+   }
+  }
+ ],
+ "byKey": [
+  {
+   "story": "cetana",
+   "opening": "crisis.8035",
+   "key": "planet|false|root.getname",
+   "names": {
+    "Mirzam II": [
+     "crisis.10010 Root.GetName"
+    ],
+    "Nunki VI": [
+     "special_projects:THE_SYNTH_QUEENS_DATABANK Root.GetName"
+    ]
+   }
+  },
+  {
+   "story": "cetana",
+   "opening": "crisis.8035",
+   "key": "planet|false|fromfrom.getname",
+   "names": {
+    "Furud V": [
+     "crisis.20600 fromfrom.GetName"
+    ],
+    "Ascella II": [
+     "crisis.20100 fromfrom.GetName"
+    ],
+    "Scheddi II": [
+     "crisis.20200 fromfrom.GetName"
+    ],
+    "Tylda VI": [
+     "crisis.20300 fromfrom.GetName"
+    ],
+    "Electra II": [
+     "crisis.20500 fromfrom.GetName"
+    ],
+    "Nimolan III": [
+     "crisis.20400 fromfrom.GetName"
+    ]
+   }
+  },
+  {
+   "story": "the-shroud",
+   "opening": "utopia.2655",
+   "key": "planet|false|planet_target.getname",
+   "names": {
+    "Okul IV": [
+     "utopia.3336 planet_target.GetName"
+    ],
+    "Okul II": [
+     "utopia.3343 planet_target.GetName"
+    ],
+    "Okul VII": [
+     "utopia.3337 planet_target.GetName"
+    ]
+   }
+  },
+  {
+   "story": "origin_unplugged",
+   "opening": "origin-intro:origin_unplugged",
+   "key": "planet|false|from.planet.getname",
+   "names": {
+    "Arich II": [
+     "archaeological_site_types:pre_ftl_remains_site From.Planet.GetName",
+     "unplugged.3300 From.Planet.GetName",
+     "unplugged.3315 from.planet.GetName",
+     "unplugged.2022 from.planet.GetName",
+     "unplugged.2110 from.planet.GetName",
+     "unplugged.2115 from.planet.GetName",
+     "unplugged.2125 from.planet.GetName",
+     "unplugged.2121 from.planet.GetName"
+    ],
+    "Maia III": [
+     "unplugged.2010 from.planet.GetName"
+    ],
+    "Tethell VI": [
+     "archaeological_site_types:machine_legacy_creators_site from.planet.GetName",
+     "unplugged.2210 from.planet.GetName",
+     "archaeological_site_types:machine_legacy_unplugged_site from.planet.GetName"
+    ],
+    "Arcturus VII": [
+     "unplugged.2215 from.planet.GetName",
+     "unplugged.2325 from.planet.GetName"
+    ]
+   }
+  },
+  {
+   "story": "origin_unplugged",
+   "opening": "origin-intro:origin_unplugged",
+   "key": "planet|false|from.getname",
+   "names": {
+    "Maia III": [
+     "anomalies:MACHINE_LEGACY_MAKERS_UNPLUGGED_CAT from.GetName",
+     "anomalies:MACHINE_LEGACY_MAKERS_CAT from.GetName",
+     "unplugged.2006 from.GetName"
+    ],
+    "Arich II": [
+     "special_projects:MACHINE_LEGACY_TAKEN_UNPLUGGED from.GetName"
+    ]
+   }
+  },
+  {
+   "story": "origin_unplugged",
+   "opening": "origin-intro:origin_unplugged",
+   "key": "planet|false|fromfrom.getname",
+   "names": {
+    "Maia III": [
+     "unplugged.2005 fromfrom.GetName"
+    ],
+    "Arich II": [
+     "unplugged.2100 fromfrom.GetName"
+    ],
+    "Tethell VI": [
+     "special_projects:MACHINE_LEGACY_CREATORS_UNPLUGGED fromfrom.GetName",
+     "unplugged.2200 fromfrom.GetName"
+    ],
+    "Arcturus VII": [
+     "anomalies:MACHINE_LEGACY_CREATORS_CAT fromfrom.GetName",
+     "unplugged.3206 fromfrom.GetName"
+    ]
+   }
+  },
+  {
+   "story": "origin_unplugged",
+   "opening": "origin-intro:origin_unplugged",
+   "key": "ship|true|root.getname",
+   "names": {
+    "Buffalo": [
+     "unplugged.2005 root.GetName"
+    ],
+    "Accentor": [
+     "unplugged.2495 root.GetName"
+    ]
+   }
+  },
+  {
+   "story": "origin_treasure_hunters",
+   "opening": "origin-intro:origin_treasure_hunters",
+   "key": "planet|false|from.getname",
+   "names": {
+    "Zempek VI": [
+     "grand_archive.8100 From.GetName"
+    ],
+    "Alioth IV": [
+     "grand_archive.8200 FROM.GetName",
+     "grand_archive.8210 from.GetName",
+     "grand_archive.8270 from.GetName"
+    ],
+    "Sadatoni IV": [
+     "grand_archive.8290 from.GetName"
+    ]
+   }
+  },
+  {
+   "story": "origin_treasure_hunters",
+   "opening": "origin-intro:origin_treasure_hunters",
+   "key": "planet|false|fromfrom.getname",
+   "names": {
+    "Zempek VI": [
+     "special_projects:BLACK_NEEDLE_BASE_HACK FromFrom.GetName",
+     "grand_archive.8103 FromFrom.GetName",
+     "special_projects:BLACK_NEEDLE_BASE_DEPLOY_ARMIES FromFrom.GetName",
+     "grand_archive.8090 fromfrom.GetName"
+    ],
+    "Sadatoni IV": [
+     "grand_archive.8105 FromFrom.GetName"
+    ]
+   }
+  },
+  {
+   "story": "origin_treasure_hunters",
+   "opening": "origin-intro:origin_treasure_hunters",
+   "key": "planet|false|this.getname",
+   "names": {
+    "Alioth IV": [
+     "special_projects:TREASURE_HUNTERS_CHART_PIECE_3_PROJECT this.GetName"
+    ],
+    "Zempek VI": [
+     "special_projects:BLACK_NEEDLE_BASE_BOMBARD This.GetName",
+     "special_projects:BLACK_NEEDLE_BASE_BOMBARD_REINFORCEMENTS_KILLED This.GetName"
+    ]
+   }
+  },
+  {
+   "story": "shroudwalker-divination",
+   "opening": "enclave.415",
+   "key": "planet|false|root.getname",
+   "names": {
+    "Canopus II": [
+     "enclave.5005 Root.GetName",
+     "enclave.5010 Root.GetName",
+     "enclave.5025 Root.GetName",
+     "enclave.5030 Root.GetName",
+     "enclave.5035 Root.GetName"
+    ],
+    "Kochab VI": [
+     "enclave.5055 Root.GetName"
+    ],
+    "Wezen III": [
+     "enclave.5504 root.GetName",
+     "enclave.5505 root.GetName",
+     "enclave.5510 root.GetName",
+     "enclave.5506 root.GetName",
+     "enclave.5501 root.GetName",
+     "enclave.5502 root.GetName",
+     "enclave.5503 root.GetName"
+    ],
+    "Kerbol V": [
+     "enclave.5075 Root.GetName",
+     "enclave.5076 Root.GetName",
+     "enclave.5077 Root.GetName",
+     "enclave.5080 Root.GetName",
+     "enclave.5081 Root.GetName",
+     "enclave.5082 Root.GetName"
+    ],
+    "Scheddi IV": [
+     "enclave.5110 Root.GetName",
+     "enclave.5115 Root.GetName",
+     "enclave.5106 Root.GetName"
+    ],
+    "Brachium VI": [
+     "enclave.5195 Root.GetName"
+    ]
+   }
+  },
+  {
+   "story": "origin_toxic_knights",
+   "opening": "origin-intro:origin_toxic_knights",
+   "key": "person|true|questing_knight_8.getname",
+   "names": {
+    "James Murphy": [
+     "toxoids.7255 questing_knight_8.GetName",
+     "toxoids.7295 questing_knight_8.GetName"
+    ],
+    "Christopher Morgan": [
+     "toxoids.7260 questing_knight_8.GetName",
+     "toxoids.7300 questing_knight_8.GetName"
+    ]
+   }
+  },
+  {
+   "story": "horizon-signal",
+   "opening": "akx.9000",
+   "key": "ship|true|root.getname",
+   "names": {
+    "Dromedary": [
+     "akx.9005 Root.GetName"
+    ],
+    "Buzzard": [
+     "akx.9200 Root.GetName",
+     "akx.9300 Root.GetName"
+    ]
+   }
+  },
+  {
+   "story": "horizon-signal",
+   "opening": "akx.9000",
+   "key": "planet|false|root.getname",
+   "names": {
+    "Pollux II": [
+     "akx.9100 Root.GetName"
+    ],
+    "Beskell VII": [
+     "special_projects:WAITING_WORLD_PURGE Root.GetName"
+    ]
+   }
+  },
+  {
+   "story": "anomaly-storms-prec-wm-one",
+   "opening": "anomalies:STORMS_PREC_WM_ONE",
+   "key": "planet|false|from.planet.getname",
+   "names": {
+    "Aludra III": [
+     "anomalies:STORMS_PREC_WM_ONE From.Planet.GetName",
+     "cstorms.105 From.Planet.GetName",
+     "cstorms.110 From.Planet.GetName",
+     "cstorms.130 From.Planet.GetName"
+    ],
+    "Aludra VII": [
+     "archaeological_site_types:site_weathermanipulators_CoordinatesA_Residential_Planet From.Planet.GetName",
+     "cstorms.140 From.Planet.GetName",
+     "cstorms.150 From.Planet.GetName"
+    ],
+    "Aludra II": [
+     "cstorms.181 From.Planet.GetName"
+    ],
+    "Aludra VI": [
+     "cstorms.190 From.Planet.GetName"
+    ]
+   }
+  },
+  {
+   "story": "event-operation-5045",
+   "opening": "operation.5005",
+   "key": "person|true|from.spynetwork.leader.getname",
+   "names": {
+    "Joseph Swanson": [
+     "operation.5005 from.spynetwork.leader.GetName"
+    ],
+    "James Murphy": [
+     "operation.5035 from.spynetwork.leader.GetName"
+    ]
+   }
+  },
+  {
+   "story": "event-operation-5045",
+   "opening": "operation.5010",
+   "key": "person|true|from.spynetwork.leader.getname",
+   "names": {
+    "James Murphy": [
+     "operation.5035 from.spynetwork.leader.GetName"
+    ],
+    "George Burnett": [
+     "operation.5010 from.spynetwork.leader.GetName"
+    ]
+   }
+  },
+  {
+   "story": "event-operation-5045",
+   "opening": "operation.5025",
+   "key": "empire|false|toxic_field_country.getname",
+   "names": {
+    "Pyrrag'Thul Planet Forgers": [
+     "operation.5025 toxic_field_country.GetName"
+    ],
+    "Pasharti Absorbers": [
+     "operation.5026 toxic_field_country.GetName",
+     "operation.5027 toxic_field_country.GetName"
+    ]
+   }
+  },
+  {
+   "story": "event-colony-3005",
+   "opening": "colony.3005",
+   "key": "planet|false|root.getname",
+   "names": {
+    "Ynessa III": [
+     "colony.3005 Root.GetName",
+     "special_projects:DPORTAL_PROJECT Root.GetName",
+     "colony.3006 Root.GetName",
+     "colony.3050 root.GetName",
+     "colony.3060 root.GetName",
+     "colony.3055 Root.GetName",
+     "colony.3007 Root.GetName",
+     "colony.3008 Root.GetName",
+     "colony.3041 Root.GetName",
+     "colony.3009 Root.GetName",
+     "colony.9800 Root.GetName"
+    ],
+    "Rantor II": [
+     "colony.3040 Root.GetName"
+    ]
+   }
+  },
+  {
+   "story": "event-colony-50",
+   "opening": "colony.50",
+   "key": "planet|false|root.getname",
+   "names": {
+    "Ferathon V": [
+     "colony.50 Root.GetName",
+     "event_chains:subterranean_civilization_chain Root.GetName",
+     "colony.69 Root.GetName",
+     "colony.70 Root.GetName",
+     "colony.71 Root.GetName",
+     "colony.72 Root.GetName",
+     "colony.73 Root.GetName",
+     "colony.75 Root.GetName",
+     "colony.74 Root.GetName",
+     "colony.52 Root.GetName",
+     "colony.64 Root.GetName",
+     "colony.66 Root.GetName",
+     "colony.67 Root.GetName",
+     "colony.68 Root.GetName",
+     "colony.54 Root.GetName",
+     "colony.60 Root.GetName",
+     "colony.61 Root.GetName",
+     "colony.62 Root.GetName",
+     "colony.63 Root.GetName"
+    ],
+    "Nekkar VI": [
+     "colony.65 Root.GetName"
+    ]
+   }
+  },
+  {
+   "story": "zroni",
+   "opening": "ancrel.1",
+   "key": "planet|false|from.planet.getname",
+   "names": {
+    "Nihal III": [
+     "ancrel.1 From.Planet.GetName",
+     "ancrel.4 From.Planet.GetName"
+    ],
+    "Duhr VI": [
+     "ancrel.5 From.Planet.GetName"
+    ],
+    "Caph VI": [
+     "archaeological_site_types:zroni_digsite_3 From.Planet.GetName"
+    ],
+    "Asterope II": [
+     "ancrel.9 From.Planet.GetName"
+    ],
+    "Atlas III": [
+     "archaeological_site_types:zroni_digsite_5 From.Planet.GetName",
+     "ancrel.11 From.Planet.GetName"
+    ]
+   }
+  },
+  {
+   "story": "event-anomaly-5007",
+   "opening": "anomaly.5007",
+   "key": "ship|true|root.getname",
+   "names": {
+    "Buffalo": [
+     "anomaly.5010 Root.GetName",
+     "anomaly.5015 Root.GetName",
+     "anomaly.5020 Root.GetName"
+    ],
+    "Albatross": [
+     "anomaly.5016 Root.GetName"
+    ]
+   }
+  },
+  {
+   "story": "origin_primal_calling",
+   "opening": "origin-intro:origin_primal_calling",
+   "key": "system|false|from.getname",
+   "names": {
+    "Sabik": [
+     "grand_archive.1069 from.GetName",
+     "grand_archive.1070 from.GetName",
+     "grand_archive.1080 from.GetName"
+    ],
+    "Bunda": [
+     "grand_archive.1210 From.GetName"
+    ]
+   }
+  },
+  {
+   "story": "event-first-contact-250",
+   "opening": "first_contact.270",
+   "key": "system|false|abduction_system.getname",
+   "names": {
+    "Nashira": [
+     "first_contact.320 abduction_system.GetName",
+     "first_contact.330 abduction_system.GetName"
+    ],
+    "Rana": [
+     "first_contact.322 abduction_system.GetName",
+     "first_contact.332 abduction_system.GetName"
+    ]
+   }
+  },
+  {
+   "story": "event-envoy-events-7",
+   "opening": "envoy_events.7",
+   "key": "adjective|false|from.getadj",
+   "names": {
+    "Bloomers": [
+     "envoy_events.11 From.GetAdj"
+    ],
+    "Hazbuzan": [
+     "envoy_events.13 From.GetAdj"
+    ],
+    "Kilik": [
+     "envoy_events.14 From.GetAdj"
+    ]
+   }
+  },
+  {
+   "story": "event-envoy-events-7",
+   "opening": "envoy_events.7",
+   "key": "empire|false|from.getname",
+   "names": {
+    "Bloomwrought Wildscape of Tellon": [
+     "envoy_events.11 From.GetName"
+    ],
+    "Hazbuzan Syndicate": [
+     "envoy_events.13 From.GetName"
+    ]
+   }
+  },
+  {
+   "story": "event-operation-3000",
+   "opening": "operation.3000",
+   "key": "empire|false|from.getname",
+   "names": {
+    "Yorphian Extractorate": [
+     "operation.3010 from.GetName",
+     "operation.3011 from.GetName",
+     "operation.3012 from.GetName"
+    ],
+    "Gorthikan Alliance": [
+     "espionage.1070 from.GetName"
+    ]
+   }
+  },
+  {
+   "story": "event-distar-230",
+   "opening": "distar.230",
+   "key": "ship|true|root.getname",
+   "names": {
+    "Asp": [
+     "distar.230 Root.GetName"
+    ],
+    "Antelope": [
+     "distar.231 Root.GetName"
+    ]
+   }
+  },
+  {
+   "story": "event-anomaly-4036",
+   "opening": "anomalies:SUN_RAYS_CAT",
+   "key": "person|true|root.getleadername",
+   "names": {
+    "Robert Wells": [
+     "anomaly.4038 Root.GetLeaderName"
+    ],
+    "Henry Hansen": [
+     "anomaly.4040 Root.GetLeaderName"
+    ]
+   }
+  },
+  {
+   "story": "stellar-devourer",
+   "opening": "leviathans.999",
+   "key": "ship|true|root.getname",
+   "names": {
+    "Asp": [
+     "leviathans.999 Root.GetName"
+    ],
+    "Bulldog": [
+     "leviathans.1018 Root.GetName"
+    ]
+   }
+  },
+  {
+   "story": "site-site-ruins-of-shallash",
+   "opening": "archaeological_site_types:site_ruins_of_shallash",
+   "key": "person|true|root.leader.getname",
+   "names": {
+    "Joseph Swanson": [
+     "federations2.4 Root.Leader.GetName"
+    ],
+    "Peter White": [
+     "federations2.7 Root.Leader.GetName",
+     "federations2.6 Root.Leader.GetName"
+    ]
+   }
+  },
+  {
+   "story": "event-distar-240",
+   "opening": "distar.240",
+   "key": "ship|true|root.getname",
+   "names": {
+    "Antelope": [
+     "distar.240 Root.GetName",
+     "distar.242 Root.GetName"
+    ],
+    "Aardvark": [
+     "distar.244 Root.GetName"
+    ]
+   }
+  },
+  {
+   "story": "origin_progenitor_hive",
+   "opening": "origin-intro:origin_progenitor_hive",
+   "key": "empire|false|from.getname",
+   "names": {
+    "Sathyrelian Bliss": [
+     "origin.3210 From.GetName"
+    ],
+    "Glebsig Foundation": [
+     "origin.3265 From.GetName"
+    ]
+   }
+  },
+  {
+   "story": "event-federations2-50",
+   "opening": "federations2.50",
+   "key": "empire|false|from.getname",
+   "names": {
+    "Oracularity of Noerm": [
+     "federations2.51 From.GetName"
+    ],
+    "Krijdex Wardenship": [
+     "federations2.56 From.GetName"
+    ]
+   }
+  },
+  {
+   "story": "event-situation-1125",
+   "opening": "situation.1125",
+   "key": "system|false|target.getname",
+   "names": {
+    "Rukbat": [
+     "situation.1125 Target.GetName"
+    ],
+    "Serpess": [
+     "situations:situation_stellarite_infested_star Target.GetName",
+     "situation.1170 Target.GetName",
+     "situation.1170 target.GetName"
+    ]
+   }
+  },
+  {
+   "story": "event-colony-170",
+   "opening": "colony.170",
+   "key": "planet|false|root.getname",
+   "names": {
+    "Hadar VII": [
+     "colony.170 Root.GetName",
+     "special_projects:ORBITAL_DEBRIS_PROJECT Root.GetName",
+     "colony.171 Root.GetName",
+     "colony.172 Root.GetName"
+    ],
+    "Terebellum IV": [
+     "colony.173 Root.GetName",
+     "colony.174 Root.GetName"
+    ]
+   }
+  },
+  {
+   "story": "anomaly-storms-gasgiant-category",
+   "opening": "anomalies:storms_gasgiant_category",
+   "key": "ship|true|root.getname",
+   "names": {
+    "Dromedary": [
+     "anomaly.6855 Root.GetName"
+    ],
+    "Dragonfly": [
+     "special_projects:RESCUE_STORM Root.GetName"
+    ]
+   }
+  },
+  {
+   "story": "anomaly-distar-flow-cat",
+   "opening": "anomalies:DISTAR_FLOW_CAT",
+   "key": "person|true|root.getleadername",
+   "names": {
+    "Joseph Swanson": [
+     "distar.45 Root.GetLeaderName"
+    ],
+    "Peter White": [
+     "distar.46 Root.GetLeaderName"
+    ]
+   }
+  },
+  {
+   "story": "anomaly-uhb-ancient-ruins-1-cat",
+   "opening": "anomalies:UHB_ANCIENT_RUINS_1_CAT",
+   "key": "planet|false|root.getname",
+   "names": {
+    "Intham II": [
+     "anomalies:UHB_ANCIENT_RUINS_1_CAT Root.GetName"
+    ],
+    "Hadar III": [
+     "anomaly.121 Root.GetName"
+    ]
+   }
+  },
+  {
+   "story": "anomaly-tox-purple-rain-cat",
+   "opening": "anomalies:TOX_PURPLE_RAIN_CAT",
+   "key": "planet|false|root.getname",
+   "names": {
+    "Caph VI": [
+     "anomalies:TOX_PURPLE_RAIN_CAT Root.GetName"
+    ],
+    "Bunda III": [
+     "anomaly.160 Root.GetName"
+    ]
+   }
+  },
+  {
+   "story": "event-ancrel-6499",
+   "opening": "ancrel.6500",
+   "key": "planet|false|planet.getname",
+   "names": {
+    "Yondarim": [
+     "ancrel.6500 planet.GetName"
+    ],
+    "Gemma V": [
+     "ancrel.6505 planet.GetName"
+    ]
+   }
+  }
+ ],
+ "empires": []
+}

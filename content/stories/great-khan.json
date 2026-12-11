@@ -532,12 +532,20 @@
    "raider_khanate.GetSpeciesNamePlural": {
     "zh": "我的族人",
     "en": "my people"
+   },
+   "raider_khanate.Ruler.GetName": {
+    "sample": "other",
+    "referent": "f139-the-great-khan"
    }
   },
   "marauder.510": {
    "great_khan.GetName": {
     "zh": "大可汗",
     "en": "the Great Khan"
+   },
+   "khan_destroyer.GetName": {
+    "sample": "other",
+    "referent": "f140-the-empire-that-defeated-the-khan"
    }
   },
   "marauder.517": {
@@ -547,7 +555,8 @@
     "note": {
      "zh": "游戏里这里会出现你的帝国名称。",
      "en": "In the game, your empire's name appears here."
-    }
+    },
+    "sample": "other"
    }
   },
   "marauder.550": {
@@ -598,7 +607,9 @@
       "before": "Great Khan ",
       "text": ""
      }
-    ]
+    ],
+    "sample": "other",
+    "referent": "f139-the-great-khan"
    },
    "raider_khanate.GetName": {
     "zh": "这个可汗国",
@@ -622,7 +633,9 @@
    },
    "khan_destroyer.GetRealName": {
     "zh": "那位指挥官",
-    "en": "that commander"
+    "en": "that commander",
+    "sample": "other",
+    "referent": "f140-the-empire-that-defeated-the-khan"
    },
    "From.GetName": {
     "zh": "这个可汗国",
@@ -648,7 +661,9 @@
     "note": {
      "zh": "游戏里这里会出现大可汗的名字。",
      "en": "In the game, the Great Khan's name appears here."
-    }
+    },
+    "sample": "other",
+    "referent": "f139-the-great-khan"
    },
    "khan_death_system.GetName": {
     "zh": "这个星系",
@@ -664,7 +679,24 @@
     "note": {
      "zh": "游戏里这里会出现击败大可汗的帝国名称。",
      "en": "In the game, the name of the empire that defeated the Khan appears here."
-    }
+    },
+    "sample": "other",
+    "referent": "f140-the-empire-that-defeated-the-khan"
+   }
+  },
+  "marauder.553": {
+   "capital_star.GetName": {
+    "sample": "own",
+    "referent": "f142-the-reader-s-capital-system"
+   },
+   "Root.GetSpeciesNamePlural": {
+    "referent": "c59-2-the-player-s-own-species-plural"
+   }
+  },
+  "marauder.670": {
+   "Root.Capital.solar_system.GetName": {
+    "sample": "own",
+    "referent": "f142-the-reader-s-capital-system"
    }
   },
   "marauder.501": {
@@ -684,11 +716,6 @@
    "Root.GetSpeciesName": {
     "referent": "c58-2-the-player-s-own-species-addressed-by-th"
    },
-   "Root.GetSpeciesNamePlural": {
-    "referent": "c59-2-the-player-s-own-species-plural"
-   }
-  },
-  "marauder.553": {
    "Root.GetSpeciesNamePlural": {
     "referent": "c59-2-the-player-s-own-species-plural"
    }

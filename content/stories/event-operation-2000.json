@@ -167,19 +167,37 @@
   "operation.2000": {
    "target.solar_system.GetName": {
     "zh": "这个星系",
-    "en": "the destination star"
+    "en": "the destination star",
+    "sample": "other",
+    "referent": "f154-the-sabotaged-starbase-system"
+   },
+   "root.target.owner.GetAdj": {
+    "sample": "other",
+    "referent": "f153-the-target-empire-s-adjective~adj"
+   },
+   "target.owner.GetAdj": {
+    "sample": "other",
+    "referent": "f153-the-target-empire-s-adjective~adj"
    }
   },
   "operation.2001": {
    "spynetwork.leader.GetName": {
     "zh": "本人",
     "en": "the spymaster"
+   },
+   "root.target.owner.GetAdj": {
+    "sample": "other",
+    "referent": "f153-the-target-empire-s-adjective~adj"
    }
   },
   "operation.2002": {
    "spynetwork.leader.GetName": {
     "zh": "本人",
     "en": "the spymaster"
+   },
+   "root.target.owner.GetAdj": {
+    "sample": "other",
+    "referent": "f153-the-target-empire-s-adjective~adj"
    }
   },
   "operation.2005": {
@@ -189,7 +207,13 @@
     "note": {
      "zh": "游戏里这里会出现那个帝国的名称。",
      "en": "In the game, the other empire's name appears here."
-    }
+    },
+    "sample": "other",
+    "referent": "f153-the-target-empire-s-adjective~adj"
+   },
+   "sabotaged_starbase_system.GetName": {
+    "sample": "other",
+    "referent": "f154-the-sabotaged-starbase-system"
    }
   },
   "operation.2006": {
@@ -206,7 +230,19 @@
       "before": "to sabotage ",
       "text": "the other empire's targets"
      }
-    ]
+    ],
+    "sample": "other",
+    "referent": "f153-the-target-empire-s-adjective~adj"
+   },
+   "sabotaged_starbase_system.GetName": {
+    "sample": "other",
+    "referent": "f154-the-sabotaged-starbase-system"
+   }
+  },
+  "operation.2010": {
+   "sabotaged_starbase_system.GetName": {
+    "sample": "other",
+    "referent": "f154-the-sabotaged-starbase-system"
    }
   }
  }

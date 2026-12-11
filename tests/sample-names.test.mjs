@@ -255,3 +255,27 @@ test("an empire the game names its own way keeps its phrases with its kin; a nam
   const f = storySampler(pools, "fc", own, fc);
   assert.equal(f("This.ContactCountry.GetRealName", fc[0].names["This.ContactCountry.GetRealName"]).en, f("This.ContactCountry.GetName", fc[0].names["This.ContactCountry.GetName"]).en);
 });
+
+test("the reader's own and another's: Root and its capital are ours; a review override wins over the phrase", () => {
+  const ch = (id, names) => ({ id, texts: [{ en: Object.keys(names).map((k) => `[${k}]`).join(" "), zh: "" }], names });
+  const chapters = [ch("o.1", {
+    "Root.GetSpeciesName": { zh: "这个物种", en: "the species" },
+    "Root.Capital.GetName": { zh: "首都", en: "the capital", note: { en: "In the game, your capital's name appears here." } },
+    "Root.Owner.Ruler.GetRegnalName": { zh: "统治者", en: "the ruler" },
+    "This.GetName": { zh: "我们的帝国", en: "our empire", sample: "other" },
+    "From.GetName": { zh: "另一个帝国", en: "the other empire" }, "From.GetAdj": { zh: "其他", en: "other" },
+  })];
+  const s = storySampler(pools, "ours", own, chapters);
+  const n = (k) => s(k, chapters[0].names[k])?.en;
+  assert.equal(n("Root.GetSpeciesName"), own.species.en);
+  assert.equal(n("Root.Capital.GetName"), own.capital.en);
+  assert.equal(n("Root.Owner.Ruler.GetRegnalName"), own.ruler.en);
+  // "our empire" in a rival's mouth, said so by the review
+  assert.notEqual(n("This.GetName"), own.empire.en);
+  // another empire is of another people, and its adjective is its own
+  const e = pools.empires.find((x) => x.empire.en === n("From.GetName"));
+  assert.notEqual(e.species.en, own.species.en);
+  assert.equal(n("From.GetAdj"), e.adjective.en);
+  // "none" keeps the phrase
+  assert.equal(s("From.GetName", { ...chapters[0].names["From.GetName"], sample: "none" }), null);
+});

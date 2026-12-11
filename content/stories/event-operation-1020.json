@@ -122,31 +122,45 @@
   "operation.1020": {
    "root.target.GetAdj": {
     "zh": "该国",
-    "en": "rival"
+    "en": "rival",
+    "sample": "other",
+    "referent": "f157-the-targeted-empire~adj"
    },
    "spynetwork.leader.GetName": {
     "zh": "本人",
-    "en": "the spymaster"
+    "en": "the spymaster",
+    "referent": "f159-the-spymaster"
    },
    "target.GetAdj": {
     "zh": "该国",
-    "en": "rival"
+    "en": "rival",
+    "sample": "other",
+    "referent": "f157-the-targeted-empire~adj"
+   },
+   "root.target.GetName": {
+    "sample": "other",
+    "referent": "f157-the-targeted-empire"
    }
   },
   "operation.1021": {
    "root.target.GetAdj": {
     "zh": "该国",
-    "en": "rival"
+    "en": "rival",
+    "sample": "other",
+    "referent": "f157-the-targeted-empire~adj"
    }
   },
   "operation.1022": {
    "root.spynetwork.leader.GetName": {
     "zh": "本人",
-    "en": "the spymaster"
+    "en": "the spymaster",
+    "referent": "f159-the-spymaster"
    },
    "root.target.GetAdj": {
     "zh": "该国",
-    "en": "rival"
+    "en": "rival",
+    "sample": "other",
+    "referent": "f157-the-targeted-empire~adj"
    }
   },
   "operation.1027": {
@@ -163,7 +177,8 @@
    },
    "from.spynetwork.leader.GetName": {
     "zh": "本人",
-    "en": "the spymaster"
+    "en": "the spymaster",
+    "referent": "f159-the-spymaster"
    },
    "from.target.GetAdj": {
     "zh": "那个帝国的",
@@ -171,7 +186,9 @@
     "note": {
      "zh": "游戏里这里会出现另一个帝国的名称。",
      "en": "In the game, the other empire's name appears here."
-    }
+    },
+    "sample": "other",
+    "referent": "f157-the-targeted-empire~adj"
    },
    "from.target.GetName": {
     "zh": "那个帝国",
@@ -179,7 +196,23 @@
     "note": {
      "zh": "游戏里这里会出现另一个帝国的名称。",
      "en": "In the game, the other empire's name appears here."
-    }
+    },
+    "sample": "other",
+    "referent": "f157-the-targeted-empire"
+   }
+  },
+  "operation.1026": {
+   "fromfrom.target.GetAdj": {
+    "sample": "other",
+    "referent": "f157-the-targeted-empire~adj"
+   },
+   "fromfrom.target.GetSpeciesAdj": {
+    "sample": "other",
+    "referent": "f158-the-target-s-species~adj"
+   },
+   "fromfrom.target.GetSpeciesName": {
+    "sample": "other",
+    "referent": "f158-the-target-s-species~species"
    }
   }
  }

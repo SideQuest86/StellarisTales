@@ -191,12 +191,32 @@
    "rogue_agent_spymaster.GetName": {
     "zh": "某某",
     "en": "so-and-so"
+   },
+   "rogue_agent_country.GetSpeciesName": {
+    "sample": "none",
+    "referent": "f115-the-pre-ftl-nation-of-the-rogue-agent~species"
+   },
+   "rogue_agent_planet.GetName": {
+    "referent": "f114-the-planet-of-the-rogue-agent"
    }
   },
   "preftl_espionage.1003": {
    "rogue_agent_country.GetAdj": {
     "zh": "该国",
-    "en": "native"
+    "en": "native",
+    "sample": "none",
+    "referent": "f138-the-pre-ftl-nation-of-the-rogue-agent~adj"
+   },
+   "rogue_agent_country.GetName": {
+    "sample": "none",
+    "referent": "f138-the-pre-ftl-nation-of-the-rogue-agent"
+   },
+   "rogue_agent_country.GetSpeciesName": {
+    "sample": "none",
+    "referent": "f115-the-pre-ftl-nation-of-the-rogue-agent~species"
+   },
+   "rogue_agent_planet.GetName": {
+    "referent": "f114-the-planet-of-the-rogue-agent"
    }
   },
   "preftl_espionage.1010": {
@@ -221,6 +241,9 @@
     "omit": [
      "zh"
     ]
+   },
+   "rogue_agent_planet.GetName": {
+    "referent": "f114-the-planet-of-the-rogue-agent"
    }
   },
   "preftl_espionage.1020": {
@@ -230,7 +253,12 @@
     "note": {
      "zh": "游戏里这里会出现当地人的称呼。",
      "en": "In the game, the local people's name appears here."
-    }
+    },
+    "sample": "none",
+    "referent": "f115-the-pre-ftl-nation-of-the-rogue-agent~species"
+   },
+   "rogue_agent_planet.GetName": {
+    "referent": "f114-the-planet-of-the-rogue-agent"
    }
   },
   "preftl_espionage.1021": {
@@ -240,7 +268,9 @@
     "note": {
      "zh": "游戏里这里会出现当地人的称呼。",
      "en": "In the game, the local people's name appears here."
-    }
+    },
+    "sample": "none",
+    "referent": "f115-the-pre-ftl-nation-of-the-rogue-agent~species"
    },
    "rogue_agent_spymaster.GetSheHe": {
     "zh": "此人",
@@ -249,6 +279,9 @@
      "zh": "游戏里这里会出现这位间谍首脑的称谓。",
      "en": "In the game, this spymaster's title appears here."
     }
+   },
+   "rogue_agent_planet.GetName": {
+    "referent": "f114-the-planet-of-the-rogue-agent"
    }
   },
   "preftl_espionage.1023": {
@@ -259,6 +292,79 @@
      "zh": "游戏里这里会按性别出现对应的代词。",
      "en": "In the game, a pronoun matching this spymaster's gender appears here."
     }
+   },
+   "rogue_agent_planet.GetName": {
+    "referent": "f114-the-planet-of-the-rogue-agent"
+   }
+  },
+  "preftl_espionage.1005": {
+   "rogue_agent_country.GetSpeciesName": {
+    "sample": "none",
+    "referent": "f115-the-pre-ftl-nation-of-the-rogue-agent~species"
+   },
+   "rogue_agent_planet.GetName": {
+    "referent": "f114-the-planet-of-the-rogue-agent"
+   }
+  },
+  "preftl_espionage.1006": {
+   "rogue_agent_country.GetName": {
+    "sample": "none",
+    "referent": "f138-the-pre-ftl-nation-of-the-rogue-agent"
+   },
+   "rogue_agent_planet.GetName": {
+    "referent": "f114-the-planet-of-the-rogue-agent"
+   }
+  },
+  "preftl_espionage.1110": {
+   "From.GetName": {
+    "sample": "none",
+    "referent": "f137-the-pre-ftl-planet-on-the-brink-of-war"
+   },
+   "prelude_to_war_planet.GetName": {
+    "sample": "none",
+    "referent": "f137-the-pre-ftl-planet-on-the-brink-of-war"
+   }
+  },
+  "preftl_espionage.1115": {
+   "prelude_to_war_planet.GetName": {
+    "sample": "none",
+    "referent": "f137-the-pre-ftl-planet-on-the-brink-of-war"
+   }
+  },
+  "preftl_espionage.1120": {
+   "From.From.GetName": {
+    "sample": "none",
+    "referent": "f137-the-pre-ftl-planet-on-the-brink-of-war"
+   },
+   "From.from.GetName": {
+    "sample": "none",
+    "referent": "f137-the-pre-ftl-planet-on-the-brink-of-war"
+   }
+  },
+  "special_projects:AVERT_PRIMITIVE_WAR_PROJECT": {
+   "prelude_to_war_planet.GetName": {
+    "sample": "none",
+    "referent": "f137-the-pre-ftl-planet-on-the-brink-of-war"
+   }
+  },
+  "preftl_espionage.1002": {
+   "rogue_agent_planet.GetName": {
+    "referent": "f114-the-planet-of-the-rogue-agent"
+   }
+  },
+  "preftl_espionage.1007": {
+   "rogue_agent_planet.GetName": {
+    "referent": "f114-the-planet-of-the-rogue-agent"
+   }
+  },
+  "preftl_espionage.1022": {
+   "rogue_agent_planet.GetName": {
+    "referent": "f114-the-planet-of-the-rogue-agent"
+   }
+  },
+  "special_projects:ROGUE_BOMBARDMENT_PROJECT": {
+   "From.GetName": {
+    "referent": "f114-the-planet-of-the-rogue-agent"
    }
   }
  }

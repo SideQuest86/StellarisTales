@@ -205,7 +205,43 @@
     "note": {
      "zh": "游戏里这里会出现那颗星球的名称。",
      "en": "In the game, the name of that planet appears here."
-    }
+    },
+    "referent": "f196-the-seed-pod-planet"
+   }
+  },
+  "origin.7201": {
+   "this.GetName": {
+    "referent": "f196-the-seed-pod-planet"
+   }
+  },
+  "origin.7321": {
+   "from.GetName": {
+    "referent": "f196-the-seed-pod-planet"
+   }
+  },
+  "origin.7326": {
+   "this.GetName": {
+    "referent": "f196-the-seed-pod-planet"
+   }
+  },
+  "origin.7327": {
+   "this.GetName": {
+    "referent": "f196-the-seed-pod-planet"
+   }
+  },
+  "origin.7710": {
+   "from.GetName": {
+    "referent": "f196-the-seed-pod-planet"
+   }
+  },
+  "special_projects:OPEN_SEED_PODS_PROJECT": {
+   "this.GetName": {
+    "referent": "f196-the-seed-pod-planet"
+   }
+  },
+  "special_projects:WEEDS_ARMY_PROJECT": {
+   "this.GetName": {
+    "referent": "f196-the-seed-pod-planet"
    }
   }
  }

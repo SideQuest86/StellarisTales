@@ -785,7 +785,8 @@
   "shroud.11255": {
    "solar_system.Star.GetStarName": {
     "zh": "这颗恒星",
-    "en": "this system"
+    "en": "this system",
+    "referent": "f40-the-shroud-spawn-system"
    }
   },
   "utopia.2658": {
@@ -845,6 +846,9 @@
      "zh": "游戏里这里会出现你的集体意识的称呼。",
      "en": "In the game, the name of your collective mind appears here."
     }
+   },
+   "chosen_leader.GetName": {
+    "referent": "f36-the-chosen-leader-first-candidate"
    }
   },
   "utopia.3200": {
@@ -994,6 +998,25 @@
     "referent": "c200-1-the-player-s-own-capital-planet-former-c"
    }
   },
+  "utopia.2681": {
+   "leader_1.GetName": {
+    "referent": "f36-the-chosen-leader-first-candidate"
+   },
+   "leader_2.GetName": {
+    "referent": "f37-the-second-leader-candidate"
+   },
+   "leader_3.GetName": {
+    "referent": "f38-the-third-leader-candidate"
+   },
+   "leader_4.GetName": {
+    "referent": "f39-the-fourth-leader-candidate"
+   }
+  },
+  "utopia.2682": {
+   "chosen_leader.GetName": {
+    "referent": "f36-the-chosen-leader-first-candidate"
+   }
+  },
   "utopia.3020": {
    "Root.Capital.GetName": {
     "referent": "c200-1-the-player-s-own-capital-planet-former-c"
@@ -1004,9 +1027,43 @@
     "referent": "c200-1-the-player-s-own-capital-planet-former-c"
    }
   },
+  "utopia.3024": {
+   "shroud_spawn_system.GetName": {
+    "referent": "f40-the-shroud-spawn-system"
+   }
+  },
+  "utopia.3026": {
+   "shroud_spawn_system.GetName": {
+    "referent": "f40-the-shroud-spawn-system"
+   }
+  },
   "utopia.3100": {
    "Root.Capital.GetName": {
     "referent": "c200-1-the-player-s-own-capital-planet-former-c"
+   }
+  },
+  "utopia.3190": {
+   "leader_1.GetName": {
+    "referent": "f36-the-chosen-leader-first-candidate"
+   },
+   "leader_2.GetName": {
+    "referent": "f37-the-second-leader-candidate"
+   },
+   "leader_3.GetName": {
+    "referent": "f38-the-third-leader-candidate"
+   },
+   "leader_4.GetName": {
+    "referent": "f39-the-fourth-leader-candidate"
+   }
+  },
+  "utopia.3191": {
+   "chosen_leader.GetName": {
+    "referent": "f36-the-chosen-leader-first-candidate"
+   }
+  },
+  "utopia.3193": {
+   "chosen_leader.GetName": {
+    "referent": "f36-the-chosen-leader-first-candidate"
    }
   },
   "utopia.3320": {

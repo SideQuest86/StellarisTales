@@ -138,6 +138,9 @@
    "This.GetName": {
     "zh": "我们的帝国",
     "en": "our empire"
+   },
+   "From.GetName": {
+    "referent": "f21-the-terraformed-planet-ruchbah-vi"
    }
   },
   "terra.30": {
@@ -148,6 +151,46 @@
      "zh": "游戏里这里会出现这颗星球的名称。",
      "en": "In the game, the name of this planet appears here."
     }
+   }
+  },
+  "archaeological_site_types:site_tombworld_weapon_cache": {
+   "From.Planet.GetName": {
+    "referent": "f24-the-tomb-world-with-the-weapon-cache"
+   }
+  },
+  "strange_worlds.1010": {
+   "From.GetName": {
+    "referent": "f23-the-hibernator-planet"
+   }
+  },
+  "strange_worlds.1035": {
+   "event_target:hibernator_planet.GetName": {
+    "referent": "f23-the-hibernator-planet"
+   }
+  },
+  "strange_worlds.1050": {
+   "event_target:junk_moon_planet.GetName": {
+    "referent": "f22-the-junk-moon-planet"
+   }
+  },
+  "strange_worlds.1060": {
+   "event_target:junk_moon_planet.GetName": {
+    "referent": "f22-the-junk-moon-planet"
+   }
+  },
+  "terra.85": {
+   "FromFromFrom.GetName": {
+    "referent": "f21-the-terraformed-planet-ruchbah-vi"
+   }
+  },
+  "terra.90": {
+   "From.GetName": {
+    "referent": "f24-the-tomb-world-with-the-weapon-cache"
+   }
+  },
+  "terra.95": {
+   "From.Planet.GetName": {
+    "referent": "f24-the-tomb-world-with-the-weapon-cache"
    }
   }
  },
