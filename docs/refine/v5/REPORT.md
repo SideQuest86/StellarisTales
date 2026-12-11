@@ -183,7 +183,7 @@ Failures found and what was done:
 
 - HANDOFF "Current status" updated for v5 (version state, 765 / 1,138 stories, tests, where everything is).
 - Release notes drafted in `docs/refine/v5/RELEASE-DRAFT.md`; `RELEASE` not edited, nothing deployed.
-- Everything committed and pushed to `main`; Archive CI result below.
+- Everything committed and pushed to `main` (last code commit `8276f9af`). **Archive CI on `main`: passing** (the workflow badge, read once at 7:55 PM PST after the push; recompile identical to the committed output, Node and Python tests, category audit, build and smoke in CI). The commit that adds this line changes only this report.
 
 ## Remaining risks
 
