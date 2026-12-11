@@ -1113,6 +1113,9 @@ function renderBody(r, ctx) {
 }
 function renderChapter(preservePosition = false) {
   const chapterChanged = readingChapterId !== chapter.id;
+  // The empire profile is a setting, not part of the story: opened, it folds away again as soon as the reader moves on (another
+  // chapter or story), so it never stands over the start of the next text.
+  if (chapterChanged) profileOpen = false;
   visitedChapters.add(chapter.id);
   if (!prewarming) seen.mark(dossier.story.id, chapter.id);
   persist();
@@ -1747,6 +1750,13 @@ document.addEventListener("click", (e) => {
     $("#search-dialog").close();
     openStory(open.dataset.open);
     return;
+  }
+  // (and when the reader goes back to the text: a press on the story outside the panel folds it, the text stays where it is)
+  if (profileOpen && e.target.closest(".chapter-document") && !e.target.closest(".profile-panel, .reader-meta, .reading-context")) {
+    profileOpen = false;
+    $("#profile-panel")?.remove();
+    document.querySelector("[data-profile-open]")?.setAttribute("aria-expanded", "false");
+    document.querySelector("[data-profile-open]")?.removeAttribute("aria-controls");
   }
   if (e.target.closest("[data-profile-open]")) {
     profileOpen = !profileOpen;
