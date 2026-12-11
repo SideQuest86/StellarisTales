@@ -549,7 +549,8 @@
       "before": "被放逐的骑士",
       "text": "本人"
      }
-    ]
+    ],
+    "referent": "c63-1-knight-1-first-created-knight"
    }
   },
   "toxoids.7010": {
@@ -560,6 +561,12 @@
      "zh": "游戏里这里会出现那位受伤的扈从。",
      "en": "In the game, the wounded squire appears here."
     }
+   },
+   "questing_knight_1.GetFirstName": {
+    "referent": "c63-1-knight-1-first-created-knight"
+   },
+   "questing_knight_1.GetName": {
+    "referent": "c63-1-knight-1-first-created-knight"
    }
   },
   "toxoids.7011": {
@@ -582,6 +589,9 @@
      "en",
      "zh"
     ]
+   },
+   "questing_knight_1.GetName": {
+    "referent": "c63-1-knight-1-first-created-knight"
    }
   },
   "toxoids.7025": {
@@ -594,7 +604,8 @@
       "before": "Knights ",
       "text": "the first"
      }
-    ]
+    ],
+    "referent": "c65-1-the-first-knight-knight-a"
    },
    "questing_knight_A.GetName": {
     "zh": "前者",
@@ -605,7 +616,8 @@
       "before": "Tales tell of the Knight ",
       "text": "first knight"
      }
-    ]
+    ],
+    "referent": "c65-1-the-first-knight-knight-a"
    },
    "questing_knight_B.GetFirstName": {
     "zh": "后者",
@@ -616,7 +628,11 @@
       "before": "] and ",
       "text": "the second"
      }
-    ]
+    ],
+    "referent": "c66-1-the-second-knight-knight-b"
+   },
+   "questing_knight_B.GetName": {
+    "referent": "c66-1-the-second-knight-knight-b"
    }
   },
   "toxoids.7030": {
@@ -629,7 +645,8 @@
       "before": "Knights ",
       "text": "the first"
      }
-    ]
+    ],
+    "referent": "c65-1-the-first-knight-knight-a"
    },
    "questing_knight_B.GetFirstName": {
     "zh": "后者",
@@ -640,7 +657,11 @@
       "before": "] and ",
       "text": "the second"
      }
-    ]
+    ],
+    "referent": "c66-1-the-second-knight-knight-b"
+   },
+   "questing_knight_B.GetName": {
+    "referent": "c66-1-the-second-knight-knight-b"
    }
   },
   "toxoids.7035": {
@@ -653,7 +674,8 @@
       "before": "Knights ",
       "text": "the first"
      }
-    ]
+    ],
+    "referent": "c65-1-the-first-knight-knight-a"
    },
    "questing_knight_B.GetFirstName": {
     "zh": "后者",
@@ -664,7 +686,11 @@
       "before": "] and ",
       "text": "the second"
      }
-    ]
+    ],
+    "referent": "c66-1-the-second-knight-knight-b"
+   },
+   "questing_knight_B.GetName": {
+    "referent": "c66-1-the-second-knight-knight-b"
    }
   },
   "toxoids.7040": {
@@ -696,7 +722,8 @@
       "before": "Knights ",
       "text": "the first"
      }
-    ]
+    ],
+    "referent": "c65-1-the-first-knight-knight-a"
    },
    "questing_knight_A.Species.GetRemnantName": {
     "zh": "遗骸",
@@ -711,7 +738,14 @@
       "before": "] and ",
       "text": "the second"
      }
-    ]
+    ],
+    "referent": "c66-1-the-second-knight-knight-b"
+   },
+   "questing_knight_A.GetName": {
+    "referent": "c65-1-the-first-knight-knight-a"
+   },
+   "questing_knight_B.GetName": {
+    "referent": "c66-1-the-second-knight-knight-b"
    }
   },
   "toxoids.7050": {
@@ -744,6 +778,9 @@
      "zh": "游戏里这里会显示骑士的类型图标。",
      "en": "In the game, the knight type's icon appears here."
     }
+   },
+   "questing_knight_X.GetName": {
+    "referent": "c63-2-knight-x-later-re-saved-as-knight-8"
    }
   },
   "toxoids.7080": {
@@ -761,7 +798,8 @@
       "before": "champion, knight ",
       "text": "the unbeaten knight"
      }
-    ]
+    ],
+    "referent": "c67-1-the-champion-knight-4"
    },
    "questing_knight_42.GetName": {
     "zh": "第一位挑战者",
@@ -795,6 +833,12 @@
       "text": "the third challenger knight"
      }
     ]
+   },
+   "questing_knight_2.GetName": {
+    "referent": "c63-3-knight-2-the-squire"
+   },
+   "questing_knight_4.GetFirstName": {
+    "referent": "c67-1-the-champion-knight-4"
    }
   },
   "toxoids.7085": {
@@ -807,7 +851,14 @@
       "before": "Knight ",
       "text": "the champion knight"
      }
-    ]
+    ],
+    "referent": "c67-1-the-champion-knight-4"
+   },
+   "questing_knight_2.GetName": {
+    "referent": "c63-3-knight-2-the-squire"
+   },
+   "questing_knight_4.GetFirstName": {
+    "referent": "c67-1-the-champion-knight-4"
    }
   },
   "toxoids.7090": {
@@ -820,7 +871,11 @@
       "before": "Knight ",
       "text": "the champion knight"
      }
-    ]
+    ],
+    "referent": "c67-1-the-champion-knight-4"
+   },
+   "questing_knight_4.GetFirstName": {
+    "referent": "c67-1-the-champion-knight-4"
    }
   },
   "toxoids.7095": {
@@ -845,7 +900,8 @@
       "before": "Knight ",
       "text": "the champion knight"
      }
-    ]
+    ],
+    "referent": "c67-1-the-champion-knight-4"
    }
   },
   "toxoids.7120": {
@@ -859,6 +915,9 @@
       "text": "本人"
      }
     ]
+   },
+   "questing_knight_10.GetName": {
+    "referent": "c63-4-knight-10"
    }
   },
   "toxoids.7130": {
@@ -884,6 +943,9 @@
       "text": "本人"
      }
     ]
+   },
+   "questing_knight_10.GetFirstName": {
+    "referent": "c63-4-knight-10"
    }
   },
   "toxoids.7160": {
@@ -909,6 +971,12 @@
       "text": "they"
      }
     ]
+   },
+   "questing_knight_6.GetFirstName": {
+    "referent": "c63-5-knight-6"
+   },
+   "questing_knight_6.GetName": {
+    "referent": "c63-5-knight-6"
    }
   },
   "toxoids.7195": {
@@ -921,13 +989,23 @@
       "after": "这位默默无闻",
       "text": "他"
      }
-    ]
+    ],
+    "referent": "c63-6-knight-15"
+   },
+   "questing_knight_15.GetFirstName": {
+    "referent": "c63-6-knight-15"
    }
   },
   "toxoids.7200": {
    "questing_knight_15.GetHerselfHimself": {
     "zh": "其",
     "en": "themselves"
+   },
+   "questing_knight_15.GetFirstName": {
+    "referent": "c63-6-knight-15"
+   },
+   "questing_knight_15.GetName": {
+    "referent": "c63-6-knight-15"
    }
   },
   "toxoids.7220": {
@@ -942,6 +1020,9 @@
      "zh": "游戏里这里会显示骑士的类型图标。",
      "en": "In the game, the knight type's icon appears here."
     }
+   },
+   "questing_knight_15.GetName": {
+    "referent": "c63-6-knight-15"
    }
   },
   "toxoids.7225": {
@@ -952,6 +1033,9 @@
      "zh": "游戏里这里会出现你的帝国的名称。",
      "en": "In the game, your empire's name appears here."
     }
+   },
+   "questing_knight_15.GetName": {
+    "referent": "c63-6-knight-15"
    }
   },
   "toxoids.7260": {
@@ -961,7 +1045,8 @@
     "note": {
      "zh": "游戏里这里会出现这位骑士的称呼。",
      "en": "In the game, this knight's form of address appears here."
-    }
+    },
+    "referent": "c63-2-knight-x-later-re-saved-as-knight-8"
    },
    "questing_knight_8.GetSXX": {
     "zh": "",
@@ -988,6 +1073,12 @@
      "zh": "游戏里这里会出现另一位骑士。",
      "en": "In the game, another knight appears here."
     }
+   },
+   "questing_knight_8.GetFirstName": {
+    "referent": "c63-2-knight-x-later-re-saved-as-knight-8"
+   },
+   "questing_knight_8.GetName": {
+    "referent": "c63-2-knight-x-later-re-saved-as-knight-8"
    }
   },
   "toxoids.7300": {
@@ -1005,7 +1096,8 @@
     "note": {
      "zh": "游戏里这里会出现这位骑士的名字。",
      "en": "In the game, the knight's name appears here."
-    }
+    },
+    "referent": "c64-1-the-returned-knight-knight-8-same-person"
    },
    "questing_knight_8.GetName": {
     "zh": "归来的骑士",
@@ -1013,7 +1105,8 @@
     "note": {
      "zh": "游戏里这里会出现这位骑士的名字。",
      "en": "In the game, the knight's name appears here."
-    }
+    },
+    "referent": "c64-1-the-returned-knight-knight-8-same-person"
    }
   },
   "toxoids.7315": {
@@ -1068,6 +1161,124 @@
      "zh": "游戏里这里会显示骑士的类型图标。",
      "en": "In the game, the knight type's icon appears here."
     }
+   }
+  },
+  "toxoids.7007": {
+   "questing_knight_1.GetName": {
+    "referent": "c63-1-knight-1-first-created-knight"
+   }
+  },
+  "toxoids.7008": {
+   "questing_knight_1.GetName": {
+    "referent": "c63-1-knight-1-first-created-knight"
+   }
+  },
+  "toxoids.7009": {
+   "questing_knight_1.GetName": {
+    "referent": "c63-1-knight-1-first-created-knight"
+   }
+  },
+  "toxoids.7055": {
+   "questing_knight_X.GetName": {
+    "referent": "c63-2-knight-x-later-re-saved-as-knight-8"
+   }
+  },
+  "toxoids.7065": {
+   "questing_knight_X.GetName": {
+    "referent": "c63-2-knight-x-later-re-saved-as-knight-8"
+   }
+  },
+  "toxoids.7255": {
+   "questing_knight_8.GetFirstName": {
+    "referent": "c63-2-knight-x-later-re-saved-as-knight-8"
+   },
+   "questing_knight_8.GetName": {
+    "referent": "c63-2-knight-x-later-re-saved-as-knight-8"
+   }
+  },
+  "toxoids.7110": {
+   "questing_knight_10.GetFirstName": {
+    "referent": "c63-4-knight-10"
+   },
+   "questing_knight_10.GetName": {
+    "referent": "c63-4-knight-10"
+   }
+  },
+  "toxoids.7115": {
+   "questing_knight_10.GetName": {
+    "referent": "c63-4-knight-10"
+   }
+  },
+  "toxoids.7145": {
+   "questing_knight_6.GetFirstName": {
+    "referent": "c63-5-knight-6"
+   },
+   "questing_knight_6.GetName": {
+    "referent": "c63-5-knight-6"
+   }
+  },
+  "toxoids.7165": {
+   "questing_knight_6.GetFirstName": {
+    "referent": "c63-5-knight-6"
+   },
+   "questing_knight_6.GetName": {
+    "referent": "c63-5-knight-6"
+   }
+  },
+  "toxoids.7150": {
+   "questing_knight_6.GetName": {
+    "referent": "c63-5-knight-6"
+   }
+  },
+  "toxoids.7155": {
+   "questing_knight_6.GetName": {
+    "referent": "c63-5-knight-6"
+   }
+  },
+  "toxoids.7156": {
+   "questing_knight_6.GetName": {
+    "referent": "c63-5-knight-6"
+   }
+  },
+  "toxoids.7157": {
+   "questing_knight_6.GetName": {
+    "referent": "c63-5-knight-6"
+   }
+  },
+  "toxoids.7158": {
+   "questing_knight_6.GetName": {
+    "referent": "c63-5-knight-6"
+   }
+  },
+  "toxoids.7159": {
+   "questing_knight_6.GetName": {
+    "referent": "c63-5-knight-6"
+   }
+  },
+  "toxoids.7164": {
+   "questing_knight_6.GetName": {
+    "referent": "c63-5-knight-6"
+   }
+  },
+  "toxoids.7205": {
+   "questing_knight_15.GetFirstName": {
+    "referent": "c63-6-knight-15"
+   }
+  },
+  "toxoids.7215": {
+   "questing_knight_15.GetFirstName": {
+    "referent": "c63-6-knight-15"
+   },
+   "questing_knight_15.GetName": {
+    "referent": "c63-6-knight-15"
+   }
+  },
+  "toxoids.7210": {
+   "questing_knight_15.GetFirstName": {
+    "referent": "c63-6-knight-15"
+   },
+   "questing_knight_15.GetName": {
+    "referent": "c63-6-knight-15"
    }
   }
  }

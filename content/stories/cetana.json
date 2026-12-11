@@ -3689,7 +3689,11 @@
     "note": {
      "zh": "游戏里这里会出现信标所在星球的名称。",
      "en": "In the game, the name of the beacon's planet appears here."
-    }
+    },
+    "referent": "c13-6-the-apostate-site-planet-paragon-investi"
+   },
+   "fromfrom.GetName": {
+    "referent": "c13-6-the-apostate-site-planet-paragon-investi"
    }
   },
   "special_projects:THE_SYNTH_QUEENS_INVESTIGATION_PARAGON": {
@@ -3710,6 +3714,31 @@
      "zh": "游戏里这里会出现该恒星系的名称。",
      "en": "In the game, the name of that system appears here."
     }
+   }
+  },
+  "crisis.20100": {
+   "fromfrom.GetName": {
+    "referent": "c13-1-synth-queen-history-site-1-planet"
+   }
+  },
+  "crisis.20200": {
+   "fromfrom.GetName": {
+    "referent": "c13-2-history-site-2-planet"
+   }
+  },
+  "crisis.20300": {
+   "fromfrom.GetName": {
+    "referent": "c13-3-history-site-3-planet"
+   }
+  },
+  "crisis.20500": {
+   "fromfrom.GetName": {
+    "referent": "c13-4-history-site-4-planet"
+   }
+  },
+  "crisis.20600": {
+   "fromfrom.GetName": {
+    "referent": "c13-5-the-fake-other-investigation-site-planet"
    }
   }
  }

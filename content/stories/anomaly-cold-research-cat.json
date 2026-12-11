@@ -142,7 +142,8 @@
     "note": {
      "zh": "游戏里这里会出现这颗星球的名称。",
      "en": "In the game, this planet's name appears here."
-    }
+    },
+    "referent": "c2-1-the-cold-anomaly-planet"
    }
   },
   "anomaly.4077": {
@@ -152,7 +153,8 @@
     "note": {
      "zh": "游戏里这里会出现这颗星球的名称。",
      "en": "In the game, this planet's name appears here."
-    }
+    },
+    "referent": "c2-1-the-cold-anomaly-planet"
    }
   },
   "anomaly.4120": {
@@ -163,6 +165,29 @@
      "zh": "游戏里这里会出现这颗星球的名称。",
      "en": "In the game, this planet's name appears here."
     }
+   }
+  },
+  "anomaly.4055": {
+   "From.From.GetName": {
+    "referent": "c2-1-the-cold-anomaly-planet"
+   },
+   "From.GetName": {
+    "referent": "c2-1-the-cold-anomaly-planet"
+   }
+  },
+  "anomaly.4141": {
+   "From.From.From.GetName": {
+    "referent": "c2-1-the-cold-anomaly-planet"
+   }
+  },
+  "anomaly_failure.4136": {
+   "From.From.From.GetName": {
+    "referent": "c2-1-the-cold-anomaly-planet"
+   }
+  },
+  "anomaly.4140": {
+   "From.GetName": {
+    "referent": "c2-1-the-cold-anomaly-planet"
    }
   }
  }

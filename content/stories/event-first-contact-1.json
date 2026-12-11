@@ -635,6 +635,9 @@
      "zh": "游戏里这里会出现我们这个物种的复数名称。",
      "en": "In the game, the plural name of your species appears here."
     }
+   },
+   "This.System.GetName": {
+    "referent": "c32-1-the-system-where-first-contact-happened"
    }
   },
   "first_contact.102": {
@@ -675,6 +678,12 @@
      "zh": "游戏里这里会出现那颗有人居住的星球。",
      "en": "In the game, the inhabited planet appears here."
     }
+   },
+   "known_planet.System.GetName": {
+    "referent": "c32-2-a-known-system-of-the-contact-empire-pla"
+   },
+   "known_system.GetName": {
+    "referent": "c32-2-a-known-system-of-the-contact-empire-pla"
    }
   },
   "first_contact.20": {
@@ -709,6 +718,16 @@
      "zh": "游戏里这里会出现我们这个物种的复数名称。",
      "en": "In the game, the plural name of your species appears here."
     }
+   }
+  },
+  "first_contact.1": {
+   "This.System.GetName": {
+    "referent": "c32-1-the-system-where-first-contact-happened"
+   }
+  },
+  "first_contact.5": {
+   "This.System.GetName": {
+    "referent": "c32-1-the-system-where-first-contact-happened"
    }
   }
  }

@@ -73,10 +73,18 @@ Documented in `docs/refine/README.md`, "Sample names (v5)". In short:
   Sample names** (default the United Nations of Earth); its last option, "No sample names", brings back the phrases.
 - Underlined like before, with the note "示例名称。游戏里这里是这位科学家的名字，由你的这局游戏决定。 / An example name. In the
   game this is the name of the scientist, decided by your game." Search and share cards never see them.
-- Tests: `tests/sample-names.test.mjs` (10 tests). Spot check of 21 stories on all eight shelves in both languages:
+- Tests: `tests/sample-names.test.mjs`. Spot check of 21 stories on all eight shelves in both languages:
   `verification/v5/samples-spotcheck.txt`; four problems found there and fixed (a machine unit given a human name, "our
   ruler" reached from another scope, one knight with two names, notes without their article) plus one found in the browser
   (names depended on the reading order; now assigned for the whole story at once).
+- **One referent, one name** (found in the user's review, 2026-12-11: Gray's planet read "Homam IV" in the anomaly and "Naos
+  V" in Gray's call, being [From.GetName] there and [gray_homeworld.GetName] here). A story's reviewed phrase now names the
+  referent whatever key reaches it, within each opening's routes (a merged story's second anomaly names its own planet; the
+  route's opening decides a chapter two openings share); two keys with one phrase in one chapter stay two. 87 phrases still
+  naming two or more things in one opening were checked against the game scripts by Sonnet agents: 72 settled and written
+  as `referent` labels in placeholderDocs (366 placeholders, 59 stories; record `content/chronology/review/v5-referents.json`,
+  spot-checked: the vault planet, the dead god's moon and natives, the atomic clock planet), 15 left as they were where the
+  scripts do not settle it. Tests: 12 in `tests/sample-names.test.mjs`.
 
 ## 4. Reading
 

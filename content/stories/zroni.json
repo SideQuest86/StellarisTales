@@ -222,5 +222,45 @@
     "en": "In the game, your ruler's title appears here."
    }
   }
+ },
+ "placeholderDocs": {
+  "ancrel.1": {
+   "From.Planet.GetName": {
+    "referent": "c86-1-first-zroni-planet-intro-site-digsite-1-"
+   }
+  },
+  "ancrel.4": {
+   "From.Planet.GetName": {
+    "referent": "c86-1-first-zroni-planet-intro-site-digsite-1-"
+   }
+  },
+  "ancrel.5": {
+   "From.Planet.GetName": {
+    "referent": "c86-2-second-zroni-digsite-planet"
+   }
+  },
+  "archaeological_site_types:zroni_digsite_3": {
+   "From.Planet.GetName": {
+    "referent": "c86-3-third-zroni-digsite-planet-temple"
+   }
+  },
+  "ancrel.9": {
+   "From.Planet.GetName": {
+    "referent": "c86-4-fourth-zroni-digsite-planet"
+   }
+  },
+  "ancrel.11": {
+   "From.Planet.GetName": {
+    "referent": "c86-5-fifth-zroni-digsite-planet-core-world"
+   }
+  },
+  "archaeological_site_types:zroni_digsite_5": {
+   "From.GetName": {
+    "referent": "c86-5-fifth-zroni-digsite-planet-core-world"
+   },
+   "From.Planet.GetName": {
+    "referent": "c86-5-fifth-zroni-digsite-planet-core-world"
+   }
+  }
  }
 }

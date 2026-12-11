@@ -150,6 +150,9 @@
      "zh": "游戏里这里会出现新附庸的名称。",
      "en": "In the game, the new subject's name appears here."
     }
+   },
+   "From.GetName": {
+    "referent": "c60-1-the-doomed-origin-homeworld-capital"
    }
   },
   "origin.65": {
@@ -159,7 +162,8 @@
     "note": {
      "zh": "游戏里这里会出现这颗星球的名称。",
      "en": "In the game, this planet's name appears here."
-    }
+    },
+    "referent": "c60-1-the-doomed-origin-homeworld-capital"
    }
   },
   "origin.70": {
@@ -169,7 +173,8 @@
     "note": {
      "zh": "游戏里这里会出现这颗星球的名称。",
      "en": "In the game, this planet's name appears here."
-    }
+    },
+    "referent": "c60-1-the-doomed-origin-homeworld-capital"
    }
   },
   "origin.75": {
@@ -179,7 +184,8 @@
     "note": {
      "zh": "游戏里这里会出现这颗星球的名称。",
      "en": "In the game, this planet's name appears here."
-    }
+    },
+    "referent": "c60-1-the-doomed-origin-homeworld-capital"
    }
   },
   "origin.76": {
@@ -189,7 +195,8 @@
     "note": {
      "zh": "游戏里这里会出现这颗星球的名称。",
      "en": "In the game, this planet's name appears here."
-    }
+    },
+    "referent": "c60-1-the-doomed-origin-homeworld-capital"
    }
   },
   "origin.80": {
@@ -199,7 +206,8 @@
     "note": {
      "zh": "游戏里这里会出现这颗星球的名称。",
      "en": "In the game, this planet's name appears here."
-    }
+    },
+    "referent": "c60-1-the-doomed-origin-homeworld-capital"
    },
    "doomsday_owner.GetSpeciesNamePlural": {
     "zh": "该物种",
@@ -213,7 +221,8 @@
     "note": {
      "zh": "游戏里这里会出现这颗星球的名称。",
      "en": "In the game, this planet's name appears here."
-    }
+    },
+    "referent": "c60-2-the-newly-colonized-first-planet-after-t"
    },
    "Root.OWner.GetSpeciesName": {
     "zh": "该物种",
@@ -230,6 +239,37 @@
    "Root.Owner.GetSpeciesNamePlural": {
     "zh": "该物种",
     "en": "members of our species"
+   }
+  },
+  "origin-intro:origin_doomsday": {
+   "Root.Capital.GetName": {
+    "referent": "c60-1-the-doomed-origin-homeworld-capital"
+   }
+  },
+  "origin.61": {
+   "Root.GetName": {
+    "referent": "c60-1-the-doomed-origin-homeworld-capital"
+   }
+  },
+  "origin.81": {
+   "From.GetName": {
+    "referent": "c60-1-the-doomed-origin-homeworld-capital"
+   }
+  },
+  "origin.91": {
+   "From.GetName": {
+    "referent": "c60-1-the-doomed-origin-homeworld-capital"
+   },
+   "from.GetName": {
+    "referent": "c60-1-the-doomed-origin-homeworld-capital"
+   }
+  },
+  "origin.90": {
+   "From.GetName": {
+    "referent": "c60-1-the-doomed-origin-homeworld-capital"
+   },
+   "from.GetName": {
+    "referent": "c60-1-the-doomed-origin-homeworld-capital"
    }
   }
  }

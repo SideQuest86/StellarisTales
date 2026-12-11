@@ -97,7 +97,8 @@
     "note": {
      "zh": "游戏里这里会出现这位科学家的名字。",
      "en": "In the game, the scientist's name appears here."
-    }
+    },
+    "referent": "c6-1-the-scientist-touched-by-the-orb-later-t"
    },
    "intemporal_leader.GetName": {
     "zh": "科学家",
@@ -112,7 +113,8 @@
       "before": "Owner.GetScientist] ",
       "text": "field scientist"
      }
-    ]
+    ],
+    "referent": "c6-1-the-scientist-touched-by-the-orb-later-t"
    },
    "intemporal_leader.GetSXX": {
     "zh": "",
@@ -156,6 +158,9 @@
      "zh": "游戏里这里会出现动词形式。",
      "en": "In the game, the matching verb form appears here."
     }
+   },
+   "intemporal_explorer.GetName": {
+    "referent": "c6-1-the-scientist-touched-by-the-orb-later-t"
    }
   }
  }

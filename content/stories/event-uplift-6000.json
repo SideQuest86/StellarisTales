@@ -102,7 +102,11 @@
     "note": {
      "zh": "游戏里这里会出现这颗星球的名称。",
      "en": "In the game, the name of this planet appears here."
-    }
+    },
+    "referent": "c57-1-the-pre-sapient-planet-being-uplifted"
+   },
+   "From.GetName": {
+    "referent": "c57-1-the-pre-sapient-planet-being-uplifted"
    }
   },
   "uplift.6010": {
@@ -116,7 +120,8 @@
     "note": {
      "zh": "游戏里这里会出现这颗星球的名称。",
      "en": "In the game, this planet's name appears here."
-    }
+    },
+    "referent": "c57-1-the-pre-sapient-planet-being-uplifted"
    },
    "Root.Owner.GetName": {
     "zh": "帝国",
@@ -150,7 +155,8 @@
     "note": {
      "zh": "游戏里这里会出现这颗星球的名称。",
      "en": "In the game, this planet's name appears here."
-    }
+    },
+    "referent": "c57-1-the-pre-sapient-planet-being-uplifted"
    }
   },
   "uplift.7210": {
@@ -164,7 +170,8 @@
     "note": {
      "zh": "游戏里这里会出现这颗星球的名称。",
      "en": "In the game, this planet's name appears here."
-    }
+    },
+    "referent": "c57-1-the-pre-sapient-planet-being-uplifted"
    },
    "Root.Owner.GetSpeciesName": {
     "zh": "",
@@ -183,6 +190,11 @@
    "Root.Owner.GetName": {
     "zh": "帝国",
     "en": "our empire"
+   }
+  },
+  "uplift.7000": {
+   "From.GetName": {
+    "referent": "c57-1-the-pre-sapient-planet-being-uplifted"
    }
   }
  }

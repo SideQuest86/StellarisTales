@@ -261,12 +261,18 @@
      "zh": "游戏里这里会出现我们政府的名称。",
      "en": "In the game, the name of our government appears here."
     }
+   },
+   "Target.GetName": {
+    "referent": "c55-1-the-revolting-planet-the-situation-s-tar"
    }
   },
   "unrest.101": {
    "Root.Owner.GetName": {
     "zh": "我们的帝国",
     "en": "our empire"
+   },
+   "Root.Target.GetName": {
+    "referent": "c55-1-the-revolting-planet-the-situation-s-tar"
    }
   },
   "unrest.130": {
@@ -300,7 +306,11 @@
     "note": {
      "zh": "游戏里这里会出现那颗星球的名称。",
      "en": "In the game, the name of that planet appears here."
-    }
+    },
+    "referent": "c55-1-the-revolting-planet-the-situation-s-tar"
+   },
+   "Target.GetName": {
+    "referent": "c55-1-the-revolting-planet-the-situation-s-tar"
    }
   },
   "unrest.4055": {
@@ -339,7 +349,8 @@
     "note": {
      "zh": "游戏里这里会出现那个帝国的名称。",
      "en": "In the game, the name of the other empire appears here."
-    }
+    },
+    "referent": "c56-1-the-foreign-empire-backing-the-revolt"
    },
    "target.GetName": {
     "zh": "那颗星球",
@@ -347,7 +358,11 @@
     "note": {
      "zh": "游戏里这里会出现那颗星球的名称。",
      "en": "In the game, the name of that planet appears here."
-    }
+    },
+    "referent": "c55-1-the-revolting-planet-the-situation-s-tar"
+   },
+   "From.GetName": {
+    "referent": "c56-1-the-foreign-empire-backing-the-revolt"
    }
   },
   "unrest.4200": {
@@ -361,7 +376,17 @@
     "note": {
      "zh": "游戏里这里会出现那颗星球的名称。",
      "en": "In the game, the name of that planet appears here."
-    }
+    },
+    "referent": "c55-1-the-revolting-planet-the-situation-s-tar"
+   },
+   "Root.Target.GetName": {
+    "referent": "c55-1-the-revolting-planet-the-situation-s-tar"
+   },
+   "Target.GetName": {
+    "referent": "c55-1-the-revolting-planet-the-situation-s-tar"
+   },
+   "new_owner_empire.GetName": {
+    "referent": "c56-1-the-foreign-empire-backing-the-revolt"
    }
   },
   "unrest.4220": {
@@ -375,6 +400,9 @@
     "omit": [
      "en"
     ]
+   },
+   "rebel_planet.GetName": {
+    "referent": "c55-1-the-revolting-planet-the-situation-s-tar"
    }
   },
   "unrest.4300": {
@@ -384,7 +412,8 @@
     "note": {
      "zh": "游戏里这里会出现那颗星球的名称。",
      "en": "In the game, the name of that planet appears here."
-    }
+    },
+    "referent": "c55-1-the-revolting-planet-the-situation-s-tar"
    }
   },
   "unrest.55": {
@@ -399,6 +428,26 @@
    "Root.Owner.GetName": {
     "zh": "我们的帝国",
     "en": "our empire"
+   }
+  },
+  "unrest.105": {
+   "Root.Target.GetName": {
+    "referent": "c55-1-the-revolting-planet-the-situation-s-tar"
+   }
+  },
+  "unrest.110": {
+   "Root.Target.GetName": {
+    "referent": "c55-1-the-revolting-planet-the-situation-s-tar"
+   }
+  },
+  "unrest.157": {
+   "target.GetName": {
+    "referent": "c55-1-the-revolting-planet-the-situation-s-tar"
+   }
+  },
+  "unrest.159": {
+   "target.GetName": {
+    "referent": "c55-1-the-revolting-planet-the-situation-s-tar"
    }
   }
  }

@@ -558,6 +558,18 @@
    "raider_khanate.GetSpeciesNamePlural": {
     "zh": "我的族人",
     "en": "my people"
+   },
+   "From.GetSpeciesName": {
+    "referent": "c58-1-the-great-khan-s-marauder-species"
+   },
+   "Root.GetSpeciesName": {
+    "referent": "c58-2-the-player-s-own-species-addressed-by-th"
+   },
+   "From.GetSpeciesNamePlural": {
+    "referent": "c59-1-the-great-khan-s-marauder-species-plural"
+   },
+   "Root.GetSpeciesNamePlural": {
+    "referent": "c59-2-the-player-s-own-species-plural"
    }
   },
   "marauder.552": {
@@ -595,6 +607,9 @@
      "zh": "游戏里这里会出现这个可汗国的名称。",
      "en": "In the game, the khanate's name appears here."
     }
+   },
+   "raider_khanate.GetSpeciesNamePlural": {
+    "referent": "c59-1-the-great-khan-s-marauder-species-plural"
    }
   },
   "marauder.508": {
@@ -650,6 +665,65 @@
      "zh": "游戏里这里会出现击败大可汗的帝国名称。",
      "en": "In the game, the name of the empire that defeated the Khan appears here."
     }
+   }
+  },
+  "marauder.501": {
+   "raider_khanate.GetSpeciesName": {
+    "referent": "c58-1-the-great-khan-s-marauder-species"
+   },
+   "raider_khanate.GetSpeciesNamePlural": {
+    "referent": "c59-1-the-great-khan-s-marauder-species-plural"
+   }
+  },
+  "marauder.504": {
+   "From.GetSpeciesName": {
+    "referent": "c58-1-the-great-khan-s-marauder-species"
+   }
+  },
+  "marauder.620": {
+   "From.GetSpeciesName": {
+    "referent": "c58-1-the-great-khan-s-marauder-species"
+   },
+   "From.GetSpeciesNamePlural": {
+    "referent": "c59-1-the-great-khan-s-marauder-species-plural"
+   }
+  },
+  "marauder.640": {
+   "From.GetSpeciesName": {
+    "referent": "c58-1-the-great-khan-s-marauder-species"
+   }
+  },
+  "marauder.665": {
+   "From.GetSpeciesName": {
+    "referent": "c58-1-the-great-khan-s-marauder-species"
+   }
+  },
+  "marauder.551": {
+   "Root.GetSpeciesName": {
+    "referent": "c58-2-the-player-s-own-species-addressed-by-th"
+   },
+   "Root.GetSpeciesNamePlural": {
+    "referent": "c59-2-the-player-s-own-species-plural"
+   }
+  },
+  "marauder.660": {
+   "From.GetSpeciesNamePlural": {
+    "referent": "c59-1-the-great-khan-s-marauder-species-plural"
+   }
+  },
+  "marauder.630": {
+   "From.GetSpeciesNamePlural": {
+    "referent": "c59-1-the-great-khan-s-marauder-species-plural"
+   }
+  },
+  "marauder.553": {
+   "Root.GetSpeciesNamePlural": {
+    "referent": "c59-2-the-player-s-own-species-plural"
+   }
+  },
+  "marauder.554": {
+   "Root.GetSpeciesNamePlural": {
+    "referent": "c59-2-the-player-s-own-species-plural"
    }
   }
  },

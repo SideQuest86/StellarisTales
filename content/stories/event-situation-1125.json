@@ -200,11 +200,15 @@
   "situation.1125": {
    "Target.capital_scope.Solar_System.GetName": {
     "zh": "该星系",
-    "en": "star"
+    "en": "star",
+    "referent": "c53-1-the-target-empire-s-capital-star-named-a"
    },
    "Target.capital_star.GetName": {
     "zh": "这颗",
     "en": "home"
+   },
+   "Target.GetName": {
+    "referent": "c53-2-the-target-empire-itself-target-is-the-c"
    }
   },
   "situation.1130": {
@@ -228,17 +232,20 @@
   "situation.1170": {
    "Target.GetName": {
     "zh": "这颗恒星",
-    "en": "Star"
+    "en": "Star",
+    "referent": "c53-1-the-target-empire-s-capital-star-named-a"
    },
    "target.GetName": {
     "zh": "恒星",
-    "en": "Star"
+    "en": "Star",
+    "referent": "c53-1-the-target-empire-s-capital-star-named-a"
    }
   },
   "situations:situation_stellarite_infested_star": {
    "Target.GetName": {
     "zh": "恒星",
-    "en": "Star"
+    "en": "Star",
+    "referent": "c53-1-the-target-empire-s-capital-star-named-a"
    }
   }
  }

@@ -68,6 +68,12 @@ Signal now reads as a name, such as 伯爵·埃利奥特 / Earl Elliott).
   fill, the setting, search); `scripts/probe/sample-names.mjs story:chapter …` prints the names and notes of chapters in both
   languages (`SAMPLES=off` for the phrases). Spot check of 21 stories on every shelf: `verification/v5/samples-spotcheck.txt`.
 
+
+One referent, one name: a story's reviewed phrase ("this planet") names one planet whatever key the game reaches it by, within
+each opening's routes (story.tree, n0's children); two keys with one phrase in one chapter are two. Where the phrase is not
+enough, a placeholderDocs entry links keys by hand: `"placeholderDocs": {"graygoo.405": {"gray_homeworld.GetName":
+{"referent": "the anomaly planet"}}}`; every entry of the story with that label is one referent (a referent-only entry keeps
+the story's wording). `scripts/refine/apply_referents.py` writes them from a reviewed answers file.
 ## Evidence
 
 Unit tests (`node --test tests/*.test.mjs`, Python unittest), browser checks `scripts/verify-refine-reader.mjs`

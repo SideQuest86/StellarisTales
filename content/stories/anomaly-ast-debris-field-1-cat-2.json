@@ -204,7 +204,8 @@
     "note": {
      "zh": "游戏里这里会出现这颗星球的名称。",
      "en": "In the game, this planet's name appears here."
-    }
+    },
+    "referent": "c1-1-the-atomic-clock-anomaly-planet"
    },
    "atomic_clock_planet.GetName": {
     "zh": "那颗行星",
@@ -230,7 +231,8 @@
     "note": {
      "zh": "游戏里这里会出现这颗星球的名称。",
      "en": "In the game, this planet's name appears here."
-    }
+    },
+    "referent": "c1-1-the-atomic-clock-anomaly-planet"
    }
   },
   "distar.320": {
@@ -248,7 +250,8 @@
     "note": {
      "zh": "游戏里这里会出现这颗星球的名称。",
      "en": "In the game, this planet's name appears here."
-    }
+    },
+    "referent": "c1-1-the-atomic-clock-anomaly-planet"
    }
   },
   "distar.330": {
@@ -266,7 +269,11 @@
     "note": {
      "zh": "游戏里这里会出现这颗星球的名称。",
      "en": "In the game, this planet's name appears here."
-    }
+    },
+    "referent": "c1-1-the-atomic-clock-anomaly-planet"
+   },
+   "nuked_primitive_planet.GetName": {
+    "referent": "c1-2-the-nuked-primitive-planet-another-plane"
    }
   },
   "distar.335": {
@@ -284,7 +291,11 @@
     "note": {
      "zh": "游戏里这里会出现这颗星球的名称。",
      "en": "In the game, this planet's name appears here."
-    }
+    },
+    "referent": "c1-1-the-atomic-clock-anomaly-planet"
+   },
+   "nuked_planet.GetName": {
+    "referent": "c1-3-the-nuked-habitable-planet-another-plane"
    }
   },
   "anomalies:atomic_clock_cat": {
@@ -294,7 +305,8 @@
     "note": {
      "zh": "游戏里这里会出现这颗星球的名称。",
      "en": "In the game, this planet's name appears here."
-    }
+    },
+    "referent": "c1-1-the-atomic-clock-anomaly-planet"
    }
   },
   "distar.312": {
@@ -315,6 +327,11 @@
      "zh": "游戏里这里会出现那颗行星的名称。",
      "en": "In the game, the name of that other planet appears here."
     }
+   }
+  },
+  "distar.1045": {
+   "From.GetName": {
+    "referent": "c1-1-the-atomic-clock-anomaly-planet"
    }
   }
  },

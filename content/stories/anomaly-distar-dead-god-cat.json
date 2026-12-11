@@ -67,5 +67,25 @@
     "en": "In the game, the name of this native population appears here."
    }
   }
+ },
+ "placeholderDocs": {
+  "anomalies:DISTAR_DEAD_GOD_CAT": {
+   "From.GetName": {
+    "referent": "c4-1-the-dead-god-s-moon-anomaly-body"
+   }
+  },
+  "distar.80": {
+   "From.GetName": {
+    "referent": "c4-1-the-dead-god-s-moon-anomaly-body"
+   },
+   "primitive_planet.GetName": {
+    "referent": "c4-2-the-primitive-natives-homeworld-the-moon"
+   }
+  },
+  "distar.82": {
+   "dead_god_planet.GetName": {
+    "referent": "c4-2-the-primitive-natives-homeworld-the-moon"
+   }
+  }
  }
 }

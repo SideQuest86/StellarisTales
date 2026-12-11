@@ -133,7 +133,31 @@
     "note": {
      "zh": "游戏里这里会出现这颗星球的名称。",
      "en": "In the game, this planet's name appears here."
-    }
+    },
+    "referent": "c5-1-the-toxic-warform-anomaly-planet"
+   }
+  },
+  "anomalies:DISTAR_WARFORM_CAT": {
+   "From.GetName": {
+    "referent": "c5-1-the-toxic-warform-anomaly-planet"
+   }
+  },
+  "distar.155": {
+   "From.GetName": {
+    "referent": "c5-1-the-toxic-warform-anomaly-planet"
+   }
+  },
+  "special_projects:RECOVER_WARFORM_PROJECT": {
+   "From.GetName": {
+    "referent": "c5-1-the-toxic-warform-anomaly-planet"
+   }
+  },
+  "distar.156": {
+   "From.From.GetName": {
+    "referent": "c5-1-the-toxic-warform-anomaly-planet"
+   },
+   "From.GetName": {
+    "referent": "c5-1-the-toxic-warform-anomaly-planet"
    }
   }
  }

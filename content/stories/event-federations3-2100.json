@@ -40,5 +40,40 @@
     "en": "In the game, the name of this coordinator appears here."
    }
   }
+ },
+ "placeholderDocs": {
+  "federations3.2103": {
+   "event_target:leylines_world.GetName": {
+    "referent": "c31-1-the-leylines-world-dig-site-planet"
+   }
+  },
+  "archaeological_site_types:leylines_digsite": {
+   "From.Planet.GetName": {
+    "referent": "c31-1-the-leylines-world-dig-site-planet"
+   }
+  },
+  "federations3.2120": {
+   "From.Planet.GetName": {
+    "referent": "c31-1-the-leylines-world-dig-site-planet"
+   },
+   "from.Planet.GetName": {
+    "referent": "c31-1-the-leylines-world-dig-site-planet"
+   }
+  },
+  "federations3.2135": {
+   "root.Capital.GetName": {
+    "referent": "c31-2-the-receiving-member-s-own-capital"
+   }
+  },
+  "federations3.2136": {
+   "root.Capital.GetName": {
+    "referent": "c31-2-the-receiving-member-s-own-capital"
+   }
+  },
+  "federations3.2137": {
+   "root.Capital.GetName": {
+    "referent": "c31-2-the-receiving-member-s-own-capital"
+   }
+  }
  }
 }
