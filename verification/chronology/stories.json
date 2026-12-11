@@ -2,13 +2,13 @@
   "category": "stories",
   "model": 4,
   "scope": "Tree structure and review status only; narrative acceptance is manual (content/chronology/REVIEW.md)",
-  "stories": 493,
-  "docs": 2077,
-  "nodes": 3308,
-  "refs": 1231,
-  "crossLinks": 177,
+  "stories": 204,
+  "docs": 1927,
+  "nodes": 3219,
+  "refs": 1292,
+  "crossLinks": 142,
   "review": {
-    "reviewed": 493
+    "reviewed": 204
   },
   "failures": [],
   "items": [
@@ -19,6 +19,24 @@
       "docs": 111,
       "refs": 846,
       "crossLinks": 4,
+      "review": "reviewed"
+    },
+    {
+      "id": "event-utopia-2500",
+      "title": "血肉苦弱",
+      "kind": "family",
+      "docs": 81,
+      "refs": 56,
+      "crossLinks": 1,
+      "review": "reviewed"
+    },
+    {
+      "id": "event-shroud-3000",
+      "title": "灵潜失手",
+      "kind": "family",
+      "docs": 73,
+      "refs": 4,
+      "crossLinks": 0,
       "review": "reviewed"
     },
     {
@@ -34,9 +52,36 @@
       "id": "event-paragon-3100",
       "title": "艾克萨凯德斯",
       "kind": "family",
-      "docs": 35,
+      "docs": 44,
       "refs": 4,
       "crossLinks": 0,
+      "review": "reviewed"
+    },
+    {
+      "id": "event-utopia-2550",
+      "title": "合成嬗变",
+      "kind": "family",
+      "docs": 40,
+      "refs": 19,
+      "crossLinks": 2,
+      "review": "reviewed"
+    },
+    {
+      "id": "event-operation-5045",
+      "title": "行动失手",
+      "kind": "family",
+      "docs": 35,
+      "refs": 16,
+      "crossLinks": 2,
+      "review": "reviewed"
+    },
+    {
+      "id": "event-terra-10",
+      "title": "环境改造",
+      "kind": "family",
+      "docs": 32,
+      "refs": 2,
+      "crossLinks": 40,
       "review": "reviewed"
     },
     {
@@ -67,6 +112,15 @@
       "review": "reviewed"
     },
     {
+      "id": "great-khan",
+      "title": "大可汗",
+      "kind": "family",
+      "docs": 30,
+      "refs": 3,
+      "crossLinks": 0,
+      "review": "reviewed"
+    },
+    {
       "id": "event-syndaw-400",
       "title": "计算超频",
       "kind": "family",
@@ -76,20 +130,20 @@
       "review": "reviewed"
     },
     {
-      "id": "great-khan",
-      "title": "大可汗",
-      "kind": "family",
-      "docs": 26,
-      "refs": 3,
-      "crossLinks": 1,
-      "review": "reviewed"
-    },
-    {
       "id": "event-shroud-11000",
       "title": "虚境住民",
       "kind": "family",
       "docs": 25,
       "refs": 0,
+      "crossLinks": 7,
+      "review": "reviewed"
+    },
+    {
+      "id": "event-marauder-1",
+      "title": "掠夺者帝国",
+      "kind": "family",
+      "docs": 24,
+      "refs": 30,
       "crossLinks": 7,
       "review": "reviewed"
     },
@@ -112,6 +166,15 @@
       "review": "reviewed"
     },
     {
+      "id": "event-grand-archive-10000",
+      "title": "先进可控变异",
+      "kind": "family",
+      "docs": 22,
+      "refs": 0,
+      "crossLinks": 0,
+      "review": "reviewed"
+    },
+    {
       "id": "event-namarian-3",
       "title": "银河游牧民",
       "kind": "family",
@@ -121,20 +184,20 @@
       "review": "reviewed"
     },
     {
-      "id": "event-grand-archive-10000",
-      "title": "先进可控变异",
-      "kind": "family",
-      "docs": 21,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
       "id": "event-country-50",
       "title": "宜居星球调查",
       "kind": "family",
       "docs": 20,
       "refs": 8,
+      "crossLinks": 0,
+      "review": "reviewed"
+    },
+    {
+      "id": "event-bio-3100",
+      "title": "失落帝国的要求",
+      "kind": "family",
+      "docs": 19,
+      "refs": 5,
       "crossLinks": 0,
       "review": "reviewed"
     },
@@ -157,12 +220,12 @@
       "review": "reviewed"
     },
     {
-      "id": "event-marauder-1",
-      "title": "掠夺者帝国",
+      "id": "event-envoy-events-7",
+      "title": "亡命鸳鸯",
       "kind": "family",
       "docs": 17,
-      "refs": 30,
-      "crossLinks": 6,
+      "refs": 0,
+      "crossLinks": 0,
       "review": "reviewed"
     },
     {
@@ -184,12 +247,30 @@
       "review": "reviewed"
     },
     {
+      "id": "event-grand-archive-3010",
+      "title": "岩居兽",
+      "kind": "family",
+      "docs": 16,
+      "refs": 2,
+      "crossLinks": 9,
+      "review": "reviewed"
+    },
+    {
       "id": "event-emperor-150",
       "title": "银河帝国的终结",
       "kind": "family",
       "docs": 15,
       "refs": 0,
       "crossLinks": 0,
+      "review": "reviewed"
+    },
+    {
+      "id": "event-planet-destruction-100",
+      "title": "行星毁灭",
+      "kind": "family",
+      "docs": 15,
+      "refs": 2,
+      "crossLinks": 6,
       "review": "reviewed"
     },
     {
@@ -202,12 +283,12 @@
       "review": "reviewed"
     },
     {
-      "id": "event-grand-archive-3010",
-      "title": "岩居兽",
+      "id": "event-fallen-empires-tasks-14",
+      "title": "来自堕落帝国的任务：阻止人工智能研究",
       "kind": "family",
-      "docs": 13,
-      "refs": 2,
-      "crossLinks": 9,
+      "docs": 14,
+      "refs": 0,
+      "crossLinks": 0,
       "review": "reviewed"
     },
     {
@@ -337,8 +418,26 @@
       "review": "reviewed"
     },
     {
+      "id": "event-arkship-140",
+      "title": "永恒合唱",
+      "kind": "family",
+      "docs": 7,
+      "refs": 0,
+      "crossLinks": 1,
+      "review": "reviewed"
+    },
+    {
       "id": "event-emperor-499",
       "title": "银河帝国的崛起",
+      "kind": "family",
+      "docs": 7,
+      "refs": 0,
+      "crossLinks": 0,
+      "review": "reviewed"
+    },
+    {
+      "id": "event-nomads-3050",
+      "title": "方舟舰乘客登船",
       "kind": "family",
       "docs": 7,
       "refs": 0,
@@ -379,6 +478,15 @@
       "docs": 7,
       "refs": 0,
       "crossLinks": 1,
+      "review": "reviewed"
+    },
+    {
+      "id": "event-apoc-1",
+      "title": "遗弃星门",
+      "kind": "family",
+      "docs": 6,
+      "refs": 2,
+      "crossLinks": 0,
       "review": "reviewed"
     },
     {
@@ -454,6 +562,15 @@
       "review": "reviewed"
     },
     {
+      "id": "event-nomads-6070",
+      "title": "合约途中的状况",
+      "kind": "family",
+      "docs": 6,
+      "refs": 0,
+      "crossLinks": 0,
+      "review": "reviewed"
+    },
+    {
       "id": "event-operation-1020",
       "title": "窃取科技",
       "kind": "family",
@@ -463,35 +580,8 @@
       "review": "reviewed"
     },
     {
-      "id": "event-arkship-140",
-      "title": "永恒合唱",
-      "kind": "family",
-      "docs": 5,
-      "refs": 0,
-      "crossLinks": 1,
-      "review": "reviewed"
-    },
-    {
       "id": "event-bio-800",
       "title": "准备入侵",
-      "kind": "family",
-      "docs": 5,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-fallen-empires-tasks-14",
-      "title": "来自堕落帝国的任务：阻止人工智能研究",
-      "kind": "family",
-      "docs": 5,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-fallen-empires-tasks-7",
-      "title": "来自堕落帝国的任务：制止错误行为",
       "kind": "family",
       "docs": 5,
       "refs": 0,
@@ -526,6 +616,15 @@
       "review": "reviewed"
     },
     {
+      "id": "event-nomads-4800",
+      "title": "侵蚀[Target.GetName]",
+      "kind": "family",
+      "docs": 5,
+      "refs": 0,
+      "crossLinks": 3,
+      "review": "reviewed"
+    },
+    {
       "id": "event-operation-4000",
       "title": "天灾信标",
       "kind": "family",
@@ -541,6 +640,15 @@
       "docs": 5,
       "refs": 0,
       "crossLinks": 1,
+      "review": "reviewed"
+    },
+    {
+      "id": "event-shroud-4190",
+      "title": "灵能光环",
+      "kind": "family",
+      "docs": 5,
+      "refs": 0,
+      "crossLinks": 0,
       "review": "reviewed"
     },
     {
@@ -580,11 +688,47 @@
       "review": "reviewed"
     },
     {
+      "id": "event-action-48",
+      "title": "战争结局",
+      "kind": "family",
+      "docs": 4,
+      "refs": 0,
+      "crossLinks": 0,
+      "review": "reviewed"
+    },
+    {
       "id": "event-action-71",
       "title": "合成领袖已损坏",
       "kind": "family",
       "docs": 4,
       "refs": 0,
+      "crossLinks": 0,
+      "review": "reviewed"
+    },
+    {
+      "id": "event-action-96",
+      "title": "银河市场的诞生",
+      "kind": "family",
+      "docs": 4,
+      "refs": 0,
+      "crossLinks": 5,
+      "review": "reviewed"
+    },
+    {
+      "id": "event-cara-4040",
+      "title": "行商：热烈欢迎！",
+      "kind": "family",
+      "docs": 4,
+      "refs": 0,
+      "crossLinks": 0,
+      "review": "reviewed"
+    },
+    {
+      "id": "event-galactic-features-366",
+      "title": "缇扬奇母星系已净化",
+      "kind": "family",
+      "docs": 4,
+      "refs": 1,
       "crossLinks": 0,
       "review": "reviewed"
     },
@@ -625,8 +769,8 @@
       "review": "reviewed"
     },
     {
-      "id": "event-apoc-1",
-      "title": "遗弃星门",
+      "id": "event-action-81",
+      "title": "[From.GetName]被轰炸",
       "kind": "family",
       "docs": 3,
       "refs": 0,
@@ -634,29 +778,11 @@
       "review": "reviewed"
     },
     {
-      "id": "event-apoc-11",
-      "title": "星门建设完成",
+      "id": "event-bio-185",
+      "title": "政府改革",
       "kind": "family",
       "docs": 3,
       "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-bio-3100",
-      "title": "强者生存",
-      "kind": "family",
-      "docs": 3,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-bio-3345",
-      "title": "星河赘瘤",
-      "kind": "family",
-      "docs": 3,
-      "refs": 1,
       "crossLinks": 0,
       "review": "reviewed"
     },
@@ -688,66 +814,12 @@
       "review": "reviewed"
     },
     {
-      "id": "event-galactic-features-366",
-      "title": "缇扬奇母星系已净化",
-      "kind": "family",
-      "docs": 3,
-      "refs": 1,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
       "id": "event-galactic-features-500",
       "title": "繁育之所",
       "kind": "family",
       "docs": 3,
       "refs": 0,
       "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-grand-archive-2102",
-      "title": "虚空虫灭绝",
-      "kind": "family",
-      "docs": 3,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-grand-archive-3102",
-      "title": "岩居兽灭绝",
-      "kind": "family",
-      "docs": 3,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-marauder-505",
-      "title": "大可汗战败",
-      "kind": "family",
-      "docs": 3,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-nomads-3050",
-      "title": "囚犯登舰",
-      "kind": "family",
-      "docs": 3,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-planet-destruction-600",
-      "title": "圣地",
-      "kind": "family",
-      "docs": 3,
-      "refs": 1,
-      "crossLinks": 6,
       "review": "reviewed"
     },
     {
@@ -760,8 +832,8 @@
       "review": "reviewed"
     },
     {
-      "id": "event-story-330",
-      "title": "古代矿石处理中心",
+      "id": "event-shroud-5100",
+      "title": "天选",
       "kind": "family",
       "docs": 3,
       "refs": 0,
@@ -769,8 +841,8 @@
       "review": "reviewed"
     },
     {
-      "id": "event-syndaw-21",
-      "title": "失去单位",
+      "id": "event-story-330",
+      "title": "古代矿石处理中心",
       "kind": "family",
       "docs": 3,
       "refs": 0,
@@ -895,12 +967,21 @@
       "review": "reviewed"
     },
     {
-      "id": "event-action-96",
-      "title": "银河市场的诞生",
+      "id": "chain-cloud-chain",
+      "title": "流云",
       "kind": "family",
       "docs": 2,
       "refs": 0,
-      "crossLinks": 5,
+      "crossLinks": 0,
+      "review": "reviewed"
+    },
+    {
+      "id": "chain-cybernetic-creed-chain",
+      "title": "义体信条",
+      "kind": "family",
+      "docs": 2,
+      "refs": 0,
+      "crossLinks": 0,
       "review": "reviewed"
     },
     {
@@ -931,60 +1012,6 @@
       "review": "reviewed"
     },
     {
-      "id": "event-grand-archive-2051",
-      "title": "虚空虫被肃清",
-      "kind": "family",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-nomads-3036",
-      "title": "搭载代表团",
-      "kind": "family",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-nomads-3060",
-      "title": "游客登船",
-      "kind": "family",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-nomads-4715",
-      "title": "游牧浪子",
-      "kind": "family",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-4190",
-      "title": "灵能光环逼近",
-      "kind": "family",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-60",
-      "title": "灵能压制已被拆解",
-      "kind": "family",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
       "id": "event-story-220",
       "title": "水晶球",
       "kind": "family",
@@ -994,48 +1021,12 @@
       "review": "reviewed"
     },
     {
-      "id": "event-strange-worlds-1045",
-      "title": "轨道残骸",
+      "id": "event-unique-135",
+      "title": "孤独守望者",
       "kind": "family",
       "docs": 2,
       "refs": 0,
       "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-marauder-511",
-      "title": "大可汗之死",
-      "kind": "family",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-paragon-100",
-      "title": "失去金字塔",
-      "kind": "family",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-utopia-2500",
-      "title": "血肉苦弱",
-      "kind": "event",
-      "docs": 31,
-      "refs": 6,
-      "crossLinks": 14,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-terra-10",
-      "title": "环境改造",
-      "kind": "event",
-      "docs": 29,
-      "refs": 2,
-      "crossLinks": 40,
       "review": "reviewed"
     },
     {
@@ -1054,15 +1045,6 @@
       "docs": 24,
       "refs": 0,
       "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-utopia-2550",
-      "title": "合成嬗变",
-      "kind": "event",
-      "docs": 23,
-      "refs": 9,
-      "crossLinks": 2,
       "review": "reviewed"
     },
     {
@@ -1237,24 +1219,6 @@
       "review": "reviewed"
     },
     {
-      "id": "event-marauder-4",
-      "title": "[From.GetName]的末日",
-      "kind": "event",
-      "docs": 9,
-      "refs": 0,
-      "crossLinks": 5,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-operation-5010",
-      "title": "被[patrol_drone.GetNamePlural]拘押",
-      "kind": "event",
-      "docs": 9,
-      "refs": 7,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
       "id": "event-arkship-1120",
       "title": "被遗忘的甲板层",
       "kind": "event",
@@ -1269,33 +1233,6 @@
       "kind": "event",
       "docs": 8,
       "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-envoy-events-7",
-      "title": "亡命鸳鸯",
-      "kind": "event",
-      "docs": 8,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-operation-5005",
-      "title": "特工受惊",
-      "kind": "event",
-      "docs": 8,
-      "refs": 3,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-operation-5045",
-      "title": "特工叛逃",
-      "kind": "event",
-      "docs": 8,
-      "refs": 5,
       "crossLinks": 0,
       "review": "reviewed"
     },
@@ -1462,15 +1399,6 @@
       "review": "reviewed"
     },
     {
-      "id": "event-operation-5050",
-      "title": "令人讨厌的反制措施",
-      "kind": "event",
-      "docs": 5,
-      "refs": 1,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
       "id": "event-operation-6000",
       "title": "渗透开始",
       "kind": "event",
@@ -1606,15 +1534,6 @@
       "review": "reviewed"
     },
     {
-      "id": "event-nomads-4800",
-      "title": "侵蚀[Target.GetName]",
-      "kind": "event",
-      "docs": 4,
-      "refs": 0,
-      "crossLinks": 2,
-      "review": "reviewed"
-    },
-    {
       "id": "event-nomads-8000",
       "title": "火控改写",
       "kind": "event",
@@ -1624,80 +1543,8 @@
       "review": "reviewed"
     },
     {
-      "id": "event-operation-5025",
-      "title": "有毒的现场作业",
-      "kind": "event",
-      "docs": 4,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-operation-5030",
-      "title": "多余的噪声",
-      "kind": "event",
-      "docs": 4,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
       "id": "event-operation-6250",
       "title": "追踪领袖",
-      "kind": "event",
-      "docs": 4,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-3000",
-      "title": "短暂印象",
-      "kind": "event",
-      "docs": 4,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-3015",
-      "title": "转瞬幻视",
-      "kind": "event",
-      "docs": 4,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-3020",
-      "title": "诱人的保护",
-      "kind": "event",
-      "docs": 4,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-3030",
-      "title": "黑暗中的棱镜",
-      "kind": "event",
-      "docs": 4,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-3040",
-      "title": "未见之景",
-      "kind": "event",
-      "docs": 4,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-3060",
-      "title": "虚空之间",
       "kind": "event",
       "docs": 4,
       "refs": 0,
@@ -1786,15 +1633,6 @@
       "review": "reviewed"
     },
     {
-      "id": "event-bio-3300",
-      "title": "完整收藏",
-      "kind": "event",
-      "docs": 3,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
       "id": "event-cara-4020",
       "title": "行商：老旧不堪",
       "kind": "event",
@@ -1849,161 +1687,8 @@
       "review": "reviewed"
     },
     {
-      "id": "event-operation-5000",
-      "title": "失去联络",
-      "kind": "event",
-      "docs": 3,
-      "refs": 1,
-      "crossLinks": 1,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-operation-5040",
-      "title": "资源耗尽",
-      "kind": "event",
-      "docs": 3,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-operation-5055",
-      "title": "信任危机",
-      "kind": "event",
-      "docs": 3,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
       "id": "event-operation-8000",
       "title": "推进计划",
-      "kind": "event",
-      "docs": 3,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-planet-destruction-100",
-      "title": "炸个球助兴",
-      "kind": "event",
-      "docs": 3,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-3005",
-      "title": "垂涎之饥",
-      "kind": "event",
-      "docs": 3,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-3010",
-      "title": "献祭之宴",
-      "kind": "event",
-      "docs": 3,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-3025",
-      "title": "变化地景",
-      "kind": "event",
-      "docs": 3,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-3035",
-      "title": "影争暗斗",
-      "kind": "event",
-      "docs": 3,
-      "refs": 1,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-3045",
-      "title": "发光内核",
-      "kind": "event",
-      "docs": 3,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-3050",
-      "title": "分裂刺耳",
-      "kind": "event",
-      "docs": 3,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-3055",
-      "title": "预知幻景",
-      "kind": "event",
-      "docs": 3,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-3065",
-      "title": "获赐圣杯",
-      "kind": "event",
-      "docs": 3,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-3070",
-      "title": "变化的画布",
-      "kind": "event",
-      "docs": 3,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-3100",
-      "title": "灵能冲突",
-      "kind": "event",
-      "docs": 3,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-3105",
-      "title": "灵能之路",
-      "kind": "event",
-      "docs": 3,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-3110",
-      "title": "精神光矛",
-      "kind": "event",
-      "docs": 3,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-3115",
-      "title": "灵能轰炸",
       "kind": "event",
       "docs": 3,
       "refs": 0,
@@ -2020,89 +1705,8 @@
       "review": "reviewed"
     },
     {
-      "id": "event-action-81",
-      "title": "[From.GetName]被轰炸",
-      "kind": "event",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-action-85",
-      "title": "失去殖民地！",
-      "kind": "event",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 1,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-arkship-1090",
-      "title": "巨兽的游乐场",
-      "kind": "event",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
       "id": "event-arkship-1205",
       "title": "唯一熟知的青空",
-      "kind": "event",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-bio-3000",
-      "title": "深思熟虑",
-      "kind": "event",
-      "docs": 2,
-      "refs": 1,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-bio-3200",
-      "title": "生态系统升级",
-      "kind": "event",
-      "docs": 2,
-      "refs": 3,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-cara-4040",
-      "title": "行商：热烈欢迎！",
-      "kind": "event",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-crime-1000",
-      "title": "在[Root.GetName]上的分部被关闭",
-      "kind": "event",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-cstorms-8100",
-      "title": "清理管道",
-      "kind": "event",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-envoy-events-1001",
-      "title": "无礼的[envoy_source.GetAdj]特使",
       "kind": "event",
       "docs": 2,
       "refs": 0,
@@ -2128,964 +1732,10 @@
       "review": "reviewed"
     },
     {
-      "id": "event-galactic-features-381",
-      "title": "违反缇扬奇保护法",
-      "kind": "event",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-grand-archive-105",
-      "title": "重力陷阱",
-      "kind": "event",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
       "id": "event-grand-archive-9000",
       "title": "[fromfrom.GetName]被俘",
       "kind": "event",
       "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-nomads-50",
-      "title": "[GetStartingDrivePluralCap]启用",
-      "kind": "event",
-      "docs": 2,
-      "refs": 1,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-operation-5015",
-      "title": "多相力场",
-      "kind": "event",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 1,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-pirate-24",
-      "title": "海盗空间站被摧毁",
-      "kind": "event",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 5,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-planet-destruction-200",
-      "title": "[From.GetName]被屏蔽",
-      "kind": "event",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-planet-destruction-300",
-      "title": "中子灭杀",
-      "kind": "event",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-planet-destruction-700",
-      "title": "行星已被淹没",
-      "kind": "event",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-planet-destruction-800",
-      "title": "行星被毒化",
-      "kind": "event",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-3120",
-      "title": "遥远回声",
-      "kind": "event",
-      "docs": 2,
-      "refs": 3,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-505",
-      "title": "发现主矿体",
-      "kind": "event",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-5051",
-      "title": "代理人战争准备遭曝光",
-      "kind": "event",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-5100",
-      "title": "天选",
-      "kind": "event",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-520",
-      "title": "发现量子流",
-      "kind": "event",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-525",
-      "title": "发现跨次元回声",
-      "kind": "event",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-535",
-      "title": "地热冶金",
-      "kind": "event",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-565",
-      "title": "耀眼光芒",
-      "kind": "event",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-725",
-      "title": "高规格交通事故",
-      "kind": "event",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-amoebas-1-chain",
-      "title": "太空变形虫样本",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-amoebas-2-chain",
-      "title": "消灭太空变形虫",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-cloud-chain",
-      "title": "流云",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-clouds-1-chain",
-      "title": "虚空之云",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-contract-build-waystation-chain",
-      "title": "建造驿站",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-contract-clear-blockers-chain",
-      "title": "清理障碍",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-contract-deep-scan-chain",
-      "title": "深度扫描",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-contract-destroy-station-heirs-chain",
-      "title": "$contract_destroy_station_heirs_heirs$",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-contract-find-resources-alloys-internal-chain",
-      "title": "合金贮藏",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-contract-find-resources-energy-internal-chain",
-      "title": "能量贮藏",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-contract-find-resources-minerals-internal-chain",
-      "title": "矿物贮藏",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-contract-harvest-alloys-chain",
-      "title": "收集：合金",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-contract-harvest-consumer-goods-chain",
-      "title": "收集：消费品",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-contract-harvest-energy-chain",
-      "title": "收集：能量",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-contract-harvest-exotic-gases-chain",
-      "title": "收集：异星天然气",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-contract-harvest-minerals-chain",
-      "title": "收集：矿物",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-contract-harvest-nanites-chain",
-      "title": "收集：纳米机器人",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-contract-harvest-rare-crystals-chain",
-      "title": "收集：稀有水晶",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-contract-harvest-sr-living-metal-chain",
-      "title": "收集：活体金属",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-contract-harvest-volatile-motes-chain",
-      "title": "收集：易爆微粒",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-contract-host-cfl-tournament-chain",
-      "title": "提名冠铸秀锦标赛的举办恒星系",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-contract-intercept-raid-heirs-chain",
-      "title": "拦截袭击",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-contract-join-war-chain",
-      "title": "加入战争",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-contract-megastructure-support-chain",
-      "title": "巨型结构支援",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-contract-onboard-energy-resource-chain",
-      "title": "远程能量建模",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-contract-onboard-engineering-research-chain",
-      "title": "远程工程学研究",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-contract-onboard-food-resource-chain",
-      "title": "远程食品评估",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-contract-onboard-minerals-resource-chain",
-      "title": "远程矿产评估",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-contract-onboard-physics-research-chain",
-      "title": "远程物理学研究",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-contract-onboard-society-research-chain",
-      "title": "远程社会学研究",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-contract-pest-control-chain",
-      "title": "害虫防治",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-contract-prisoner-disposal-chain",
-      "title": "囚犯处置",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-contract-raid-planet-chain",
-      "title": "袭击行星",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-contract-scan-debris-chain",
-      "title": "扫描残骸",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-contract-shoreleave-crew-1-chain",
-      "title": "泊岸小憩",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-contract-shoreleave-crew-2-chain",
-      "title": "幸运间断",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-contract-shoreleave-crew-3-chain",
-      "title": "补给品扫货",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-contract-shoreleave-crew-4-chain",
-      "title": "技术交换",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-contract-shoreleave-crew-5-chain",
-      "title": "船员的才艺展示",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-contract-shoreleave-passenger-1-chain",
-      "title": "落脚点",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-contract-shoreleave-passenger-2-chain",
-      "title": "当地的珍馐",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-contract-shoreleave-passenger-3-chain",
-      "title": "文化考察",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-contract-shoreleave-passenger-4-chain",
-      "title": "集市日",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-contract-shoreleave-passenger-5-chain",
-      "title": "邂逅野物",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-contract-sightseeing-tour-chain",
-      "title": "观光旅行",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-contract-stellar-ignition-chain",
-      "title": "点星器",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-contract-suntrip-crew-1-chain",
-      "title": "发电机维护",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-contract-suntrip-crew-2-chain",
-      "title": "船体重新校准",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-contract-suntrip-crew-3-chain",
-      "title": "冲洗冷却管",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-contract-suntrip-crew-4-chain",
-      "title": "敏感器校正",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-contract-suntrip-crew-5-chain",
-      "title": "水循坏利用",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-contract-suntrip-passenger-1-chain",
-      "title": "日光游",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-contract-suntrip-passenger-2-chain",
-      "title": "观星站",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-contract-suntrip-passenger-3-chain",
-      "title": "向阳飞船竞速赛",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-contract-suntrip-passenger-4-chain",
-      "title": "日光疗愈度假",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-contract-suntrip-passenger-5-chain",
-      "title": "星光盛典",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-crystals-1-chain",
-      "title": "晶态实体碎片",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-crystals-2-chain",
-      "title": "变化多端的晶体",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-cybernetic-creed-chain",
-      "title": "义体信条",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-drones-1-chain",
-      "title": "分析采矿无人机",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-holy-war",
-      "title": "圣战",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-mandate-district-city-chain",
-      "title": "城市化建设者",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-mandate-district-farming-chain",
-      "title": "激进农业",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-mandate-district-generator-chain",
-      "title": "能源基础设施",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-mandate-district-mining-chain",
-      "title": "行星开采",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-mandate-emancipation-chain",
-      "title": "全面解放承诺",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-mandate-emancipation2-chain",
-      "title": "人民解放承诺",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-mandate-fiscal-reserve-chain",
-      "title": "财政储蓄承诺",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-mandate-miner-chain",
-      "title": "矿业承诺",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-mandate-monthly-alloys-chain",
-      "title": "合金冶炼",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-mandate-monthly-consumer-goods-chain",
-      "title": "消费品生产",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-mandate-monthly-energy-chain",
-      "title": "能源经济系统",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-mandate-monthly-food-chain",
-      "title": "食物增长",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-mandate-monthly-minerals-chain",
-      "title": "矿石精炼",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-mandate-nationalist-chain",
-      "title": "归还承诺",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-mandate-orbresearch-chain",
-      "title": "环轨研究承诺",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-mandate-peacemaker-chain",
-      "title": "和平缔造者承诺",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-mandate-separatist-chain",
-      "title": "分离主义者承诺",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-mandate-shipwright-chain",
-      "title": "船舶建造承诺",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-mandate-slaver-chain",
-      "title": "奴隶制承诺",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-mandate-xenopurge-chain",
-      "title": "异种净化承诺",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-mineral-planet-chain",
-      "title": "高价值矿产目标",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-msi-chain",
-      "title": "定位MSI",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-snake-infestation-chain",
-      "title": "隐伏的蛇类",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-survey-home-system",
-      "title": "调查母星系",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-the-synth-queen-war-chain",
-      "title": "塞塔娜：抵抗",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-action-102",
-      "title": "泛星系贸易市场：已迁址",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-action-105",
-      "title": "泛星系贸易市场",
-      "kind": "event",
-      "docs": 1,
       "refs": 0,
       "crossLinks": 0,
       "review": "reviewed"
@@ -3109,125 +1759,8 @@
       "review": "reviewed"
     },
     {
-      "id": "event-action-37",
-      "title": "战胜[From.GetName]",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-action-38",
-      "title": "败给[From.GetName]",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-action-39",
-      "title": "与[From.GetName]通过维持现状结束战争",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-action-41",
-      "title": "重整队伍",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-action-48",
-      "title": "战胜[From.GetName]",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-action-601",
-      "title": "死亡当空",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-action-90",
-      "title": "哨站已重建！",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-apoc-5",
-      "title": "天然虫洞",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-aquatics-1",
-      "title": "高等水生类",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-aquatics-4",
-      "title": "发现冰封环境改造候选",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
       "id": "event-arkship-1",
       "title": "漂泊者与定居者",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-arkship-1027",
-      "title": "修复计划",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-arkship-1070",
-      "title": "惊天骇动",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-arkship-1160",
-      "title": "黑洞现象",
       "kind": "event",
       "docs": 1,
       "refs": 0,
@@ -3253,386 +1786,8 @@
       "review": "reviewed"
     },
     {
-      "id": "event-arkship-860",
-      "title": "侦测到游牧帝国",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-arkship-870",
-      "title": "侦测到游牧帝国",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-arkship-880",
-      "title": "突破边界",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-arkship-890",
-      "title": "设法遁形",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-arkship-900",
-      "title": "驿站已开工",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-arkship-910",
-      "title": "古老强权",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-bio-185",
-      "title": "纯净：政府改革？",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-bio-190",
-      "title": "克隆：政府改革？",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-bio-195",
-      "title": "突变：政府改革？",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-bio-3125",
-      "title": "过于平静",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-bio-3145",
-      "title": "给和平一个机会",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-bio-3215",
-      "title": "基因取乐",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-bio-3225",
-      "title": "罕见特质",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-bio-3325",
-      "title": "重要议程",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-bio-3405",
-      "title": "不和谐音",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-cara-4000",
-      "title": "行商：幽幽青草",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-cara-4010",
-      "title": "行商：本地特许权",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-cara-4030",
-      "title": "行商：送客！",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-cara-4050",
-      "title": "行商：窃贼！",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-country-999",
-      "title": "发现彗星",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
       "id": "event-crime-1",
       "title": "[Root.GetName]的失业率正在继续攀升",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-cstorms-1417",
-      "title": "错不二犯",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-cstorms-1700",
-      "title": "超磁化行星核心",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-cstorms-1710",
-      "title": "带电海洋",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-cstorms-1720",
-      "title": "鬼影重重",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-cstorms-1730",
-      "title": "死火山",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-cstorms-1740",
-      "title": "天空之山",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-cstorms-1750",
-      "title": "融化冰川",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-cstorms-1830",
-      "title": "行商舰队：拉奇工业公司",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-cstorms-500",
-      "title": "直面风暴",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-cstorms-8000",
-      "title": "宇宙调整",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-cstorms-tutorial-1",
-      "title": "教程：风暴操控",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-cybernetics-5048",
-      "title": "几乎无害",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-envoy-events-15",
-      "title": "奇异生物",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-envoy-events-200",
-      "title": "说客",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-envoy-events-205",
-      "title": "大使的失足",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-envoy-events-210",
-      "title": "入乡随俗",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-envoy-events-215",
-      "title": "药物滥用",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-envoy-events-220",
-      "title": "受到冒犯",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-envoy-events-225",
-      "title": "色事孽务",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-envoy-events-230",
-      "title": "[Root.GetName]被捕",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-envoy-events-3",
-      "title": "星海段子手",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-envoy-events-4",
-      "title": "精干星系外交",
       "kind": "event",
       "docs": 1,
       "refs": 0,
@@ -3649,161 +1804,8 @@
       "review": "reviewed"
     },
     {
-      "id": "event-fallen-empires-2",
-      "title": "[From.GetName]暗杀[Root.GetRulerTitle]！",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-fallen-empires-tasks-1",
-      "title": "来自[FallenEmpireTaskOrigin.GetName]的通讯",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-fallen-empires-tasks-21",
-      "title": "来自[FallenEmpireTaskOrigin.GetName]的通讯",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-fallen-empires-tasks-23",
-      "title": "来自[FallenEmpireTaskOrigin.GetName]的通讯",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-fallen-empires-tasks-3",
-      "title": "来自[FallenEmpireTaskOrigin.GetName]的通讯",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-galactic-features-2",
-      "title": "扎娜姆守护者",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-galactic-features-360",
-      "title": "恶臭的后代",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-galactic-features-368",
-      "title": "生命摇篮",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-grand-archive-2190",
-      "title": "星际寄生虫",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-grand-archive-7015",
-      "title": "鲸歌",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-grand-archive-9955",
-      "title": "人工繁育",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-infernals-30",
-      "title": "没于烈焰",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
       "id": "event-infernals-3200",
       "title": "熔融核心",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-infernals-36",
-      "title": "对[From.GetName]的观测终止",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-necroids-20",
-      "title": "死灵机师升级已安装",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-necroids-200",
-      "title": "祭献已毕：[root.GetAdj]团结一心",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-necroids-201",
-      "title": "祭献已毕：[root.GetAdj]其乐融融",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-necroids-202",
-      "title": "祭献已毕：[root.GetName]财源广进",
       "kind": "event",
       "docs": 1,
       "refs": 0,
@@ -3820,134 +1822,8 @@
       "review": "reviewed"
     },
     {
-      "id": "event-necroids-310",
-      "title": "抗病毒",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-nomads-3095",
-      "title": "游牧合约",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-nomads-4105",
-      "title": "资源被游牧民采收",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-nomads-4750",
-      "title": "吞食[Target.GetName]",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 1,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-nomads-6005",
-      "title": "发现机遇",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
       "id": "event-nomads-6015",
       "title": "设备失效",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-nomads-6055",
-      "title": "学术调查",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-nomads-6060",
-      "title": "运营纠纷",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-nomads-6065",
-      "title": "要求休息时间",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-nomads-6070",
-      "title": "声名鹊起",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-nomads-6075",
-      "title": "首次调查的意外收获",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-operation-5020",
-      "title": "误作美食",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-operation-7000",
-      "title": "信息收集",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-over-100",
-      "title": "已结成中继器网道",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-paragon-2-2105",
-      "title": "卓越个体",
       "kind": "event",
       "docs": 1,
       "refs": 0,
@@ -3966,483 +1842,6 @@
     {
       "id": "event-pirate-100",
       "title": "土匪在[thalassocracy_target_system.GetName]的封锁",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-pirate-13",
-      "title": "海盗巢穴被摧毁",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 1,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-planet-destruction-1005",
-      "title": "对[From.GetName]的观测终止",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-planet-destruction-110",
-      "title": "超空间捷径",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-planet-destruction-400",
-      "title": "强制改信",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-planet-destruction-500",
-      "title": "纳米灾疫散播",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-planet-destruction-900",
-      "title": "行星被退化",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-progress-2",
-      "title": "发现外星生命",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 10,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-progress-3",
-      "title": "第一个[Root.Owner.GetSpeciesName]殖民地",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-refugees-3",
-      "title": "[Root.GetSpeciesName]难民抵达",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-1510",
-      "title": "灵能光环冲突",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-1550",
-      "title": "意志之力",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-3200",
-      "title": "新的活力",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-3210",
-      "title": "禁制之意",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-3220",
-      "title": "思想游戏",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-3230",
-      "title": "时之沙",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-3240",
-      "title": "重塑",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-3250",
-      "title": "节制之力",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-3260",
-      "title": "由乱到治",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-3270",
-      "title": "无限加速",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-3520",
-      "title": "灵能精通",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-500",
-      "title": "非常规突破",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-510",
-      "title": "[This.GetNewfoundFertilityTitle]",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-5115",
-      "title": "天选",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-515",
-      "title": "地热喷口",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-530",
-      "title": "发现先进残骸",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-540",
-      "title": "废弃巡洋舰",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-545",
-      "title": "[This.GetSenseOfOptimismTitle]",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-550",
-      "title": "三星开泰",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-555",
-      "title": "[auspicious_position_planet.GetName]入吉宫",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-560",
-      "title": "元素和谐",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-570",
-      "title": "内阁和睦",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-575",
-      "title": "暗藏乾坤",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-700",
-      "title": "不调",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-705",
-      "title": "海军事故",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-710",
-      "title": "火龙烧仓",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-715",
-      "title": "外交失言",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-720",
-      "title": "极端恒星耀斑",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-730",
-      "title": "巨大陷坑",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-735",
-      "title": "自发骚乱",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-740",
-      "title": "传染病突然爆发",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-745",
-      "title": "四象示灾",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-750",
-      "title": "[planet_in_retrograde_planet.GetName]退化",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-755",
-      "title": "元素失衡",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-760",
-      "title": "光芒暗淡",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-765",
-      "title": "内阁不和",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-770",
-      "title": "粗心之谈",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-775",
-      "title": "标本损失",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-strange-worlds-2020",
-      "title": "致命变异",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-terra-30",
-      "title": "以错为鉴",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-toxoids-499",
-      "title": "发现剧毒环境改造候选",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-unique-130",
-      "title": "相互确保毁灭",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-unique-135",
-      "title": "孤独守望者",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-unique-140",
-      "title": "欢迎来到星达广场",
       "kind": "event",
       "docs": 1,
       "refs": 0,

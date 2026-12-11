@@ -2481,7 +2481,7 @@ html.reduced-motion .map-expanded .flow-surface-map {
 @media (hover: hover) {
   #flow-surface:not(.map-expanded) :is(.flow-controls, .flow-stats, .flow-key, [data-flow-image], [data-flow-expand]) {
     opacity: 0;
-    transition: opacity 0.25s var(--ease-out);
+    transition: opacity 0.2s var(--ease-out); /* (the site's transitions stay within 0.2 s: verify-refine-chrome) */
   }
   #flow-surface:not(.map-expanded):is(:hover, :focus-within) :is(.flow-controls, .flow-stats, .flow-key, [data-flow-image], [data-flow-expand]) {
     opacity: 1;
@@ -3164,7 +3164,7 @@ input[type="range"] {
   align-items: center;
   gap: 10px;
   color: var(--dim);
-  transition: opacity 0.25s var(--ease-out);
+  transition: opacity 0.2s var(--ease-out);
 }
 /* Out of sight until the pointer is on the player — only where there is a pointer that hovers (tablets keep it). */
 @media (hover: hover) {

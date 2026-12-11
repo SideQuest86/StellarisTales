@@ -1,0 +1,16 @@
+✔ story opens from a link with readable text precursor.2000, 336 chars
+✔ a choice opens its outcome; the story continues; Back returns precursor.2000 → event_chains:cybrex_chain → back → event_chains:cybrex_chain
+✔ progress survives a reload: Continue reading restores the document and its history restored event_chains:cybrex_chain, Back → precursor.2000
+✔ full-text search finds body text and opens the exact document astral_rift.2960
+✔ search finds a specimen and opens its exhibit 
+✔ museum: repeated exhibit opens keep the model's size (or fall back to the image) 1.6 1.6 1.6 1.6 1.6
+✔ images load: story art and museum icons museum icons 12/12
+✔ no page errors or failed requests (desktop) 
+✔ a link opened while the start-up warm-up is due (slow download) still opens the story opened after 900 / 2400 ms
+✔ closing while a story is still downloading cancels it; browser Back closes a story opened from the archive cancelled; Back closed the reader
+✔ a specimen link from a chapter opens its exhibit; closing the museum returns to that chapter ancrel.103 → exhibit → ancrel.103
+✔ an ending leads on to the next story of its row origin_unplugged → origin_treasure_hunters
+✔ landscape phone (844×390): the open-story control is not covered 
+✔ phone layout (390 px): archive, reader and museum without horizontal overflow overflow 0/0/0 px
+✔ no page errors or failed requests (phone) 
+15 passed, 0 failed

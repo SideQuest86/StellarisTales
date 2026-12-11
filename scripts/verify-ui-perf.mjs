@@ -158,7 +158,7 @@ results.push(
     await page.evaluate(() => { location.hash = "#story=cybrex&chapter=precursor.2005"; });
   }, 1600),
 );
-results.push(await measure("go back", async () => { const b = page.locator("#reading-back"); if (await b.isEnabled()) await b.click(); else await page.goBack(); }, 1600));
+results.push(await measure("go back", async () => { const b = page.locator("#reading-back"); if ((await b.count()) && (await b.isEnabled())) await b.click(); else await page.goBack(); }, 1600)); // (a chapter opened by its address has no "Previous chapter" button: the browser's Back)
 results.push(
   await measure("map pan + zoom", async () => {
     const view = await page.locator(".flow-viewport").boundingBox();

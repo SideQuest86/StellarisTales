@@ -1,0 +1,14 @@
+start focus H1#reader-title.|Power Surge
+choice response attrs {"hidden":true,"live":null,"role":null,"id":"","ctrls":null}
+step 0 reached choice via Tab: true
+ after choose: focus BUTTON#.choice-button|◇Concerning.→ expanded true response visible true
+ reached next-chapter: true BUTTON#.next-chapter|System LostIf the storm engulfs one
+ after continue: focus H1#reader-title.|System Lost title Power Surge -> System Lost
+step 1 reached choice via Tab: true
+ after choose: focus BUTTON#.choice-button|◇What's going on?→ expanded true response visible true
+ reached next-chapter: false BUTTON#.|Event image
+back/restart present: reading-back:← Back:32,reading-restart:Start over:32
+back reachable by Tab: true BUTTON#reading-back.|← Back
+ after back focus H1#reader-title.|Power Surge title Power Surge
+specimen-links: 
+no specimen link reachable in this chapter

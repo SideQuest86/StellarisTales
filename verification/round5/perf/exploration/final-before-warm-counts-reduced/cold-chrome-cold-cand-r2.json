@@ -1,0 +1,365 @@
+{
+ "measuredAt": "2026-10-19T23:59:22.662Z",
+ "emulation": "desktop browser; mobile profile is emulation only (no physical phone)",
+ "browser": "chrome 155.0.8059.80",
+ "headed": true,
+ "url": "http://127.0.0.1:4197/",
+ "reps": 3,
+ "seconds": 17,
+ "result": {
+  "desktop": [
+   {
+    "buttonVisibleMs": 364,
+    "coversReadyMs": 569,
+    "dcl": 236.79999995231628,
+    "load": 263.0999999642372,
+    "fcp": 200,
+    "taskMs": 3097,
+    "scriptMs": 201,
+    "layoutMs": 2230,
+    "styleMs": 37,
+    "heapMB": 8.8,
+    "nodes": 852,
+    "listeners": 138,
+    "requests": 252,
+    "bytes": 17229457,
+    "byExt": {
+     "document": {
+      "n": 1,
+      "bytes": 9916
+     },
+     "css": {
+      "n": 3,
+      "bytes": 63014
+     },
+     "js": {
+      "n": 23,
+      "bytes": 2435820
+     },
+     "stylesheet": {
+      "n": 1,
+      "bytes": 124685
+     },
+     "json": {
+      "n": 8,
+      "bytes": 2072596
+     },
+     "woff2": {
+      "n": 125,
+      "bytes": 7675320
+     },
+     "svg": {
+      "n": 2,
+      "bytes": 824
+     },
+     "webp": {
+      "n": 88,
+      "bytes": 1177266
+     },
+     "mp3": {
+      "n": 1,
+      "bytes": 3670016
+     }
+    },
+    "decode": {
+     "decodeImageMs": 112,
+     "resizeMs": 0,
+     "gpuRasterMs": 45,
+     "decodeCount": 88
+    },
+    "frames": {
+     "frames": 669,
+     "n": 669,
+     "p50": 5.9,
+     "p95": 6.4,
+     "max": 64.8,
+     "over20": 9,
+     "over34": 5,
+     "loafN": 4,
+     "loafMax": 105,
+     "loafTop": [
+      {
+       "at": 31.5,
+       "d": 105.29999995231628,
+       "block": 40.5,
+       "scripts": []
+      },
+      {
+       "at": 158.19999998807907,
+       "d": 81.80000001192093,
+       "block": 8.9,
+       "scripts": [
+        {
+         "fn": "http://127.0.0.1:4197/src/app.js",
+         "url": "app.js",
+         "ms": 56.8,
+         "fl": 0.3
+        }
+       ]
+      },
+      {
+       "at": 1546,
+       "d": 66.19999998807907,
+       "block": 12.3,
+       "scripts": [
+        {
+         "fn": "IdleRequestCallback",
+         "url": "app.js",
+         "ms": 43.9,
+         "fl": 39
+        },
+        {
+         "fn": "FrameRequestCallback",
+         "url": "",
+         "ms": 7.3,
+         "fl": 7.1
+        }
+       ]
+      }
+     ],
+     "longtaskN": 3,
+     "longtaskMax": 109
+    },
+    "textures": 3,
+    "geometries": 5,
+    "atlas": {
+     "bytes": 16777216,
+     "hi": 29,
+     "lo": 87,
+     "capacity": {
+      "hi": 36,
+      "lo": 256
+     },
+     "bitmaps": 40
+    },
+    "framesDrawn": 148
+   },
+   {
+    "buttonVisibleMs": 360,
+    "coversReadyMs": 534,
+    "dcl": 247.60000002384186,
+    "load": 256.19999998807907,
+    "fcp": 164,
+    "taskMs": 3113,
+    "scriptMs": 193,
+    "layoutMs": 2249,
+    "styleMs": 38,
+    "heapMB": 9.5,
+    "nodes": 1394,
+    "listeners": 140,
+    "requests": 252,
+    "bytes": 16705179,
+    "byExt": {
+     "document": {
+      "n": 1,
+      "bytes": 9916
+     },
+     "css": {
+      "n": 3,
+      "bytes": 63014
+     },
+     "js": {
+      "n": 23,
+      "bytes": 2435820
+     },
+     "stylesheet": {
+      "n": 1,
+      "bytes": 124685
+     },
+     "json": {
+      "n": 8,
+      "bytes": 2072596
+     },
+     "woff2": {
+      "n": 125,
+      "bytes": 7675330
+     },
+     "svg": {
+      "n": 2,
+      "bytes": 824
+     },
+     "webp": {
+      "n": 88,
+      "bytes": 1177266
+     },
+     "mp3": {
+      "n": 1,
+      "bytes": 3145728
+     }
+    },
+    "decode": {
+     "decodeImageMs": 133,
+     "resizeMs": 0,
+     "gpuRasterMs": 52,
+     "decodeCount": 88
+    },
+    "frames": {
+     "frames": 665,
+     "n": 665,
+     "p50": 5.9,
+     "p95": 6.2,
+     "max": 58.8,
+     "over20": 10,
+     "over34": 6,
+     "loafN": 3,
+     "loafMax": 116,
+     "loafTop": [
+      {
+       "at": 30.399999976158142,
+       "d": 116.10000002384186,
+       "block": 55.8,
+       "scripts": []
+      },
+      {
+       "at": 1589.1000000238419,
+       "d": 65.09999996423721,
+       "block": 13.3,
+       "scripts": [
+        {
+         "fn": "IdleRequestCallback",
+         "url": "app.js",
+         "ms": 44.6,
+         "fl": 37.5
+        },
+        {
+         "fn": "FrameRequestCallback",
+         "url": "",
+         "ms": 9.5,
+         "fl": 9.4
+        }
+       ]
+      },
+      {
+       "at": 193,
+       "d": 61.30000001192093,
+       "block": 1.3,
+       "scripts": [
+        {
+         "fn": "http://127.0.0.1:4197/src/app.js",
+         "url": "app.js",
+         "ms": 49.2,
+         "fl": 0.3
+        }
+       ]
+      }
+     ],
+     "longtaskN": 1,
+     "longtaskMax": 50
+    },
+    "textures": 3,
+    "geometries": 5,
+    "atlas": {
+     "bytes": 16777216,
+     "hi": 29,
+     "lo": 87,
+     "capacity": {
+      "hi": 36,
+      "lo": 256
+     },
+     "bitmaps": 40
+    },
+    "framesDrawn": 148
+   },
+   {
+    "buttonVisibleMs": 224,
+    "coversReadyMs": 465,
+    "dcl": 195.30000001192093,
+    "load": 254.10000002384186,
+    "fcp": 132,
+    "taskMs": 2916,
+    "scriptMs": 170,
+    "layoutMs": 2148,
+    "styleMs": 33,
+    "heapMB": 8.7,
+    "nodes": 852,
+    "listeners": 138,
+    "requests": 252,
+    "bytes": 16705154,
+    "byExt": {
+     "document": {
+      "n": 1,
+      "bytes": 9916
+     },
+     "css": {
+      "n": 3,
+      "bytes": 63014
+     },
+     "js": {
+      "n": 23,
+      "bytes": 2435820
+     },
+     "stylesheet": {
+      "n": 1,
+      "bytes": 124685
+     },
+     "json": {
+      "n": 8,
+      "bytes": 2072596
+     },
+     "webp": {
+      "n": 88,
+      "bytes": 1177266
+     },
+     "woff2": {
+      "n": 125,
+      "bytes": 7675305
+     },
+     "svg": {
+      "n": 2,
+      "bytes": 824
+     },
+     "mp3": {
+      "n": 1,
+      "bytes": 3145728
+     }
+    },
+    "decode": {
+     "decodeImageMs": 100,
+     "resizeMs": 0,
+     "gpuRasterMs": 38,
+     "decodeCount": 88
+    },
+    "frames": {
+     "frames": 660,
+     "n": 660,
+     "p50": 5.9,
+     "p95": 11.7,
+     "max": 52.9,
+     "over20": 9,
+     "over34": 2,
+     "loafN": 2,
+     "loafMax": 99,
+     "loafTop": [
+      {
+       "at": 18.400000035762787,
+       "d": 98.5,
+       "block": 37.5,
+       "scripts": []
+      },
+      {
+       "at": 254,
+       "d": 52.10000002384186,
+       "block": 0,
+       "scripts": []
+      }
+     ],
+     "longtaskN": 1,
+     "longtaskMax": 101
+    },
+    "textures": 3,
+    "geometries": 5,
+    "atlas": {
+     "bytes": 16777216,
+     "hi": 29,
+     "lo": 87,
+     "capacity": {
+      "hi": 36,
+      "lo": 256
+     },
+     "bitmaps": 40
+    },
+    "framesDrawn": 150
+   }
+  ]
+ }
+}

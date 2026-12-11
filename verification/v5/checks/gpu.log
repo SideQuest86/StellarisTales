@@ -1,0 +1,72 @@
+ok   discrete               tier {"kind":"discrete","tier":"high","adapter":"ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"}
+ok   discrete               idle archive draws nothing 0
+ok   discrete               breathing frame rate (cap high) 170.3
+ok   discrete               breathing fades and the loop stops 6.1
+ok   discrete               motion frame rate 168.3
+ok   discrete               hidden page draws nothing {"frames":0,"pending":false}
+ok   discrete               visible again: the archive resumes null
+ok   discrete               covered by museum draws nothing 0
+ok   discrete               archive redraws after the museum closes null
+ok   discrete               notice shown only where it helps false
+ok   discrete               reduced motion: no breathing 0
+FAIL integrated             tier {"kind":"discrete","tier":"high","adapter":"ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"}
+ok   integrated             idle archive draws nothing 0
+FAIL integrated             breathing frame rate (cap low) 170.7
+ok   integrated             breathing fades and the loop stops 6.1
+FAIL integrated             motion frame rate 165.9
+ok   integrated             hidden page draws nothing {"frames":0,"pending":false}
+ok   integrated             visible again: the archive resumes null
+ok   integrated             covered by museum draws nothing 0
+ok   integrated             archive redraws after the museum closes null
+FAIL integrated             notice shown only where it helps false
+ok   integrated             reduced motion: no breathing 0
+ok   fake-integrated        tier {"kind":"integrated","tier":"low","adapter":"ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"}
+ok   fake-integrated        idle archive draws nothing 0
+ok   fake-integrated        breathing frame rate (cap low) 34.3
+ok   fake-integrated        breathing fades and the loop stops 6.1
+ok   fake-integrated        motion frame rate 55.6
+ok   fake-integrated        hidden page draws nothing {"frames":0,"pending":false}
+ok   fake-integrated        visible again: the archive resumes null
+ok   fake-integrated        covered by museum draws nothing 0
+ok   fake-integrated        archive redraws after the museum closes null
+ok   fake-integrated        notice shown only where it helps true
+ok   fake-integrated        collapsed notice clears the selected story {"hint":{"x":1404.0625,"y":96,"width":28,"height":28},"selectionTop":328.6875}
+ok   fake-integrated        notice follows the language null
+ok   fake-integrated        notice hidden in the reader null
+ok   fake-integrated        Escape dismisses the notice null
+ok   fake-integrated        dismissal is remembered "dismissed"
+ok   fake-integrated        notice fits a 390 px window below the categories {"box":{"x":346,"y":120,"width":28,"height":28},"categoriesBottom":92}
+ok   fake-integrated        reduced motion: no breathing 0
+ok   fake-software          tier {"kind":"software","tier":"minimal","adapter":"ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"}
+ok   fake-software          idle archive draws nothing 0
+ok   fake-software          breathing frame rate (cap minimal) 0
+ok   fake-software          breathing fades and the loop stops 0
+ok   fake-software          motion frame rate 33.6
+ok   fake-software          hidden page draws nothing {"frames":0,"pending":false}
+ok   fake-software          visible again: the archive resumes null
+ok   fake-software          covered by museum draws nothing 0
+ok   fake-software          archive redraws after the museum closes null
+ok   fake-software          notice shown only where it helps true
+ok   fake-software          collapsed notice clears the selected story {"hint":{"x":1404.0625,"y":96,"width":28,"height":28},"selectionTop":328.6875}
+ok   fake-software          notice follows the language null
+ok   fake-software          notice hidden in the reader null
+ok   fake-software          Escape dismisses the notice null
+ok   fake-software          dismissal is remembered "dismissed"
+ok   fake-software          notice fits a 390 px window below the categories {"box":{"x":346,"y":120,"width":28,"height":28},"categoriesBottom":92}
+ok   fake-software          reduced motion: no breathing 0
+written verification/gpu/verify-gpu.json | errors: [] | known: 0
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: some checks failed
+    at file:///D:/Saving/Living/CodexProjects/StellarisTales/scripts/verify-gpu.mjs:224:8 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.22.1

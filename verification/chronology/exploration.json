@@ -2,13 +2,13 @@
   "category": "exploration",
   "model": 4,
   "scope": "Tree structure and review status only; narrative acceptance is manual (content/chronology/REVIEW.md)",
-  "stories": 307,
-  "docs": 1450,
-  "nodes": 1624,
+  "stories": 198,
+  "docs": 1258,
+  "nodes": 1432,
   "refs": 174,
-  "crossLinks": 280,
+  "crossLinks": 253,
   "review": {
-    "reviewed": 307
+    "reviewed": 198
   },
   "failures": [],
   "items": [
@@ -40,11 +40,38 @@
       "review": "reviewed"
     },
     {
+      "id": "anomaly-life-toxic-category",
+      "title": "生命迹象",
+      "kind": "family",
+      "docs": 19,
+      "refs": 0,
+      "crossLinks": 11,
+      "review": "reviewed"
+    },
+    {
       "id": "event-distar-13080",
       "title": "L-星团",
       "kind": "family",
       "docs": 19,
       "refs": 3,
+      "crossLinks": 0,
+      "review": "reviewed"
+    },
+    {
+      "id": "anomaly-ast-debris-field-1-cat-2",
+      "title": "残骸场",
+      "kind": "family",
+      "docs": 18,
+      "refs": 2,
+      "crossLinks": 8,
+      "review": "reviewed"
+    },
+    {
+      "id": "event-anomaly-3095",
+      "title": "星际绑架者",
+      "kind": "family",
+      "docs": 18,
+      "refs": 0,
       "crossLinks": 0,
       "review": "reviewed"
     },
@@ -103,12 +130,30 @@
       "review": "reviewed"
     },
     {
+      "id": "anomaly-barr-base-cat",
+      "title": "荒芜平原",
+      "kind": "family",
+      "docs": 13,
+      "refs": 4,
+      "crossLinks": 1,
+      "review": "reviewed"
+    },
+    {
       "id": "project-whisperers-in-the-void-fc-project",
       "title": "虚空之低语",
       "kind": "family",
       "docs": 13,
       "refs": 9,
       "crossLinks": 0,
+      "review": "reviewed"
+    },
+    {
+      "id": "anomaly-gaia-record-cat",
+      "title": "破釜沉舟",
+      "kind": "family",
+      "docs": 12,
+      "refs": 1,
+      "crossLinks": 2,
       "review": "reviewed"
     },
     {
@@ -121,6 +166,15 @@
       "review": "reviewed"
     },
     {
+      "id": "anomaly-nano-swarm-cat",
+      "title": "荒芜的沙漠",
+      "kind": "family",
+      "docs": 11,
+      "refs": 3,
+      "crossLinks": 3,
+      "review": "reviewed"
+    },
+    {
       "id": "event-anomaly-142",
       "title": "古神神殿",
       "kind": "family",
@@ -130,11 +184,11 @@
       "review": "reviewed"
     },
     {
-      "id": "event-anomaly-3095",
-      "title": "星际绑架者",
+      "id": "anomaly-distar-living-cat",
+      "title": "彷徨海",
       "kind": "family",
-      "docs": 11,
-      "refs": 0,
+      "docs": 10,
+      "refs": 1,
       "crossLinks": 0,
       "review": "reviewed"
     },
@@ -157,20 +211,47 @@
       "review": "reviewed"
     },
     {
-      "id": "anomaly-ast-debris-field-1-cat-2",
-      "title": "残骸场",
-      "kind": "family",
-      "docs": 9,
-      "refs": 2,
-      "crossLinks": 3,
-      "review": "reviewed"
-    },
-    {
       "id": "anomaly-distar-phase-cat",
       "title": "相变星球",
       "kind": "family",
       "docs": 9,
       "refs": 1,
+      "crossLinks": 0,
+      "review": "reviewed"
+    },
+    {
+      "id": "anomaly-wenkwort-cat",
+      "title": "行星花园",
+      "kind": "family",
+      "docs": 9,
+      "refs": 1,
+      "crossLinks": 0,
+      "review": "reviewed"
+    },
+    {
+      "id": "anomaly-ast-debris-field-1-cat",
+      "title": "残骸场",
+      "kind": "family",
+      "docs": 8,
+      "refs": 1,
+      "crossLinks": 2,
+      "review": "reviewed"
+    },
+    {
+      "id": "event-anomaly-4036",
+      "title": "恒星异常现象",
+      "kind": "family",
+      "docs": 8,
+      "refs": 0,
+      "crossLinks": 0,
+      "review": "reviewed"
+    },
+    {
+      "id": "anomaly-aianom-researchdepo-cat",
+      "title": "地表读数",
+      "kind": "family",
+      "docs": 7,
+      "refs": 0,
       "crossLinks": 0,
       "review": "reviewed"
     },
@@ -184,12 +265,12 @@
       "review": "reviewed"
     },
     {
-      "id": "event-anomaly-3115",
-      "title": "漂流的战场",
+      "id": "anomaly-distar-nano-cat",
+      "title": "纳米机器人残骸",
       "kind": "family",
       "docs": 6,
       "refs": 0,
-      "crossLinks": 2,
+      "crossLinks": 7,
       "review": "reviewed"
     },
     {
@@ -199,15 +280,6 @@
       "docs": 5,
       "refs": 1,
       "crossLinks": 5,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-anomaly-4036",
-      "title": "恒星异常现象",
-      "kind": "family",
-      "docs": 5,
-      "refs": 0,
-      "crossLinks": 0,
       "review": "reviewed"
     },
     {
@@ -355,24 +427,6 @@
       "review": "reviewed"
     },
     {
-      "id": "event-anomaly-96",
-      "title": "地球大陆",
-      "kind": "family",
-      "docs": 3,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-anomaly-6660",
-      "title": "异常状况",
-      "kind": "family",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
       "id": "event-distar-135",
       "title": "拾荒者",
       "kind": "family",
@@ -454,15 +508,6 @@
       "review": "reviewed"
     },
     {
-      "id": "anomaly-barr-base-cat",
-      "title": "荒芜平原",
-      "kind": "anomaly",
-      "docs": 12,
-      "refs": 3,
-      "crossLinks": 1,
-      "review": "reviewed"
-    },
-    {
       "id": "anomaly-mountain-uninhabitable-category",
       "title": "成因奇怪的山脉",
       "kind": "anomaly",
@@ -490,15 +535,6 @@
       "review": "reviewed"
     },
     {
-      "id": "anomaly-distar-living-cat",
-      "title": "彷徨海",
-      "kind": "anomaly",
-      "docs": 10,
-      "refs": 1,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
       "id": "anomaly-distar-time-cat",
       "title": "舰船碎片",
       "kind": "anomaly",
@@ -517,30 +553,12 @@
       "review": "reviewed"
     },
     {
-      "id": "anomaly-nano-swarm-cat",
-      "title": "荒芜的沙漠",
-      "kind": "anomaly",
-      "docs": 10,
-      "refs": 3,
-      "crossLinks": 3,
-      "review": "reviewed"
-    },
-    {
       "id": "anomaly-signal-gasgiant-category",
       "title": "气态巨行星信号",
       "kind": "anomaly",
       "docs": 10,
       "refs": 0,
       "crossLinks": 1,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-atomic-clock-cat",
-      "title": "残骸场",
-      "kind": "anomaly",
-      "docs": 9,
-      "refs": 0,
-      "crossLinks": 5,
       "review": "reviewed"
     },
     {
@@ -568,15 +586,6 @@
       "docs": 9,
       "refs": 0,
       "crossLinks": 3,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-anomaly-1193",
-      "title": "生死弥留：科技进步",
-      "kind": "event",
-      "docs": 9,
-      "refs": 3,
-      "crossLinks": 0,
       "review": "reviewed"
     },
     {
@@ -679,24 +688,6 @@
       "review": "reviewed"
     },
     {
-      "id": "anomaly-uhb-buoy-cat",
-      "title": "多普勒效应",
-      "kind": "anomaly",
-      "docs": 7,
-      "refs": 0,
-      "crossLinks": 1,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-distar-1999",
-      "title": "研究智慧海洋",
-      "kind": "event",
-      "docs": 7,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
       "id": "anomaly-aianom-lump-cat",
       "title": "轨道残骸",
       "kind": "anomaly",
@@ -733,15 +724,6 @@
       "review": "reviewed"
     },
     {
-      "id": "anomaly-gaia-record-cat",
-      "title": "破釜沉舟",
-      "kind": "anomaly",
-      "docs": 6,
-      "refs": 0,
-      "crossLinks": 2,
-      "review": "reviewed"
-    },
-    {
       "id": "anomaly-gen-lost-cargo-cat",
       "title": "古怪读数",
       "kind": "anomaly",
@@ -769,15 +751,6 @@
       "review": "reviewed"
     },
     {
-      "id": "anomaly-life-frozen-category",
-      "title": "生命迹象",
-      "kind": "anomaly",
-      "docs": 6,
-      "refs": 0,
-      "crossLinks": 6,
-      "review": "reviewed"
-    },
-    {
       "id": "anomaly-star-lifting-category",
       "title": "废弃外星平台",
       "kind": "anomaly",
@@ -787,30 +760,12 @@
       "review": "reviewed"
     },
     {
-      "id": "anomaly-ancrel-rubricator-cat",
-      "title": "武器痕迹",
-      "kind": "anomaly",
-      "docs": 5,
-      "refs": 1,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
       "id": "anomaly-arid-sensor-cat",
       "title": "荒无人烟",
       "kind": "anomaly",
       "docs": 5,
       "refs": 0,
       "crossLinks": 1,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-ast-debris-field-1-cat",
-      "title": "残骸场",
-      "kind": "anomaly",
-      "docs": 5,
-      "refs": 0,
-      "crossLinks": 4,
       "review": "reviewed"
     },
     {
@@ -958,15 +913,6 @@
       "review": "reviewed"
     },
     {
-      "id": "anomaly-life-gasgiant-category",
-      "title": "生命迹象",
-      "kind": "anomaly",
-      "docs": 5,
-      "refs": 0,
-      "crossLinks": 1,
-      "review": "reviewed"
-    },
-    {
       "id": "anomaly-mysterious-rock-cat",
       "title": "神秘的岩石形态",
       "kind": "anomaly",
@@ -1048,30 +994,12 @@
       "review": "reviewed"
     },
     {
-      "id": "anomaly-wenkwort-cat",
-      "title": "行星花园",
-      "kind": "anomaly",
-      "docs": 5,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
       "id": "anomaly-abandoned-outpost-category",
       "title": "废弃观测站",
       "kind": "anomaly",
       "docs": 4,
       "refs": 0,
       "crossLinks": 3,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-aianom-researchdepo-cat",
-      "title": "地表读数",
-      "kind": "anomaly",
-      "docs": 4,
-      "refs": 0,
-      "crossLinks": 0,
       "review": "reviewed"
     },
     {
@@ -1345,15 +1273,6 @@
       "review": "reviewed"
     },
     {
-      "id": "anomaly-aianom-miningdepo-cat",
-      "title": "地表读数",
-      "kind": "anomaly",
-      "docs": 3,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
       "id": "anomaly-alpha-centauri-cat",
       "title": "稳态",
       "kind": "anomaly",
@@ -1471,24 +1390,6 @@
       "review": "reviewed"
     },
     {
-      "id": "anomaly-life-asteroid-category",
-      "title": "生命迹象",
-      "kind": "anomaly",
-      "docs": 3,
-      "refs": 0,
-      "crossLinks": 2,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-life-toxic-category",
-      "title": "生命迹象",
-      "kind": "anomaly",
-      "docs": 3,
-      "refs": 0,
-      "crossLinks": 1,
-      "review": "reviewed"
-    },
-    {
       "id": "anomaly-lost-soul-cat",
       "title": "迷路灵魂",
       "kind": "anomaly",
@@ -1518,15 +1419,6 @@
     {
       "id": "anomaly-signal-uninhabitable-category",
       "title": "微弱的信号",
-      "kind": "anomaly",
-      "docs": 3,
-      "refs": 0,
-      "crossLinks": 2,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-sun-rays-cat",
-      "title": "令人疑惑的宇宙射线",
       "kind": "anomaly",
       "docs": 3,
       "refs": 0,
@@ -1570,62 +1462,8 @@
       "review": "reviewed"
     },
     {
-      "id": "project-physics-technology-calling-project",
-      "title": "知识的召唤",
-      "kind": "project",
-      "docs": 3,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-aianom-clue-cat",
-      "title": "L-星门线索",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 1,
-      "review": "reviewed"
-    },
-    {
       "id": "anomaly-alien-life-cat",
       "title": "外星生命",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 1,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-ancrel-arc-cat",
-      "title": "外星遗址",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-arid-planet-cat",
-      "title": "干燥的废土",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-ast-illicit-dark-cat",
-      "title": "辐射小行星",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 1,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-ast-mining-cat",
-      "title": "留心矿物",
       "kind": "anomaly",
       "docs": 2,
       "refs": 0,
@@ -1642,102 +1480,12 @@
       "review": "reviewed"
     },
     {
-      "id": "anomaly-atm-anomaly-cat",
-      "title": "大气异常现象",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-backwards-orbit-cat",
-      "title": "逆行轨道",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-beacon-uninhabitable-category",
-      "title": "地表信标",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 1,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-bioadaptive-flora-category",
-      "title": "生物适应性植被",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-black-clouds-cat",
-      "title": "黑云",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-breachsealer-cat",
-      "title": "发现宇宙裂口",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-carbon-allotropes-cat",
-      "title": "碳的同素异形体",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
       "id": "anomaly-corrupt-data-cat",
       "title": "调查数据损坏",
       "kind": "anomaly",
       "docs": 2,
       "refs": 0,
       "crossLinks": 1,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-crystal-lava-lakes-category",
-      "title": "晶体熔岩湖",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-crystalline-plains-cat",
-      "title": "冷火山活动",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-des-planet-cat",
-      "title": "荒凉沙漠",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
       "review": "reviewed"
     },
     {
@@ -1795,30 +1543,12 @@
       "review": "reviewed"
     },
     {
-      "id": "anomaly-distar-geode-cat",
-      "title": "隐秘核心",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
       "id": "anomaly-distar-holo-cat",
       "title": "舰队的信号",
       "kind": "anomaly",
       "docs": 2,
       "refs": 0,
       "crossLinks": 1,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-distar-ice-cat",
-      "title": "不一致的读数",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
       "review": "reviewed"
     },
     {
@@ -1831,80 +1561,8 @@
       "review": "reviewed"
     },
     {
-      "id": "anomaly-distar-mercury-cat",
-      "title": "深层洞窟",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 1,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-distar-metal-cat",
-      "title": "干扰云层",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-distar-molten-cat",
-      "title": "火山喷口",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 1,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-distar-nano-cat",
-      "title": "灰蛊",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 1,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-distar-nanocity-cat",
-      "title": "金属晶体结构",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 3,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-distar-nanosand-cat",
-      "title": "金属沙子",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 3,
-      "review": "reviewed"
-    },
-    {
       "id": "anomaly-distar-ocean-cat",
       "title": "深层隧道",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-distar-puzzle-cat",
-      "title": "无法扫描的物体",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 3,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-distar-rainbow-cat",
-      "title": "黑暗中的彩虹",
       "kind": "anomaly",
       "docs": 2,
       "refs": 0,
@@ -1921,84 +1579,12 @@
       "review": "reviewed"
     },
     {
-      "id": "anomaly-distar-soothe-cat",
-      "title": "共鸣水晶",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-distar-soothe-gc-cat",
-      "title": "高强磁性",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-distar-thirsty-cat",
-      "title": "干涸峡谷",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
       "id": "anomaly-distar-zone-cat",
       "title": "遗世废墟",
       "kind": "anomaly",
       "docs": 2,
       "refs": 0,
       "crossLinks": 2,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-electric-waters-cat",
-      "title": "带电海洋",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-exploding-skies-cat",
-      "title": "强热脉冲",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-fibrous-atmosphere-cat",
-      "title": "扫描失败",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-fractalized-entropy-category",
-      "title": "分形熵",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-froz-base2-cat",
-      "title": "冰雪平原",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 1,
       "review": "reviewed"
     },
     {
@@ -2011,57 +1597,12 @@
       "review": "reviewed"
     },
     {
-      "id": "anomaly-frozen-inferno-cat",
-      "title": "热脉冲",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-gaea-checkered-cat",
-      "title": "扫雷",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-gaia-move-cat",
-      "title": "似是天堂",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
       "id": "anomaly-gaia-planet-cat",
       "title": "外星人活动",
       "kind": "anomaly",
       "docs": 2,
       "refs": 0,
       "crossLinks": 1,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-gas-cloudy-cat",
-      "title": "云舞",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-gas-zro-ice-cat",
-      "title": "冰冻冰巨星",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
       "review": "reviewed"
     },
     {
@@ -2074,134 +1615,8 @@
       "review": "reviewed"
     },
     {
-      "id": "anomaly-gen-playground-cat",
-      "title": "令人玩味的遗迹",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 1,
-      "review": "reviewed"
-    },
-    {
       "id": "anomaly-geocentric-experiment-cat",
       "title": "天体星仪",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-great-blue-spots-cat",
-      "title": "大蓝点",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-hab-mat-cat",
-      "title": "金属闪烁",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-infernal-oasis-category",
-      "title": "地狱绿洲",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-invisible-planet-cat",
-      "title": "轨道不规则",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-lava-whirlpool-category",
-      "title": "熔岩漩涡",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-layered-atmosphere-cat",
-      "title": "喷发巨行星",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-leveled-cat",
-      "title": "蒸汽翻腾",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-life-barren-category",
-      "title": "生命迹象",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 1,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-life-in-darkness-cat",
-      "title": "黑夜生灵",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-living-metal-category",
-      "title": "奇特的撞击坑",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-missing-mass-cat",
-      "title": "缺失质量",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-molten-base-cat",
-      "title": "剧热律动",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 1,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-molten-metal-ocean-cat",
-      "title": "极端熔岩流",
       "kind": "anomaly",
       "docs": 2,
       "refs": 0,
@@ -2218,96 +1633,6 @@
       "review": "reviewed"
     },
     {
-      "id": "anomaly-mysterious-ringing-category",
-      "title": "神秘鸣响",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-obsidian-planet-cat",
-      "title": "闪光地景",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-optical-phenomena-cat",
-      "title": "闪烁地表",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-outgassing-category",
-      "title": "气体释放",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-plasma-trails-cat",
-      "title": "能量波动",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-plasma-volcano-cat",
-      "title": "轨道等离子体",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-pulsating-object-toxic-cat",
-      "title": "悸动之物",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-radioactive-planet-cat",
-      "title": "放射性行星",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-rainbow-rivers-cat",
-      "title": "荧光之河",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-sea-cat",
-      "title": "变幻莫测",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 1,
-      "review": "reviewed"
-    },
-    {
       "id": "anomaly-sea-crystal-cat",
       "title": "漂浮珍宝",
       "kind": "anomaly",
@@ -2317,44 +1642,8 @@
       "review": "reviewed"
     },
     {
-      "id": "anomaly-shearing-force-cat",
-      "title": "失去联络",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
       "id": "anomaly-singing-planet-cat",
       "title": "怪异读数",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-sol-wasteland-category",
-      "title": "核废墟",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-solar-uninhabitable-category",
-      "title": "太阳帆",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 1,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-spires-of-light-category",
-      "title": "光之尖塔",
       "kind": "anomaly",
       "docs": 2,
       "refs": 0,
@@ -2373,15 +1662,6 @@
     {
       "id": "anomaly-storms-anom-ants",
       "title": "有机彗星",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 1,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-storms-anom-brain",
-      "title": "存在主义耗散",
       "kind": "anomaly",
       "docs": 2,
       "refs": 0,
@@ -2416,26 +1696,8 @@
       "review": "reviewed"
     },
     {
-      "id": "anomaly-storms-anom-triplets",
-      "title": "小行星三姊妹",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 1,
-      "review": "reviewed"
-    },
-    {
       "id": "anomaly-storms-cosmic-sludge",
       "title": "宇宙污泥",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 1,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-storms-shattered-sattelite",
-      "title": "破碎的卫星",
       "kind": "anomaly",
       "docs": 2,
       "refs": 0,
@@ -2452,84 +1714,12 @@
       "review": "reviewed"
     },
     {
-      "id": "anomaly-subglacial-vibrations-cat",
-      "title": "冰下振动",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-supermassive-giant-cat",
-      "title": "超大质量巨行星",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-tectonic-icebreaker-category",
-      "title": "构造破冰活动",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-temporal-prism-cat",
-      "title": "异常时间波动",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-terrestial-telescope-category",
-      "title": "天文望远镜",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-the-lonely-bot-category",
-      "title": "古生命迹象",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-tiyanki-asteroid-cat",
-      "title": "活体小行星",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
       "id": "anomaly-tox-planet-cat",
       "title": "毒性",
       "kind": "anomaly",
       "docs": 2,
       "refs": 0,
       "crossLinks": 1,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-tox-purple-rain-cat",
-      "title": "斑斓毒星",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
       "review": "reviewed"
     },
     {
@@ -2542,66 +1732,12 @@
       "review": "reviewed"
     },
     {
-      "id": "anomaly-trop-biology-cat",
-      "title": "热带奇谭",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 2,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-trop-conditions-cat",
-      "title": "丛林之间",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
       "id": "anomaly-trop-pets-cat",
       "title": "疾行",
       "kind": "anomaly",
       "docs": 2,
       "refs": 0,
       "crossLinks": 1,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-unique-system-battle-cat",
-      "title": "古战场",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-vapor-plumes-cat",
-      "title": "羽状蒸汽",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "anomaly-writing-uninhabitable-category",
-      "title": "地表文字",
-      "kind": "anomaly",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 1,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-anomaly-4171",
-      "title": "失败",
-      "kind": "event",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
       "review": "reviewed"
     },
     {
@@ -2616,15 +1752,6 @@
     {
       "id": "project-project-adakkaria-secrets-of",
       "title": "阿达卡利亚公约的秘密",
-      "kind": "project",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "project-relentless-industrialists-study-project",
-      "title": "安全辐射化的秘密",
       "kind": "project",
       "docs": 2,
       "refs": 0,
@@ -2659,117 +1786,9 @@
       "review": "reviewed"
     },
     {
-      "id": "anomaly-tutorial-cat",
-      "title": "离开家园",
-      "kind": "anomaly",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "chain-star-crazy-chain",
-      "title": "能量辐射",
-      "kind": "chain",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-anomaly-2574",
-      "title": "发现环境改造候选",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-anomaly-6725",
-      "title": "准备不足",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
       "id": "event-anomaly-6830",
       "title": "水晶的呼唤",
       "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-distar-13060",
-      "title": "天然虫洞",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-distar-13070",
-      "title": "遗弃星门",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "project-arkship-eternal-chorus-project",
-      "title": "永恒合唱",
-      "kind": "project",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "project-contract-espionage-support-project-01",
-      "title": "部署间谍卫星",
-      "kind": "project",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "project-contract-espionage-support-project-02",
-      "title": "走私补给",
-      "kind": "project",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "project-contract-espionage-support-project-03",
-      "title": "渗透恒星基地",
-      "kind": "project",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "project-endbringers-commune-with-the-voice",
-      "title": "与心声通灵",
-      "kind": "project",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "project-establish-communications",
-      "title": "调查[Prev.From.GetName]",
-      "kind": "project",
       "docs": 1,
       "refs": 0,
       "crossLinks": 0,

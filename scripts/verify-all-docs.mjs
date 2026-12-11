@@ -46,10 +46,13 @@ for (const [n, s] of stories.entries()) {
         body: doc.querySelector(".narrative")?.innerText.trim() || "",
         choices: text(".choice-button"),
         links: [...doc.querySelectorAll("[data-chapter]")].map((e) => ({ id: e.dataset.chapter, story: e.dataset.story, label: e.innerText.trim() })),
+        onward: doc.querySelectorAll(".next-chapter, .reading-next, .situation-detail, [data-open]").length,
       };
     });
     if (!seen.title) failures.push(`${where}: empty title`);
-    if (!seen.body && !seen.choices.length) failures.push(`${where}: no text and no options`);
+    // (a card the game gives no text of its own, an astral rift's name or a situation's, is read for its way on: it fails only
+    // when it shows neither text, options nor a way on)
+    if (!seen.body && !seen.choices.length && !seen.onward) failures.push(`${where}: no text, no options and no way on`);
     if (seen.choices.some((x) => !x)) failures.push(`${where}: unlabeled option`);
     for (const l of seen.links) {
       if (!l.label) failures.push(`${where}: unlabeled continuation to ${l.id}`);

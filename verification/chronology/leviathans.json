@@ -2,13 +2,13 @@
   "category": "leviathans",
   "model": 4,
   "scope": "Tree structure and review status only; narrative acceptance is manual (content/chronology/REVIEW.md)",
-  "stories": 33,
-  "docs": 455,
-  "nodes": 1008,
-  "refs": 553,
-  "crossLinks": 103,
+  "stories": 22,
+  "docs": 449,
+  "nodes": 1005,
+  "refs": 556,
+  "crossLinks": 100,
   "review": {
-    "reviewed": 33
+    "reviewed": 22
   },
   "failures": [],
   "items": [
@@ -40,10 +40,19 @@
       "review": "reviewed"
     },
     {
+      "id": "mercenary-enclave",
+      "title": "佣兵城邦",
+      "kind": "family",
+      "docs": 40,
+      "refs": 98,
+      "crossLinks": 0,
+      "review": "reviewed"
+    },
+    {
       "id": "shroudwalker-enclave",
       "title": "虚境行者城邦",
       "kind": "family",
-      "docs": 33,
+      "docs": 37,
       "refs": 65,
       "crossLinks": 30,
       "review": "reviewed"
@@ -64,15 +73,6 @@
       "docs": 27,
       "refs": 8,
       "crossLinks": 6,
-      "review": "reviewed"
-    },
-    {
-      "id": "mercenary-enclave",
-      "title": "佣兵城邦",
-      "kind": "family",
-      "docs": 27,
-      "refs": 95,
-      "crossLinks": 0,
       "review": "reviewed"
     },
     {
@@ -106,7 +106,7 @@
       "id": "salvager-enclave",
       "title": "打捞者城邦",
       "kind": "family",
-      "docs": 17,
+      "docs": 19,
       "refs": 56,
       "crossLinks": 6,
       "review": "reviewed"
@@ -184,15 +184,6 @@
       "review": "reviewed"
     },
     {
-      "id": "shroudwalkers-depart",
-      "title": "最终觉醒 / 教育的失败",
-      "kind": "family",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
       "id": "enclave-leader-departure",
       "title": "攻击[FROM.GetName]",
       "kind": "family",
@@ -211,102 +202,12 @@
       "review": "reviewed"
     },
     {
-      "id": "event-enclave-2",
-      "title": "佣兵城邦基金会",
-      "kind": "event",
-      "docs": 7,
-      "refs": 0,
-      "crossLinks": 1,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-leviathans-140",
-      "title": "[From.GetName]被摧毁",
-      "kind": "event",
-      "docs": 4,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-enclave-2059",
-      "title": "舰队合约到期",
-      "kind": "event",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 1,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-enclave-23",
-      "title": "佣兵城邦被摧毁",
-      "kind": "event",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-enclave-370",
-      "title": "打捞者城邦被毁",
-      "kind": "event",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-enclave-430",
-      "title": "虚境行者城邦被毁",
-      "kind": "event",
-      "docs": 2,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-enclave-2045",
-      "title": "不应拒绝的交易",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 1,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-enclave-27",
-      "title": "舰队紧急召回",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-leviathans-4",
-      "title": "星神兽被击败",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
-      "review": "reviewed"
-    },
-    {
       "id": "event-leviathans-98",
       "title": "通讯已建立",
       "kind": "event",
       "docs": 1,
       "refs": 0,
       "crossLinks": 6,
-      "review": "reviewed"
-    },
-    {
-      "id": "event-shroud-5375",
-      "title": "虚境封印",
-      "kind": "event",
-      "docs": 1,
-      "refs": 0,
-      "crossLinks": 0,
       "review": "reviewed"
     }
   ]

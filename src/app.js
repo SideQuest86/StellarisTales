@@ -913,7 +913,9 @@ const entryCache = new WeakMap();
 function storyEntries(story) {
   if (!entryCache.has(story)) {
     const nodes = story.tree?.nodes || {};
-    const entries = new Set([story.start, ...(nodes.n0?.children || []).map((id) => nodes[id]?.doc).filter(Boolean)]);
+    // (a secondary opening, a merged story's further way in, does not count: the game may fire it only once a flag of the
+    // story is set, as cyber.855 needs cyber_control_*; read from there, its text and choices had all vanished)
+    const entries = new Set([story.start, ...(nodes.n0?.children || []).map((id) => nodes[id]).filter((n) => n?.doc && !n.via?.secondary).map((n) => n.doc)]);
     entryCache.set(story, entries);
   }
   return entryCache.get(story);

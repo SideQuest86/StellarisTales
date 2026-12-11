@@ -1,6 +1,6 @@
 # Stellaris Tales — start here
 
-Updated 2026-10-16 (Opus 5.5). This file takes precedence over older progress claims in CodexDoc.md, README.md and
+Updated 2026-12-10 (Opus 5.5, v5). This file takes precedence over older progress claims in CodexDoc.md, README.md and
 verification/README.md. Source files and fresh observations remain authoritative.
 
 ## Read in this order
@@ -27,15 +27,27 @@ motion, catalogue at the top, original art on closed cards, card extraction into
 side, frosted geometric reveals, Detroit-style flow map of actual chosen paths and alternatives on the left card;
 keyboard access, responsive layout, reduced motion; smooth on Windows using the local GPU.
 
-## Current status — authoritative (updated 2026-10-18)
+## Current status — authoritative (updated 2026-12-10, v5)
 
 This section is the single source for version, status and test counts. Everything below "History" is dated
 evidence from earlier rounds and is not updated.
 
-- **Version:** v4.18.0 on `main` (release notes in `RELEASE`). **Live:** https://sidequest86.github.io/StellarisTales/
+- **v5 (2026-12-10): the last review before release, ready to publish, not yet published.** `main` carries v5.0.0's
+  work; `RELEASE` still names v4.18.0 and the live site serves v4.18.0 until the user says "publish". Proposed notes:
+  `docs/refine/v5/RELEASE-DRAFT.md`; everything done and every check's result: `docs/refine/v5/REPORT.md`. In short:
+  sample names from the game's name lists for placeholders (`src/sample-names.js`, `public/data/sample-names.json`,
+  docs/refine/README.md "Sample names (v5)"; switch in Empire profile → Sample names); the story map keeps the current
+  chapter in view (bug fixed in `src/flow-surface.js`, guarded by `scripts/verify-map-follow.mjs`); a choice ending its
+  route offers the way on; the empire profile folds away when the reader moves on; 13 more merges and 3 retirements
+  (`docs/refine/v5/decisions.json`); 74 guides reworked. New checks: `scripts/audit-display.mjs`,
+  `scripts/verify-map-follow.mjs`, `scripts/verify-reading-journey.mjs`, `scripts/probe/surfaces.mjs` + `sheet.py`;
+  `scripts/v5-checks.sh` runs every check in sequence (logs in `verification/v5/checks/`).
+- **Version:** v4.18.0 live (release notes in `RELEASE`); v5.0.0 prepared on `main`. **Live:** https://sidequest86.github.io/StellarisTales/
   (verification of the live build: "Live:" line at the end of this section).
-- **Content:** 802 stories on the shelves (1,179 compiled: 377 small fragments retired, 209 stories merged into the
-  event they belong to; docs/refine/compress/README.md), 8,668 readable documents; 258 Grand Archive specimens, each with an unofficial 3D model.
+- **Content (v5):** 765 stories on the shelves (1,138 compiled; v4.18.0: 802 / 1,179; docs/refine/compress/README.md and
+  docs/refine/v5/REPORT.md), 8,668 readable documents; 258 Grand Archive specimens, each with an unofficial 3D model.
+- **Tests (v5, 2026-12-10):** Node 159 (`node --test tests/*.test.mjs`), Python 45 (`python -m unittest discover -s tests`);
+  the browser suites' results are in docs/refine/v5/REPORT.md step 6. The test counts of the round-4 entry below are history.
 - **Release gate:** `.github/workflows/pages.yml` runs `npm test`, the category audit, the build and then the browser
   smoke checks `scripts/smoke.mjs` (bundled Chromium, headless); any failure stops the job before the Pages artifact
   is uploaded. The same smoke step runs in `ci.yml` on every push. Smoke (15 checks) covers: story opening, a choice +

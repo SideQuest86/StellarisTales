@@ -1,0 +1,8 @@
+✔ A-B-A-B reopening keeps size 1.6, centre and opening camera A 1.6000 → 1.6000, B 1.6000 → 1.6000
+✔ after turntable + drag, reopening returns to the opening view camera 2.49,0.45,0.58
+✔ reset button and the 0 key restore the opening view 
+✔ rapid switching ends on the last exhibit cache 3, pending 0
+✔ a slow download never replaces the exhibit opened after it 
+✔ cache bounded at 3; GPU geometries/textures do not grow geometries 3 → 3, textures 4 → 4
+✔ no page errors 
+7 checks passed

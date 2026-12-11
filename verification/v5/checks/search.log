@@ -1,0 +1,29 @@
+probes {"textEn":{"term":"folklore","doc":2933,"story":"origin_here_be_dragons","chapter":"origin-intro:origin_here_be_dragons"},"effEn":{"term":"endorsed","doc":4784,"story":"event-manifesti-1","chapter":"manifesti.25"},"textZh":{"term":"更贴切","phrase":"更贴切","doc":6423,"story":"anomaly-ast-cluster-cat","chapter":"anomaly.3005"},"effZh":{"term":"亡赛道","phrase":"亡赛道","doc":7772,"story":"anomaly-ast-crater-cat","chapter":"anomaly.270"}}
+round5 probes {"prefixQ":"folklo","of":"folklore","sibling":"alway","typoQ":"follore","rareZh":"坝","titleChar":"骤"}
+ok - no search index requests before the dialog opens 
+ok - empty query still lists stories 765 个故事
+ok - dialog open loads only meta/titles meta.json,titles-zh.json
+ok - zh body-only phrase -> Text hit 更贴切
+ok - zh effect-only phrase -> Effect hit 亡赛道
+ok - zh UI also matches an English query folklore
+ok - clicking a Text hit opens that exact chapter anomaly.3005
+ok - hit inside the open story navigates to its chapter anomaly.270
+ok - en body-only word -> Text hit folklore
+ok - en effect-only word -> Effect hit endorsed
+ok - en UI also matches a Chinese query 更贴切
+ok - specimen query opens the museum exhibit acidic_spores
+ok - hostile query is inert 
+ok - Latin prefix finds the longer word folklo -> folklore
+ok - two words, partial last word alway folklo
+ok - a partial word that is not last stays exact 
+ok - typo fallback finds the word follore -> folklore; count line "1 result · Close matches"
+ok - nonsense query shows the empty state 
+ok - exact results are not marked approximate 
+ok - single Chinese character reaches body text 坝
+ok - single character: titles first 骤
+latency (after debounce, warm index): {"res":[{"q":"fleet","ms":0},{"q":"ancient ruins","ms":0},{"q":"energy credits","ms":0},{"q":"塞塔娜","ms":0},{"q":"能量","ms":0},{"q":"research","ms":0}],"long":[]}
+ok - query latency measured max 0 ms; long tasks []
+ok - 390px layout has no horizontal overflow {"page":0,"dialog":0,"results":0}
+ok - no page errors 
+
+24 checks passed

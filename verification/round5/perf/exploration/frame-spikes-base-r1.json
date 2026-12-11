@@ -1,0 +1,333 @@
+{
+ "measuredAt": "2026-10-19T22:10:41.970Z",
+ "headless": false,
+ "reps": 5,
+ "url": "http://127.0.0.1:4196/",
+ "note": "Desktop Chrome (headed, discrete GPU unless HEADLESS). Not a physical phone.",
+ "scenarios": {
+  "open cold": {
+   "maxFrameMs": {
+    "p50": 64.7,
+    "max": 141,
+    "runs": [
+     141,
+     64.7,
+     58.8,
+     64.7,
+     76.6
+    ]
+   },
+   "actionPhaseMaxMs": {
+    "p50": 58.8,
+    "max": 141
+   },
+   "laterPhaseMaxMs": {
+    "p50": 64.7,
+    "max": 82.3
+   },
+   "pooledFrameMs": {
+    "frames": 1181,
+    "p50": 5.9,
+    "p95": 6,
+    "p99": 58.7
+   },
+   "framesOver25ms": 3,
+   "longestLoafMedianSplit": {
+    "task": 32.9,
+    "raf": 0.4,
+    "layout": 41.6
+   },
+   "worstLoaf": {
+    "at": 4352.900000035763,
+    "duration": 145.89999997615814,
+    "blocking": 0,
+    "task": 143.30000001192093,
+    "raf": 1.5999999642372131,
+    "layout": 1,
+    "scripts": []
+   }
+  },
+  "chapter": {
+   "maxFrameMs": {
+    "p50": 11.9,
+    "max": 23.5,
+    "runs": [
+     23.5,
+     11.9,
+     11.8,
+     11.8,
+     17.6
+    ]
+   },
+   "actionPhaseMaxMs": {
+    "p50": 11.9,
+    "max": 23.5
+   },
+   "laterPhaseMaxMs": {
+    "p50": 6.1,
+    "max": 6.6
+   },
+   "pooledFrameMs": {
+    "frames": 1349,
+    "p50": 5.9,
+    "p95": 6,
+    "p99": 6.1
+   },
+   "framesOver25ms": 0,
+   "longestLoafMedianSplit": {
+    "task": 0,
+    "raf": 0,
+    "layout": 0
+   },
+   "worstLoaf": null
+  },
+  "back": {
+   "maxFrameMs": {
+    "p50": 11.7,
+    "max": 11.8,
+    "runs": [
+     11.7,
+     6.1,
+     6.1,
+     11.8,
+     11.7
+    ]
+   },
+   "actionPhaseMaxMs": {
+    "p50": 11.7,
+    "max": 11.8
+   },
+   "laterPhaseMaxMs": {
+    "p50": 6.1,
+    "max": 6.1
+   },
+   "pooledFrameMs": {
+    "frames": 1299,
+    "p50": 5.9,
+    "p95": 6,
+    "p99": 6
+   },
+   "framesOver25ms": 0,
+   "longestLoafMedianSplit": {
+    "task": 0,
+    "raf": 0,
+    "layout": 0
+   },
+   "worstLoaf": null
+  },
+  "open warm": {
+   "maxFrameMs": {
+    "p50": 11.8,
+    "max": 11.8,
+    "runs": [
+     11.8,
+     11.7,
+     11.8,
+     11.8,
+     11.8
+    ]
+   },
+   "actionPhaseMaxMs": {
+    "p50": 11.8,
+    "max": 11.8
+   },
+   "laterPhaseMaxMs": {
+    "p50": 6,
+    "max": 6.2
+   },
+   "pooledFrameMs": {
+    "frames": 1298,
+    "p50": 5.9,
+    "p95": 6,
+    "p99": 6.1
+   },
+   "framesOver25ms": 0,
+   "longestLoafMedianSplit": {
+    "task": 0,
+    "raf": 0,
+    "layout": 0
+   },
+   "worstLoaf": null
+  },
+  "open other": {
+   "maxFrameMs": {
+    "p50": 35.3,
+    "max": 35.3,
+    "runs": [
+     35.3,
+     35.3,
+     35.2,
+     35.3,
+     35.3
+    ]
+   },
+   "actionPhaseMaxMs": {
+    "p50": 29.5,
+    "max": 35.3
+   },
+   "laterPhaseMaxMs": {
+    "p50": 35.3,
+    "max": 35.3
+   },
+   "pooledFrameMs": {
+    "frames": 1274,
+    "p50": 5.9,
+    "p95": 6,
+    "p99": 11.8
+   },
+   "framesOver25ms": 2,
+   "longestLoafMedianSplit": {
+    "task": 0,
+    "raf": 0,
+    "layout": 0
+   },
+   "worstLoaf": null
+  },
+  "long chapter": {
+   "maxFrameMs": {
+    "p50": 58.8,
+    "max": 82.3,
+    "runs": [
+     58.8,
+     82.3,
+     64.6,
+     58.8,
+     52.9
+    ]
+   },
+   "actionPhaseMaxMs": {
+    "p50": 58.8,
+    "max": 64.6
+   },
+   "laterPhaseMaxMs": {
+    "p50": 52.9,
+    "max": 82.3
+   },
+   "pooledFrameMs": {
+    "frames": 1648,
+    "p50": 5.9,
+    "p95": 6,
+    "p99": 23.6
+   },
+   "framesOver25ms": 3,
+   "longestLoafMedianSplit": {
+    "task": 34.1,
+    "raf": 20.9,
+    "layout": 0.6
+   },
+   "worstLoaf": {
+    "at": 15274.399999976158,
+    "duration": 69.5,
+    "blocking": 18.6,
+    "task": 2.100000023841858,
+    "raf": 0.3999999761581421,
+    "layout": 67,
+    "scripts": []
+   }
+  },
+  "open reload": {
+   "maxFrameMs": {
+    "p50": 47,
+    "max": 47.1,
+    "runs": [
+     41.1,
+     47,
+     41.1,
+     47.1,
+     47
+    ]
+   },
+   "actionPhaseMaxMs": {
+    "p50": 47,
+    "max": 47.1
+   },
+   "laterPhaseMaxMs": {
+    "p50": 29.5,
+    "max": 29.5
+   },
+   "pooledFrameMs": {
+    "frames": 1277,
+    "p50": 5.9,
+    "p95": 6,
+    "p99": 11.8
+   },
+   "framesOver25ms": 2,
+   "longestLoafMedianSplit": {
+    "task": 31.8,
+    "raf": 6.4,
+    "layout": 13.6
+   },
+   "worstLoaf": {
+    "at": 3739.7000000476837,
+    "duration": 53.299999952316284,
+    "blocking": 0,
+    "task": 32.799999952316284,
+    "raf": 6.400000035762787,
+    "layout": 14.099999964237213,
+    "scripts": [
+     {
+      "fn": "Response.json.then",
+      "url": "app.js",
+      "ms": 23.5,
+      "forcedLayout": 20
+     },
+     {
+      "fn": "FrameRequestCallback",
+      "url": "archive-scene.js",
+      "ms": 6,
+      "forcedLayout": 0
+     }
+    ]
+   }
+  },
+  "open settled": {
+   "maxFrameMs": {
+    "p50": 58.9,
+    "max": 70.6,
+    "runs": [
+     58.8,
+     58.9,
+     64.7,
+     70.6,
+     58.8
+    ]
+   },
+   "actionPhaseMaxMs": {
+    "p50": 58.8,
+    "max": 64.7
+   },
+   "laterPhaseMaxMs": {
+    "p50": 58.8,
+    "max": 70.6
+   },
+   "pooledFrameMs": {
+    "frames": 1222,
+    "p50": 5.9,
+    "p95": 6,
+    "p99": 47.1
+   },
+   "framesOver25ms": 3,
+   "longestLoafMedianSplit": {
+    "task": 27.7,
+    "raf": 0.5,
+    "layout": 41.6
+   },
+   "worstLoaf": {
+    "at": 5000,
+    "duration": 75,
+    "blocking": 19.3,
+    "task": 34.69999998807907,
+    "raf": 0.5,
+    "layout": 39.80000001192093,
+    "scripts": [
+     {
+      "fn": "TimerHandler:setTimeout",
+      "url": "app.js",
+      "ms": 29,
+      "forcedLayout": 0
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,28 @@
+﻿##### opening-open-link-7500
+base: 10 runs, frames > 50 ms (long animation frames) per run: 2.1
+   Response.json.then@app.js                            x1.00/run  duration 74.1 ms  (task 53, forced layout in script 41, rAF 6.4, style+layout+paint after 12.9)
+   TimerHandler:setTimeout@app.js                       x1.00/run  duration 69.1 ms  (task 27.3, forced layout in script 0, rAF 0.5, style+layout+paint after 42.5)
+   (no script: style/layout/paint/commit/other task)    x0.10/run  duration 113 ms  (task 111, forced layout in script 0, rAF 1.3, style+layout+paint after 0.7)
+cand: 10 runs, frames > 50 ms (long animation frames) per run: 0.7
+   Response.json.then@app.js                            x0.70/run  duration 54.4 ms  (task 34.6, forced layout in script 20.5, rAF 6.1, style+layout+paint after 12.4)
+
+##### opening-browse-browse
+base: 10 runs, frames > 50 ms (long animation frames) per run: 2.5
+   TimerHandler:setTimeout@app.js                       x1.00/run  duration 113.6 ms  (task 48.5, forced layout in script 0, rAF 0.6, style+layout+paint after 70.2)
+   Response.json.then@app.js                            x1.00/run  duration 72.7 ms  (task 67.9, forced layout in script 57.4, rAF 4.7, style+layout+paint after 0.1)
+   (no script: style/layout/paint/commit/other task)    x0.50/run  duration 51 ms  (task 0.7, forced layout in script 0, rAF 49.9, style+layout+paint after 0.5)
+cand: 10 runs, frames > 50 ms (long animation frames) per run: 0.4
+   Response.json.then@app.js                            x0.40/run  duration 52.6 ms  (task 36.4, forced layout in script 24.9, rAF 25.7, style+layout+paint after 0.1)
+
+##### opening-cold-cold
+base: 10 runs, frames > 50 ms (long animation frames) per run: 1.8
+   Response.json.then@app.js                            x0.90/run  duration 73 ms  (task 51.8, forced layout in script 10.4, rAF 18.5, style+layout+paint after 1.9)
+   IdleRequestCallback@app.js                           x0.60/run  duration 53.7 ms  (task 36.1, forced layout in script 28.2, rAF 0.6, style+layout+paint after 19.4)
+   (no script: style/layout/paint/commit/other task)    x0.20/run  duration 115.1 ms  (task 27.5, forced layout in script 0, rAF 0.2, style+layout+paint after 87.4)
+   FrameRequestCallback@archive-scene.js                x0.10/run  duration 203.7 ms  (task 92.7, forced layout in script 0, rAF 110.6, style+layout+paint after 0.4)
+cand: 10 runs, frames > 50 ms (long animation frames) per run: 0.6
+   (no script: style/layout/paint/commit/other task)    x0.30/run  duration 52.4 ms  (task 42.3, forced layout in script 0, rAF 1.2, style+layout+paint after 9)
+   IdleRequestCallback@                                 x0.10/run  duration 65.9 ms  (task 41.3, forced layout in script 37.1, rAF 0.5, style+layout+paint after 24.1)
+   http://127.0.0.1:4197/src/app.js@app.js              x0.10/run  duration 58.5 ms  (task 58.2, forced layout in script 0.3, rAF 0.1, style+layout+paint after 0.2)
+   IdleRequestCallback@app.js                           x0.10/run  duration 54.4 ms  (task 46.9, forced layout in script 36.4, rAF 6.9, style+layout+paint after 0.6)
+

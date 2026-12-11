@@ -1,6 +1,6 @@
 {
-  "base": "http://127.0.0.1:4162/",
-  "startedAt": "2026-10-26T05:54:13.035Z",
+  "base": "http://127.0.0.1:4173/",
+  "startedAt": "2026-12-11T03:24:02.963Z",
   "runs": [
     {
       "name": "discrete",
@@ -9,14 +9,14 @@
       "kind": "discrete",
       "tier": "high",
       "forced": null,
-      "probeMs": 75.9,
+      "probeMs": 396.4,
       "pixelRatio": 1,
       "maxPixelRatio": 1,
       "antialias": true,
       "idleFramesIn2s": 0,
-      "breathingFps": 60.333333333333336,
-      "breathingStopsAfterS": 6,
-      "motionFps": 59.7,
+      "breathingFps": 170.33333333333334,
+      "breathingStopsAfterS": 6.1,
+      "motionFps": 168.3,
       "hiddenFramesIn1500ms": 0,
       "museumFramesIn1500ms": 0,
       "reducedHoverFrames": 0
@@ -28,14 +28,14 @@
       "kind": "discrete",
       "tier": "high",
       "forced": null,
-      "probeMs": 80.1,
+      "probeMs": 348.4,
       "pixelRatio": 1,
       "maxPixelRatio": 1,
       "antialias": true,
       "idleFramesIn2s": 0,
-      "breathingFps": 60.333333333333336,
-      "breathingStopsAfterS": 6,
-      "motionFps": 59.2,
+      "breathingFps": 170.66666666666666,
+      "breathingStopsAfterS": 6.1,
+      "motionFps": 165.9,
       "hiddenFramesIn1500ms": 0,
       "museumFramesIn1500ms": 0,
       "reducedHoverFrames": 0
@@ -47,14 +47,14 @@
       "kind": "integrated",
       "tier": "low",
       "forced": "integrated",
-      "probeMs": 64.7,
+      "probeMs": 313.6,
       "pixelRatio": 1,
       "maxPixelRatio": 1,
       "antialias": false,
       "idleFramesIn2s": 0,
-      "breathingFps": 30,
+      "breathingFps": 34.333333333333336,
       "breathingStopsAfterS": 6.1,
-      "motionFps": 58,
+      "motionFps": 55.6,
       "hiddenFramesIn1500ms": 0,
       "museumFramesIn1500ms": 0,
       "hintCollapsedBox": {
@@ -81,14 +81,14 @@
       "kind": "software",
       "tier": "minimal",
       "forced": "software",
-      "probeMs": 66.3,
+      "probeMs": 210.8,
       "pixelRatio": 1,
       "maxPixelRatio": 1,
       "antialias": false,
       "idleFramesIn2s": 0,
       "breathingFps": 0,
       "breathingStopsAfterS": 0,
-      "motionFps": 30.4,
+      "motionFps": 33.6,
       "hiddenFramesIn1500ms": 0,
       "museumFramesIn1500ms": 0,
       "hintCollapsedBox": {
@@ -130,19 +130,19 @@
       "run": "discrete",
       "name": "breathing frame rate (cap high)",
       "ok": true,
-      "detail": 60.3
+      "detail": 170.3
     },
     {
       "run": "discrete",
       "name": "breathing fades and the loop stops",
       "ok": true,
-      "detail": 6
+      "detail": 6.1
     },
     {
       "run": "discrete",
       "name": "motion frame rate",
       "ok": true,
-      "detail": 59.7
+      "detail": 168.3
     },
     {
       "run": "discrete",
@@ -203,19 +203,19 @@
       "run": "integrated",
       "name": "breathing frame rate (cap low)",
       "ok": false,
-      "detail": 60.3
+      "detail": 170.7
     },
     {
       "run": "integrated",
       "name": "breathing fades and the loop stops",
       "ok": true,
-      "detail": 6
+      "detail": 6.1
     },
     {
       "run": "integrated",
       "name": "motion frame rate",
-      "ok": true,
-      "detail": 59.2
+      "ok": false,
+      "detail": 165.9
     },
     {
       "run": "integrated",
@@ -276,7 +276,7 @@
       "run": "fake-integrated",
       "name": "breathing frame rate (cap low)",
       "ok": true,
-      "detail": 30
+      "detail": 34.3
     },
     {
       "run": "fake-integrated",
@@ -288,7 +288,7 @@
       "run": "fake-integrated",
       "name": "motion frame rate",
       "ok": true,
-      "detail": 58
+      "detail": 55.6
     },
     {
       "run": "fake-integrated",
@@ -413,7 +413,7 @@
       "run": "fake-software",
       "name": "motion frame rate",
       "ok": true,
-      "detail": 30.4
+      "detail": 33.6
     },
     {
       "run": "fake-software",
@@ -508,6 +508,6 @@
     }
   ],
   "errors": [],
-  "finishedAt": "2026-10-26T05:56:51.429Z",
+  "finishedAt": "2026-12-11T03:26:51.672Z",
   "knownErrors": []
 }

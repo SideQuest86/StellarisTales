@@ -1,0 +1,221 @@
+started 2026-10-19T16:13:33.9534252-07:00
+=== cold cold (reps 10, wait , slow False, story )
+
+base   startup(<700ms) p50/max 70.6/199.8 after 41.2/70.5 firstDraw 247/472 button 150/254 | max p50/max 70.6 199.8 | a
+ction 70.6 199.8 | later 41.2 70.5
+cand   startup(<700ms) p50/max 52.9/58.8 after 35.3/47 firstDraw 245/273 button 156/173 | max p50/max 52.9 58.8 | actio
+n 52.9 58.8 | later 35.3 47
+
+
+
+=== open link-3500 (reps 10, wait 3500, slow False, story )
+
+base    max p50/max 64.8 123.7 | action 64.6 123.7 | later 64.7 76.4
+cand    max p50/max 52.9 58.9 | action 52.9 58.9 | later 17.6 23.7
+
+
+
+=== open link-7500 (reps 10, wait 7500, slow False, story )
+
+base    max p50/max 64.7 105.9 | action 64.6 105.9 | later 58.9 70.6
+cand    max p50/max 47.1 52.9 | action 47.1 52.9 | later 11.8 12
+
+
+
+=== open link-longchapter-7500 (reps 8, wait 7500, slow False, story the-shroud&chapter=utopia.3200)
+
+base    max p50/max 100 123.4 | action 88.2 123.4 | later 100 111.7
+cand    max p50/max 64.7 70.5 | action 64.7 70.5 | later 17.6 17.8
+
+
+
+=== settled settled (reps 8, wait , slow False, story )
+
+base    max p50/max 64.7 129.4 | action 58.8 129.4 | later 64.7 70.6
+cand    max p50/max 47.1 53 | action 47.1 53 | later 11.8 11.9
+
+
+
+=== button button-3500 (reps 10, wait 3500, slow False, story )
+
+base    max p50/max 35.3 123.5 | action 35.3 123.5 | later 11.8 17.7
+cand    max p50/max 35.3 58.7 | action 35.3 58.7 | later 11.8 11.8
+
+
+
+=== button button-9000 (reps 8, wait 9000, slow False, story )
+
+base    max p50/max 47 147 | action 47 147 | later 11.8 17.5
+cand    max p50/max 11.8 11.9 | action 11.8 11.9 | later 6.1 6.3
+
+
+
+=== browse browse (reps 10, wait , slow False, story )
+
+base    max p50/max 94.3 100.1 | action 47.1 94.1 | later 94.3 100.1
+cand    max p50/max 23.6 105.8 | action 23.5 41.2 | later 11.8 105.8
+
+
+
+=== cold slow-cold (reps 6, wait , slow True, story )
+
+base   startup(<700ms) p50/max 82.3/88.1 after 64.7/158.7 firstDraw 1473/1589 button 348/354 | max p50/max 82.4 158.7 |
+ action 29.4 41.1 | later 64.7 158.7
+cand   startup(<700ms) p50/max 82.3/88.3 after 35.3/35.3 firstDraw 1454/1462 button 349/362 | max p50/max 82.3 88.3 | a
+ction 29.4 29.4 | later 35.3 35.3
+
+
+
+=== open slow-link-3500 (reps 6, wait 3500, slow True, story )
+
+base    max p50/max 64.8 111.8 | action 53 111.8 | later 64.7 64.8
+cand    max p50/max 70.6 70.6 | action 70.6 70.6 | later 23.5 23.6
+
+
+
+=== open slow-link-7500 (reps 6, wait 7500, slow True, story )
+
+base    max p50/max 76.4 105.8 | action 70.5 105.8 | later 76.4 76.5
+cand    max p50/max 47 64.6 | action 47 64.6 | later 17.6 17.7
+
+
+
+=== button slow-button-9000 (reps 6, wait 9000, slow True, story )
+
+base    max p50/max 47.1 105.8 | action 47.1 105.8 | later 11.7 11.8
+cand    max p50/max 11.8 14.9 | action 11.8 12 | later 6.1 14.9
+
+
+
+=== browse slow-browse (reps 6, wait , slow True, story )
+
+base    max p50/max 94.1 111.7 | action 52.9 111.7 | later 94.1 99.9
+cand    max p50/max 11.6 11.8 | action 11.6 11.8 | later 6.2 6.3
+
+
+
+=== verify-frame-spikes base round 1
+run 1/5: open cold 147 | chapter 24 | back 12 | open warm 18 | open other 29 | long chapter 59 | open reload 41 | open settled 59
+run 2/5: open cold 65 | chapter 12 | back 6 | open warm 12 | open other 35 | long chapter 65 | open reload 41 | open settled 65
+run 3/5: open cold 65 | chapter 12 | back 12 | open warm 12 | open other 35 | long chapter 59 | open reload 47 | open settled 59
+run 4/5: open cold 71 | chapter 12 | back 6 | open warm 12 | open other 35 | long chapter 65 | open reload 41 | open settled 65
+run 5/5: open cold 82 | chapter 18 | back 12 | open warm 12 | open other 35 | long chapter 53 | open reload 41 | open settled 65
+open cold     max [147,64.7,64.7,70.7,82.3] | action p50/max 64.7 147 | later p50/max 70.7 82.3
+chapter       max [23.5,11.8,11.8,11.7,17.7] | action p50/max 11.8 23.5 | later p50/max 6.1 6.1
+back          max [11.7,6.1,11.6,6.1,11.7] | action p50/max 11.6 11.7 | later p50/max 6.1 6.2
+open warm     max [17.6,11.8,11.7,11.6,11.9] | action p50/max 11.8 17.6 | later p50/max 6.1 6.1
+open other    max [29.4,35.3,35.3,35.2,35.3] | action p50/max 35.2 35.3 | later p50/max 35.2 35.3
+long chapter  max [58.9,64.7,58.8,64.6,53] | action p50/max 58.8 64.6 | later p50/max 52.9 64.7
+open reload   max [41.2,41.1,47,41.1,41.1] | action p50/max 41.1 47 | later p50/max 29.4 35.4
+open settled  max [58.9,64.7,58.7,64.7,64.7] | action p50/max 58.9 64.5 | later p50/max 64.7 64.7
+written verification/round5/perf/final/frame-spikes-base-r1.json
+
+=== verify-frame-spikes cand round 1
+run 1/5: open cold 141 | chapter 18 | back 12 | open warm 12 | open other 35 | long chapter 65 | open reload 35 | open settled 41
+run 2/5: open cold 59 | chapter 12 | back 6 | open warm 12 | open other 29 | long chapter 59 | open reload 29 | open settled 59
+run 3/5: open cold 59 | chapter 12 | back 6 | open warm 12 | open other 35 | long chapter 53 | open reload 35 | open settled 41
+run 4/5: open cold 59 | chapter 12 | back 12 | open warm 12 | open other 29 | long chapter 65 | open reload 35 | open settled 53
+run 5/5: open cold 41 | chapter 12 | back 6 | open warm 12 | open other 29 | long chapter 71 | open reload 47 | open settled 53
+open cold     max [141.1,58.9,58.8,58.8,41.2] | action p50/max 58.8 141.1 | later p50/max 17.7 23.5
+chapter       max [17.6,11.7,11.8,11.9,11.8] | action p50/max 11.8 17.6 | later p50/max 6.1 6.2
+back          max [11.7,6.1,6.1,11.7,6.1] | action p50/max 6.1 11.7 | later p50/max 6 6.1
+open warm     max [11.7,11.8,11.9,11.9,11.8] | action p50/max 11.8 11.9 | later p50/max 6.1 6.1
+open other    max [35.3,29.3,35.1,29.3,29.4] | action p50/max 29.4 35.3 | later p50/max 11.8 11.8
+long chapter  max [64.8,58.9,52.9,64.7,70.5] | action p50/max 64.7 70.5 | later p50/max 11.9 12.1
+open reload   max [35.3,29.4,35.2,35.2,46.8] | action p50/max 35.2 46.8 | later p50/max 6.1 12.7
+open settled  max [41.1,58.6,41,52.9,52.8] | action p50/max 52.8 58.6 | later p50/max 11.8 11.9
+written verification/round5/perf/final/frame-spikes-cand-r1.json
+
+=== verify-frame-spikes base round 2
+run 1/5: open cold 129 | chapter 12 | back 12 | open warm 18 | open other 35 | long chapter 71 | open reload 41 | open settled 65
+run 2/5: open cold 65 | chapter 18 | back 12 | open warm 12 | open other 35 | long chapter 59 | open reload 47 | open settled 65
+run 3/5: open cold 71 | chapter 12 | back 18 | open warm 12 | open other 35 | long chapter 59 | open reload 41 | open settled 65
+run 4/5: open cold 71 | chapter 12 | back 12 | open warm 12 | open other 35 | long chapter 71 | open reload 47 | open settled 59
+run 5/5: open cold 77 | chapter 18 | back 12 | open warm 12 | open other 35 | long chapter 65 | open reload 41 | open settled 59
+open cold     max [129.4,64.7,70.7,70.5,76.5] | action p50/max 70.7 129.4 | later p50/max 70.5 99.9
+chapter       max [11.8,17.7,11.7,11.8,17.7] | action p50/max 11.8 17.7 | later p50/max 6.1 6.4
+back          max [11.7,11.8,17.7,11.8,11.7] | action p50/max 11.8 17.7 | later p50/max 6.1 6.4
+open warm     max [17.7,11.7,11.9,11.8,11.9] | action p50/max 11.9 17.7 | later p50/max 6.1 6.3
+open other    max [35.2,35.2,35.3,35.3,35.3] | action p50/max 35.2 35.3 | later p50/max 35.3 35.3
+long chapter  max [70.5,58.8,58.8,70.6,64.6] | action p50/max 58.8 70.6 | later p50/max 53 70.5
+open reload   max [41,46.9,41.1,46.9,41.1] | action p50/max 41.1 46.9 | later p50/max 29.4 35.3
+open settled  max [64.8,64.5,64.7,58.9,58.8] | action p50/max 64.5 64.7 | later p50/max 58.8 64.8
+written verification/round5/perf/final/frame-spikes-base-r2.json
+
+=== verify-frame-spikes cand round 2
+run 1/5: open cold 123 | chapter 24 | back 18 | open warm 12 | open other 35 | long chapter 59 | open reload 47 | open settled 41
+run 2/5: open cold 65 | chapter 12 | back 12 | open warm 12 | open other 29 | long chapter 59 | open reload 41 | open settled 41
+run 3/5: open cold 53 | chapter 12 | back 18 | open warm 18 | open other 29 | long chapter 59 | open reload 35 | open settled 47
+run 4/5: open cold 59 | chapter 12 | back 7 | open warm 12 | open other 35 | long chapter 59 | open reload 35 | open settled 41
+run 5/5: open cold 47 | chapter 18 | back 12 | open warm 12 | open other 29 | long chapter 65 | open reload 36 | open settled 47
+open cold     max [123.4,64.7,52.8,58.8,47.1] | action p50/max 58.8 123.4 | later p50/max 23.5 29.4
+chapter       max [23.5,11.8,11.7,11.8,17.7] | action p50/max 11.8 23.5 | later p50/max 6.1 6.1
+back          max [17.7,11.7,17.7,6.5,11.8] | action p50/max 11.8 17.7 | later p50/max 6.1 6.5
+open warm     max [11.9,11.7,17.7,11.8,11.9] | action p50/max 11.9 17.7 | later p50/max 6 6.2
+open other    max [35.3,29.4,29.4,35.3,29.4] | action p50/max 29.4 35.3 | later p50/max 11.8 11.9
+long chapter  max [58.8,58.7,58.9,58.8,64.8] | action p50/max 58.8 64.8 | later p50/max 17.6 17.6
+open reload   max [47,41.1,35.3,35.3,35.5] | action p50/max 35.5 47 | later p50/max 11.8 11.9
+open settled  max [41.2,41.2,47,41.2,47] | action p50/max 41.2 47 | later p50/max 11.8 11.8
+written verification/round5/perf/final/frame-spikes-cand-r2.json
+
+
+story -> verification/round5/perf/final/story-chrome-story-base-r1.json
+
+
+
+
+cold desktop [[204,687,16144252,239,211.5],[355,552,16537471,239,76.5],[321,490,15619963,239,70.6]]
+
+
+
+
+story -> verification/round5/perf/final/story-chrome-story-cand-r1.json
+
+
+
+
+cold desktop [[375,632,16705167,252,58.7],[270,529,16705107,252,52.9],[232,482,16705156,252,53]]
+
+
+
+
+story -> verification/round5/perf/final/story-chrome-story-base-r2.json
+
+
+
+
+cold desktop [[490,662,16406390,239,217.6],[299,523,16471904,239,82.3],[173,471,15947591,239,70.4]]
+
+
+
+
+story -> verification/round5/perf/final/story-chrome-story-cand-r2.json
+
+
+
+
+cold desktop [[364,569,17229457,252,64.8],[360,534,16705179,252,58.8],[224,465,16705154,252,52.9]]
+
+
+
+
+cold mobile [[2289,27066,6704975,143,417.5],[2222,27076,6701977,143,364.6]]
+
+
+
+
+cold mobile [[2245,26962,6682326,143,364.6],[2166,26886,6662394,141,358.7]]
+
+
+
+
+cold mobile [[2193,27108,6712468,143,347],[2206,27138,6700476,143,352.8]]
+
+
+
+
+cold mobile [[2223,26970,6682315,143,364.6],[2222,26984,6680818,143,370.5]]
+
+
+
+finished 2026-10-19T17:03:58.6459521-07:00

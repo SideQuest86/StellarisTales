@@ -1,0 +1,1145 @@
+{
+ "measuredAt": "2026-10-20T00:15:22.796Z",
+ "emulation": "desktop browser; mobile profile is emulation only (no physical phone)",
+ "browser": "chrome 155.0.8059.80",
+ "headed": true,
+ "url": "http://127.0.0.1:4196/",
+ "reps": 4,
+ "seconds": 72,
+ "result": {
+  "profile": "desktop",
+  "steps": {
+   "open story (first this page / later)": {
+    "first": {
+     "frames": 396,
+     "n": 396,
+     "p50": 5.9,
+     "p95": 6,
+     "max": 82.4,
+     "over20": 4,
+     "over34": 4,
+     "loafN": 4,
+     "loafMax": 86,
+     "loafTop": [
+      {
+       "at": 4766.399999976158,
+       "d": 85.5,
+       "block": 34.4,
+       "scripts": [
+        {
+         "fn": "TimerHandler:setTimeout",
+         "url": "",
+         "ms": 33.8,
+         "fl": 0
+        }
+       ]
+      },
+      {
+       "at": 4395.5,
+       "d": 85.09999996423721,
+       "block": 0,
+       "scripts": []
+      },
+      {
+       "at": 4153.899999976158,
+       "d": 58,
+       "block": 4.4,
+       "scripts": [
+        {
+         "fn": "Response.json.then",
+         "url": "app.js",
+         "ms": 38.3,
+         "fl": 32
+        }
+       ]
+      }
+     ],
+     "longtaskN": 2,
+     "longtaskMax": 59,
+     "taskMs": 525,
+     "scriptMs": 137,
+     "layoutMs": 92,
+     "styleMs": 56,
+     "heapMB": 14.5,
+     "nodes": 1922,
+     "listeners": 140,
+     "requests": 36,
+     "bytes": 585327,
+     "byExt": {
+      "json": {
+       "n": 2,
+       "bytes": 185399
+      },
+      "svg": {
+       "n": 2,
+       "bytes": 824
+      },
+      "webp": {
+       "n": 31,
+       "bytes": 347436
+      },
+      "woff2": {
+       "n": 1,
+       "bytes": 51668
+      }
+     }
+    },
+    "later": [
+     {
+      "frames": 364,
+      "n": 364,
+      "p50": 5.9,
+      "p95": 17.6,
+      "max": 52.9,
+      "over20": 9,
+      "over34": 1,
+      "loafN": 1,
+      "loafMax": 52,
+      "loafTop": [
+       {
+        "at": 21432.80000001192,
+        "d": 52.299999952316284,
+        "block": 0,
+        "scripts": []
+       }
+      ],
+      "longtaskN": 0,
+      "longtaskMax": 0,
+      "taskMs": 298,
+      "scriptMs": 63,
+      "layoutMs": 20,
+      "styleMs": 48,
+      "heapMB": 11.8,
+      "nodes": 5432,
+      "listeners": 146,
+      "requests": 20,
+      "bytes": 197108,
+      "byExt": {
+       "svg": {
+        "n": 2,
+        "bytes": 824
+       },
+       "webp": {
+        "n": 18,
+        "bytes": 196284
+       }
+      }
+     },
+     {
+      "frames": 362,
+      "n": 362,
+      "p50": 5.9,
+      "p95": 17.6,
+      "max": 47.1,
+      "over20": 11,
+      "over34": 1,
+      "loafN": 0,
+      "loafMax": 0,
+      "loafTop": [],
+      "longtaskN": 0,
+      "longtaskMax": 0,
+      "taskMs": 297,
+      "scriptMs": 58,
+      "layoutMs": 19,
+      "styleMs": 51,
+      "heapMB": 12.8,
+      "nodes": 9078,
+      "listeners": 152,
+      "requests": 19,
+      "bytes": 189714,
+      "byExt": {
+       "svg": {
+        "n": 2,
+        "bytes": 824
+       },
+       "webp": {
+        "n": 17,
+        "bytes": 188890
+       }
+      }
+     },
+     {
+      "frames": 357,
+      "n": 357,
+      "p50": 5.9,
+      "p95": 17.6,
+      "max": 58.8,
+      "over20": 11,
+      "over34": 2,
+      "loafN": 1,
+      "loafMax": 60,
+      "loafTop": [
+       {
+        "at": 55168,
+        "d": 59.5,
+        "block": 0,
+        "scripts": []
+       }
+      ],
+      "longtaskN": 0,
+      "longtaskMax": 0,
+      "taskMs": 304,
+      "scriptMs": 58,
+      "layoutMs": 18,
+      "styleMs": 52,
+      "heapMB": 13,
+      "nodes": 12723,
+      "listeners": 158,
+      "requests": 19,
+      "bytes": 189714,
+      "byExt": {
+       "svg": {
+        "n": 2,
+        "bytes": 824
+       },
+       "webp": {
+        "n": 17,
+        "bytes": 188890
+       }
+      }
+     }
+    ]
+   },
+   "chapter change": {
+    "first": {
+     "frames": 244,
+     "n": 244,
+     "p50": 5.9,
+     "p95": 6.1,
+     "max": 17.9,
+     "over20": 0,
+     "over34": 0,
+     "loafN": 0,
+     "loafMax": 0,
+     "loafTop": [],
+     "longtaskN": 0,
+     "longtaskMax": 0,
+     "taskMs": 114,
+     "scriptMs": 29,
+     "layoutMs": 3,
+     "styleMs": 6,
+     "heapMB": 10.4,
+     "nodes": 1967,
+     "listeners": 142,
+     "requests": 1,
+     "bytes": 412,
+     "byExt": {
+      "svg": {
+       "n": 1,
+       "bytes": 412
+      }
+     }
+    },
+    "later": [
+     {
+      "frames": 238,
+      "n": 238,
+      "p50": 5.9,
+      "p95": 11.7,
+      "max": 23.6,
+      "over20": 2,
+      "over34": 0,
+      "loafN": 0,
+      "loafMax": 0,
+      "loafTop": [],
+      "longtaskN": 0,
+      "longtaskMax": 0,
+      "taskMs": 74,
+      "scriptMs": 20,
+      "layoutMs": 2,
+      "styleMs": 5,
+      "heapMB": 12.7,
+      "nodes": 5646,
+      "listeners": 148,
+      "requests": 1,
+      "bytes": 412,
+      "byExt": {
+       "svg": {
+        "n": 1,
+        "bytes": 412
+       }
+      }
+     },
+     {
+      "frames": 234,
+      "n": 234,
+      "p50": 5.9,
+      "p95": 11.8,
+      "max": 23.6,
+      "over20": 1,
+      "over34": 0,
+      "loafN": 0,
+      "loafMax": 0,
+      "loafTop": [],
+      "longtaskN": 0,
+      "longtaskMax": 0,
+      "taskMs": 73,
+      "scriptMs": 19,
+      "layoutMs": 2,
+      "styleMs": 5,
+      "heapMB": 13.7,
+      "nodes": 9293,
+      "listeners": 154,
+      "requests": 1,
+      "bytes": 412,
+      "byExt": {
+       "svg": {
+        "n": 1,
+        "bytes": 412
+       }
+      }
+     },
+     {
+      "frames": 216,
+      "n": 216,
+      "p50": 5.9,
+      "p95": 17.6,
+      "max": 35.3,
+      "over20": 3,
+      "over34": 1,
+      "loafN": 0,
+      "loafMax": 0,
+      "loafTop": [],
+      "longtaskN": 0,
+      "longtaskMax": 0,
+      "taskMs": 68,
+      "scriptMs": 18,
+      "layoutMs": 2,
+      "styleMs": 4,
+      "heapMB": 12.4,
+      "nodes": 12937,
+      "listeners": 160,
+      "requests": 1,
+      "bytes": 412,
+      "byExt": {
+       "svg": {
+        "n": 1,
+        "bytes": 412
+       }
+      }
+     }
+    ]
+   },
+   "back": {
+    "first": {
+     "frames": 206,
+     "n": 206,
+     "p50": 5.9,
+     "p95": 17.7,
+     "max": 41.3,
+     "over20": 3,
+     "over34": 1,
+     "loafN": 0,
+     "loafMax": 0,
+     "loafTop": [],
+     "longtaskN": 0,
+     "longtaskMax": 0,
+     "taskMs": 72,
+     "scriptMs": 21,
+     "layoutMs": 2,
+     "styleMs": 5,
+     "heapMB": 11.6,
+     "nodes": 2346,
+     "listeners": 144,
+     "requests": 1,
+     "bytes": 412,
+     "byExt": {
+      "svg": {
+       "n": 1,
+       "bytes": 412
+      }
+     }
+    },
+    "later": [
+     {
+      "frames": 227,
+      "n": 227,
+      "p50": 5.9,
+      "p95": 11.8,
+      "max": 41.2,
+      "over20": 6,
+      "over34": 1,
+      "loafN": 0,
+      "loafMax": 0,
+      "loafTop": [],
+      "longtaskN": 0,
+      "longtaskMax": 0,
+      "taskMs": 76,
+      "scriptMs": 21,
+      "layoutMs": 2,
+      "styleMs": 5,
+      "heapMB": 13.5,
+      "nodes": 6026,
+      "listeners": 150,
+      "requests": 1,
+      "bytes": 412,
+      "byExt": {
+       "svg": {
+        "n": 1,
+        "bytes": 412
+       }
+      }
+     },
+     {
+      "frames": 216,
+      "n": 216,
+      "p50": 5.9,
+      "p95": 17.6,
+      "max": 29.4,
+      "over20": 8,
+      "over34": 0,
+      "loafN": 0,
+      "loafMax": 0,
+      "loafTop": [],
+      "longtaskN": 0,
+      "longtaskMax": 0,
+      "taskMs": 71,
+      "scriptMs": 18,
+      "layoutMs": 2,
+      "styleMs": 5,
+      "heapMB": 14.5,
+      "nodes": 9673,
+      "listeners": 156,
+      "requests": 1,
+      "bytes": 412,
+      "byExt": {
+       "svg": {
+        "n": 1,
+        "bytes": 412
+       }
+      }
+     },
+     {
+      "frames": 230,
+      "n": 230,
+      "p50": 5.9,
+      "p95": 17.6,
+      "max": 23.6,
+      "over20": 1,
+      "over34": 0,
+      "loafN": 0,
+      "loafMax": 0,
+      "loafTop": [],
+      "longtaskN": 0,
+      "longtaskMax": 0,
+      "taskMs": 77,
+      "scriptMs": 18,
+      "layoutMs": 2,
+      "styleMs": 5,
+      "heapMB": 13.1,
+      "nodes": 13317,
+      "listeners": 162,
+      "requests": 1,
+      "bytes": 412,
+      "byExt": {
+       "svg": {
+        "n": 1,
+        "bytes": 412
+       }
+      }
+     }
+    ]
+   },
+   "map interaction (wheel+drag)": {
+    "first": {
+     "frames": 240,
+     "n": 240,
+     "p50": 5.9,
+     "p95": 6,
+     "max": 7,
+     "over20": 0,
+     "over34": 0,
+     "loafN": 0,
+     "loafMax": 0,
+     "loafTop": [],
+     "longtaskN": 0,
+     "longtaskMax": 0,
+     "taskMs": 96,
+     "scriptMs": 5,
+     "layoutMs": 2,
+     "styleMs": 1,
+     "heapMB": 12.1,
+     "nodes": 2362,
+     "listeners": 304,
+     "requests": 0,
+     "bytes": 0,
+     "byExt": {}
+    },
+    "later": [
+     {
+      "frames": 241,
+      "n": 241,
+      "p50": 5.9,
+      "p95": 6,
+      "max": 6.3,
+      "over20": 0,
+      "over34": 0,
+      "loafN": 0,
+      "loafMax": 0,
+      "loafTop": [],
+      "longtaskN": 0,
+      "longtaskMax": 0,
+      "taskMs": 94,
+      "scriptMs": 4,
+      "layoutMs": 1,
+      "styleMs": 1,
+      "heapMB": 14,
+      "nodes": 6037,
+      "listeners": 310,
+      "requests": 0,
+      "bytes": 0,
+      "byExt": {}
+     },
+     {
+      "frames": 243,
+      "n": 243,
+      "p50": 5.9,
+      "p95": 6,
+      "max": 6.1,
+      "over20": 0,
+      "over34": 0,
+      "loafN": 0,
+      "loafMax": 0,
+      "loafTop": [],
+      "longtaskN": 0,
+      "longtaskMax": 0,
+      "taskMs": 99,
+      "scriptMs": 5,
+      "layoutMs": 1,
+      "styleMs": 1,
+      "heapMB": 15,
+      "nodes": 9684,
+      "listeners": 316,
+      "requests": 0,
+      "bytes": 0,
+      "byExt": {}
+     },
+     {
+      "frames": 243,
+      "n": 243,
+      "p50": 5.9,
+      "p95": 6,
+      "max": 7.1,
+      "over20": 0,
+      "over34": 0,
+      "loafN": 0,
+      "loafMax": 0,
+      "loafTop": [],
+      "longtaskN": 0,
+      "longtaskMax": 0,
+      "taskMs": 96,
+      "scriptMs": 4,
+      "layoutMs": 1,
+      "styleMs": 1,
+      "heapMB": 13.6,
+      "nodes": 13329,
+      "listeners": 322,
+      "requests": 0,
+      "bytes": 0,
+      "byExt": {}
+     }
+    ]
+   },
+   "close story": {
+    "first": {
+     "frames": 177,
+     "n": 177,
+     "p50": 5.9,
+     "p95": 12.5,
+     "max": 29.6,
+     "over20": 6,
+     "over34": 0,
+     "loafN": 0,
+     "loafMax": 0,
+     "loafTop": [],
+     "longtaskN": 0,
+     "longtaskMax": 0,
+     "taskMs": 117,
+     "scriptMs": 30,
+     "layoutMs": 2,
+     "styleMs": 7,
+     "heapMB": 13.3,
+     "nodes": 2387,
+     "listeners": 304,
+     "requests": 10,
+     "bytes": 98157,
+     "byExt": {
+      "svg": {
+       "n": 1,
+       "bytes": 412
+      },
+      "webp": {
+       "n": 9,
+       "bytes": 97745
+      }
+     }
+    },
+    "later": [
+     {
+      "frames": 187,
+      "n": 187,
+      "p50": 5.9,
+      "p95": 11.6,
+      "max": 29.5,
+      "over20": 4,
+      "over34": 0,
+      "loafN": 0,
+      "loafMax": 0,
+      "loafTop": [],
+      "longtaskN": 0,
+      "longtaskMax": 0,
+      "taskMs": 101,
+      "scriptMs": 22,
+      "layoutMs": 1,
+      "styleMs": 8,
+      "heapMB": 14.7,
+      "nodes": 6063,
+      "listeners": 310,
+      "requests": 2,
+      "bytes": 17261,
+      "byExt": {
+       "svg": {
+        "n": 1,
+        "bytes": 412
+       },
+       "webp": {
+        "n": 1,
+        "bytes": 16849
+       }
+      }
+     },
+     {
+      "frames": 177,
+      "n": 177,
+      "p50": 5.9,
+      "p95": 17.6,
+      "max": 29.5,
+      "over20": 5,
+      "over34": 0,
+      "loafN": 0,
+      "loafMax": 0,
+      "loafTop": [],
+      "longtaskN": 0,
+      "longtaskMax": 0,
+      "taskMs": 115,
+      "scriptMs": 22,
+      "layoutMs": 1,
+      "styleMs": 7,
+      "heapMB": 12.4,
+      "nodes": 9422,
+      "listeners": 154,
+      "requests": 2,
+      "bytes": 17261,
+      "byExt": {
+       "svg": {
+        "n": 1,
+        "bytes": 412
+       },
+       "webp": {
+        "n": 1,
+        "bytes": 16849
+       }
+      }
+     },
+     {
+      "frames": 180,
+      "n": 180,
+      "p50": 5.9,
+      "p95": 17.6,
+      "max": 29.3,
+      "over20": 5,
+      "over34": 0,
+      "loafN": 0,
+      "loafMax": 0,
+      "loafTop": [],
+      "longtaskN": 0,
+      "longtaskMax": 0,
+      "taskMs": 114,
+      "scriptMs": 22,
+      "layoutMs": 1,
+      "styleMs": 8,
+      "heapMB": 12.8,
+      "nodes": 13076,
+      "listeners": 160,
+      "requests": 2,
+      "bytes": 17261,
+      "byExt": {
+       "svg": {
+        "n": 1,
+        "bytes": 412
+       },
+       "webp": {
+        "n": 1,
+        "bytes": 16849
+       }
+      }
+     }
+    ]
+   },
+   "open other story": {
+    "first": {
+     "frames": 357,
+     "n": 357,
+     "p50": 5.9,
+     "p95": 17.6,
+     "max": 64.7,
+     "over20": 8,
+     "over34": 3,
+     "loafN": 1,
+     "loafMax": 57,
+     "loafTop": [
+      {
+       "at": 12922.399999976158,
+       "d": 57,
+       "block": 0,
+       "scripts": []
+      }
+     ],
+     "longtaskN": 0,
+     "longtaskMax": 0,
+     "taskMs": 431,
+     "scriptMs": 122,
+     "layoutMs": 43,
+     "styleMs": 58,
+     "heapMB": 14.8,
+     "nodes": 2909,
+     "listeners": 142,
+     "requests": 74,
+     "bytes": 1504879,
+     "byExt": {
+      "json": {
+       "n": 2,
+       "bytes": 461565
+      },
+      "svg": {
+       "n": 2,
+       "bytes": 824
+      },
+      "webp": {
+       "n": 67,
+       "bytes": 859146
+      },
+      "woff2": {
+       "n": 3,
+       "bytes": 183344
+      }
+     }
+    },
+    "later": [
+     {
+      "frames": 380,
+      "n": 380,
+      "p50": 5.9,
+      "p95": 11.8,
+      "max": 52.9,
+      "over20": 3,
+      "over34": 1,
+      "loafN": 1,
+      "loafMax": 61,
+      "loafTop": [
+       {
+        "at": 29840.19999998808,
+        "d": 60.69999998807907,
+        "block": 0,
+        "scripts": []
+       }
+      ],
+      "longtaskN": 0,
+      "longtaskMax": 0,
+      "taskMs": 311,
+      "scriptMs": 70,
+      "layoutMs": 13,
+      "styleMs": 53,
+      "heapMB": 12.1,
+      "nodes": 5837,
+      "listeners": 148,
+      "requests": 26,
+      "bytes": 333369,
+      "byExt": {
+       "webp": {
+        "n": 24,
+        "bytes": 332545
+       },
+       "svg": {
+        "n": 2,
+        "bytes": 824
+       }
+      }
+     },
+     {
+      "frames": 374,
+      "n": 374,
+      "p50": 5.9,
+      "p95": 11.8,
+      "max": 76.4,
+      "over20": 3,
+      "over34": 1,
+      "loafN": 1,
+      "loafMax": 82,
+      "loafTop": [
+       {
+        "at": 46758.80000001192,
+        "d": 82.19999998807907,
+        "block": 0,
+        "scripts": []
+       }
+      ],
+      "longtaskN": 0,
+      "longtaskMax": 0,
+      "taskMs": 300,
+      "scriptMs": 66,
+      "layoutMs": 13,
+      "styleMs": 55,
+      "heapMB": 12.6,
+      "nodes": 9479,
+      "listeners": 154,
+      "requests": 27,
+      "bytes": 340763,
+      "byExt": {
+       "webp": {
+        "n": 25,
+        "bytes": 339939
+       },
+       "svg": {
+        "n": 2,
+        "bytes": 824
+       }
+      }
+     },
+     {
+      "frames": 371,
+      "n": 371,
+      "p50": 5.9,
+      "p95": 11.8,
+      "max": 58.9,
+      "over20": 5,
+      "over34": 1,
+      "loafN": 1,
+      "loafMax": 62,
+      "loafTop": [
+       {
+        "at": 63629.59999996424,
+        "d": 62.40000003576279,
+        "block": 0,
+        "scripts": []
+       }
+      ],
+      "longtaskN": 0,
+      "longtaskMax": 0,
+      "taskMs": 329,
+      "scriptMs": 72,
+      "layoutMs": 13,
+      "styleMs": 60,
+      "heapMB": 12.4,
+      "nodes": 13123,
+      "listeners": 160,
+      "requests": 27,
+      "bytes": 340763,
+      "byExt": {
+       "webp": {
+        "n": 25,
+        "bytes": 339939
+       },
+       "svg": {
+        "n": 2,
+        "bytes": 824
+       }
+      }
+     }
+    ]
+   },
+   "long chapter (The Shroud utopia.3200)": {
+    "first": {
+     "frames": 350,
+     "n": 350,
+     "p50": 5.9,
+     "p95": 17.6,
+     "max": 64.7,
+     "over20": 8,
+     "over34": 4,
+     "loafN": 3,
+     "loafMax": 66,
+     "loafTop": [
+      {
+       "at": 16032.5,
+       "d": 66.39999997615814,
+       "block": 5,
+       "scripts": [
+        {
+         "fn": "Response.json.then",
+         "url": "app.js",
+         "ms": 33.2,
+         "fl": 24.3
+        }
+       ]
+      },
+      {
+       "at": 16644.5,
+       "d": 61.19999998807907,
+       "block": 0,
+       "scripts": [
+        {
+         "fn": "TimerHandler:setTimeout",
+         "url": "",
+         "ms": 27.2,
+         "fl": 0
+        }
+       ]
+      },
+      {
+       "at": 16280.300000011921,
+       "d": 57.299999952316284,
+       "block": 0,
+       "scripts": []
+      }
+     ],
+     "longtaskN": 0,
+     "longtaskMax": 0,
+     "taskMs": 529,
+     "scriptMs": 95,
+     "layoutMs": 59,
+     "styleMs": 95,
+     "heapMB": 13.1,
+     "nodes": 6119,
+     "listeners": 144,
+     "requests": 33,
+     "bytes": 1827620,
+     "byExt": {
+      "json": {
+       "n": 2,
+       "bytes": 1286391
+      },
+      "svg": {
+       "n": 1,
+       "bytes": 412
+      },
+      "webp": {
+       "n": 25,
+       "bytes": 304252
+      },
+      "woff2": {
+       "n": 5,
+       "bytes": 236565
+      }
+     }
+    },
+    "later": [
+     {
+      "frames": 355,
+      "n": 355,
+      "p50": 5.9,
+      "p95": 17.7,
+      "max": 58.8,
+      "over20": 11,
+      "over34": 1,
+      "loafN": 1,
+      "loafMax": 59,
+      "loafTop": [
+       {
+        "at": 33205.30000001192,
+        "d": 58.89999997615814,
+        "block": 0,
+        "scripts": []
+       }
+      ],
+      "longtaskN": 0,
+      "longtaskMax": 0,
+      "taskMs": 379,
+      "scriptMs": 62,
+      "layoutMs": 25,
+      "styleMs": 91,
+      "heapMB": 14.4,
+      "nodes": 10734,
+      "listeners": 150,
+      "requests": 19,
+      "bytes": 217489,
+      "byExt": {
+       "svg": {
+        "n": 1,
+        "bytes": 412
+       },
+       "webp": {
+        "n": 18,
+        "bytes": 217077
+       }
+      }
+     },
+     {
+      "frames": 369,
+      "n": 369,
+      "p50": 5.9,
+      "p95": 17.6,
+      "max": 41.2,
+      "over20": 8,
+      "over34": 1,
+      "loafN": 0,
+      "loafMax": 0,
+      "loafTop": [],
+      "longtaskN": 0,
+      "longtaskMax": 0,
+      "taskMs": 374,
+      "scriptMs": 60,
+      "layoutMs": 24,
+      "styleMs": 92,
+      "heapMB": 13.3,
+      "nodes": 14289,
+      "listeners": 156,
+      "requests": 19,
+      "bytes": 217489,
+      "byExt": {
+       "svg": {
+        "n": 1,
+        "bytes": 412
+       },
+       "webp": {
+        "n": 18,
+        "bytes": 217077
+       }
+      }
+     },
+     {
+      "frames": 362,
+      "n": 362,
+      "p50": 5.9,
+      "p95": 17.6,
+      "max": 52.8,
+      "over20": 9,
+      "over34": 1,
+      "loafN": 1,
+      "loafMax": 57,
+      "loafTop": [
+       {
+        "at": 67010.59999996424,
+        "d": 57.10000002384186,
+        "block": 0,
+        "scripts": []
+       }
+      ],
+      "longtaskN": 0,
+      "longtaskMax": 0,
+      "taskMs": 376,
+      "scriptMs": 58,
+      "layoutMs": 24,
+      "styleMs": 93,
+      "heapMB": 13.4,
+      "nodes": 17935,
+      "listeners": 162,
+      "requests": 19,
+      "bytes": 217489,
+      "byExt": {
+       "svg": {
+        "n": 1,
+        "bytes": 412
+       },
+       "webp": {
+        "n": 18,
+        "bytes": 217077
+       }
+      }
+     }
+    ]
+   },
+   "archive navigation (next story key)": {
+    "first": {
+     "frames": 265,
+     "n": 265,
+     "p50": 5.9,
+     "p95": 6,
+     "max": 6.7,
+     "over20": 0,
+     "over34": 0,
+     "loafN": 0,
+     "loafMax": 0,
+     "loafTop": [],
+     "longtaskN": 0,
+     "longtaskMax": 0,
+     "taskMs": 64,
+     "scriptMs": 24,
+     "layoutMs": 1,
+     "styleMs": 0,
+     "heapMB": 14.7,
+     "nodes": 6149,
+     "listeners": 144,
+     "requests": 0,
+     "bytes": 0,
+     "byExt": {}
+    },
+    "later": [
+     {
+      "frames": 265,
+      "n": 265,
+      "p50": 5.9,
+      "p95": 6,
+      "max": 7.9,
+      "over20": 0,
+      "over34": 0,
+      "loafN": 0,
+      "loafMax": 0,
+      "loafTop": [],
+      "longtaskN": 0,
+      "longtaskMax": 0,
+      "taskMs": 63,
+      "scriptMs": 24,
+      "layoutMs": 1,
+      "styleMs": 0,
+      "heapMB": 13,
+      "nodes": 9759,
+      "listeners": 150,
+      "requests": 0,
+      "bytes": 0,
+      "byExt": {}
+     },
+     {
+      "frames": 264,
+      "n": 264,
+      "p50": 5.9,
+      "p95": 6,
+      "max": 7.4,
+      "over20": 0,
+      "over34": 0,
+      "loafN": 0,
+      "loafMax": 0,
+      "loafTop": [],
+      "longtaskN": 0,
+      "longtaskMax": 0,
+      "taskMs": 67,
+      "scriptMs": 26,
+      "layoutMs": 1,
+      "styleMs": 0,
+      "heapMB": 13,
+      "nodes": 13402,
+      "listeners": 156,
+      "requests": 0,
+      "bytes": 0,
+      "byExt": {}
+     },
+     {
+      "frames": 266,
+      "n": 266,
+      "p50": 5.9,
+      "p95": 6,
+      "max": 7.4,
+      "over20": 0,
+      "over34": 0,
+      "loafN": 0,
+      "loafMax": 0,
+      "loafTop": [],
+      "longtaskN": 0,
+      "longtaskMax": 0,
+      "taskMs": 64,
+      "scriptMs": 24,
+      "layoutMs": 1,
+      "styleMs": 0,
+      "heapMB": 13.4,
+      "nodes": 17964,
+      "listeners": 162,
+      "requests": 0,
+      "bytes": 0,
+      "byExt": {}
+     }
+    ]
+   }
+  },
+  "finalHeapMB": 13.4
+ }
+}

@@ -1,0 +1,231 @@
+{
+ "measuredAt": "2026-10-20T01:38:21.531Z",
+ "emulation": "desktop browser; mobile profile is emulation only (no physical phone)",
+ "browser": "chrome 155.0.8059.80",
+ "headed": true,
+ "url": "http://127.0.0.1:4197/",
+ "reps": 2,
+ "seconds": 68,
+ "result": {
+  "mobile": [
+   {
+    "buttonVisibleMs": 2373,
+    "coversReadyMs": 27039,
+    "dcl": 19069.400000035763,
+    "load": 19075.400000035763,
+    "fcp": 2372,
+    "taskMs": 7679,
+    "scriptMs": 1878,
+    "layoutMs": 1149,
+    "styleMs": 293,
+    "heapMB": 9.2,
+    "nodes": 890,
+    "listeners": 141,
+    "requests": 145,
+    "bytes": 6708327,
+    "byExt": {
+     "document": {
+      "n": 1,
+      "bytes": 9994
+     },
+     "css": {
+      "n": 3,
+      "bytes": 63014
+     },
+     "json": {
+      "n": 5,
+      "bytes": 1421791
+     },
+     "js": {
+      "n": 23,
+      "bytes": 2435961
+     },
+     "stylesheet": {
+      "n": 1,
+      "bytes": 124685
+     },
+     "woff2": {
+      "n": 30,
+      "bytes": 1763387
+     },
+     "svg": {
+      "n": 1,
+      "bytes": 412
+     },
+     "webp": {
+      "n": 81,
+      "bytes": 889083
+     }
+    },
+    "decode": {
+     "decodeImageMs": 68,
+     "resizeMs": 0,
+     "gpuRasterMs": 85,
+     "decodeCount": 62
+    },
+    "frames": {
+     "frames": 4676,
+     "n": 4676,
+     "p50": 5.9,
+     "p95": 6,
+     "max": 446.9,
+     "over20": 14,
+     "over34": 8,
+     "loafN": 6,
+     "loafMax": 2103,
+     "loafTop": [
+      {
+       "at": 224.19999998807907,
+       "d": 2103.2000000476837,
+       "block": 391.9,
+       "scripts": []
+      },
+      {
+       "at": 5529.699999988079,
+       "d": 197.60000002384186,
+       "block": 145,
+       "scripts": []
+      },
+      {
+       "at": 20373.30000001192,
+       "d": 176.30000001192093,
+       "block": 123.2,
+       "scripts": [
+        {
+         "fn": "IdleRequestCallback",
+         "url": "app.js",
+         "ms": 169.9,
+         "fl": 166.3
+        }
+       ]
+      }
+     ],
+     "longtaskN": 6,
+     "longtaskMax": 439
+    },
+    "textures": 3,
+    "geometries": 5,
+    "atlas": {
+     "bytes": 16777216,
+     "hi": 26,
+     "lo": 93,
+     "capacity": {
+      "hi": 36,
+      "lo": 256
+     },
+     "bitmaps": 40
+    },
+    "framesDrawn": 360
+   },
+   {
+    "buttonVisibleMs": 2347,
+    "coversReadyMs": 27027,
+    "dcl": 19106.100000023842,
+    "load": 19112,
+    "fcp": 2316,
+    "taskMs": 10490,
+    "scriptMs": 2314,
+    "layoutMs": 1338,
+    "styleMs": 471,
+    "heapMB": 8.3,
+    "nodes": 890,
+    "listeners": 141,
+    "requests": 145,
+    "bytes": 6721809,
+    "byExt": {
+     "document": {
+      "n": 1,
+      "bytes": 9994
+     },
+     "css": {
+      "n": 3,
+      "bytes": 63014
+     },
+     "json": {
+      "n": 5,
+      "bytes": 1435291
+     },
+     "js": {
+      "n": 23,
+      "bytes": 2435961
+     },
+     "stylesheet": {
+      "n": 1,
+      "bytes": 124685
+     },
+     "woff2": {
+      "n": 30,
+      "bytes": 1763369
+     },
+     "svg": {
+      "n": 1,
+      "bytes": 412
+     },
+     "webp": {
+      "n": 81,
+      "bytes": 889083
+     }
+    },
+    "decode": {
+     "decodeImageMs": 69,
+     "resizeMs": 0,
+     "gpuRasterMs": 103,
+     "decodeCount": 60
+    },
+    "frames": {
+     "frames": 4490,
+     "n": 4490,
+     "p50": 5.9,
+     "p95": 6.2,
+     "max": 411.7,
+     "over20": 28,
+     "over34": 12,
+     "loafN": 7,
+     "loafMax": 2087,
+     "loafTop": [
+      {
+       "at": 215.30000001192093,
+       "d": 2086.900000035763,
+       "block": 362.3,
+       "scripts": []
+      },
+      {
+       "at": 20456.5,
+       "d": 225.9000000357628,
+       "block": 172.2,
+       "scripts": [
+        {
+         "fn": "IdleRequestCallback",
+         "url": "app.js",
+         "ms": 218.5,
+         "fl": 213.3
+        }
+       ]
+      },
+      {
+       "at": 5555.900000035763,
+       "d": 217,
+       "block": 166.4,
+       "scripts": []
+      }
+     ],
+     "longtaskN": 6,
+     "longtaskMax": 409
+    },
+    "textures": 3,
+    "geometries": 5,
+    "atlas": {
+     "bytes": 16777216,
+     "hi": 26,
+     "lo": 93,
+     "capacity": {
+      "hi": 36,
+      "lo": 256
+     },
+     "bitmaps": 40
+    },
+    "framesDrawn": 348
+   }
+  ]
+ }
+}

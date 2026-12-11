@@ -1,5 +1,5 @@
 {
- "date": "2026-10-16T11:36:13.239Z",
+ "date": "2026-12-11T03:15:57.549Z",
  "base": "http://127.0.0.1:4173/",
  "results": [
   {
@@ -36,7 +36,7 @@
    "category": "crisis",
    "story": "galactic-nemesis",
    "chapters": 55,
-   "mapNodes": 75,
+   "mapNodes": 77,
    "visited": [
     "crisis.4140",
     "event_chains:become_the_crisis_chain"
@@ -47,7 +47,7 @@
    "category": "crisis",
    "story": "war-in-heaven",
    "chapters": 15,
-   "mapNodes": 80,
+   "mapNodes": 76,
    "visited": [
     "war_in_heaven.2",
     "war_in_heaven.4",
@@ -59,7 +59,7 @@
    "category": "crisis",
    "story": "defenders-of-the-galaxy",
    "chapters": 24,
-   "mapNodes": 24,
+   "mapNodes": 15,
    "visited": [
     "ambition.100",
     "special_projects:DEFENDER_CRISIS_SPECIAL_PROJECT_1",
@@ -75,103 +75,109 @@
    "category": "crisis",
    "story": "unbidden",
    "chapters": 28,
-   "mapNodes": 33,
+   "mapNodes": 24,
    "visited": [
     "crisis.1007",
-    "origin.6130"
+    "origin.6130",
+    "bio.170",
+    "origin.6120",
+    "bio.175",
+    "origin.6120",
+    "bio.180"
    ],
-   "reversedTo": "crisis.1007"
+   "reversedTo": "origin.6120"
   },
   {
    "category": "stories",
    "story": "the-shroud",
    "chapters": 111,
-   "mapNodes": 10,
+   "mapNodes": 71,
    "visited": [
     "utopia.2655",
     "special_projects:BREACHING_SHROUD_PROJECT",
     "utopia.2656",
     "utopia.3000",
     "utopia.2657",
-    "utopia.2659",
-    "utopia.3140"
+    "special_projects:FORM_COVENANT_PROJECT",
+    "utopia.3307"
    ],
-   "reversedTo": "utopia.2659"
+   "reversedTo": "special_projects:FORM_COVENANT_PROJECT"
   },
   {
    "category": "stories",
-   "story": "event-paragon-3901",
-   "chapters": 56,
-   "mapNodes": 63,
+   "story": "event-utopia-2500",
+   "chapters": 81,
+   "mapNodes": 27,
    "visited": [
-    "paragon.3000",
-    "paragon.3001",
-    "paragon.3002",
-    "special_projects:PARAGON_GATEWAY_DUDE_PROJECT",
-    "paragon.3003",
-    "paragon.3007"
+    "utopia.2500",
+    "special_projects:FLESH_IS_WEAK_PROJECT",
+    "utopia.2501",
+    "origin.6095",
+    "bio.170",
+    "origin.6120",
+    "bio.175"
    ],
-   "reversedTo": "paragon.3003"
+   "reversedTo": "origin.6120"
   },
   {
    "category": "stories",
-   "story": "event-paragon-3100",
-   "chapters": 35,
-   "mapNodes": 42,
+   "story": "event-shroud-3000",
+   "chapters": 73,
+   "mapNodes": 71,
    "visited": [
-    "paragon.3100",
-    "special_projects:LEGENDARY_LEADER_FIRST_PROJECT",
-    "paragon.3104",
-    "special_projects:LEGENDARY_LEADER_RESUSCITATION",
-    "paragon.3105",
-    "special_projects:LEGENDARY_LEADER_STUDY_RELIC_PROJECT",
-    "paragon.3110"
+    "shroud.3000",
+    "shroud.3001",
+    "shroud.3005",
+    "shroud.3007",
+    "shroud.3010",
+    "shroud.3011",
+    "shroud.3015"
    ],
-   "reversedTo": "special_projects:LEGENDARY_LEADER_STUDY_RELIC_PROJECT"
+   "reversedTo": "shroud.3011"
   },
   {
    "category": "stories",
-   "story": "event-bio-900",
-   "chapters": 4,
-   "mapNodes": 4,
+   "story": "event-fallen-empires-100",
+   "chapters": 1,
+   "mapNodes": 79,
    "visited": [
-    "bio.900",
-    "bio.905",
-    "bio.910",
-    "bio.915"
+    "fallen_empires.100"
    ],
-   "reversedTo": "bio.910"
+   "reversedTo": null
   },
   {
    "category": "stories",
-   "story": "event-bio-3300",
-   "chapters": 3,
-   "mapNodes": 4,
+   "story": "event-utopia-2600",
+   "chapters": 5,
+   "mapNodes": 1,
    "visited": [
-    "bio.3305",
-    "bio.3315"
+    "utopia.2600",
+    "utopia.2608"
    ],
-   "reversedTo": "bio.3305"
+   "reversedTo": "utopia.2600"
   },
   {
    "category": "stories",
-   "story": "event-crime-50",
-   "chapters": 30,
-   "mapNodes": 30,
+   "story": "event-nomads-8010",
+   "chapters": 5,
+   "mapNodes": 5,
    "visited": [
-    "crime.40",
-    "crime.550"
+    "nomads.8010",
+    "nomads.8015",
+    "nomads.8020",
+    "nomads.8025",
+    "nomads.8030"
    ],
-   "reversedTo": "crime.40"
+   "reversedTo": "nomads.8025"
   },
   {
    "category": "origins",
    "story": "origin_unplugged",
    "chapters": 93,
-   "mapNodes": 15,
+   "mapNodes": 5,
    "visited": [
     "origin-intro:origin_unplugged",
-    "unplugged.3255"
+    "unplugged.4005"
    ],
    "reversedTo": "origin-intro:origin_unplugged"
   },
@@ -179,7 +185,7 @@
    "category": "origins",
    "story": "origin_treasure_hunters",
    "chapters": 91,
-   "mapNodes": 5,
+   "mapNodes": 8,
    "visited": [
     "origin-intro:origin_treasure_hunters",
     "grand_archive.8000",
@@ -191,46 +197,47 @@
    "category": "origins",
    "story": "origin_legendary_leader",
    "chapters": 87,
-   "mapNodes": 35,
+   "mapNodes": 4,
    "visited": [
     "origin-intro:origin_legendary_leader",
     "paragon.5039",
     "paragon.5038",
-    "paragon.5033",
-    "paragon.5029",
     "paragon.5027",
-    "paragon.5023"
+    "paragon.5025",
+    "paragon.5027",
+    "paragon.5029"
    ],
    "reversedTo": "paragon.5027"
   },
   {
    "category": "origins",
-   "story": "origin_tree_of_life",
-   "chapters": 2,
-   "mapNodes": 2,
-   "visited": [
-    "origin-intro:origin_tree_of_life",
-    "origin.3003"
-   ],
-   "reversedTo": "origin-intro:origin_tree_of_life"
-  },
-  {
-   "category": "origins",
-   "story": "origin_syncretic_evolution",
+   "story": "origin_subterranean_machines",
    "chapters": 1,
-   "mapNodes": 1,
+   "mapNodes": 14,
    "visited": [
-    "origin-intro:origin_syncretic_evolution"
+    "origin-intro:origin_subterranean_machines"
    ],
    "reversedTo": null
   },
   {
    "category": "origins",
-   "story": "origin_shattered_ring",
-   "chapters": 1,
-   "mapNodes": 1,
+   "story": "origin_heirs_of_the_khan",
+   "chapters": 9,
+   "mapNodes": 14,
    "visited": [
-    "origin-intro:origin_shattered_ring"
+    "origin-intro:origin_heirs_of_the_khan",
+    "nomads.610",
+    "nomads.630"
+   ],
+   "reversedTo": "nomads.610"
+  },
+  {
+   "category": "origins",
+   "story": "origin_void_machines",
+   "chapters": 1,
+   "mapNodes": 11,
+   "visited": [
+    "origin-intro:origin_void_machines"
    ],
    "reversedTo": null
   },
@@ -238,260 +245,304 @@
    "category": "leviathans",
    "story": "shroudwalker-divination",
    "chapters": 79,
-   "mapNodes": 56,
+   "mapNodes": 11,
    "visited": [
     "enclave.415",
     "situations:divination_locus",
-    "enclave.5160"
+    "enclave.5055",
+    "special_projects:SHROUDED_SHIP_PROJECT",
+    "enclave.5060",
+    "enclave.5065"
    ],
-   "reversedTo": "situations:divination_locus"
+   "reversedTo": "enclave.5060"
   },
   {
    "category": "leviathans",
    "story": "event-shroud-4199",
    "chapters": 42,
-   "mapNodes": 141,
+   "mapNodes": 21,
    "visited": [
-    "shroud.4286"
+    "shroud.4205",
+    "shroud.4270",
+    "shroud.6830"
    ],
-   "reversedTo": null
+   "reversedTo": "shroud.4270"
   },
   {
    "category": "leviathans",
    "story": "curators",
    "chapters": 41,
-   "mapNodes": 141,
+   "mapNodes": 136,
    "visited": [
     "leviathans.502",
     "leviathans.500",
-    "leviathans.508"
+    "leviathans.508",
+    "leviathans.540",
+    "leviathans.593",
+    "leviathans.594",
+    "leviathans.596"
    ],
-   "reversedTo": "leviathans.500"
-  },
-  {
-   "category": "leviathans",
-   "story": "event-enclave-370",
-   "chapters": 2,
-   "mapNodes": 2,
-   "visited": [
-    "enclave.375"
-   ],
-   "reversedTo": null
+   "reversedTo": "leviathans.594"
   },
   {
    "category": "leviathans",
    "story": "automated-dreadnought",
    "chapters": 4,
-   "mapNodes": 4,
+   "mapNodes": 99,
    "visited": [
     "leviathans.3100",
     "leviathans.3102",
     "situations:leviathan_celebration_opportunity",
-    "situation.1060"
+    "situation.1050"
    ],
    "reversedTo": "situations:leviathan_celebration_opportunity"
   },
   {
    "category": "leviathans",
-   "story": "event-leviathans-4",
+   "story": "event-leviathans-98",
    "chapters": 1,
-   "mapNodes": 1,
+   "mapNodes": 23,
    "visited": [
-    "leviathans.5"
+    "leviathans.98",
+    "leviathans.295",
+    "leviathans.300",
+    "leviathans.301",
+    "leviathans.352",
+    "leviathans.354",
+    "leviathans.353"
    ],
-   "reversedTo": null
+   "reversedTo": "leviathans.354"
+  },
+  {
+   "category": "leviathans",
+   "story": "event-nomads-150",
+   "chapters": 28,
+   "mapNodes": 82,
+   "visited": [
+    "nomads.100",
+    "nomads.110",
+    "nomads.105",
+    "nomads.255",
+    "nomads.270",
+    "nomads.290",
+    "nomads.405"
+   ],
+   "reversedTo": "nomads.290"
   },
   {
    "category": "exploration",
    "story": "horizon-signal",
    "chapters": 74,
-   "mapNodes": 6,
+   "mapNodes": 38,
    "visited": [
     "akx.9000",
     "special_projects:HORIZON_SIGNAL_PROJECT",
     "akx.9001",
-    "akx.9006"
+    "akx.9005",
+    "akx.9010",
+    "akx.9012",
+    "akx.9100"
    ],
-   "reversedTo": "akx.9001"
+   "reversedTo": "akx.9012"
   },
   {
    "category": "exploration",
    "story": "event-anomaly-5007",
    "chapters": 25,
-   "mapNodes": 28,
+   "mapNodes": 18,
    "visited": [
     "anomaly.5007",
     "special_projects:GAS_GIANT_COLONY",
     "anomaly.5008",
-    "anomaly.5009"
+    "anomaly.5009",
+    "special_projects:GAS_GIANT_LOST_CHABKY",
+    "anomaly.5010"
    ],
-   "reversedTo": "anomaly.5008"
+   "reversedTo": "special_projects:GAS_GIANT_LOST_CHABKY"
   },
   {
    "category": "exploration",
    "story": "dessanu-consonance",
    "chapters": 23,
-   "mapNodes": 29,
+   "mapNodes": 28,
    "visited": [
     "graygoo.110",
-    "graygoo.112",
+    "graygoo.111",
     "graygoo.116"
    ],
-   "reversedTo": "graygoo.112"
+   "reversedTo": "graygoo.111"
   },
   {
    "category": "exploration",
-   "story": "anomaly-molten-base-cat",
-   "chapters": 2,
-   "mapNodes": 2,
+   "story": "anomaly-stolen-ship-cat",
+   "chapters": 4,
+   "mapNodes": 29,
    "visited": [
-    "anomalies:MOLTEN_BASE_CAT",
-    "anomaly.200",
+    "anomalies:stolen_ship_cat",
+    "distar.2040",
     "story.5",
-    "origin.6030"
+    "origin.6030",
+    "bio.170",
+    "origin.6120",
+    "bio.175"
    ],
-   "reversedTo": "story.5"
+   "reversedTo": "origin.6120"
   },
   {
    "category": "exploration",
-   "story": "anomaly-gaia-planet-cat",
+   "story": "event-distar-135",
    "chapters": 2,
-   "mapNodes": 2,
+   "mapNodes": 71,
    "visited": [
-    "anomalies:gaia_planet_cat",
-    "distar.1060",
-    "story.5",
-    "origin.6030"
+    "distar.135",
+    "distar.137",
+    "situations:leviathan_celebration_opportunity",
+    "situation.1050"
    ],
-   "reversedTo": "story.5"
+   "reversedTo": "situations:leviathan_celebration_opportunity"
   },
   {
    "category": "exploration",
-   "story": "event-anomaly-2574",
-   "chapters": 1,
-   "mapNodes": 1,
+   "story": "anomaly-distar-brainslug-cat",
+   "chapters": 5,
+   "mapNodes": 23,
    "visited": [
-    "anomaly.2575"
+    "anomalies:DISTAR_BRAINSLUG_CAT",
+    "distar.170",
+    "special_projects:BRAINSLUG_PROJECT",
+    "distar.171",
+    "distar.172"
    ],
-   "reversedTo": null
+   "reversedTo": "distar.171"
   },
   {
    "category": "society",
    "story": "event-bio-1",
    "chapters": 67,
-   "mapNodes": 1,
+   "mapNodes": 5,
    "visited": [
     "situations:genetic_ascension_situation",
-    "bio.85",
+    "bio.80",
     "bio.75",
+    "bio.80",
+    "bio.230",
     "bio.235",
-    "bio.240",
-    "bio.235",
-    "bio.230"
+    "bio.70"
    ],
    "reversedTo": "bio.235"
   },
   {
    "category": "society",
+   "story": "event-fircon-6000",
+   "chapters": 46,
+   "mapNodes": 76,
+   "visited": [
+    "fircon.6000",
+    "fircon.6020",
+    "fircon.6025",
+    "fircon.6030",
+    "fircon.6037",
+    "fircon.7500",
+    "fircon.7505"
+   ],
+   "reversedTo": "fircon.7500"
+  },
+  {
+   "category": "society",
    "story": "event-shroud-2750",
    "chapters": 37,
-   "mapNodes": 37,
+   "mapNodes": 71,
    "visited": [
     "shroud.2750",
-    "situations:situation_breach_shroud",
-    "shroud.2800",
-    "shroud.2810",
-    "special_projects:THE_COMPOSER_OF_STRANDS_CLAY_FC_PROJECT",
-    "shroud.4025"
+    "origin.6105",
+    "bio.170",
+    "origin.6120",
+    "bio.175",
+    "origin.6120",
+    "bio.180"
    ],
-   "reversedTo": "special_projects:THE_COMPOSER_OF_STRANDS_CLAY_FC_PROJECT"
+   "reversedTo": "origin.6120"
   },
   {
    "category": "society",
-   "story": "event-colony-10000",
-   "chapters": 32,
-   "mapNodes": 54,
+   "story": "event-subject-1050",
+   "chapters": 5,
+   "mapNodes": 71,
    "visited": [
-    "colony.10000",
-    "colony.10005",
-    "colony.10015",
-    "colony.10017",
-    "colony.10020",
-    "colony.10095"
+    "subject.1052",
+    "subject.1055",
+    "subject.1060",
+    "subject.1062"
    ],
-   "reversedTo": "colony.10020"
+   "reversedTo": "subject.1060"
   },
   {
    "category": "society",
-   "story": "event-fedel-1800",
-   "chapters": 3,
-   "mapNodes": 54,
-   "visited": [
-    "fedel.1805"
-   ],
-   "reversedTo": null
-  },
-  {
-   "category": "society",
-   "story": "event-first-contact-critters-60",
-   "chapters": 2,
-   "mapNodes": 2,
-   "visited": [
-    "first_contact_critters.60",
-    "first_contact_critters.65",
-    "cara.3020",
-    "cara.3200"
-   ],
-   "reversedTo": "cara.3020"
-  },
-  {
-   "category": "society",
-   "story": "event-manifesti-1",
+   "story": "event-preftl-operation-1015",
    "chapters": 7,
-   "mapNodes": 21,
+   "mapNodes": 5,
    "visited": [
-    "manifesti.1",
-    "event_chains:manifesti_chain"
+    "preftl_operation.1015",
+    "preftl_operation.1020",
+    "origin.6275",
+    "bio.170",
+    "origin.6120",
+    "bio.175",
+    "origin.6120"
    ],
-   "reversedTo": "manifesti.1"
+   "reversedTo": "bio.175"
+  },
+  {
+   "category": "society",
+   "story": "event-diplomatic-1000",
+   "chapters": 17,
+   "mapNodes": 82,
+   "visited": [
+    "diplomatic.1000",
+    "special_projects:FLEET_MANEUVERS_1_PROJECT",
+    "diplomatic.1020",
+    "diplomatic.1021",
+    "diplomatic.1023"
+   ],
+   "reversedTo": "diplomatic.1021"
   },
   {
    "category": "precursors",
    "story": "first-league",
    "chapters": 66,
-   "mapNodes": 84,
+   "mapNodes": 38,
    "visited": [
     "precursor.1000",
-    "anomalies:league_5_cat",
-    "anomalies:league_8_cat",
+    "anomalies:league_3_cat",
     "anomalies:league_6_cat",
-    "anomalies:league_4_cat",
-    "anomalies:league_12_cat",
-    "anomalies:league_5_cat"
+    "anomalies:league_9_cat",
+    "anomalies:league_2_cat",
+    "anomalies:league_8_cat",
+    "anomalies:league_4_cat"
    ],
-   "reversedTo": "anomalies:league_12_cat"
+   "reversedTo": "anomalies:league_8_cat"
   },
   {
    "category": "precursors",
    "story": "vultaum",
    "chapters": 60,
-   "mapNodes": 79,
+   "mapNodes": 84,
    "visited": [
     "precursor.1",
-    "anomalies:vultaum_5_cat",
-    "anomalies:vultaum_2_cat",
-    "anomalies:vultaum_11_cat",
-    "anomalies:vultaum_5_cat",
-    "anomalies:vultaum_8_cat",
-    "anomalies:vultaum_5_cat"
+    "anomalies:vultaum_3_cat",
+    "anomalies:vultaum_1_cat",
+    "anomalies:vultaum_9_cat",
+    "precursor.45",
+    "special_projects:VULTAUM_ARCHEOLOGY_9",
+    "precursor.46"
    ],
-   "reversedTo": "anomalies:vultaum_8_cat"
+   "reversedTo": "special_projects:VULTAUM_ARCHEOLOGY_9"
   },
   {
    "category": "precursors",
    "story": "anomaly-storms-prec-one",
    "chapters": 56,
-   "mapNodes": 59,
+   "mapNodes": 79,
    "visited": [
     "anomalies:STORMS_PREC_ONE",
     "cstorms.205",
@@ -501,83 +552,89 @@
   },
   {
    "category": "precursors",
-   "story": "site-site-lost-moments",
-   "chapters": 4,
-   "mapNodes": 4,
+   "story": "cybrex",
+   "chapters": 53,
+   "mapNodes": 59,
    "visited": [
-    "archaeological_site_types:site_lost_moments",
-    "ancrel.8075",
-    "ancrel.8110",
-    "ancrel.8065",
-    "ancrel.13030",
-    "ancrel.8075",
-    "ancrel.8045"
+    "precursor.2000",
+    "anomalies:cybrex_7_cat",
+    "precursor.2035",
+    "special_projects:CYBREX_ARCHEOLOGY_7",
+    "precursor.2036",
+    "precursor.2100",
+    "anomalies:cybrex_2_cat"
    ],
-   "reversedTo": "ancrel.8075"
+   "reversedTo": "precursor.2100"
   },
   {
    "category": "precursors",
-   "story": "site-ancient-battle-site",
-   "chapters": 3,
-   "mapNodes": 3,
+   "story": "site-site-hidden-lab-a",
+   "chapters": 5,
+   "mapNodes": 67,
    "visited": [
-    "archaeological_site_types:ancient_battle_site",
-    "ancrel.8002"
+    "archaeological_site_types:site_hidden_lab_a",
+    "ancrel.8000",
+    "ancrel.8020",
+    "ancrel.8060",
+    "ancrel.8210",
+    "ancrel.4006",
+    "ancrel.8020"
    ],
-   "reversedTo": "archaeological_site_types:ancient_battle_site"
+   "reversedTo": "ancrel.4006"
   },
   {
    "category": "precursors",
-   "story": "site-site-tiyanki-graveyard",
-   "chapters": 8,
+   "story": "site-site-sky-glow-hymn",
+   "chapters": 6,
    "mapNodes": 45,
    "visited": [
-    "archaeological_site_types:site_tiyanki_graveyard",
-    "ancrel.14100",
-    "ancrel.14200",
-    "ancrel.14300",
-    "ancrel.14400",
-    "ancrel.14510"
+    "archaeological_site_types:site_sky_glow_hymn",
+    "ancrel.8040",
+    "ancrel.13030",
+    "ancrel.4021",
+    "ancrel.8080",
+    "ancrel.8060",
+    "ancrel.8110"
    ],
-   "reversedTo": "ancrel.14400"
+   "reversedTo": "ancrel.8060"
   },
   {
    "category": "rifts",
    "story": "rift-siege-on-paradise",
    "chapters": 29,
-   "mapNodes": 47,
+   "mapNodes": 45,
    "visited": [
     "astral_rifts:siege_on_paradise",
     "astral_rift.3000",
-    "astral_rift.3005",
-    "astral_rift.3010",
-    "astral_rift.3025",
-    "astral_rift.3046",
-    "astral_rift.3047"
+    "astral_rift.3050",
+    "astral_rift.3055",
+    "astral_rift.3065",
+    "astral_rift.3080",
+    "astral_rift.3095"
    ],
-   "reversedTo": "astral_rift.3046"
+   "reversedTo": "astral_rift.3080"
   },
   {
    "category": "rifts",
    "story": "astral-formless",
    "chapters": 21,
-   "mapNodes": 30,
+   "mapNodes": 43,
    "visited": [
     "astral_planes.3000",
     "astral_planes.3005",
     "astral_planes.3015",
     "astral_planes.3020",
     "situations:situation_the_seal",
-    "astral_planes.3100",
-    "astral_planes.3123"
+    "astral_planes.50",
+    "astral_planes.3050"
    ],
-   "reversedTo": "astral_planes.3100"
+   "reversedTo": "astral_planes.50"
   },
   {
    "category": "rifts",
    "story": "rift-cleaning-drones",
    "chapters": 17,
-   "mapNodes": 25,
+   "mapNodes": 29,
    "visited": [
     "astral_rifts:cleaning_drones",
     "astral_rift.2600",
@@ -585,52 +642,50 @@
     "astral_rift.2615",
     "astral_rift.2635",
     "astral_rift.2645",
-    "astral_rift.2650"
+    "astral_rift.2655"
    ],
    "reversedTo": "astral_rift.2645"
   },
   {
    "category": "rifts",
-   "story": "rift-volcano",
-   "chapters": 13,
-   "mapNodes": 20,
+   "story": "event-astral-planes-6095",
+   "chapters": 2,
+   "mapNodes": 25,
    "visited": [
-    "astral_rifts:volcano",
-    "astral_rift.1900",
-    "astral_rift.1905",
-    "astral_rift.1915",
-    "astral_rift.1935",
-    "astral_rift.1950",
-    "astral_rift.1955"
+    "astral_planes.6100",
+    "astral_planes.6105"
    ],
-   "reversedTo": "astral_rift.1950"
+   "reversedTo": "astral_planes.6100"
   },
   {
    "category": "rifts",
-   "story": "rift-tower",
-   "chapters": 10,
-   "mapNodes": 16,
+   "story": "rift-microverse",
+   "chapters": 14,
+   "mapNodes": 2,
    "visited": [
-    "astral_rifts:tower",
-    "astral_rift.600",
-    "astral_rift.611",
-    "astral_rift.625"
+    "special_projects:ASTRAL_SCAR_INSTABILITY",
+    "astral_planes.6006",
+    "astral_planes.6008",
+    "astral_rifts:microverse",
+    "astral_rift.1200",
+    "astral_rift.1205",
+    "astral_rift.1210"
    ],
-   "reversedTo": "astral_rift.611"
+   "reversedTo": "astral_rift.1205"
   },
   {
    "category": "rifts",
-   "story": "rift-lonely-planet",
-   "chapters": 7,
-   "mapNodes": 10,
+   "story": "rift-tiny-planet",
+   "chapters": 12,
+   "mapNodes": 14,
    "visited": [
-    "astral_rifts:lonely_planet",
-    "astral_rift.1100",
-    "astral_rift.1105",
-    "astral_rift.1115",
-    "astral_rift.1120"
+    "astral_rifts:tiny_planet",
+    "astral_rift.2800",
+    "astral_rift.2805",
+    "astral_rift.2810",
+    "astral_rift.2830"
    ],
-   "reversedTo": "astral_rift.1115"
+   "reversedTo": "astral_rift.2810"
   }
  ],
  "failures": [],

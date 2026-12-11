@@ -1,0 +1,67 @@
+==  zh
+after open focus: H1#reader-title.|视界信号
+reader inert states: hud true cats true main aria-hidden null/false
+AX headings/buttons while reader open: 16 heading:视界信号 ; heading:视界信号
+AX player/nav while reader: 
+tab order sample: BUTTON#reader-language.|切换为英文 > BUTTON#.|文明设定 > BUTTON#.choice-button|◇确认→ > SUMMARY#.|故事导读 · 含剧透 > BUTTON#playlist-toggle.|Faster Than Light - Feat. > BUTTON#track-previous.|上一首 > BUTTON#play-pause.|播放音乐 > BUTTON#track-next.|下一首 > INPUT#music-seek.|音乐进度 > INPUT#music-volume.|音乐音量 > BODY#.reader-open|展开故事
+    
+      Stellaris > A#.skip-link|展开故事
+choice focus outline: solid 2px rgb(216, 187, 132) none
+reader open after Esc: false focus BUTTON#open-story.access|展开故事 ↗
+after close-reader focus: BUTTON#open-story.access|展开故事 ↗
+search focus: INPUT#search-input.|搜索故事 open true
+search count: 10 条结果 role=status
+search trap all inside: false
+search dialog attrs: {"role":null,"modal":null,"lab":"search-title"}
+results items: BUTTON:合成女王：塞塔娜120 篇 · 银河天灾 · 89 篇相关↗|BUTTON:塞塔娜：抵抗1 篇 · 银河轶事 · 1 篇相关↗|BUTTON:标本塞塔娜之爱塞塔娜数据库浩如烟海知识的庞大目录↗
+pager: 1 / 1 live=null prevDisabled=true
+after search Esc focus: BUTTON#search-open.|⌕ 搜索
+museum attrs: {"role":"dialog","modal":"true","lab":"博物天枢","inert_others":"#archive:false,#reader:true,header:false,footer:false"}
+museum focus: INPUT#.museum-search|搜索标本
+museum tab trap inside: true outside count 0
+exhibit focus: BUTTON#.museum-close museum-detail-clo|关闭展品 detail {"hidden":false,"role":null,"modal":null,"lab":null}
+viewer: BUTTON.museum-close museum-detail-close|关闭展品|null|null ;; DIV.museum-viewer ready|可旋转、缩放的三维模型：拖动旋转，滚轮或 +/- 缩放，方向键旋转，0 复位|img|null ;; BUTTON.|三维模型|null|true ;; BUTTON.|原版图像|null|false ;; BUTTON.|复位|null|null
+after exhibit Esc focus: BUTTON#.museum-exhibit rarity-exceptio|保存的乙特人尸体 · 卓绝 museum still open true
+after museum Esc focus: BUTTON#museum-open.catalogue-museum|打开博物天枢 open false
+playlist open: true focus BUTTON#playlist-toggle.|Faster Than Light - Feat. tracks BUTTON|01Stellaris Suite - Creation & Beyond8:3|false;BUTTON|02Faster Than Light - Feat. Mia Stegmar人|true
+after playlist Esc: false focus BUTTON#playlist-toggle.|Faster Than Light - Feat.
+range inputs: music-seek 272x3 valuetext=null;music-volume 64x3 valuetext=null
+toast: status aria-live=null display=block vis=visible
+gpu hint: ASIDE||显卡提示||360 btns:BUTTON关闭提示,SUMMARY已改用省电画质 · 如何改用独立显卡？ 
+    <div class="gpu-hint-head"><strong data-i18n="gpu.title">正在使用集成显卡</strong>
+      <button type="button" class="gpu-hint-close" data-i18n-aria="gpu.close" aria-label="关闭提示">×</button></div>
+    <details><summary><span data-i18n="gpu.more">已改用省电画质 · 如何改用独立显卡？</span></summary>
+      <small class="g
+==  en
+after open focus: H1#reader-title.|The Horizon Signal
+reader inert states: hud true cats true main aria-hidden null/false
+AX headings/buttons while reader open: 16 heading:The Horizon Signal ; heading:The Horizon Signal
+AX player/nav while reader: 
+tab order sample: BUTTON#reader-language.|Switch to Chinese > BUTTON#.|Empire profile > BUTTON#.choice-button|◇OK→ > SUMMARY#.|Story reading notes · Spo > BUTTON#playlist-toggle.|Faster Than Light - Feat. > BUTTON#track-previous.|Previous track > BUTTON#play-pause.|Play music > BUTTON#track-next.|Next track > INPUT#music-seek.|Track position > INPUT#music-volume.|Volume > BODY#.reader-open|Open story
+    
+      Ste > A#.skip-link|Open story
+choice focus outline: solid 2px rgb(216, 187, 132) none
+reader open after Esc: false focus BUTTON#open-story.access|Open story ↗
+after close-reader focus: BUTTON#open-story.access|Open story ↗
+search focus: INPUT#search-input.|Search stories open true
+search count: 10 results role=status
+search trap all inside: false
+search dialog attrs: {"role":null,"modal":null,"lab":"search-title"}
+results items: BUTTON:Cetana, the Synthetic Queen120 chapters |BUTTON:Cetana: The Resistance1 chapter · CHRONI|BUTTON:SpecimenCetana's LoveA vast compendium o
+pager: 1 / 1 live=null prevDisabled=true
+after search Esc focus: BUTTON#search-open.|⌕ Search
+museum attrs: {"role":"dialog","modal":"true","lab":"Grand Archive","inert_others":"#archive:false,#reader:true,header:false,footer:false"}
+museum focus: INPUT#.museum-search|Search specimens
+museum tab trap inside: true outside count 0
+exhibit focus: BUTTON#.museum-close museum-detail-clo|Close exhibit detail {"hidden":false,"role":null,"modal":null,"lab":null}
+viewer: BUTTON.museum-close museum-detail-close|Close exhibit|null|null ;; DIV.museum-viewer ready|Rotatable 3D model: drag to rotate, whee|img|null ;; BUTTON.|3D model|null|true ;; BUTTON.|Original image|null|false ;; BUTTON.|Reset|null|null
+after exhibit Esc focus: BUTTON#.museum-exhibit rarity-exceptio|Altar to the Elder One ·  museum still open true
+after museum Esc focus: BUTTON#museum-open.catalogue-museum|Open the Grand Archive open false
+playlist open: true focus BUTTON#playlist-toggle.|Faster Than Light - Feat. tracks BUTTON|01Stellaris Suite - Creation & Beyond8:3|false;BUTTON|02Faster Than Light - Feat. Mia StegmarV|true
+after playlist Esc: false focus BUTTON#playlist-toggle.|Faster Than Light - Feat.
+range inputs: music-seek 272x3 valuetext=null;music-volume 64x3 valuetext=null
+toast: status aria-live=null display=block vis=visible
+gpu hint: ASIDE||Graphics notice||360 btns:BUTTONDismiss,SUMMARYLighter mode is on · 
+    <div class="gpu-hint-head"><strong data-i18n="gpu.title">Running on integrated graphics</strong>
+      <button type="button" class="gpu-hint-close" data-i18n-aria="gpu.close" aria-label="Dismiss">×</button></div>
+    <details><summary><span data-i18n="gpu.more">Lighter mode is on · How to use t

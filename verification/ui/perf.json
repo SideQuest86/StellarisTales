@@ -1,10 +1,26 @@
 {
-  "measuredAt": "2026-10-14T00:00:54.324Z",
+  "measuredAt": "2026-12-11T03:28:37.783Z",
   "headless": false,
+  "requestedGpu": "discrete (--force-high-performance-gpu)",
+  "url": "http://127.0.0.1:4173/",
   "env": {
     "adapter": {
       "vendor": "Google Inc. (NVIDIA)",
-      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "name": "NVIDIA GeForce RTX 5070 Laptop GPU",
+      "kind": "discrete",
+      "tier": "high",
+      "caveat": false,
+      "forced": null,
+      "probeMs": 378.6,
+      "settings": {
+        "name": "high",
+        "maxPixelRatio": 2,
+        "antialias": true,
+        "maxFps": 0,
+        "idleFps": 0,
+        "breathing": true
+      }
     },
     "gpuTimerQuery": true,
     "devicePixelRatio": 1,
@@ -18,7 +34,7 @@
       1684,
       1025
     ],
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36"
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
   },
   "note": "rAF intervals are what the page could present; GPU ms are EXT_disjoint_timer_query_webgl2 per scene frame when exposed. Which adapter Chrome uses also depends on the Windows per-app graphics preference (not changed by this script).",
   "results": [
@@ -26,7 +42,7 @@
       "name": "idle (reference)",
       "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)",
       "rafIntervalsMs": {
-        "frames": 255,
+        "frames": 257,
         "p50": 5.9,
         "p95": 6,
         "max": 6,
@@ -34,7 +50,35 @@
         "over170Hz": 0
       },
       "sceneFramesRendered": 0,
+      "sceneFramesPerRaf": 0,
       "gpuMsPerSceneFrame": null,
+      "sceneGpuMsTotal": 0,
+      "spanMs": 1512,
+      "pixelRatioAfter": 1,
+      "visibleInstances": 116,
+      "drawCalls": 5
+    },
+    {
+      "name": "hover breathing",
+      "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "rafIntervalsMs": {
+        "frames": 528,
+        "p50": 5.9,
+        "p95": 6,
+        "max": 6.1,
+        "over60Hz": 0,
+        "over170Hz": 0
+      },
+      "sceneFramesRendered": 523,
+      "sceneFramesPerRaf": 0.99,
+      "gpuMsPerSceneFrame": {
+        "samples": 523,
+        "p50": 0.33,
+        "p95": 0.33,
+        "max": 0.364
+      },
+      "sceneGpuMsTotal": 170.7,
+      "spanMs": 3106,
       "pixelRatioAfter": 1,
       "visibleInstances": 116,
       "drawCalls": 5
@@ -43,20 +87,23 @@
       "name": "archive keyboard scroll",
       "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)",
       "rafIntervalsMs": {
-        "frames": 492,
+        "frames": 495,
         "p50": 5.9,
         "p95": 6,
-        "max": 11.8,
+        "max": 23.6,
         "over60Hz": 0,
-        "over170Hz": 8
+        "over170Hz": 5
       },
-      "sceneFramesRendered": 2145,
+      "sceneFramesRendered": 495,
+      "sceneFramesPerRaf": 1,
       "gpuMsPerSceneFrame": {
-        "samples": 2140,
+        "samples": 495,
         "p50": 0.32,
-        "p95": 2.68,
-        "max": 8.328
+        "p95": 0.35,
+        "max": 4.049
       },
+      "sceneGpuMsTotal": 170.7,
+      "spanMs": 2965,
       "pixelRatioAfter": 1,
       "visibleInstances": 116,
       "drawCalls": 5
@@ -65,42 +112,48 @@
       "name": "archive drag + momentum",
       "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)",
       "rafIntervalsMs": {
-        "frames": 403,
+        "frames": 409,
         "p50": 5.9,
         "p95": 6,
-        "max": 11.6,
+        "max": 11.8,
         "over60Hz": 0,
-        "over170Hz": 1
+        "over170Hz": 2
       },
-      "sceneFramesRendered": 3429,
+      "sceneFramesRendered": 409,
+      "sceneFramesPerRaf": 1,
       "gpuMsPerSceneFrame": {
-        "samples": 3421,
-        "p50": 0.31,
-        "p95": 2.36,
-        "max": 4.358
+        "samples": 408,
+        "p50": 0.33,
+        "p95": 0.35,
+        "max": 2.162
       },
+      "sceneGpuMsTotal": 137.7,
+      "spanMs": 2418,
       "pixelRatioAfter": 1,
-      "visibleInstances": 117,
+      "visibleInstances": 116,
       "drawCalls": 5
     },
     {
       "name": "open story",
       "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)",
       "rafIntervalsMs": {
-        "frames": 274,
+        "frames": 263,
         "p50": 5.9,
         "p95": 6,
-        "max": 76.4,
-        "over60Hz": 5,
-        "over170Hz": 8
+        "max": 135.4,
+        "over60Hz": 4,
+        "over170Hz": 11
       },
-      "sceneFramesRendered": 2466,
+      "sceneFramesRendered": 263,
+      "sceneFramesPerRaf": 1,
       "gpuMsPerSceneFrame": {
-        "samples": 2458,
-        "p50": 0.48,
-        "p95": 1.39,
-        "max": 10.437
+        "samples": 263,
+        "p50": 0.5,
+        "p95": 4.35,
+        "max": 29.499
       },
+      "sceneGpuMsTotal": 286.5,
+      "spanMs": 1829,
       "pixelRatioAfter": 1,
       "visibleInstances": 104,
       "drawCalls": 5
@@ -109,20 +162,23 @@
       "name": "chapter change",
       "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)",
       "rafIntervalsMs": {
-        "frames": 260,
+        "frames": 201,
         "p50": 5.9,
-        "p95": 6,
-        "max": 47,
-        "over60Hz": 2,
-        "over170Hz": 3
+        "p95": 11.8,
+        "max": 235.3,
+        "over60Hz": 3,
+        "over170Hz": 13
       },
-      "sceneFramesRendered": 2340,
+      "sceneFramesRendered": 201,
+      "sceneFramesPerRaf": 1,
       "gpuMsPerSceneFrame": {
-        "samples": 2314,
-        "p50": 0.45,
-        "p95": 0.95,
-        "max": 8.561
+        "samples": 201,
+        "p50": 0.5,
+        "p95": 2.59,
+        "max": 251.645
       },
+      "sceneGpuMsTotal": 512.2,
+      "spanMs": 1606,
       "pixelRatioAfter": 1,
       "visibleInstances": 103,
       "drawCalls": 5
@@ -131,20 +187,23 @@
       "name": "go back",
       "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)",
       "rafIntervalsMs": {
-        "frames": 273,
+        "frames": 222,
         "p50": 5.9,
-        "p95": 6,
-        "max": 17.7,
-        "over60Hz": 0,
-        "over170Hz": 2
+        "p95": 11.9,
+        "max": 35.3,
+        "over60Hz": 1,
+        "over170Hz": 42
       },
-      "sceneFramesRendered": 2457,
+      "sceneFramesRendered": 222,
+      "sceneFramesPerRaf": 1,
       "gpuMsPerSceneFrame": {
-        "samples": 2449,
-        "p50": 0.45,
-        "p95": 0.93,
-        "max": 9.333
+        "samples": 222,
+        "p50": 0.51,
+        "p95": 4.07,
+        "max": 18.193
       },
+      "sceneGpuMsTotal": 230.4,
+      "spanMs": 1606,
       "pixelRatioAfter": 1,
       "visibleInstances": 105,
       "drawCalls": 5
@@ -153,20 +212,23 @@
       "name": "map pan + zoom",
       "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)",
       "rafIntervalsMs": {
-        "frames": 259,
+        "frames": 278,
         "p50": 5.9,
         "p95": 6,
-        "max": 6.7,
+        "max": 6.1,
         "over60Hz": 0,
         "over170Hz": 0
       },
-      "sceneFramesRendered": 2088,
+      "sceneFramesRendered": 236,
+      "sceneFramesPerRaf": 0.85,
       "gpuMsPerSceneFrame": {
-        "samples": 2071,
-        "p50": 0.46,
-        "p95": 1.55,
-        "max": 3.604
+        "samples": 234,
+        "p50": 0.49,
+        "p95": 1.37,
+        "max": 5.141
       },
+      "sceneGpuMsTotal": 161.3,
+      "spanMs": 1635,
       "pixelRatioAfter": 1,
       "visibleInstances": 104,
       "drawCalls": 5
@@ -175,20 +237,23 @@
       "name": "close story",
       "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)",
       "rafIntervalsMs": {
-        "frames": 309,
+        "frames": 311,
         "p50": 5.9,
         "p95": 6,
-        "max": 6.2,
+        "max": 6.3,
         "over60Hz": 0,
         "over170Hz": 0
       },
-      "sceneFramesRendered": 309,
+      "sceneFramesRendered": 310,
+      "sceneFramesPerRaf": 1,
       "gpuMsPerSceneFrame": {
-        "samples": 309,
-        "p50": 0.34,
-        "p95": 0.55,
-        "max": 4.394
+        "samples": 310,
+        "p50": 0.33,
+        "p95": 3.05,
+        "max": 4.491
       },
+      "sceneGpuMsTotal": 179.2,
+      "spanMs": 1829,
       "pixelRatioAfter": 1,
       "visibleInstances": 117,
       "drawCalls": 5

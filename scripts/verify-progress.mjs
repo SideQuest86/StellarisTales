@@ -41,7 +41,7 @@ try {
     if (await cross.count()) break;
   }
   assert.equal((await chosenKeys(page)).length, 1);
-  const anyNext = page.locator(".next-chapter:visible").first();
+  const anyNext = page.locator(".next-chapter:not(.ending-next):visible").first(); // (the next story of the shelf is another reading, not a step of this one)
   const pick = (await cross.count()) ? cross : anyNext;
   const crossed = (await cross.count()) > 0;
   await pick.click();
@@ -49,9 +49,9 @@ try {
   history.push(await hash(page));
   await doc(page);
   // a third step if there is one
-  const more = page.locator(".next-chapter:visible").first();
+  const more = page.locator(".next-chapter:not(.ending-next):visible").first();
   if (!(await more.count())) { const c = page.locator(".choice-button:not([aria-disabled=true])").first(); if (await c.count()) await c.click(); }
-  const more2 = page.locator(".next-chapter:visible").first();
+  const more2 = page.locator(".next-chapter:not(.ending-next):visible").first();
   if (await more2.count()) {
     const before = await hash(page);
     await more2.click();
