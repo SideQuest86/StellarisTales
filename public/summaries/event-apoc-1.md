@@ -8,6 +8,9 @@
 飞船首次进入带有 abandoned_gateway 标记、含已废弃星门（gateway_ruined）的星系，且本国尚未遇到过任何星门（flag encountered_first_gateway）时，触发 apoc.1（on_entering_system_first_time）。
 
 A ship first entering a system flagged abandoned_gateway that holds a ruined gateway (gateway_ruined), when the empire has not met a gateway before (flag encountered_first_gateway), triggers apoc.1 (on_entering_system_first_time).
+另一入口：玩家用“星门建造”科技在自己的边境内建成星门基址（gateway_0），再把它升级为星门（gateway_final）；完成时分别发出 apoc.14，以及 apoc.11 或 apoc.13（见下节“星门建设完成”）。这一入口与发现废弃星门各自独立。
+A second way in: the empire builds a gateway construction site inside its borders with Gateway Construction (gateway_0), then upgrades it to a gateway (gateway_final); completion fires apoc.14, then apoc.11 or apoc.13 (see the "Gateway Constructed" section below). This entry is independent of the derelict-gateway discovery above.
+
 
 ## 剧情脉络 Story outline
 
@@ -29,7 +32,6 @@ apoc.10 has four text variants (number of active gateways; did not repair / has 
 
 ## 星门建设完成 / Gateway Constructed
 
-- DLC：Apocalypse
 
 ### 如何开始 How it starts
 
@@ -59,7 +61,6 @@ No empire variants; the Galactic Doorstep origin (doorstep_gateway) uses a diffe
 
 - 审阅 Reviewed：2026-10-13（已审阅 reviewed）
 - 来源 Sources：`events/apocalypse_events.txt:232-262,298-345`; `common/megastructures/05_gateways.txt:3-318`
-- 本文为人工审阅导读（评注），不是游戏原文；原文见阅读器。 / Reviewer guide (commentary), not original game text; the original text is in the reader.
 对照 05_gateways.txt 的三个 on_build_complete 与 apoc.11/13/14 的触发；原先的 event-apoc-14 并入本条。
 
 The three on_build_complete hooks in 05_gateways.txt and the triggers of apoc.11/13/14 were checked; the former event-apoc-14 is merged here.

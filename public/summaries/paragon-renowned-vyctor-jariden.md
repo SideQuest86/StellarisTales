@@ -14,7 +14,7 @@ Renowned leader lottery: each decade hidden paragon.40000 (Paragon, player, not 
 2. 招募后，每十年隐藏事件 paragon.41234 随机挑选一名知名领袖，对此人按10%/10%/80%抽取下面两段故事之一或都不发生，延迟1–1800天；两段都只发生一次，可在不同的十年里先后出现。
    After hiring, every decade paragon.41234 picks a renowned leader; for this one 10% / 10% / 80% (nothing), 1–1800 days later. Each episode fires once; both may happen in different decades.
 
-- **挣脱[Root.GetHisHerCap]的枷锁 / Freed of [Root.GetHisHerCap] Burdens**（paragon.40310）：走出家族衰败的阴影：移除全部负面特质并获得大量经验。
+- **挣脱家族衰落的枷锁 / Freed of His House's Decline**（paragon.40310）：走出他家族衰败的阴影：移除全部负面特质并获得大量经验。
   he recovers from the fall of his House: all negative traits removed, large experience gain.
 - **坦率的扩张者 / Outspoken Expansionist**（paragon.40320）：激昂的扩张演说：二选一十年修正（强化舰队或改善后勤）。
   a fiery expansionist speech: choose a 10-year fleet or logistics modifier.

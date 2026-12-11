@@ -1,8 +1,12 @@
-# 缇扬奇进入我方领土 / Tiyanki In Our Territory
+# 银河空间中的蒂亚尼基 / Tiyanki In the Species' Space
 
 - 分类 Category：文明纪事 Society (C7)
 
 ## 如何开始 How it starts
+
+本故事有两条线：一是“蒂亚尼基害虫防治”决议下的违规通知（下列三路，本节），二是击毁缇扬奇舰队的另一条入口（见下文「违反缇扬奇保护法」）。两者都与《缇扬奇保护法》的违规情境有关，但各自触发，互不替代。
+
+Two lines: the breach notices under the "Tiyanki Pest Control" resolution (the three routes below), and a separate entry for destroying a Tiyanki fleet (see "Tiyanki Conservation Act Violation" below). Both concern breaches of the Conservation Act, but each fires on its own.
 
 - 决议“蒂亚尼基害虫防治”（resolution_tiyanki_pest_control）生效后，社群成员境内出现蒂亚尼基即违规：玩家可经三种途径收到通知——蒂亚尼基舰队进入系统（on_entering_system_fleet → galcom.102 → 106）、决议刚通过时已有（resolution effect → 103 → 104）、每月检查（on_monthly_pulse → galcom.108 → 109）。
   Once the resolution "Tiyanki Pest Control" is active, Tiyanki inside a member's borders is a breach, and the player is told in one of three ways: a Tiyanki fleet enters a system (on_entering_system_fleet -> galcom.102 -> 106), Tiyanki are already inside when the resolution passes (resolution effect -> 103 -> 104), or the monthly check (on_monthly_pulse -> galcom.108 -> 109).
@@ -28,7 +32,7 @@
 
 ## 违反缇扬奇保护法 / Tiyanki Conservation Act Violation
 
-### 如何开始 How it starts
+### 触发 Trigger
 
 on_fleet_destroyed_perp（common/on_actions/00_on_actions.txt:1664）触发 galactic_features.381（galactic_features_events.txt:3378-3424）：击毁缇扬奇国家的舰队，且击毁者没有重力陷阱船、战斗中无其他舰队。
 

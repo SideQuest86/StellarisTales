@@ -8,6 +8,10 @@
 
 A spiritualist fallen empire asks us to stop another empire's AI research: The five-year random pulse (on_five_year_random_pulse_country_fe_list, common/on_actions/00_on_actions.txt:595-614) lists this task among its candidates; weights are out of 980 and the event's own trigger must still pass. (weight 10; spiritualists x2; x2 if the rival has droid-worker tech, x0.5 if it has synthetic-worker tech.) Conditions: a human default country that is not machine, terminator, devouring or purifier, not at war, not itself granting AI rights or servitude, with no such task running; a spiritualist fallen empire names a rival that grants AI rights or servitude.
 
+本篇并入了同一五年随机脉冲中的其他堕落帝国请求，各节彼此独立（不是本任务的后续）：堕落帝国的“赠礼”、“索要科学家”、“索要脑扫描数据”、“索要一名人口”，以及“制止错误行为”（另一条任务链）。每件都是该脉冲的一个候选，权重与触发条件各不相同。
+
+The merged sections below are other fallen-empire requests from the same pulse, each independent of this task (not its follow-up): the gift, asks for a scientist, asks for brain scans, asks for a pop, and the Stop Atrocities chain. Each is a candidate of that pulse with its own weight and trigger.
+
 ## 剧情脉络 Story outline
 
 fallen_empires_tasks.15：接受（a）开始“任务：阻止人工智能研究”事件链（7200天计时器）；拒绝（b）使对方不悦。与“制止错误行为”相同，成功事件被注释，终局只有失败：.17 计时器到期，.18 对象国已禁止AI研究，.20 我方自己赋予AI权利/奴役；隐藏事件 .19 在参与国失效时终止。
@@ -20,13 +24,13 @@ fallen_empires_tasks.15: accepting (a) starts the "Task: End AI Research" chain 
 
 17 / 18 / 20 are exclusive.
 
-## 来自[FallenEmpireTaskOrigin.GetName]的通讯 / Communication from [FallenEmpireTaskOrigin.GetName]
+## 堕落帝国的通讯：赠礼 / Fallen Empire Communication: A Gift
 
 ### 如何开始 How it starts
 
-堕落帝国“赠礼”：五年随机脉冲（on_five_year_random_pulse_country_fe_list，common/on_actions/00_on_actions.txt:595-614）把本任务作为候选；各候选权重相对980，抽中后仍须通过其触发条件。（本事件权重30。）条件：默认国家、舰队实力低于10万、不在战争中，且有一个与我方有通讯、对我方“庇护”或“莫测”态度的合格堕落帝国，没有近期已赠礼或被我方拒绝过的记录。
+堕落帝国“赠礼”：同一随机脉冲（见上）把本任务作为候选。（本事件权重30。）条件：默认国家、舰队实力低于10万、不在战争中，且有一个与我方有通讯、对我方“庇护”或“莫测”态度的合格堕落帝国，没有近期已赠礼或被我方拒绝过的记录。
 
-Fallen empire "gift": The five-year random pulse (on_five_year_random_pulse_country_fe_list, common/on_actions/00_on_actions.txt:595-614) lists this task among its candidates; weights are out of 980 and the event's own trigger must still pass. (this event: weight 30.) Conditions: a default country with fleet power under 100000, not at war, with a qualifying fallen empire in contact that is patronizing or enigmatic toward us and has not recently gifted or been spurned.
+Fallen empire "gift": The same pulse (above) lists this task among its candidates. (this event: weight 30.) Conditions: a default country with fleet power under 100000, not at war, with a qualifying fallen empire in contact that is patronizing or enigmatic toward us and has not recently gifted or been spurned.
 
 ### 剧情脉络 Story outline
 
@@ -49,13 +53,13 @@ Options a and b are exclusive.
 - （以上为审阅者撰写的说明，不是游戏原文；原文见阅读页。）
   (Commentary written by the reviewer, not game text; the original text is in the reader.)
 
-## 来自[FallenEmpireTaskOrigin.GetName]的通讯 / Communication from [FallenEmpireTaskOrigin.GetName]
+## 堕落帝国的通讯：索要科学家 / Fallen Empire Communication: Asks for a Scientist
 
 ### 如何开始 How it starts
 
-唯物堕落帝国“索要科学家”：五年随机脉冲（on_five_year_random_pulse_country_fe_list，common/on_actions/00_on_actions.txt:595-614）把本任务作为候选；各候选权重相对980，抽中后仍须通过其触发条件。（权重50。）条件：非AI默认国家，人口多于1000，非集群，不在战争中，没问过（fe_materialist_asked_scientist），拥有技能高于4且不在探索星门的科学家，且有狂热唯物的堕落帝国与我方有通讯并“庇护”或“轻视”我方。
+唯物堕落帝国“索要科学家”：同一随机脉冲（见上）把本任务作为候选。（权重50。）条件：非AI默认国家，人口多于1000，非集群，不在战争中，没问过（fe_materialist_asked_scientist），拥有技能高于4且不在探索星门的科学家，且有狂热唯物的堕落帝国与我方有通讯并“庇护”或“轻视”我方。
 
-A materialist fallen empire "asks for a scientist": The five-year random pulse (on_five_year_random_pulse_country_fe_list, common/on_actions/00_on_actions.txt:595-614) lists this task among its candidates; weights are out of 980 and the event's own trigger must still pass. (weight 50.) Conditions: a human default country with over 1000 pops, non-gestalt, not at war, never asked (fe_materialist_asked_scientist), owning a scientist with base skill above 4 not exploring an astral rift, and a fanatic-materialist fallen empire in contact that is patronizing or dismissive.
+A materialist fallen empire "asks for a scientist": The same pulse (above) lists this task among its candidates. (weight 50.) Conditions: a human default country with over 1000 pops, non-gestalt, not at war, never asked (fe_materialist_asked_scientist), owning a scientist with base skill above 4 not exploring an astral rift, and a fanatic-materialist fallen empire in contact that is patronizing or dismissive.
 
 ### 剧情脉络 Story outline
 
@@ -73,18 +77,14 @@ Agreeing and the four refusals are exclusive.
 
 - 审阅 Reviewed 2026-10-13
 - 来源 Sources：events/fallen_empire_tasks_events.txt:1847-2020; common/on_actions/00_on_actions.txt:601
-- 已核对入口、触发、选项与结果。
-  Checked the entry, trigger, options and outcomes.
-- （以上为审阅者撰写的说明，不是游戏原文；原文见阅读页。）
-  (Commentary written by the reviewer, not game text; the original text is in the reader.)
 
-## 来自[FallenEmpireTaskOrigin.GetName]的通讯 / Communication from [FallenEmpireTaskOrigin.GetName]
+## 堕落帝国的通讯：索要脑扫描数据 / Fallen Empire Communication: Asks for Brain Scans
 
 ### 如何开始 How it starts
 
-异种友好的堕落帝国“索要脑扫描数据”：五年随机脉冲（on_five_year_random_pulse_country_fe_list，common/on_actions/00_on_actions.txt:595-614）把本任务作为候选；各候选权重相对980，抽中后仍须通过其触发条件。（权重200。）条件：非AI默认国家，不在战争中，已有 limbo_downloaded 旗标（在“边缘”异常中下载了灭绝物种的脑扫描）且没有上传给机器人，全局尚未问过，且有狂热亲外的堕落帝国在保护区有空余居住空间。
+异种友好的堕落帝国“索要脑扫描数据”：同一随机脉冲（见上）把本任务作为候选。（权重200。）条件：非AI默认国家，不在战争中，已有 limbo_downloaded 旗标（在“边缘”异常中下载了灭绝物种的脑扫描）且没有上传给机器人，全局尚未问过，且有狂热亲外的堕落帝国在保护区有空余居住空间。
 
-A xenophile fallen empire "asks for brain scans": The five-year random pulse (on_five_year_random_pulse_country_fe_list, common/on_actions/00_on_actions.txt:595-614) lists this task among its candidates; weights are out of 980 and the event's own trigger must still pass. (weight 200.) Conditions: a human default country not at war with the limbo_downloaded flag (brain scans of an extinct species downloaded in the Limbo anomaly) that has not uploaded them into robots, nobody asked yet, and a fanatic-xenophile fallen empire with free preserve housing in contact.
+A xenophile fallen empire "asks for brain scans": The same pulse (above) lists this task among its candidates. (weight 200.) Conditions: a human default country not at war with the limbo_downloaded flag (brain scans of an extinct species downloaded in the Limbo anomaly) that has not uploaded them into robots, nobody asked yet, and a fanatic-xenophile fallen empire with free preserve housing in contact.
 
 ### 剧情脉络 Story outline
 
@@ -102,18 +102,14 @@ a and b are exclusive.
 
 - 审阅 Reviewed 2026-10-13
 - 来源 Sources：events/fallen_empire_tasks_events.txt:2023-2152; common/on_actions/00_on_actions.txt:602
-- 已核对入口、触发、选项与结果。
-  Checked the entry, trigger, options and outcomes.
-- （以上为审阅者撰写的说明，不是游戏原文；原文见阅读页。）
-  (Commentary written by the reviewer, not game text; the original text is in the reader.)
 
-## 来自[FallenEmpireTaskOrigin.GetName]的通讯 / Communication from [FallenEmpireTaskOrigin.GetName]
+## 堕落帝国的通讯：索要一名人口 / Fallen Empire Communication: Asks for a Pop
 
 ### 如何开始 How it starts
 
-异种友好的堕落帝国“索要一名人口”：五年随机脉冲（on_five_year_random_pulse_country_fe_list，common/on_actions/00_on_actions.txt:595-614）把本任务作为候选；各候选权重相对980，抽中后仍须通过其触发条件。（权重100。）条件：人口多于1000，非集群/机器，不在战争中，没问过（fe_xenophile_asked_pop），且有狂热亲外的堕落帝国在保护区（fe_the_preserve）星球上有空余居住空间。
+异种友好的堕落帝国“索要一名人口”：同一随机脉冲（见上）把本任务作为候选。（权重100。）条件：人口多于1000，非集群/机器，不在战争中，没问过（fe_xenophile_asked_pop），且有狂热亲外的堕落帝国在保护区（fe_the_preserve）星球上有空余居住空间。
 
-A xenophile fallen empire "asks for a pop": The five-year random pulse (on_five_year_random_pulse_country_fe_list, common/on_actions/00_on_actions.txt:595-614) lists this task among its candidates; weights are out of 980 and the event's own trigger must still pass. (weight 100.) Conditions: more than 1000 pops, non-gestalt and non-machine, not at war, never asked before (fe_xenophile_asked_pop), and a fanatic-xenophile fallen empire with free housing on a preserve planet in contact.
+A xenophile fallen empire "asks for a pop": The same pulse (above) lists this task among its candidates. (weight 100.) Conditions: more than 1000 pops, non-gestalt and non-machine, not at war, never asked before (fe_xenophile_asked_pop), and a fanatic-xenophile fallen empire with free housing on a preserve planet in contact.
 
 ### 剧情脉络 Story outline
 
@@ -131,18 +127,14 @@ Agreeing and the four refusals are exclusive; the refusal wording is set by our 
 
 - 审阅 Reviewed 2026-10-13
 - 来源 Sources：events/fallen_empire_tasks_events.txt:704-953; common/on_actions/00_on_actions.txt:598
-- 已核对入口、触发、选项与结果。
-  Checked the entry, trigger, options and outcomes.
-- （以上为审阅者撰写的说明，不是游戏原文；原文见阅读页。）
-  (Commentary written by the reviewer, not game text; the original text is in the reader.)
 
 ## 来自堕落帝国的任务：制止错误行为 / Task: Stop Atrocities
 
 ### 如何开始 How it starts
 
-异种友好的堕落帝国要求制止纯化：五年随机脉冲（on_five_year_random_pulse_country_fe_list，common/on_actions/00_on_actions.txt:595-614）把本任务作为候选；各候选权重相对980，抽中后仍须通过其触发条件。（权重40，平等主义/亲外×2，威权/排外×0.5。）条件：非AI默认国家，非机器/蜂巢/终结者/吞噬/净化，禁止奴役与清洗，不在战争中，没有进行中的同类任务；一个狂热亲外、对我方“庇护”或“轻视”的堕落帝国要求我方制止与我方为对手的、允许清洗且被我方视为灭绝性的国家。
+异种友好的堕落帝国要求制止纯化：同一随机脉冲（见上）把本任务作为候选。（权重40，平等主义/亲外×2，威权/排外×0.5。）条件：非AI默认国家，非机器/蜂巢/终结者/吞噬/净化，禁止奴役与清洗，不在战争中，没有进行中的同类任务；一个狂热亲外、对我方“庇护”或“轻视”的堕落帝国要求我方制止与我方为对手的、允许清洗且被我方视为灭绝性的国家。
 
-A xenophile fallen empire asks us to stop another empire's purges: The five-year random pulse (on_five_year_random_pulse_country_fe_list, common/on_actions/00_on_actions.txt:595-614) lists this task among its candidates; weights are out of 980 and the event's own trigger must still pass. (weight 40; egalitarian/xenophile x2, authoritarian/xenophobe x0.5.) Conditions: a human default country that is not machine, hive, terminator, devouring or purifier, bans slavery and purging, is not at war and has no such task running; a fanatic-xenophile fallen empire patronizing or dismissive toward us names one of our rivals that allows purging and has a genocidal opinion of us.
+A xenophile fallen empire asks us to stop another empire's purges: The same pulse (above) lists this task among its candidates. (weight 40; egalitarian/xenophile x2, authoritarian/xenophobe x0.5.) Conditions: a human default country that is not machine, hive, terminator, devouring or purifier, bans slavery and purging, is not at war and has no such task running; a fanatic-xenophile fallen empire patronizing or dismissive toward us names one of our rivals that allows purging and has a genocidal opinion of us.
 
 ### 剧情脉络 Story outline
 
@@ -160,10 +152,6 @@ fallen_empires_tasks.8: accepting (a) starts the "Task: Stop Atrocities" chain w
 
 - 审阅 Reviewed 2026-10-13
 - 来源 Sources：events/fallen_empire_tasks_events.txt:955-1390; common/on_actions/00_on_actions.txt:599
-- 已核对入口、触发、选项与结果。
-  Checked the entry, trigger, options and outcomes.
-- （以上为审阅者撰写的说明，不是游戏原文；原文见阅读页。）
-  (Commentary written by the reviewer, not game text; the original text is in the reader.)
 
 ## 审阅记录 Review notes
 
@@ -173,13 +161,13 @@ fallen_empires_tasks.8: accepting (a) starts the "Task: Stop Atrocities" chain w
   Checked the entry, trigger, options and outcomes.
 - （以上为审阅者撰写的说明，不是游戏原文；原文见阅读页。）
   (Commentary written by the reviewer, not game text; the original text is in the reader.)
-- 2026-12-09 并入「来自[FallenEmpireTaskOrigin.GetName]的通讯」（原 `event-fallen-empires-tasks-1`）。
-  2026-12-09 merged in "Communication from [FallenEmpireTaskOrigin.GetName]" (formerly `event-fallen-empires-tasks-1`).
-- 2026-12-09 并入「来自[FallenEmpireTaskOrigin.GetName]的通讯」（原 `event-fallen-empires-tasks-21`）。
-  2026-12-09 merged in "Communication from [FallenEmpireTaskOrigin.GetName]" (formerly `event-fallen-empires-tasks-21`).
-- 2026-12-09 并入「来自[FallenEmpireTaskOrigin.GetName]的通讯」（原 `event-fallen-empires-tasks-23`）。
-  2026-12-09 merged in "Communication from [FallenEmpireTaskOrigin.GetName]" (formerly `event-fallen-empires-tasks-23`).
-- 2026-12-09 并入「来自[FallenEmpireTaskOrigin.GetName]的通讯」（原 `event-fallen-empires-tasks-3`）。
-  2026-12-09 merged in "Communication from [FallenEmpireTaskOrigin.GetName]" (formerly `event-fallen-empires-tasks-3`).
+- 2026-12-09 并入「堕落帝国的通讯」（原 `event-fallen-empires-tasks-1`）。
+  2026-12-09 merged in "Fallen Empire Communication" (formerly `event-fallen-empires-tasks-1`).
+- 2026-12-09 并入「堕落帝国的通讯」（原 `event-fallen-empires-tasks-21`）。
+  2026-12-09 merged in "Fallen Empire Communication" (formerly `event-fallen-empires-tasks-21`).
+- 2026-12-09 并入「堕落帝国的通讯」（原 `event-fallen-empires-tasks-23`）。
+  2026-12-09 merged in "Fallen Empire Communication" (formerly `event-fallen-empires-tasks-23`).
+- 2026-12-09 并入「堕落帝国的通讯」（原 `event-fallen-empires-tasks-3`）。
+  2026-12-09 merged in "Fallen Empire Communication" (formerly `event-fallen-empires-tasks-3`).
 - 2026-12-10 并入「来自堕落帝国的任务：制止错误行为」（原 `event-fallen-empires-tasks-7`）。
   2026-12-10 merged in "Task: Stop Atrocities" (formerly `event-fallen-empires-tasks-7`).

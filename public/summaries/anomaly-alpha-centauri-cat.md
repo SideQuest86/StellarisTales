@@ -18,8 +18,8 @@
 
 ## 分支与结局 Branches and outcomes
 
-- 窗口标题就是该行星的名字（[From.GetName]）。  
-  The window title is the planet's own name ([From.GetName]).
+- 窗口标题就是该行星的名字。  
+  The window title is the planet's own name.
 
 ## 条件与文明差异 Conditions and variants
 

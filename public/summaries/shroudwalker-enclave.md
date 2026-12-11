@@ -6,6 +6,10 @@
 可重复使用的联络菜单 enclave.405：首次接触完成或“通讯已建立”后经 enclave.404 打开，之后每次外交联络经 enclave.400 打开。另有“引见”（enclave.7000）：采纳“大觉醒”传统（灵能或虚境版本）360–1080天后，若尚未联络，虚境行者主动问候并建立通讯。
 Repeatable menu enclave.405, opened via enclave.404 after first contact and via enclave.400 on later contacts. Introduction 7000: 360–1080 days after adopting certain psionic traditions, the Shroudwalkers greet an empire they have not met.
 
+本篇并入了两条另外的入口：城邦空间站被击毁（enclave.430，见“虚境行者城邦被毁”一节）；以及每月守门检查中的“最终觉醒 / 教育的失败”（仅限“虚境导师”起源，见其节）。最终觉醒的两种情形都会销毁城邦并设置 shroudwalkers_departed，因此只发生一次。
+
+Two further entries are merged here: the destruction of the enclave station (enclave.430, see the "Shroudwalker Enclave Destroyed" section) and the monthly gatekeeper check for "Final Awakening / A Failure of Education" (Teachers of the Shroud only, see its section). Both Final Awakening cases destroy the enclave and set shroudwalkers_departed, so they happen only once.
+
 ## 剧情脉络 Story outline（菜单与服务 Menu and services）
 大多数服务以“考虑别的事”返回菜单（↺）。Most services return to the menu.
 - 寻求虚境掌控 Mastery of the Shroud（需虚境DLC、已突破虚境、已与一位庇护者完成接触）：打开子菜单（shroud.5300，继承本菜单标题，现为独立页面），含六项：
@@ -76,7 +80,7 @@ The windows are sent only to empires with the origin_shroudwalker_apprentice ori
 
 - 审阅 Reviewed 2026-10-13
 - 来源 Sources：events/overlord_enclaves_events.txt:7755-7959; common/on_actions/00_on_actions.txt:339-341
-合并 event-enclave-4239 / -4244。4243 警告在起源故事中，已在账本请求中标注。完整。
+并入 enclave.4239 与 enclave.4244 两个窗口。4243 警告在起源故事中，已在账本请求中标注。完整。
 Merged two stories; the 4243 warning lives in the origin story. Complete.
 
 ## 审阅记录 Review notes

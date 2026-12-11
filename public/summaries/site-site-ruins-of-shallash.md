@@ -12,13 +12,13 @@ Weight 0: created by the system initializer planet_with_too_many_moons_system (c
 
 一个能把整个星系雕琢成艺术品的和平文明“和乐族”（Shallarians）的废墟。四个阶段之后，隐藏事件 federations2.5 决定毁灭的真相：若银河中有与玩家建立通信、狂热排外的堕落帝国，则以1比4抽取“自己的舰队与人工智能失控”（2.7）或“被该堕落帝国征服”（2.6）；否则一律是 2.7。
 
-1. [From.Planet.GetName]上的废墟：遗迹所在的行星与六颗卫星曾密集居住，卫星是被人为拖到现在的位置
+1. 该星球上的废墟：遗迹所在的行星与六颗卫星曾密集居住，卫星是被人为拖到现在的位置
 2. 失落的记录：数据核心记录了千年前的和乐族及其星系雕塑
 3. 和乐族的和平：和乐族认为星际战争不可理喻，因而忽视了军备
 
 The ruins of the Shallarians, a peaceful people able to sculpt whole star systems. After four stages hidden federations2.5 decides how they fell: if a fanatic-xenophobe Fallen Empire has contact with the player it draws 1 : 4 between their own runaway fleet and AI (2.7) and conquest by that Fallen Empire (2.6); otherwise it is always 2.7.
 
-1. The Ruins of [From.Planet.GetName]: the planet and its six moons were densely inhabited; the moons were dragged into place
+1. The ruins on the planet: the planet and its six moons were densely inhabited; the moons were dragged into place
 2. Records of the Lost: data cores show the Shallarians at their peak, their system sculpted as art
 3. The Shallarian Peace: they thought interstellar war inconceivable and neglected their forces
 

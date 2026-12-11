@@ -8,6 +8,10 @@
 
 Requires Distant Stars. Can spawn on asteroids (level 3, weight 3, once per empire).
 
+另一入口：同名的“残骸场”异常（需《遥远繁星》；没有站点矿藏的天体，所在星系有前超光速文明星球（非环形世界）或未殖民的宜居星球；3级，权重3，每个帝国一次）。它的原子钟线索在42年后决定结果（见下节“残骸场”）。两张卡各自独立触发。
+
+A second way in: a second anomaly with the same title "Debris Field" (needs Distant Stars; a body without station deposits in a system with a primitive non-ringworld planet or an uncolonised habitable planet; level 3, weight 3, once per empire). Its atomic-clock clue decides the result after 42 years (see the "Debris Field" section below). The two cards trigger independently.
+
 ## 剧情脉络 Story outline
 
 结果三选一（各基础权重1）：
@@ -36,9 +40,9 @@ Cloning decides distar.1080's text and options; Evolutionary Predators have extr
 
 ### 如何开始 How it starts
 
-需要《遥远繁星》。没有站点矿藏、且所在星系有前超光速文明星球（非环形世界）或未殖民的宜居星球时可能生成（3级，权重3，每个帝国一次）。卡片标题与“残骸场”相同。
+没有站点矿藏、且所在星系有前超光速文明星球（非环形世界）或未殖民的宜居星球时可能生成（3级，权重3，每个帝国一次）。卡片标题与“残骸场”相同。
 
-Requires Distant Stars. Can spawn on a body without station deposits in a system that has a primitive (non-ringworld) planet or an uncolonised habitable planet (level 3, weight 3, once per empire). The card shares the title "Debris Field".
+Can spawn on a body without station deposits in a system that has a primitive (non-ringworld) planet or an uncolonised habitable planet (level 3, weight 3, once per empire). The card shares the title "Debris Field".
 
 ### 剧情脉络 Story outline
 
@@ -72,8 +76,8 @@ Checked the anomaly, distar.1045 and 310–335. Tree correct; documented the out
 
 - 审阅 Reviewed：2026-10-12（已审阅 reviewed）
 - 来源 Sources：common/anomalies/95_anomaly_categories_distant_stars.txt:1115-1177; events/distant_stars_events_2.txt:2851 (distar.1080); common/special_projects/00_projects_distant_stars.txt:1177 (ICE_ALIEN); events/distant_stars_events_2.txt:2937 (distar.1081); common/on_actions/00_on_actions.txt:101; events/distant_stars_events_2.txt:3050-3131 (distar.1082); events/distant_stars_events_2.txt:3134/3163 (distar.1083/1084); common/on_actions/00_on_actions.txt:2697; events/distant_stars_events_2.txt:3208 (distar.1085); events/distant_stars_events_2.txt:2176 (distar.1050); events/distant_stars_events_2.txt:3326 (distar.2000)
-已核对异常权重与修正、distar.1050、1080–1085、2000、ICE_ALIEN 及 on_tech_increased / on_monthly_pulse。修正：草稿把“冰层中的外星生命体”（event-distar-1085）与“阿兹詹虫逃跑了”（event-distar-1082）分成独立故事；现以审阅连接并入（储存DNA→研究克隆后；劳工/动物园→每月检查）。30天后的通用接触报告 story.5 是共享事件，不属于本故事。
+已核对异常权重与修正、distar.1050、1080–1085、2000、ICE_ALIEN 及 on_tech_increased / on_monthly_pulse。修正：草稿把“冰层中的外星生命体”（distar.1085）与“阿兹詹虫逃跑了”（distar.1082）分成独立故事；现以审阅连接并入（储存DNA→研究克隆后；劳工/动物园→每月检查）。30天后的通用接触报告 story.5 是共享事件，不属于本故事。
 
-Checked the weights and modifiers, distar.1050, 1080–1085, 2000, ICE_ALIEN and on_tech_increased / on_monthly_pulse. Correction: "Ice Alien" (event-distar-1085) and "Azizians on the loose!" (event-distar-1082) were separate stories; they are now joined by reviewed links (stored DNA → after Cloning; laborers/zoo → monthly check). The generic contact report story.5 30 days later is a shared helper, not part of this story.
+Checked the weights and modifiers, distar.1050, 1080–1085, 2000, ICE_ALIEN and on_tech_increased / on_monthly_pulse. Correction: "Ice Alien" (distar.1085) and "Azizians on the loose!" (distar.1082) were separate stories; they are now joined by reviewed links (stored DNA → after Cloning; laborers/zoo → monthly check). The generic contact report story.5 30 days later is a shared helper, not part of this story.
 - 2026-12-09 并入「残骸场」（原 `anomaly-atomic-clock-cat`）。
   2026-12-09 merged in "Debris Field" (formerly `anomaly-atomic-clock-cat`).

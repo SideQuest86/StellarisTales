@@ -9,6 +9,9 @@
 
 At galaxy generation one system is flagged legendary_leader_spawn_system; the first fleet to enter it while nobody has found the cryostasis capsule triggers the ship event paragon.3100 "Distress Signal" (on_entering_system_first_time).
 
+另一入口：瓦格罗人废墟（基德斯的故乡）是独立的遗址，由星系初始化器创建，与上述舰队事件互不依赖，见下文“瓦格罗人废墟”。  
+Another way in: the Vagrosian ruins (Keides' homeworld) is a separate site created by a system initializer, independent of the fleet event above; see "Vagrosian Ruins" below.
+
 ## 剧情脉络 Story outline
 
 3100：微弱信号，可定位或无视 → 专项“求救信号来源”→ 3104：古老逃生舱，里面是外星幼儿 → 专项“冷冻复苏”→ 3105：复苏成功，可收养、不管或吃掉 → 遗物碎片专项（3110）；收养后10年 3114 成长（按帝国伦理选择教导）、再10年 3115 长大成人 → 3116 招募或忽略凯德斯 → 60–120天后 3117 遗物幻视，开启事件链“遗物幻视”。之后带着凯德斯去三处地点（火山行星 3120、舰船坟场 3130、丛林行星 3125，次序不限），每处完成专项并看到幻视；三处完成后 3135 复原遗物 → 专项 → 3140 → 3141 在终点星系与本国附近各生成虫洞。进入终点系统 3144：自动无人机舰队，三种对策：电磁脉冲（3145→专项→3148）、交出钥匙（3146→3147，失去遗物）、武力击毁（3149）。终点星球的考古遗址见 C2 的故事。
@@ -29,15 +32,14 @@ The upbringing options of 3114 depend on empire ethics (xenophile/xenophobe/paci
 
 ## 瓦格罗人废墟 / Vagrosian Ruins
 
-### 如何开始 How it starts
-
-遗址权重为0，由星系初始化器 legendary_leader_last_site 创建（common/solar_system_initializers/paragon_initializers.txt:783）：传奇领袖基德斯（Keides）的故乡。遗址必须由基德斯本人发掘。
-
+遗址权重为0，由星系初始化器 legendary_leader_last_site 创建（common/solar_system_initializers/paragon_initializers.txt:783）：传奇领袖基德斯（Keides）的故乡。遗址必须由基德斯本人发掘。  
 Weight 0: created by the system initializer legendary_leader_last_site (common/solar_system_initializers/paragon_initializers.txt:783), the homeworld of the legendary leader Keides. The site must be excavated by Keides himself.
 
 ### 剧情脉络 Story outline
 
 瓦格罗人的行政星球：基德斯坐上“继承者”王座，通过幻视看到了族人被异星主人审判、被迫交出“钥匙”、把他作为种子送入太空的真相。发掘结束后他提交一份报告。
+
+The Vagrosian administrative world: Keides sits on the Scion's throne and sees how his people were judged by off-world masters, forced to give up their Keys, and sent him into space as a seed. He then files his excavation report.
 
 1. 行政中心？：“权力中心？”：以行政为主的巨型广场城市
 2. 保险库：地下保险库里的空冷冻舱与王座状基座
@@ -46,8 +48,6 @@ Weight 0: created by the system initializer legendary_leader_last_site (common/s
 5. 幻视报告其二：第二份报告：一个月的期限和绝望中的求生计划
 6. 幻视之终结：幻视终结：作为“继承者”的基德斯被送入太空，钥匙碎片散落银河
 7. 发掘完成：基德斯再次坐上王座，先人的记忆平静地流入他
-
-The Vagrosian administrative world: Keides sits on the Scion's throne and sees how his people were judged by off-world masters, forced to give up their Keys, and sent him into space as a seed. He then files his excavation report.
 
 1. Seat of Power?: an administrative city of vast squares
 2. The Vault: a vault of empty cryo-pods and a throne-like pedestal
@@ -65,20 +65,12 @@ The Vagrosian administrative world: Keides sits on the Scion's throne and sees h
 
 - 本遗址的 on_roll_failed 把事件池参数设为 no_events（不存在同名事件池），所以掷骰失败不会触发随机意外。 / The site passes RANDOM_EVENTS = no_events to its roll-failure effect (no pool of that name exists), so a failed roll triggers no incident.
 
-### 审阅记录 Review notes
-
-- 审阅 Reviewed 2026-10-13
-- 来源 Sources：common/archaeological_site_types/08_paragon_arc_sites.txt:3；events/paragon_events_3.txt:2998；common/solar_system_initializers/paragon_initializers.txt:783
-- 已核对：遗址定义（common/archaeological_site_types/08_paragon_arc_sites.txt:3）的阶段顺序与条件、各阶段事件脚本、出现方式；中英文正文已读。
-- Checked: the site definition (common/archaeological_site_types/08_paragon_arc_sites.txt:3) with its stage order and conditions, every stage event script, and how the site appears; both languages read.
-
 ## 审阅记录 Review notes
 
 - 审阅 Reviewed：2026-10-13（已审阅 reviewed）
-- 来源 Sources：`events/paragon_events_3.txt:1713-3000`; `common/event_chains/00_event_chains_paragon.txt:11`; `common/solar_system_initializers/paragon_initializers.txt:466,796`; `common/on_actions/00_on_actions.txt:935,960-962,1670`; `common/special_projects/01_projects_paragon.txt`
+- 来源 Sources：`events/paragon_events_3.txt:1713-3000`; `common/event_chains/00_event_chains_paragon.txt:11`; `common/solar_system_initializers/paragon_initializers.txt:466,783,796`; `common/on_actions/00_on_actions.txt:935,960-962,1670`; `common/special_projects/01_projects_paragon.txt`；遗址：`common/archaeological_site_types/08_paragon_arc_sites.txt:3`；`events/paragon_events_3.txt:2998`
 - 本文为人工审阅导读（评注），不是游戏原文；原文见阅读器。 / Reviewer guide (commentary), not original game text; the original text is in the reader.
-核对了 events/paragon_events_3.txt:1713-3000 全部事件、专项、事件链定义（common/event_chains/00_event_chains_paragon.txt:11）和 common/solar_system_initializers/paragon_initializers.txt:466,796。原先的6张卡（3100、3120、3125、3130、3144、3149）并为一条故事，三处幻视地点共用的 3135→3141 合为一条路径。
-
-Checked all events, projects and the event-chain definition (common/event_chains/00_event_chains_paragon.txt:11) in events/paragon_events_3.txt:1713-3000 and the initializers (common/solar_system_initializers/paragon_initializers.txt:466,796). The former six cards (3100, 3120, 3125, 3130, 3144, 3149) are merged into one story; the shared 3135→3141 tail of the three vision sites is now a single path.
+- 核对了 events/paragon_events_3.txt:1713-3000 全部事件、专项、事件链定义（common/event_chains/00_event_chains_paragon.txt:11）和 common/solar_system_initializers/paragon_initializers.txt:466,796；遗址的阶段顺序与条件、各阶段事件脚本、出现方式，中英文正文已读。原先的6张卡（3100、3120、3125、3130、3144、3149）并为一条故事，三处幻视地点共用的 3135→3141 合为一条路径。  
+  Checked all events, projects and the event-chain definition in events/paragon_events_3.txt:1713-3000 and the initializers (paragon_initializers.txt:466,796); the ruins' stage order and conditions, every stage event script, how the site appears, both languages read. The former six cards (3100, 3120, 3125, 3130, 3144, 3149) are merged into one story; the shared 3135→3141 tail of the three vision sites is now a single path.
 - 2026-12-09 并入「瓦格罗人废墟」（原 `site-paragon-legendary-leader-homeworld`）。
   2026-12-09 merged in "Vagrosian Ruins" (formerly `site-paragon-legendary-leader-homeworld`).

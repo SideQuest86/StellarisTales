@@ -4,6 +4,10 @@
 
 ## 如何开始 How it starts
 
+本故事串起一位大可汗的一生，有三条入口：大可汗的自然觉醒或被激发（本节）、第一次战败（下文「大可汗战败」：旗舰被毁后他逃脱，并可能归来）、死亡（下文「大可汗之死」：三个入口汇入同一通知 marauder.513）。它们按觉醒→征服→死亡→继承排列，是同一条以大可汗为中心的脉络。
+
+This story follows one Great Khan's life through three entries: natural awakening or provocation (here), the first defeat (below, "Great Khan Meets Defeat": his flagship is destroyed, he escapes and may return), and death (below, "The Death of the Great Khan", where three entries lead to one notice, marauder.513). They run in the order awakening → conquest → death → succession, as one story centred on the Khan.
+
 - 自然觉醒：中期开始3年后（且未到末期），休眠掠夺者按平均100年 MTTH（中期50年后×0.66，多个氏族时变慢；有玩家可汗后裔起源时×0.02）触发隐藏事件 marauder.500（L7204-7268）。
   Natural awakening: from 3 years into the mid game (before the end game) a dormant marauder clan fires hidden marauder.500 with a 100-year MTTH (×0.66 after 50 mid-game years, slower with several clans, ×0.02 if a player has Heirs of the Khan) (L7204-7268).
 - 被激发：在非可汗后裔局中，有人摧毁掠夺者的虚空居所且其仍有至少3座时，marauder.525 设置 horde_triggered 并立即调用 marauder.500（on_ship_destroyed_victim；L8320-8345）。
@@ -15,8 +19,8 @@
   marauder.500 raises the Great Khan: every empire gets The Drums of War marauder.501 (natural) or The Sleeper Awakes marauder.526 (provoked), then the Khan's proclamation marauder.502. With a player Heirs of the Khan, an aspiring Khan appears first and the player gets The Claimant nomads.600 (origin branch); an AI clan only takes the title if nobody does within ten years (L7270-7400).
 - 征服期：汗国攻占星球时原主收到 marauder.504；之后夺回该星球时，解放者按情况收到 516/517/518。联络大可汗（550）可谈投降——接受后成为“辖地”（551→552 公告与10天后的驻军基地 553），已是辖地者可要求独立（554）。AI 帝国被夺走足够多星球后也会按 MTTH 归顺（555）。
   Conquest: when the Horde takes a planet its former owner gets marauder.504; when it is retaken, the liberator gets 516/517/518. Contacting the Khan (550) allows surrender - accepting makes us a Satrapy (551 -> announcement 552 and a garrison base 553 ten days later); a Satrapy can demand independence (554). AI empires that lose enough planets also submit by MTTH (555).
-- 大可汗之死：第一次旗舰被毁时他逃脱并在180–360天后回归（另一故事 event-marauder-505）；第二次被毁则身亡，所有帝国收到 marauder.510，击杀者两天后收到“寻回大可汗的王座”710。若他寿终或死于他因，则走另一故事 event-marauder-511 的 marauder.513。两种死亡都在200–300天后进入继承。
-  Death of the Khan: the first time his flagship is destroyed he escapes and returns after 180-360 days (another story, event-marauder-505); the second time he dies, everyone gets marauder.510 and the killer gets Great Khan's Throne Recovered 710 two days later. Death by age or other causes runs through marauder.513 in event-marauder-511. Either way the succession follows after 200-300 days.
+- 大可汗之死：第一次旗舰被毁时他逃脱并在180–360天后回归（见下文「大可汗战败」）；第二次被毁则身亡，所有帝国收到 marauder.510，击杀者两天后收到“寻回大可汗的王座”710。若他寿终或死于他因，则走下文「大可汗之死」的 marauder.513。两种死亡都在200–300天后进入继承。
+  Death of the Khan: the first time his flagship is destroyed he escapes and returns after 180-360 days (see Great Khan Meets Defeat below); the second time he dies, everyone gets marauder.510 and the killer gets Great Khan's Throne Recovered 710 two days later. Death by age or other causes runs through marauder.513 (see The Death of the Great Khan below). Either way the succession follows after 200-300 days.
 - 继承 marauder.600 随机其一：分崩离析（620，原辖地4天后收到670）、新汗国（640，10天后拆除驻军671）、新星帐汗国（660/661）、归于旧道（630，10天后670）。此后联络汗国得到 marauder.665。
   Succession marauder.600 picks one: the Horde splinters (620; former satrapies get 670 four days later), a new Khanate (640; garrisons scuttled 671 after 10 days), the New Galactic Horde (660/661), or a return to the old ways (630; 670 after 10 days). Contacting the Horde afterwards gives marauder.665.
 
@@ -34,7 +38,7 @@ The awakening windows (501/526) are exclusive; the four succession outcomes are 
 
 ## 大可汗之死 / The Death of the Great Khan
 
-### 如何开始 How it starts
+### 触发 Trigger
 
 三个入口都汇入同一条通知 marauder.513：
 Three entries lead to the same notice 513:
@@ -51,7 +55,7 @@ Three entries lead to the same notice 513:
 ### 分支与结局 Branches and outcomes
 
 - 部落未来的四种结局互斥（权重 60 / 10 / 10 / 10，有星球数门槛）。 Four exclusive fates with planet gates.
-- 这些结局事件（620-671）是同一事件链，与“大可汗战败”并行的另一故事“大可汗…（509）”共享，不在此重复。 The aftermath events are shared with the second-defeat story.
+- 这些结局事件（620-671）是同一事件链，与第二次战败（marauder.509，见「大可汗之死」）共享，不在此重复。 The aftermath events are shared with the second-defeat story.
 
 ### 条件与文明差异 Conditions and variants
 
@@ -69,7 +73,7 @@ Three entries lead to the same notice 513:
 
 ## 大可汗战败 / Great Khan Meets Defeat
 
-### 如何开始 How it starts
+### 触发 Trigger
 
 on_ship_destroyed_victim（common/on_actions/00_on_actions.txt:1413）触发隐藏事件 marauder.505（events/marauder_events.txt:7618-7655）：觉醒的劫掠者（awakened_marauders）的大可汗旗舰所在舰队被全歼，且全局标记 great_khan_defeated_once 尚未设置。
 Hidden marauder.505 runs when the Great Khan's fleet is wiped out for the first time.
@@ -102,8 +106,8 @@ Hidden marauder.505 runs when the Great Khan's fleet is wiped out for the first 
 
 - 审阅 Reviewed 2026-10-12
 - 来源 Sources：events/marauder_events.txt:7204-9792; events/marauder_events.txt:10239-10306; events/observer_events.txt:279-460; events/nomads_events_1.txt:6127; common/on_actions/00_on_actions.txt:824-825,1412-1414
-- 修正：草稿把觉醒（event-marauder-525）、战死与继承（509）、攻占（503）、归顺（555）、解放（515）分成五个故事，并把大可汗通讯混在掠夺者通讯菜单里；现合并为一条以大可汗为中心的故事，按觉醒→征服→死亡→继承排列。
-  Correction: the draft split the awakening (event-marauder-525), death in battle and succession (509), conquest (503), submission (555) and liberation (515) into five stories and mixed the Khan's contact into the marauder menu; they are now one Great Khan story ordered awakening -> conquest -> death -> succession.
+- 修正：草稿把觉醒（marauder.525）、战死与继承（509）、攻占（503）、归顺（555）、解放（515）分成五个故事，并把大可汗通讯混在掠夺者通讯菜单里；现合并为一条以大可汗为中心的故事，按觉醒→征服→死亡→继承排列。
+  Correction: the draft split the awakening (marauder.525), death in battle and succession (509), conquest (503), submission (555) and liberation (515) into five stories and mixed the Khan's contact into the marauder menu; they are now one Great Khan story ordered awakening -> conquest -> death -> succession.
 - （以上为审阅者撰写的说明，不是游戏原文；原文见阅读页。）
   (Commentary written by the reviewer, not game text; the original text is in the reader.)
 - 不确定之处：第一次战败（505/506/508/524）与寿终（511–514）属于他人负责的故事，本故事只以说明连接；建议并入本家族。

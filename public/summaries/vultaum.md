@@ -1,4 +1,4 @@
-﻿# 沃陶姆恒星议会 / The Vultaum Star Assembly
+# 沃陶姆恒星议会 / The Vultaum Star Assembly
 
 - 分类 Category：先驱者 Precursors · DLC：遗珍、文物奖励与秘密研究需《远古遗物》Ancient Relics
 

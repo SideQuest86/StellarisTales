@@ -4,6 +4,8 @@
 ## 如何开始 How it starts
 - 中文：虚空虫国家被创建时（`create_voidworms_country`，grand_archive_effects.txt:25-57）自动启动国家局势 `voidworm_country_situation`——银河生成时的虚空虫星系初始化器、五年脉冲 `grand_archive.1005`（权重 1/5）、`grand_archive.8310` 都可能创建它。它只有一个阶段、一种方式“无所事事”，进度恒为0；真正的内容在它的每月事件里。
 - English: The country situation `voidworm_country_situation` starts when the Voidworms country is created (`create_voidworms_country`): by the galaxy-generation voidworm system initializers, by the five-year pulse `grand_archive.1005`, or by `grand_archive.8310`. It has one stage and one approach and its progress stays 0; the content is in its monthly event.
+- 本故事的其余入口（各成一节，彼此独立）：母巢与舰队被毁（“虚空虫被肃清”）、决议“虚空虫灭绝”生效后的通知（“虚空虫灭绝”）、行星被虚空虫轰炸（“星际寄生虫”）。  
+  Other ways in (each its own section, independent): nest and fleet destruction ("Voidworms Eradicated"), the notices after the "Voidworm Eradication" resolution ("Voidworm Eradication"), and a planet bombarded by Voidworms ("Galactic Parasites").
 
 ## 剧情脉络 Story outline
 1. **每月脉冲**（隐藏 `grand_archive.2055`）：每月触发 2065（有虫巢且虫群舰船少于星系规模阈值时，按 5:150 补充一批虫群舰队）；每12个月触发 2300；虫巢存在且到重生间隔时触发 2460（小规模补充）。 / Monthly pulse: hidden 2055 fires 2065 (a small 5:150 fleet top-up), every 12th month 2300 (crisis check) and, on the respawn interval, 2460.
@@ -16,13 +18,13 @@
    “无所事事”没有事件。 / Stages 2 and 3 each draw one random event from the pool of the current approach (none for 'do nothing').
 5. **完成**：进度满，局势销毁并触发 **2500 发现治疗方法**；该国之后不再受虫群轰炸。所有玩家国都治愈后整个危机结束。 / At completion the situation is destroyed and **2500 Cure Discovered** shows; once all playable empires are cured the crisis ends.
 
-（并入自 event-grand-archive-2040，评注）“寻找治疗方法”的 2450 第二选项启动 VOIDWORM_GLANDS_PROJECT；项目进行中若击毁一只正在轰炸的敌对虚空三头虫（on_fleet_destroyed_perp），隐藏事件 2040 中止该项目、创建尸骸并启用 VOIDWORM_TITAN_DEBRIS_PROJECT（40天）→ 2455“取回腺体”：团结月度加成，并给虚空虫疫局势加100进度。
+（并入的“腺体”分支，评注）“寻找治疗方法”的 2450 第二选项启动 VOIDWORM_GLANDS_PROJECT；项目进行中若击毁一只正在轰炸的敌对虚空三头虫（on_fleet_destroyed_perp），隐藏事件 2040 中止该项目、创建尸骸并启用 VOIDWORM_TITAN_DEBRIS_PROJECT（40天）→ 2455“取回腺体”：团结月度加成，并给虚空虫疫局势加100进度。
 
-(Merged from event-grand-archive-2040; commentary.) The second option of 2450 (Search for a Cure) starts VOIDWORM_GLANDS_PROJECT; if, while it runs, a bombarding hostile Voidworm Troika is destroyed (on_fleet_destroyed_perp), hidden 2040 aborts the project, creates a carcass and enables VOIDWORM_TITAN_DEBRIS_PROJECT (40 days) -> 2455 "Glands Recovered": a monthly unity bonus and +100 progress to the Voidworm Plague situation.
+(Merged-in glands branch; commentary.) The second option of 2450 (Search for a Cure) starts VOIDWORM_GLANDS_PROJECT; if, while it runs, a bombarding hostile Voidworm Troika is destroyed (on_fleet_destroyed_perp), hidden 2040 aborts the project, creates a carcass and enables VOIDWORM_TITAN_DEBRIS_PROJECT (40 days) -> 2455 "Glands Recovered": a monthly unity bonus and +100 progress to the Voidworm Plague situation.
 
 ## 分支与结局 Branches and outcomes
 - 治愈结局：2500（见上）。 / Cure: 2500.
-- 另一种终结：摧毁最后一个虚空虫巢穴（`grand_archive.2051`）会给局势进度直接加1000并结束危机与事件链，随后出现 2053/2052（故事 event-grand-archive-2051）。 / Alternative end: destroying the last nest adds 1000 progress, ends the crisis and chain, then shows 2053/2052 (separate story).
+- 另一种终结：摧毁最后一个虚空虫巢穴（`grand_archive.2051`）会给局势进度直接加1000并结束危机与事件链，随后出现 2053/2052（另一故事“虚空虫被肃清”）。 / Alternative end: destroying the last nest adds 1000 progress, ends the crisis and chain, then shows 2053/2052 (separate story).
 - 每个方式内的三件随机事件互斥地抽取（见分组）。 / The three events of each approach are drawn exclusively.
 
 ## 条件与文明差异 Conditions and variants
@@ -52,7 +54,7 @@ Hidden 2050 (on_fleet_destroyed_perp, last fleet) and 2051 (on_ship_destroyed_pe
 
 - 危机期间摧毁最后母巢会把“虚空虫瘟疫”情境直接结束（add_situation_progress 1000）。 Destroying the last nest ends the plague crisis.
 
-### 审阅记录 Review notes
+### 审阅：虚空虫被肃清 / Review: Voidworms Eradicated
 
 - 审阅 Reviewed 2026-10-13
 - 来源 Sources：events/grand_archive_events.txt
@@ -81,7 +83,7 @@ Once the resolution resolution_voidworm_eradication is active, three hidden even
 
 - 需要银河共同体已成立且决议生效；仅成员国。 Needs an active resolution and membership.
 
-### 审阅记录 Review notes
+### 审阅：虚空虫灭绝 / Review: Voidworm Eradication
 
 - 审阅 Reviewed 2026-10-13
 - 来源 Sources：events/grand_archive_events.txt
@@ -108,7 +110,7 @@ Hidden 2190 runs when hostile Voidworms bombard a planet with the invasion stanc
 
 - 机械、机械单位与岩石物种有不同正文（desc.rocks）。 Mechanical/machine/lithoid species get a variant text.
 
-### 审阅记录 Review notes
+### 审阅：星际寄生虫 / Review: Galactic Parasites
 
 - 审阅 Reviewed 2026-10-13
 - 来源 Sources：events/grand_archive_events.txt

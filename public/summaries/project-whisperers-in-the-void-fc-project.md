@@ -1,4 +1,4 @@
-# 与[Root.Patron:whisperers_in_the_void.GetPreCommunicationName]通灵 / Commune with the [Root.Patron:whisperers_in_the_void.GetPreCommunicationName]
+# 与虚空之低语通灵 / Commune with the Whisperers in the Void
 
 - 分类 Category：深空异闻 Exploration (C3)
 

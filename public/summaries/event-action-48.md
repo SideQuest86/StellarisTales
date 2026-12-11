@@ -3,7 +3,11 @@
 
 ## 如何开始 How it starts
 
+本故事有四个入口，各对应一场战争的一种结束方式，彼此互斥（同一场战争只会触发其中一个）：赢得战争且败者被灭（本窗口）、赢得战争但败者仍有未被宣称的殖民地（「战胜对手」）、输掉战争（「败给对手」）、以维持现状结束战争（「与对手以维持现状结束战争」）。
+
 赢得战争时（on_war_won，00_on_actions.txt:3123），败者所有系统都已被宣称/国家将被毁灭时弹出（与 action.37 互斥）。
+
+Four entries, one for each way a war ends; they are exclusive, so one war fires only one of them: a won war that destroys the loser (this window), a won war where the loser still holds unclaimed colonies ("Victory over the enemy"), a lost war ("Defeated by the enemy"), and a war ended in a status quo ("Status Quo Peace with the enemy").
 
 Fires on a won war (on_war_won, 00_on_actions.txt:3123) when all of the loser's systems are claimed and the country is to be destroyed (exclusive with action.37).
 
@@ -13,11 +17,9 @@ Fires on a won war (on_war_won, 00_on_actions.txt:3123) when all of the loser's 
 
 One window with a three-part text that varies with the loser's government (generic, spiritualist, militarist, pacifist, materialist ...) and whether it is the galactic emperor.
 
-## 条件与文明差异 Conditions and variants
+## 战胜对手 / Victory over the enemy
 
-## 战胜[From.GetName] / Victory against the [From.GetName]
-
-### 如何开始 How it starts
+### 触发 Trigger
 
 赢得战争时（on_war_won，00_on_actions.txt:3122）弹出，仅限人类玩家；战争目标为征服、反击、独立或代理战争，且败者仍有未被宣称的殖民地。
 
@@ -29,20 +31,16 @@ Fires when a war is won (on_war_won, 00_on_actions.txt:3122); human players only
 
 A diplomatic window; the text varies with the loser's AI personality (honorbound warriors, traders, fallen empires ...), megacorp status and ketlings.
 
-### 条件与文明差异 Conditions and variants
-
 ### 审阅记录 Review notes
 
 - 审阅 Reviewed 2026-10-13
 - 来源 Sources：events/on_action_events_1.txt:5342-5510; common/on_actions/00_on_actions.txt:3122 on_war_won
 - 已核对入口、触发、选项与结果。
   Checked the entry, trigger, options and outcomes.
-- （以上为审阅者撰写的说明，不是游戏原文；原文见阅读页。）
-  (Commentary written by the reviewer, not game text; the original text is in the reader.)
 
-## 败给[From.GetName] / Defeated by the [From.GetName]
+## 败给对手 / Defeated by the enemy
 
-### 如何开始 How it starts
+### 触发 Trigger
 
 输掉战争时（on_war_lost，00_on_actions.txt:3157）弹出。
 
@@ -54,20 +52,16 @@ Fires when a war is lost (on_war_lost, 00_on_actions.txt:3157).
 
 A diplomatic window whose text varies with the winner's AI personality and describes the terms of defeat.
 
-### 条件与文明差异 Conditions and variants
-
 ### 审阅记录 Review notes
 
 - 审阅 Reviewed 2026-10-13
 - 来源 Sources：events/on_action_events_1.txt:5508-5640; common/on_actions/00_on_actions.txt:3157 on_war_lost
 - 已核对入口、触发、选项与结果。
   Checked the entry, trigger, options and outcomes.
-- （以上为审阅者撰写的说明，不是游戏原文；原文见阅读页。）
-  (Commentary written by the reviewer, not game text; the original text is in the reader.)
 
-## 与[From.GetName]通过维持现状结束战争 / Status Quo Peace with the [From.GetName]
+## 与对手以维持现状结束战争 / Status Quo Peace with the enemy
 
-### 如何开始 How it starts
+### 触发 Trigger
 
 战争以维持现状结束时（on_status_quo 或 on_status_quo_forced，00_on_actions.txt:3179,3197）弹出。
 
@@ -79,16 +73,14 @@ Fires when a war ends in a status quo (on_status_quo or on_status_quo_forced, 00
 
 A single window whose text varies with the opponent's AI personality.
 
-### 条件与文明差异 Conditions and variants
-
 ### 审阅记录 Review notes
 
 - 审阅 Reviewed 2026-10-13
 - 来源 Sources：events/on_action_events_1.txt:5640-5760; common/on_actions/00_on_actions.txt:3179,3197 on_status_quo, on_status_quo_forced
 - 已核对入口、触发、选项与结果。
   Checked the entry, trigger, options and outcomes.
-- （以上为审阅者撰写的说明，不是游戏原文；原文见阅读页。）
-  (Commentary written by the reviewer, not game text; the original text is in the reader.)
+
+## 条件与文明差异 Conditions and variants
 
 ## 审阅记录 Review notes
 
@@ -98,9 +90,9 @@ A single window whose text varies with the opponent's AI personality.
   Checked the entry, trigger, options and outcomes.
 - （以上为审阅者撰写的说明，不是游戏原文；原文见阅读页。）
   (Commentary written by the reviewer, not game text; the original text is in the reader.)
-- 2026-12-09 并入「战胜[From.GetName]」（原 `event-action-37`）。
-  2026-12-09 merged in "Victory against the [From.GetName]" (formerly `event-action-37`).
-- 2026-12-09 并入「败给[From.GetName]」（原 `event-action-38`）。
-  2026-12-09 merged in "Defeated by the [From.GetName]" (formerly `event-action-38`).
-- 2026-12-09 并入「与[From.GetName]通过维持现状结束战争」（原 `event-action-39`）。
-  2026-12-09 merged in "Status Quo Peace with the [From.GetName]" (formerly `event-action-39`).
+- 2026-12-09 并入「战胜对手」（原 `event-action-37`）。
+  2026-12-09 merged in "Victory over the enemy" (formerly `event-action-37`).
+- 2026-12-09 并入「败给对手」（原 `event-action-38`）。
+  2026-12-09 merged in "Defeated by the enemy" (formerly `event-action-38`).
+- 2026-12-09 并入「与对手以维持现状结束战争」（原 `event-action-39`）。
+  2026-12-09 merged in "Status Quo Peace with the enemy" (formerly `event-action-39`).

@@ -5,6 +5,10 @@
 
 与商队（caravaneer_fleet / caravaneer_home）首次相遇，启动 caravaneers_stage_1（难度3）；同时按是哪一支商队安排 cara.1020 / 2020 / 3020 在 720（+0–360）天后触发。 / Meeting a caravaneer fleet or home starts caravaneers_stage_1 (difficulty 3); depending on the fleet, cara.1020 / 2020 / 3020 is also scheduled 720 (+0–360) days later.
 
+本篇合并了七种首次接触对象各自的阶段链（商队、中立势力、游牧民、飞地、提亚奇、休眠掠夺者、海盗）。它们是同一套首次接触系统下的并列入口：每次只启动遇到的那一类对象的链，各链线性推进，结尾都调用 finish_first_contact_effect；下文各节按入口分开，不是同一条链的前后段。
+
+This guide merges the first-contact stage chains of seven kinds of contact (caravaneers, neutral faction, nomads, enclaves, Tiyanki, dormant marauders, pirates). They are parallel entry points of one first-contact system, not successive parts of one chain: meeting each kind starts only its own chain, each linear chain ends with finish_first_contact_effect, and the sections below are grouped by entry.
+
 ## 剧情脉络 Story outline
 
 1. **不明舰船（70）：看似远征队，反复广播；游牧与非游牧选项不同。→ 第二阶段（难度5）。 / Unknown Vessels.**
@@ -18,7 +22,7 @@
 
 70、75 的描述与选项随本方是否游牧、是否敌对而变。 / Text and options of 70 and 75 vary with nomadic status and attitude.
 
-## 未知舰船 / Unknown Vessels
+## 中立舰队的未知舰船 / Unknown Vessels (neutral faction)
 
 ### 如何开始 How it starts
 
@@ -44,7 +48,7 @@
 - 已核对 Checked：100、105与两个阶段定义。/ Both events and stage definitions.
 - 审阅改动 Changes：并 105 入本篇。/ 105 merged into this story.
 
-## 未知舰船 / Unknown Vessels
+## 游牧民的未知舰船 / Unknown Vessels (nomads)
 
 ### 如何开始 How it starts
 

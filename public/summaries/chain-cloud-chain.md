@@ -7,6 +7,10 @@
 事件链定义 cloud_chain（common/event_chains/00_event_chains_2.txt:148）。在随游戏发行的全部文件中，没有任何脚本对它执行 begin_event_chain，也没有任何事件、特殊项目或 on_action 引用它的名称，因此玩家在正常游戏中不会看到这条事件链。
 
 Event-chain definition cloud_chain (common/event_chains/00_event_chains_2.txt:148). In all files shipped with the game no script runs begin_event_chain for it and no event, special project or on_action mentions its name, so the chain never appears in normal play.
+本篇并入了第二条事件链 clouds_1_chain（虚空之云，下节）；它同样没有任何脚本启动。
+
+The merged second chain, clouds_1_chain (Void Cloud, below), is likewise never started by any script.
+
 
 ## 剧情脉络 Story outline
 
@@ -22,9 +26,9 @@ Log text "Drifting Clouds" (all Void Clouds are entangled on the quantum level .
 
 ### 如何开始 How it starts
 
-事件链定义 clouds_1_chain（common/event_chains/00_event_chains_2.txt:117）。在随游戏发行的全部文件中，没有任何脚本对它执行 begin_event_chain，也没有任何事件、特殊项目或 on_action 引用它的名称，因此玩家在正常游戏中不会看到这条事件链。
+事件链定义 clouds_1_chain（common/event_chains/00_event_chains_2.txt:117），与上文同样：没有任何脚本启动它。
 
-Event-chain definition clouds_1_chain (common/event_chains/00_event_chains_2.txt:117). In all files shipped with the game no script runs begin_event_chain for it and no event, special project or on_action mentions its name, so the chain never appears in normal play.
+Event-chain definition clouds_1_chain (common/event_chains/00_event_chains_2.txt:117); as above, no script starts it.
 
 ### 剧情脉络 Story outline
 

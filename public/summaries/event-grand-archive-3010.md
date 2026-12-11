@@ -4,7 +4,11 @@
 
 ## 如何开始 How it starts
 
-用科学船勘测一颗藏有岩居兽的小行星（pc_cutholoid，on_survey_planet，common/on_actions/00_on_actions.txt:1169）时，隐藏事件 grand_archive.3010 检查：已有“岩居兽”国家、小行星未在进食。若玩家尚未遇过岩居兽、未与其通讯、科学船未隐身，则 grand_archive.3008：科学船被吞（失踪、船长被流放），并开启“救回…”事件链、同时启用两个互斥项目；否则 grand_archive.3009 让船逃脱并显形岩居兽，科学船收到 grand_archive.3012。
+本故事有三个入口：用科学船勘测一颗藏有岩居兽的小行星（下文），决议“岩居兽灭绝”生效后的通知（下节“岩居兽灭绝”），以及岩居兽舰船被击毁后的残骸分支（见“剧情脉络”末段）。第一个入口的细节如下。
+
+There are three ways in: surveying an asteroid that hides a Cutholoid (below), the notices after the "Cutholoid Eradication" resolution is active (next section), and the debris branch when a Cutholoid ship is destroyed (end of the outline).
+
+第一个入口：用科学船勘测一颗藏有岩居兽的小行星（pc_cutholoid，on_survey_planet，common/on_actions/00_on_actions.txt:1169）时，隐藏事件 grand_archive.3010 检查：已有“岩居兽”国家、小行星未在进食。若玩家尚未遇过岩居兽、未与其通讯、科学船未隐身，则 grand_archive.3008：科学船被吞（失踪、船长被流放），并开启“救回…”事件链、同时启用两个互斥项目；否则 grand_archive.3009 让船逃脱并显形岩居兽，科学船收到 grand_archive.3012。
 
 Surveying an asteroid that hides a Cutholoid (pc_cutholoid; on_survey_planet, common/on_actions/00_on_actions.txt:1169) fires hidden grand_archive.3010: the Cutholoids country exists and the asteroid is not eating. If the player has not met a Cutholoid, has no communications with them and the science ship is uncloaked, grand_archive.3008 happens: the ship is eaten (missing, leader exiled), the "Recover ..." chain starts and two exclusive projects are enabled; otherwise grand_archive.3009 lets the ship escape and reveals the Cutholoid, and a science ship gets grand_archive.3012.
 
@@ -14,9 +18,9 @@ grand_archive.3011“科研船失踪”通知后，玩家可在互斥的两个�
 
 After the notice grand_archive.3011 "Science Ship Missing" the player picks one of two exclusive projects: "Destroy the Asteroid" (needs a warship with fleet power >= 600, 10 days) - on success an ambushing Cutholoid hatches and when killed grand_archive.3014/3015 lead to grand_archive.3016 "An Unpleasant Surprise" (the science ship is recovered, the leader may have been digested); on failure grand_archive.3020 "Science Ship Lost"; if cancelled after the asteroid is gone, 3017 leads to grand_archive.3018 "From the Belly of the Beast". "Capture the Asteroid" (needs a science ship, a scientist and gravity-well tech, 180 days) - on success the Cutholoid goes into the vivarium and 3015 leads straight to grand_archive.3016, then 5 days later grand_archive.2900 "Cutholoids" (a study them: starts "Cutholoid Research" whose success gives grand_archive.2905 "Cutholoid Shells" - enhance space fauna or upgrade ships; b destroy them all).
 
-（并入自 event-grand-archive-3025，评注）在任一岩居兽舰船被击毁时（on_ship_destroyed_victim），隐藏事件 3025 把岩居兽存活计数-1；若击杀者是普通或失落帝国，则创建残骸并启用 CUTHOLOID_DEBRIS_PROJECT（90天，限时1800天）；成功后隐藏事件 3026 按 1:1 给 1000 矿物或 200 稀有水晶，失败则残骸消失。该分支独立于首次遭遇与项目一/二。
+（并入的“岩居兽残骸”分支，评注）在任一岩居兽舰船被击毁时（on_ship_destroyed_victim），隐藏事件 3025 把岩居兽存活计数-1；若击杀者是普通或失落帝国，则创建残骸并启用 CUTHOLOID_DEBRIS_PROJECT（90天，限时1800天）；成功后隐藏事件 3026 按 1:1 给 1000 矿物或 200 稀有水晶，失败则残骸消失。该分支独立于首次遭遇与项目一/二。
 
-(Merged from event-grand-archive-3025; commentary.) Whenever a Cutholoid ship is destroyed (on_ship_destroyed_victim) hidden 3025 lowers the alive-Cutholoid count by 1; if the killer is a default or fallen empire it creates debris and enables CUTHOLOID_DEBRIS_PROJECT (90 days, 1800-day limit); on success hidden 3026 gives 1000 minerals or 200 rare crystals (1:1), on failure the debris vanishes. This branch is independent of the first encounter and projects one/two.
+(Merged-in branch "Cutholoid debris"; commentary.) Whenever a Cutholoid ship is destroyed (on_ship_destroyed_victim) hidden 3025 lowers the alive-Cutholoid count by 1; if the killer is a default or fallen empire it creates debris and enables CUTHOLOID_DEBRIS_PROJECT (90 days, 1800-day limit); on success hidden 3026 gives 1000 minerals or 200 rare crystals (1:1), on failure the debris vanishes. This branch is independent of the first encounter and projects one/two.
 
 ## 分支与结局 Branches and outcomes
 

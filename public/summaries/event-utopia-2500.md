@@ -17,6 +17,10 @@ Adopting the *Cybernetics* traditions picks one of three versions by DLC and emp
 本地已安装“机械时代”，因此本地游戏中普通帝国实际出现的是局势版本。
 *The Machine Age* is installed locally, so the situation is what this install plays.
 
+并入的各节是两个随机池的事件与它们共同的去向。局势进度过 250 至 750 等门槛后，网络化局势每月从 cyber.5 七选一（120、160、210、220、260、320、360）抽取；蜂巢版从蜂巢池六选一（2220–2460）抽取。“未来冲击”链则在工作/家庭事件（cyber.600，十一选一）与休闲/社会事件（cyber.1000，七选一）之间衔接。多数后续经 cyber.1500 进入五个政体终点之一（“帝国万岁”等，置于文末）。“义体安全漏洞”“激进外表”“义体风湿”等另有连续的后续，见各节。
+
+The merged sections are events of two random pools and their shared destinations. Once situation progress passes its gates (250 to 750), the Cyberization situation draws monthly one of seven events from cyber.5 (120, 160, 210, 220, 260, 320, 360); the hive version draws one of six (2220–2460). The Future Shock chain links work/family events (cyber.600, one of eleven) and leisure/society events (cyber.1000, one of seven). Most follow-ups end in cyber.1500, which leads to one of five authority endings (Long Live the Empire and the others, placed at the end). Cyber Security Breach, Radical Image and Shivers continue into further steps; see each section.
+
 ## 剧情脉络 Story outline
 
 - 乌托邦版：项目完成 → “义体革命”（2501）：主物种及其他人口改造为义体人，领袖获得义体特质；5天后其他帝国收到通知（2505），观察者见 observer.55。
@@ -87,8 +91,6 @@ Adopting the *Cybernetics* traditions picks one of three versions by DLC and emp
 
 ### 如何开始 How it starts
 
-- 网络化局势（Cyberization）每月运行隐藏事件 cyber.5，从 on_cyberization_situation_random_events_list 中等权重（各1）抽取一个满足条件的随机事件（共7个：120、160、210、220、260、320、360）；事件期间设置 situation_cyberization_pause 暂停局势，结束后移除。
-  The Cyberization situation runs hidden cyber.5 monthly, which draws one valid event with equal weight (1 each) from on_cyberization_situation_random_events_list (seven events: 120, 160, 210, 220, 260, 320, 360); the event sets situation_cyberization_pause while open and removes it afterwards.
 - 触发：局势进度>450；每局至多一次（cyber_160_happened）。
   Trigger: situation progress > 450; at most once (cyber_160_happened).
 
@@ -97,31 +99,19 @@ Adopting the *Cybernetics* traditions picks one of three versions by DLC and emp
 - 「义体解离」（挑战）：一部热门剧集引发公众对植入体的恐惧。选项：公关活动（researcher_media_relations 180天）；收紧法规（局势进度速度-50%，6个月）；置之不理（bad_publicity 360天）；审查剧集（威权，cyber_state_censorship）；封锁新闻（传媒集团，付1000能量，media_blockade）。
   "Cybernetic Dissociation" (challenge): a hit drama stirs public fear of implants. Options: PR campaign (researcher_media_relations 180 days); tighten regulation (situation progress speed -50% for 6 months); let it blow over (bad_publicity 360 days); censor the drama (authoritarian, cyber_state_censorship); block the news (media conglomerate, 1000 energy, media_blockade).
 
-### 分支与结局 Branches and outcomes
 
-- 单个窗口（无后续或只通向共享结局）；选项互斥，只能选一个。
-  A single window (no follow-up, or only into the shared ending); options are exclusive, only one is chosen.
 
-### 条件与文明差异 Conditions and variants
 
-- 选项集合随帝国的伦理、权威、政体特质而变，见条件。
-  The available options vary with ethics, authority and civics, see the conditions.
 
 ### 审阅记录 Review notes
 
 - 审阅 Reviewed 2026-10-13
 - 来源 Sources：`events/machine_age_situation_events_1.txt:478-579`；`common/on_actions/00_on_actions.txt`
-- 已核对：来源池与权重、触发条件、选项分支与目标事件。
-  Checked: source pool and weights, trigger conditions, option branches and target events.
-- 未逐行核对选项的数值收益，只记录其性质（修正名、资源、标志）。
-  Option numbers were not checked line by line; only their nature (modifier names, resources, flags) is recorded.
 
 ## 平行发展 / Parallel Development
 
 ### 如何开始 How it starts
 
-- 网络化局势（Cyberization）每月运行隐藏事件 cyber.5，从 on_cyberization_situation_random_events_list 中等权重（各1）抽取一个满足条件的随机事件（共7个：120、160、210、220、260、320、360）；事件期间设置 situation_cyberization_pause 暂停局势，结束后移除。
-  The Cyberization situation runs hidden cyber.5 monthly, which draws one valid event with equal weight (1 each) from on_cyberization_situation_random_events_list (seven events: 120, 160, 210, 220, 260, 320, 360); the event sets situation_cyberization_pause while open and removes it afterwards.
 - 触发：局势进度≥450；每局至多一次（cyber_210_happened，局势标志）。
   Trigger: situation progress >= 450; at most once (cyber_210_happened, a situation flag).
 
@@ -130,31 +120,19 @@ Adopting the *Cybernetics* traditions picks one of three versions by DLC and emp
 - 「并行开发」：两个选项——借用研究（borrowed_research 修正，1年）或让研究被毁（cyber_research_destroyed 标志，12个月）。
   "Parallel Development": two options, borrow the research (borrowed_research modifier, 1 year) or let it be destroyed (cyber_research_destroyed flag, 12 months).
 
-### 分支与结局 Branches and outcomes
 
-- 单个窗口（无后续或只通向共享结局）；选项互斥，只能选一个。
-  A single window (no follow-up, or only into the shared ending); options are exclusive, only one is chosen.
 
-### 条件与文明差异 Conditions and variants
 
-- 选项集合随帝国的伦理、权威、政体特质而变，见条件。
-  The available options vary with ethics, authority and civics, see the conditions.
 
 ### 审阅记录 Review notes
 
 - 审阅 Reviewed 2026-10-13
 - 来源 Sources：`events/machine_age_situation_events_1.txt:758-822`；`common/on_actions/00_on_actions.txt`
-- 已核对：来源池与权重、触发条件、选项分支与目标事件。
-  Checked: source pool and weights, trigger conditions, option branches and target events.
-- 未逐行核对选项的数值收益，只记录其性质（修正名、资源、标志）。
-  Option numbers were not checked line by line; only their nature (modifier names, resources, flags) is recorded.
 
 ## 多肢体协作 / Multi-Limb Coordination
 
 ### 如何开始 How it starts
 
-- 网络化局势（Cyberization）每月运行隐藏事件 cyber.5，从 on_cyberization_situation_random_events_list 中等权重（各1）抽取一个满足条件的随机事件（共7个：120、160、210、220、260、320、360）；事件期间设置 situation_cyberization_pause 暂停局势，结束后移除。
-  The Cyberization situation runs hidden cyber.5 monthly, which draws one valid event with equal weight (1 each) from on_cyberization_situation_random_events_list (seven events: 120, 160, 210, 220, 260, 320, 360); the event sets situation_cyberization_pause while open and removes it afterwards.
 - 触发：局势进度>250；每局至多一次（cyber_220_happened）。
   Trigger: situation progress > 250; at most once (cyber_220_happened).
 
@@ -163,24 +141,14 @@ Adopting the *Cybernetics* traditions picks one of three versions by DLC and emp
 - 「多肢协调」（机会）：六个选项各给一个720天修正——helping_hand、armed_forces；平等主义者 state_handouts；巨型企业 branching_out；共担/工人合作社 handy_workers；反乌托邦/贵族精英 luxury_limbs。
   "Multi-Limb Coordination" (opportunity): six options each granting a 720-day modifier: helping_hand, armed_forces; egalitarian state_handouts; megacorp branching_out; Shared Burden / Worker Co-op handy_workers; Dystopian / Aristocratic luxury_limbs.
 
-### 分支与结局 Branches and outcomes
 
-- 单个窗口（无后续或只通向共享结局）；选项互斥，只能选一个。
-  A single window (no follow-up, or only into the shared ending); options are exclusive, only one is chosen.
 
-### 条件与文明差异 Conditions and variants
 
-- 选项集合随帝国的伦理、权威、政体特质而变，见条件。
-  The available options vary with ethics, authority and civics, see the conditions.
 
 ### 审阅记录 Review notes
 
 - 审阅 Reviewed 2026-10-13
 - 来源 Sources：`events/machine_age_situation_events_1.txt:825-939`；`common/on_actions/00_on_actions.txt`
-- 已核对：来源池与权重、触发条件、选项分支与目标事件。
-  Checked: source pool and weights, trigger conditions, option branches and target events.
-- 未逐行核对选项的数值收益，只记录其性质（修正名、资源、标志）。
-  Option numbers were not checked line by line; only their nature (modifier names, resources, flags) is recorded.
 
 ## 这也能是我们的一员吗？ / One Of Us?
 
@@ -196,31 +164,19 @@ Adopting the *Cybernetics* traditions picks one of three versions by DLC and emp
 - 「我们中的一员？」（机会）：选项a——不完美的蜂群个体（cyber_hive_imperfect_drones 修正）；选项b——团结奖励。
   "One Of Us?" (opportunity): option a, imperfect drones (cyber_hive_imperfect_drones modifier); option b, a unity reward.
 
-### 分支与结局 Branches and outcomes
 
-- 单个窗口（无后续或只通向共享结局）；选项互斥，只能选一个。
-  A single window (no follow-up, or only into the shared ending); options are exclusive, only one is chosen.
 
-### 条件与文明差异 Conditions and variants
 
-- 选项集合随帝国的伦理、权威、政体特质而变，见条件。
-  The available options vary with ethics, authority and civics, see the conditions.
 
 ### 审阅记录 Review notes
 
 - 审阅 Reviewed 2026-10-13
 - 来源 Sources：`events/machine_age_situation_events_1.txt:6371-6445`；`common/on_actions/00_on_actions.txt`
-- 已核对：来源池与权重、触发条件、选项分支与目标事件。
-  Checked: source pool and weights, trigger conditions, option branches and target events.
-- 未逐行核对选项的数值收益，只记录其性质（修正名、资源、标志）。
-  Option numbers were not checked line by line; only their nature (modifier names, resources, flags) is recorded.
 
 ## 隐性问题 / One Invisible Issue
 
 ### 如何开始 How it starts
 
-- 蜂巢版网络化局势（Cyberization）每月从 on_cyberization_hive_situation_random_events_list 等权重抽取一个满足条件的随机事件（共6个：2220、2260、2320、2360、2420、2460）；事件期间设置 situation_cyberization_pause。
-  The hive version of the Cyberization situation draws one valid event with equal weight monthly from on_cyberization_hive_situation_random_events_list (six events: 2220, 2260, 2320, 2360, 2420, 2460); the event sets situation_cyberization_pause while open.
 - 触发：局势进度>250，且拥有至少一个有蜂巢意识特质但没有“赛博”特质的人口群；每局至多一次。
   Trigger: situation progress > 250 and a pop group with the Hive Mind trait but not the Cybernetic trait; at most once.
 
@@ -229,31 +185,19 @@ Adopting the *Cybernetics* traditions picks one of three versions by DLC and emp
 - 「看不见的问题」（挑战）：选项——设标准（cyber_hive_standards，12个月暂停局势）；接受遗传缺陷（cyber_hive_genetic_defects 局势标志）；或长期（60个月）暂停。
   "One Invisible Issue" (challenge): options: set standards (cyber_hive_standards, situation paused 12 months); accept genetic defects (cyber_hive_genetic_defects situation flag); or a long (60 months) pause.
 
-### 分支与结局 Branches and outcomes
 
-- 单个窗口（无后续或只通向共享结局）；选项互斥，只能选一个。
-  A single window (no follow-up, or only into the shared ending); options are exclusive, only one is chosen.
 
-### 条件与文明差异 Conditions and variants
 
-- 选项集合随帝国的伦理、权威、政体特质而变，见条件。
-  The available options vary with ethics, authority and civics, see the conditions.
 
 ### 审阅记录 Review notes
 
 - 审阅 Reviewed 2026-10-13
 - 来源 Sources：`events/machine_age_situation_events_1.txt:6448-6548`；`common/on_actions/00_on_actions.txt`
-- 已核对：来源池与权重、触发条件、选项分支与目标事件。
-  Checked: source pool and weights, trigger conditions, option branches and target events.
-- 未逐行核对选项的数值收益，只记录其性质（修正名、资源、标志）。
-  Option numbers were not checked line by line; only their nature (modifier names, resources, flags) is recorded.
 
 ## 众惧者 / The Many Fearing One
 
 ### 如何开始 How it starts
 
-- 蜂巢版网络化局势（Cyberization）每月从 on_cyberization_hive_situation_random_events_list 等权重抽取一个满足条件的随机事件（共6个：2220、2260、2320、2360、2420、2460）；事件期间设置 situation_cyberization_pause。
-  The hive version of the Cyberization situation draws one valid event with equal weight monthly from on_cyberization_hive_situation_random_events_list (six events: 2220, 2260, 2320, 2360, 2420, 2460); the event sets situation_cyberization_pause while open.
 - 触发：局势进度>500；帝国非灭绝型，且与至少一个非格式塔国家有通信；每局至多一次。
   Trigger: situation progress > 500; the empire is not homicidal and has communications with at least one non-gestalt country; at most once.
 
@@ -262,31 +206,19 @@ Adopting the *Cybernetics* traditions picks one of three versions by DLC and emp
 - 「众惧其一」（机会）：选项——团结奖励；友善使节（nice_hive_envoys 标志）；吓人使节（scary_hive_envoys 标志）。
   "The Many Fearing One" (opportunity): options: a unity reward; friendly envoys (nice_hive_envoys flag); scary envoys (scary_hive_envoys flag).
 
-### 分支与结局 Branches and outcomes
 
-- 单个窗口（无后续或只通向共享结局）；选项互斥，只能选一个。
-  A single window (no follow-up, or only into the shared ending); options are exclusive, only one is chosen.
 
-### 条件与文明差异 Conditions and variants
 
-- 选项集合随帝国的伦理、权威、政体特质而变，见条件。
-  The available options vary with ethics, authority and civics, see the conditions.
 
 ### 审阅记录 Review notes
 
 - 审阅 Reviewed 2026-10-13
 - 来源 Sources：`events/machine_age_situation_events_1.txt:6600-6689`；`common/on_actions/00_on_actions.txt`
-- 已核对：来源池与权重、触发条件、选项分支与目标事件。
-  Checked: source pool and weights, trigger conditions, option branches and target events.
-- 未逐行核对选项的数值收益，只记录其性质（修正名、资源、标志）。
-  Option numbers were not checked line by line; only their nature (modifier names, resources, flags) is recorded.
 
 ## 一种人口，两个群体 / One Population, Two Groups
 
 ### 如何开始 How it starts
 
-- 蜂巢版网络化局势（Cyberization）每月从 on_cyberization_hive_situation_random_events_list 等权重抽取一个满足条件的随机事件（共6个：2220、2260、2320、2360、2420、2460）；事件期间设置 situation_cyberization_pause。
-  The hive version of the Cyberization situation draws one valid event with equal weight monthly from on_cyberization_hive_situation_random_events_list (six events: 2220, 2260, 2320, 2360, 2420, 2460); the event sets situation_cyberization_pause while open.
 - 触发：局势进度>500；每局至多一次。
   Trigger: situation progress > 500; at most once.
 
@@ -295,31 +227,19 @@ Adopting the *Cybernetics* traditions picks one of three versions by DLC and emp
 - 「一个族群，两个群体」（挑战）：三个选项各给1800天的修正——cyber_hive_individual_drones、cyber_hive_no_individual_drones、cyber_hive_individual_leader_drones。
   "One Population, Two Groups" (challenge): three options each granting a 1800-day modifier: cyber_hive_individual_drones, cyber_hive_no_individual_drones, cyber_hive_individual_leader_drones.
 
-### 分支与结局 Branches and outcomes
 
-- 单个窗口（无后续或只通向共享结局）；选项互斥，只能选一个。
-  A single window (no follow-up, or only into the shared ending); options are exclusive, only one is chosen.
 
-### 条件与文明差异 Conditions and variants
 
-- 选项集合随帝国的伦理、权威、政体特质而变，见条件。
-  The available options vary with ethics, authority and civics, see the conditions.
 
 ### 审阅记录 Review notes
 
 - 审阅 Reviewed 2026-10-13
 - 来源 Sources：`events/machine_age_situation_events_1.txt:6692-6788`；`common/on_actions/00_on_actions.txt`
-- 已核对：来源池与权重、触发条件、选项分支与目标事件。
-  Checked: source pool and weights, trigger conditions, option branches and target events.
-- 未逐行核对选项的数值收益，只记录其性质（修正名、资源、标志）。
-  Option numbers were not checked line by line; only their nature (modifier names, resources, flags) is recorded.
 
 ## 所有人的终点 / One End For Everyone
 
 ### 如何开始 How it starts
 
-- 蜂巢版网络化局势（Cyberization）每月从 on_cyberization_hive_situation_random_events_list 等权重抽取一个满足条件的随机事件（共6个：2220、2260、2320、2360、2420、2460）；事件期间设置 situation_cyberization_pause。
-  The hive version of the Cyberization situation draws one valid event with equal weight monthly from on_cyberization_hive_situation_random_events_list (six events: 2220, 2260, 2320, 2360, 2420, 2460); the event sets situation_cyberization_pause while open.
 - 触发：局势进度>750；每局至多一次。
   Trigger: situation progress > 750; at most once.
 
@@ -328,64 +248,37 @@ Adopting the *Cybernetics* traditions picks one of three versions by DLC and emp
 - 「共同的终点」（机会）：回收植入体（cyber_hive_recycling_implants，3600天）、不回收，或回收一切（cyber_hive_recycling_everything，3600天）。
   "One End For Everyone" (opportunity): recycle implants (cyber_hive_recycling_implants, 3600 days), do not recycle, or recycle everything (cyber_hive_recycling_everything, 3600 days).
 
-### 分支与结局 Branches and outcomes
 
-- 单个窗口（无后续或只通向共享结局）；选项互斥，只能选一个。
-  A single window (no follow-up, or only into the shared ending); options are exclusive, only one is chosen.
 
-### 条件与文明差异 Conditions and variants
 
-- 选项集合随帝国的伦理、权威、政体特质而变，见条件。
-  The available options vary with ethics, authority and civics, see the conditions.
 
 ### 审阅记录 Review notes
 
 - 审阅 Reviewed 2026-10-13
 - 来源 Sources：`events/machine_age_situation_events_1.txt:6849-6915`；`common/on_actions/00_on_actions.txt`
-- 已核对：来源池与权重、触发条件、选项分支与目标事件。
-  Checked: source pool and weights, trigger conditions, option branches and target events.
-- 未逐行核对选项的数值收益，只记录其性质（修正名、资源、标志）。
-  Option numbers were not checked line by line; only their nature (modifier names, resources, flags) is recorded.
 
 ## 一生的植入体 / Implants For One Lifetime
 
-### 如何开始 How it starts
 
-- 蜂巢版网络化局势（Cyberization）每月从 on_cyberization_hive_situation_random_events_list 等权重抽取一个满足条件的随机事件（共6个：2220、2260、2320、2360、2420、2460）；事件期间设置 situation_cyberization_pause。
-  The hive version of the Cyberization situation draws one valid event with equal weight monthly from on_cyberization_hive_situation_random_events_list (six events: 2220, 2260, 2320, 2360, 2420, 2460); the event sets situation_cyberization_pause while open.
-- 触发：局势进度>750；每局至多一次。
-  Trigger: situation progress > 750; at most once.
 
 ### 剧情脉络 Story outline
 
 - 「一生一次的植入」（挑战）：赛博婴儿（cyber_hive_cyber_babies，1800天）或不植入婴儿（cyber_hive_no_cyber_babies）。
   "Implants For One Lifetime" (challenge): cyber babies (cyber_hive_cyber_babies, 1800 days) or no cyber babies (cyber_hive_no_cyber_babies).
 
-### 分支与结局 Branches and outcomes
 
-- 单个窗口（无后续或只通向共享结局）；选项互斥，只能选一个。
-  A single window (no follow-up, or only into the shared ending); options are exclusive, only one is chosen.
 
-### 条件与文明差异 Conditions and variants
 
-- 选项集合随帝国的伦理、权威、政体特质而变，见条件。
-  The available options vary with ethics, authority and civics, see the conditions.
 
 ### 审阅记录 Review notes
 
 - 审阅 Reviewed 2026-10-13
 - 来源 Sources：`events/machine_age_situation_events_1.txt:6918-6980`；`common/on_actions/00_on_actions.txt`
-- 已核对：来源池与权重、触发条件、选项分支与目标事件。
-  Checked: source pool and weights, trigger conditions, option branches and target events.
-- 未逐行核对选项的数值收益，只记录其性质（修正名、资源、标志）。
-  Option numbers were not checked line by line; only their nature (modifier names, resources, flags) is recorded.
 
 ## 向后扭曲 / Bending Over Backwards
 
 ### 如何开始 How it starts
 
-- 网络化局势（Cyberization）每月运行隐藏事件 cyber.5，从 on_cyberization_situation_random_events_list 中等权重（各1）抽取一个满足条件的随机事件（共7个：120、160、210、220、260、320、360）；事件期间设置 situation_cyberization_pause 暂停局势，结束后移除。
-  The Cyberization situation runs hidden cyber.5 monthly, which draws one valid event with equal weight (1 each) from on_cyberization_situation_random_events_list (seven events: 120, 160, 210, 220, 260, 320, 360); the event sets situation_cyberization_pause while open and removes it afterwards.
 - 触发：局势进度>250；每局至多一次（cyber_260_happened）。
   Trigger: situation progress > 250; at most once (cyber_260_happened).
 
@@ -394,31 +287,19 @@ Adopting the *Cybernetics* traditions picks one of three versions by DLC and emp
 - 「委曲求全」（挑战）：植入试验伤及受试者。选项：暂缓（局势暂停标志6个月）；赔偿受害者（cyber_victim_compensation 360天）；威权者强制测试（按统治者/专家/工人/所有人四档修正之一，180天）。
   "Bending Over Backwards" (challenge): implant trials harm test subjects. Options: pause (timed situation flag, 6 months); compensate the victims (cyber_victim_compensation 360 days); authoritarians force testing (one of four modifiers by class: rulers / specialists / workers / everyone, 180 days).
 
-### 分支与结局 Branches and outcomes
 
-- 单个窗口（无后续或只通向共享结局）；选项互斥，只能选一个。
-  A single window (no follow-up, or only into the shared ending); options are exclusive, only one is chosen.
 
-### 条件与文明差异 Conditions and variants
 
-- 选项集合随帝国的伦理、权威、政体特质而变，见条件。
-  The available options vary with ethics, authority and civics, see the conditions.
 
 ### 审阅记录 Review notes
 
 - 审阅 Reviewed 2026-10-13
 - 来源 Sources：`events/machine_age_situation_events_1.txt:942-1031`；`common/on_actions/00_on_actions.txt`
-- 已核对：来源池与权重、触发条件、选项分支与目标事件。
-  Checked: source pool and weights, trigger conditions, option branches and target events.
-- 未逐行核对选项的数值收益，只记录其性质（修正名、资源、标志）。
-  Option numbers were not checked line by line; only their nature (modifier names, resources, flags) is recorded.
 
 ## 幼体潜力 / Infantile Potential
 
 ### 如何开始 How it starts
 
-- 网络化局势（Cyberization）每月运行隐藏事件 cyber.5，从 on_cyberization_situation_random_events_list 中等权重（各1）抽取一个满足条件的随机事件（共7个：120、160、210、220、260、320、360）；事件期间设置 situation_cyberization_pause 暂停局势，结束后移除。
-  The Cyberization situation runs hidden cyber.5 monthly, which draws one valid event with equal weight (1 each) from on_cyberization_situation_random_events_list (seven events: 120, 160, 210, 220, 260, 320, 360); the event sets situation_cyberization_pause while open and removes it afterwards.
 - 触发：局势进度>500；每局至多一次（cyber_320_happened）。
   Trigger: situation progress > 500; at most once (cyber_320_happened).
 
@@ -427,31 +308,19 @@ Adopting the *Cybernetics* traditions picks one of three versions by DLC and emp
 - 「婴儿潜能」（机会）：选项a——出生即植入（cyber_birth_implants 修正与国家标志；该标志是“家长控制”cyber.805 的前提）；选项b——保留自然童年（cyber_natural_childhood）。
   "Infantile Potential" (opportunity): option a, implants from birth (cyber_birth_implants modifier and country flag; that flag is the precondition of "Parental Controls", cyber.805); option b, natural childhood (cyber_natural_childhood).
 
-### 分支与结局 Branches and outcomes
 
-- 单个窗口（无后续或只通向共享结局）；选项互斥，只能选一个。
-  A single window (no follow-up, or only into the shared ending); options are exclusive, only one is chosen.
 
-### 条件与文明差异 Conditions and variants
 
-- 选项集合随帝国的伦理、权威、政体特质而变，见条件。
-  The available options vary with ethics, authority and civics, see the conditions.
 
 ### 审阅记录 Review notes
 
 - 审阅 Reviewed 2026-10-13
 - 来源 Sources：`events/machine_age_situation_events_1.txt:1257-1379`；`common/on_actions/00_on_actions.txt`
-- 已核对：来源池与权重、触发条件、选项分支与目标事件。
-  Checked: source pool and weights, trigger conditions, option branches and target events.
-- 未逐行核对选项的数值收益，只记录其性质（修正名、资源、标志）。
-  Option numbers were not checked line by line; only their nature (modifier names, resources, flags) is recorded.
 
 ## 转化阵痛 / Conversion Pains
 
 ### 如何开始 How it starts
 
-- 网络化局势（Cyberization）每月运行隐藏事件 cyber.5，从 on_cyberization_situation_random_events_list 中等权重（各1）抽取一个满足条件的随机事件（共7个：120、160、210、220、260、320、360）；事件期间设置 situation_cyberization_pause 暂停局势，结束后移除。
-  The Cyberization situation runs hidden cyber.5 monthly, which draws one valid event with equal weight (1 each) from on_cyberization_situation_random_events_list (seven events: 120, 160, 210, 220, 260, 320, 360); the event sets situation_cyberization_pause while open and removes it afterwards.
 - 触发：局势进度>500；每局至多一次（cyber_360_happened）。
   Trigger: situation progress > 500; at most once (cyber_360_happened).
 
@@ -460,24 +329,14 @@ Adopting the *Cybernetics* traditions picks one of three versions by DLC and emp
 - 「转化之痛」（挑战）：选项——暂缓6个月；死亡崇拜（murdered_martyrs）；私营医疗企业（artificial_pain_relief）；奴隶行会的锁链实验（chained_experiments，720天）；承受反对（cyber_opposition，360天）。
   "Conversion Pains" (challenge): options: pause 6 months; death cult (murdered_martyrs); private-healthcare corporation (artificial_pain_relief); slaver guilds' chained experiments (chained_experiments, 720 days); face the opposition (cyber_opposition, 360 days).
 
-### 分支与结局 Branches and outcomes
 
-- 单个窗口（无后续或只通向共享结局）；选项互斥，只能选一个。
-  A single window (no follow-up, or only into the shared ending); options are exclusive, only one is chosen.
 
-### 条件与文明差异 Conditions and variants
 
-- 选项集合随帝国的伦理、权威、政体特质而变，见条件。
-  The available options vary with ethics, authority and civics, see the conditions.
 
 ### 审阅记录 Review notes
 
 - 审阅 Reviewed 2026-10-13
 - 来源 Sources：`events/machine_age_situation_events_1.txt:1382-1486`；`common/on_actions/00_on_actions.txt`
-- 已核对：来源池与权重、触发条件、选项分支与目标事件。
-  Checked: source pool and weights, trigger conditions, option branches and target events.
-- 未逐行核对选项的数值收益，只记录其性质（修正名、资源、标志）。
-  Option numbers were not checked line by line; only their nature (modifier names, resources, flags) is recorded.
 
 ## 义体安全漏洞 / Cyber Security Breach
 
@@ -549,8 +408,6 @@ Adopting the *Cybernetics* traditions picks one of three versions by DLC and emp
 
 ### 如何开始 How it starts
 
-- “未来冲击”事件链中段：网络化局势结束后 cyber.500 选出 505–525 之一，约180+随机90天后隐藏事件 cyber.600 从 on_futureshock_chain_work_family_events_list（11个事件，权重各5：工作 610/615/625/655，家庭 805/810/815/820/830/840/855）抽取一个。
-  Middle of the "Future Shock" event chain: after the Cyberization situation ends cyber.500 picks one of 505-525; about 180 days (+ random 90) later hidden cyber.600 draws one event from on_futureshock_chain_work_family_events_list (11 events, weight 5 each: work 610/615/625/655, family 805/810/815/820/830/840/855).
 - 触发：拥有一颗寒冷（is_cold）且有赛博格（trait_cybernetic）物种的星球。
   Trigger: an owned cold (is_cold) planet that has a species with the Cybernetic trait.
 
@@ -566,7 +423,6 @@ Adopting the *Cybernetics* traditions picks one of three versions by DLC and emp
 - a、b 互斥。
   a and b are exclusive.
 
-### 条件与文明差异 Conditions and variants
 
 ### 审阅记录 Review notes
 
@@ -579,8 +435,6 @@ Adopting the *Cybernetics* traditions picks one of three versions by DLC and emp
 
 ### 如何开始 How it starts
 
-- “未来冲击”事件链中段：网络化局势结束后 cyber.500 选出 505–525 之一，约180+随机90天后隐藏事件 cyber.600 从 on_futureshock_chain_work_family_events_list（11个事件，权重各5：工作 610/615/625/655，家庭 805/810/815/820/830/840/855）抽取一个。
-  Middle of the "Future Shock" event chain: after the Cyberization situation ends cyber.500 picks one of 505-525; about 180 days (+ random 90) later hidden cyber.600 draws one event from on_futureshock_chain_work_family_events_list (11 events, weight 5 each: work 610/615/625/655, family 805/810/815/820/830/840/855).
 - 无额外触发条件；选项按国家标志 cyber_control_government / _corporate / _independent 出现。
   No extra trigger; options appear by country flags cyber_control_government / _corporate / _independent.
 
@@ -610,8 +464,6 @@ Adopting the *Cybernetics* traditions picks one of three versions by DLC and emp
 
 ### 如何开始 How it starts
 
-- “未来冲击”事件链后段：工作/家庭事件结束后隐藏事件 cyber.1000 从 on_futureshock_chain_leisure_events_list（7个事件，权重各5：休闲 1005/1010/1030/1055，社会 1205/1210/1255）抽取一个。
-  Late part of the "Future Shock" event chain: after the work/family event hidden cyber.1000 draws one event from on_futureshock_chain_leisure_events_list (7 events, weight 5 each: leisure 1005/1010/1030/1055, society 1205/1210/1255).
 - 触发：与某巨型企业有商业协定，且自己不是地下帝国。
   Trigger: a commercial pact with a megacorp, and the empire is not a subterranean empire.
 
@@ -621,8 +473,6 @@ Adopting the *Cybernetics* traditions picks one of three versions by DLC and emp
   1010 "For Sale: The Sky": a/b sign (sold_sky_1 / megacorp variant) -> 1015 after 180 days (+ random 90); c unity reward; d refuse; b/d paths continue to cyber.1500.
 - 1015：升级为 sold_sky_2 并置天空广告牌，或撤回；之后 cyber.1500。
   1015: upgrade to sold_sky_2 with sky billboards, or withdraw; then cyber.1500.
-- 事件结束后180+随机90天由隐藏事件 cyber.1500 按政体权威选出最终事件 1505–1525 之一（跨故事的共享结局，视为枢纽）。
-  After 180 days (+ random 90) hidden cyber.1500 picks one of the final events 1505-1525 by government authority (a shared ending across stories, treated as a hub).
 
 ### 分支与结局 Branches and outcomes
 
@@ -674,8 +524,6 @@ Adopting the *Cybernetics* traditions picks one of three versions by DLC and emp
 
 ### 如何开始 How it starts
 
-- “未来冲击”事件链中段：网络化局势结束后 cyber.500 选出 505–525 之一，约180+随机90天后隐藏事件 cyber.600 从 on_futureshock_chain_work_family_events_list（11个事件，权重各5：工作 610/615/625/655，家庭 805/810/815/820/830/840/855）抽取一个。
-  Middle of the "Future Shock" event chain: after the Cyberization situation ends cyber.500 picks one of 505-525; about 180 days (+ random 90) later hidden cyber.600 draws one event from on_futureshock_chain_work_family_events_list (11 events, weight 5 each: work 610/615/625/655, family 805/810/815/820/830/840/855).
 - 触发：帝国没有国家标志 cyber_control_independent，没有“共担”政体，也不是工人合作社。
   Trigger: the empire has no cyber_control_independent flag, no Shared Burden civic and is not a worker co-op.
 
@@ -705,80 +553,44 @@ Adopting the *Cybernetics* traditions picks one of three versions by DLC and emp
 
 ## 再创新高 / Limit Breaker
 
-### 如何开始 How it starts
 
-- “未来冲击”事件链后段：工作/家庭事件结束后隐藏事件 cyber.1000 从 on_futureshock_chain_leisure_events_list（7个事件，权重各5：休闲 1005/1010/1030/1055，社会 1205/1210/1255）抽取一个。
-  Late part of the "Future Shock" event chain: after the work/family event hidden cyber.1000 draws one event from on_futureshock_chain_leisure_events_list (7 events, weight 5 each: leisure 1005/1010/1030/1055, society 1205/1210/1255).
-- 无额外触发条件。
-  No extra trigger.
 
 ### 剧情脉络 Story outline
 
 - 「极限突破」：选项——cyber_athletes（唯物主义有加成）、cyber_athlete_leagues、limited_cyber_athletes。
   "Limit Breaker": options: cyber_athletes (materialist bonus), cyber_athlete_leagues, limited_cyber_athletes.
-- 事件结束后180+随机90天由隐藏事件 cyber.1500 按政体权威选出最终事件 1505–1525 之一（跨故事的共享结局，视为枢纽）。
-  After 180 days (+ random 90) hidden cyber.1500 picks one of the final events 1505-1525 by government authority (a shared ending across stories, treated as a hub).
 
-### 分支与结局 Branches and outcomes
 
-- 单个窗口（无后续或只通向共享结局）；选项互斥，只能选一个。
-  A single window (no follow-up, or only into the shared ending); options are exclusive, only one is chosen.
 
-### 条件与文明差异 Conditions and variants
 
-- 选项集合随帝国的伦理、权威、政体特质而变，见条件。
-  The available options vary with ethics, authority and civics, see the conditions.
 
 ### 审阅记录 Review notes
 
 - 审阅 Reviewed 2026-10-13
 - 来源 Sources：`events/machine_age_situation_events_1.txt:4398-4471`；`common/on_actions/00_on_actions.txt`
-- 已核对：来源池与权重、触发条件、选项分支与目标事件。
-  Checked: source pool and weights, trigger conditions, option branches and target events.
-- 未逐行核对选项的数值收益，只记录其性质（修正名、资源、标志）。
-  Option numbers were not checked line by line; only their nature (modifier names, resources, flags) is recorded.
 
 ## 病态记忆 / Illicit Memories
 
-### 如何开始 How it starts
 
-- “未来冲击”事件链后段：工作/家庭事件结束后隐藏事件 cyber.1000 从 on_futureshock_chain_leisure_events_list（7个事件，权重各5：休闲 1005/1010/1030/1055，社会 1205/1210/1255）抽取一个。
-  Late part of the "Future Shock" event chain: after the work/family event hidden cyber.1000 draws one event from on_futureshock_chain_leisure_events_list (7 events, weight 5 each: leisure 1005/1010/1030/1055, society 1205/1210/1255).
-- 无额外触发条件。
-  No extra trigger.
 
 ### 剧情脉络 Story outline
 
 - 「非法记忆」：选项——entertainment_crackdown、endorsed_entertainment、illicit_entertainment、decadent_entertainment，死亡崇拜者有 deadly_entertainment。
   "Illicit Memories": options: entertainment_crackdown, endorsed_entertainment, illicit_entertainment, decadent_entertainment; death cults get deadly_entertainment.
-- 事件结束后180+随机90天由隐藏事件 cyber.1500 按政体权威选出最终事件 1505–1525 之一（跨故事的共享结局，视为枢纽）。
-  After 180 days (+ random 90) hidden cyber.1500 picks one of the final events 1505-1525 by government authority (a shared ending across stories, treated as a hub).
 
-### 分支与结局 Branches and outcomes
 
-- 单个窗口（无后续或只通向共享结局）；选项互斥，只能选一个。
-  A single window (no follow-up, or only into the shared ending); options are exclusive, only one is chosen.
 
-### 条件与文明差异 Conditions and variants
 
-- 选项集合随帝国的伦理、权威、政体特质而变，见条件。
-  The available options vary with ethics, authority and civics, see the conditions.
 
 ### 审阅记录 Review notes
 
 - 审阅 Reviewed 2026-10-13
 - 来源 Sources：`events/machine_age_situation_events_1.txt:4820-4925`；`common/on_actions/00_on_actions.txt`
-- 已核对：来源池与权重、触发条件、选项分支与目标事件。
-  Checked: source pool and weights, trigger conditions, option branches and target events.
-- 未逐行核对选项的数值收益，只记录其性质（修正名、资源、标志）。
-  Option numbers were not checked line by line; only their nature (modifier names, resources, flags) is recorded.
 
 ## 间谍游戏 / Spy Games
 
 ### 如何开始 How it starts
 
-- “未来冲击”事件链后段：工作/家庭事件结束后隐藏事件 cyber.1000 从 on_futureshock_chain_leisure_events_list（7个事件，权重各5：休闲 1005/1010/1030/1055，社会 1205/1210/1255）抽取一个。
-  Late part of the "Future Shock" event chain: after the work/family event hidden cyber.1000 draws one event from on_futureshock_chain_leisure_events_list (7 events, weight 5 each: leisure 1005/1010/1030/1055, society 1205/1210/1255).
 - 触发：银河社群已成立且自己是成员，且没有“神秘工程学”飞升天赋。
   Trigger: the Galactic Community exists and the empire is a member, without the Enigmatic Engineering ascension perk.
 
@@ -786,97 +598,195 @@ Adopting the *Cybernetics* traditions picks one of three versions by DLC and emp
 
 - 「间谍游戏」：入侵事件的应对——cyber_breach_overcome（军国加成）、cyber_breach_forgive、cyber_breach_ban，或花影响力。
   "Spy Games": responses to a breach: cyber_breach_overcome (militarist bonus), cyber_breach_forgive, cyber_breach_ban, or spend influence.
-- 事件结束后180+随机90天由隐藏事件 cyber.1500 按政体权威选出最终事件 1505–1525 之一（跨故事的共享结局，视为枢纽）。
-  After 180 days (+ random 90) hidden cyber.1500 picks one of the final events 1505-1525 by government authority (a shared ending across stories, treated as a hub).
 
-### 分支与结局 Branches and outcomes
 
-- 单个窗口（无后续或只通向共享结局）；选项互斥，只能选一个。
-  A single window (no follow-up, or only into the shared ending); options are exclusive, only one is chosen.
 
-### 条件与文明差异 Conditions and variants
 
-- 选项集合随帝国的伦理、权威、政体特质而变，见条件。
-  The available options vary with ethics, authority and civics, see the conditions.
 
 ### 审阅记录 Review notes
 
 - 审阅 Reviewed 2026-10-13
 - 来源 Sources：`events/machine_age_situation_events_1.txt:4930-5088`；`common/on_actions/00_on_actions.txt`
-- 已核对：来源池与权重、触发条件、选项分支与目标事件。
-  Checked: source pool and weights, trigger conditions, option branches and target events.
-- 未逐行核对选项的数值收益，只记录其性质（修正名、资源、标志）。
-  Option numbers were not checked line by line; only their nature (modifier names, resources, flags) is recorded.
 
 ## 感官审查 / Sensory Censorship
 
-### 如何开始 How it starts
 
-- “未来冲击”事件链后段：工作/家庭事件结束后隐藏事件 cyber.1000 从 on_futureshock_chain_leisure_events_list（7个事件，权重各5：休闲 1005/1010/1030/1055，社会 1205/1210/1255）抽取一个。
-  Late part of the "Future Shock" event chain: after the work/family event hidden cyber.1000 draws one event from on_futureshock_chain_leisure_events_list (7 events, weight 5 each: leisure 1005/1010/1030/1055, society 1205/1210/1255).
-- 无额外触发条件。
-  No extra trigger.
 
 ### 剧情脉络 Story outline
 
 - 「感官审查」：选项——cyber_censure_truth、_total、_partial；威权有 cyber_censure_authoritarian。
   "Sensory Censorship": options: cyber_censure_truth, _total, _partial; authoritarians get cyber_censure_authoritarian.
-- 事件结束后180+随机90天由隐藏事件 cyber.1500 按政体权威选出最终事件 1505–1525 之一（跨故事的共享结局，视为枢纽）。
-  After 180 days (+ random 90) hidden cyber.1500 picks one of the final events 1505-1525 by government authority (a shared ending across stories, treated as a hub).
 
-### 分支与结局 Branches and outcomes
 
-- 单个窗口（无后续或只通向共享结局）；选项互斥，只能选一个。
-  A single window (no follow-up, or only into the shared ending); options are exclusive, only one is chosen.
 
-### 条件与文明差异 Conditions and variants
 
-- 选项集合随帝国的伦理、权威、政体特质而变，见条件。
-  The available options vary with ethics, authority and civics, see the conditions.
 
 ### 审阅记录 Review notes
 
 - 审阅 Reviewed 2026-10-13
 - 来源 Sources：`events/machine_age_situation_events_1.txt:5099-5181`；`common/on_actions/00_on_actions.txt`
-- 已核对：来源池与权重、触发条件、选项分支与目标事件。
-  Checked: source pool and weights, trigger conditions, option branches and target events.
-- 未逐行核对选项的数值收益，只记录其性质（修正名、资源、标志）。
-  Option numbers were not checked line by line; only their nature (modifier names, resources, flags) is recorded.
 
 ## 潜意识骇入传讯 / Subliminhack Messaging
 
-### 如何开始 How it starts
 
-- “未来冲击”事件链后段：工作/家庭事件结束后隐藏事件 cyber.1000 从 on_futureshock_chain_leisure_events_list（7个事件，权重各5：休闲 1005/1010/1030/1055，社会 1205/1210/1255）抽取一个。
-  Late part of the "Future Shock" event chain: after the work/family event hidden cyber.1000 draws one event from on_futureshock_chain_leisure_events_list (7 events, weight 5 each: leisure 1005/1010/1030/1055, society 1205/1210/1255).
-- 无额外触发条件。
-  No extra trigger.
 
 ### 剧情脉络 Story outline
 
 - 「潜意识黑客信息」：禁止、允许、许可（巨型企业加成），灵性者另有 hallowed 版本。
   "Subliminhack Messaging": ban, allow, license (megacorp bonus); spiritualists get a hallowed variant.
-- 事件结束后180+随机90天由隐藏事件 cyber.1500 按政体权威选出最终事件 1505–1525 之一（跨故事的共享结局，视为枢纽）。
-  After 180 days (+ random 90) hidden cyber.1500 picks one of the final events 1505-1525 by government authority (a shared ending across stories, treated as a hub).
 
-### 分支与结局 Branches and outcomes
 
-- 单个窗口（无后续或只通向共享结局）；选项互斥，只能选一个。
-  A single window (no follow-up, or only into the shared ending); options are exclusive, only one is chosen.
 
-### 条件与文明差异 Conditions and variants
 
-- 选项集合随帝国的伦理、权威、政体特质而变，见条件。
-  The available options vary with ethics, authority and civics, see the conditions.
 
 ### 审阅记录 Review notes
 
 - 审阅 Reviewed 2026-10-13
 - 来源 Sources：`events/machine_age_situation_events_1.txt:5184-5267`；`common/on_actions/00_on_actions.txt`
-- 已核对：来源池与权重、触发条件、选项分支与目标事件。
-  Checked: source pool and weights, trigger conditions, option branches and target events.
-- 未逐行核对选项的数值收益，只记录其性质（修正名、资源、标志）。
-  Option numbers were not checked line by line; only their nature (modifier names, resources, flags) is recorded.
+
+## 方便极乐 / Instant Bliss
+
+### 如何开始 How it starts
+
+- 无额外触发条件（仅池抽取）。
+  No extra trigger (pool draw only).
+
+### 剧情脉络 Story outline
+
+- 「即时幸福」：虚拟世界的诱惑使工人偷懒。选项——商业化、地下化（均改变能量与变量）或监管（cyber_event_bliss_regulate）。
+  "Instant Bliss": virtual-world temptation makes workers slack. Options: commercialize or let it go underground (both change energy and a variable) or regulate it (cyber_event_bliss_regulate).
+- 选项后180+随机90天由 cyber.1000 抽取休闲/社会事件。
+  After the option, cyber.1000 draws a leisure/society event 180 days (+ random 90) later.
+
+
+
+
+
+### 审阅记录 Review notes
+
+- 审阅 Reviewed 2026-10-13
+- 来源 Sources：`events/machine_age_situation_events_1.txt:2916-3002`；`common/on_actions/00_on_actions.txt`
+
+## 工作生活分离 / Work-Life Divide
+
+
+
+### 剧情脉络 Story outline
+
+- 「工作与生活分离」：选项——自行安排（cyber_event_worklife_own，平等主义/巨型企业有加成）；休假（_leave）；隔离（_isolate）。
+  "Work-Life Divide": options: workers manage themselves (cyber_event_worklife_own; bonus for egalitarian / megacorp); leave (_leave); isolate (_isolate).
+- 选项后由 cyber.1000 衔接。
+  Followed by cyber.1000.
+
+
+
+
+
+### 审阅记录 Review notes
+
+- 审阅 Reviewed 2026-10-13
+- 来源 Sources：`events/machine_age_situation_events_1.txt:3005-3078`；`common/on_actions/00_on_actions.txt`
+
+## 付费订阅 / Subscription Based Monetization
+
+
+
+### 剧情脉络 Story outline
+
+- 「订阅制变现」：选项——禁止（cyber_subscription_ban）；允许订阅模式（巨型企业另有版本）；限制（cyber_subscription_limited）。
+  "Subscription Based Monetization": options: ban it (cyber_subscription_ban); allow the subscription model (a megacorp variant exists); limit it (cyber_subscription_limited).
+
+
+
+
+
+### 审阅记录 Review notes
+
+- 审阅 Reviewed 2026-10-13
+- 来源 Sources：`events/machine_age_situation_events_1.txt:3083-3173`；`common/on_actions/00_on_actions.txt`
+
+## 家长控制 / Parental Controls
+
+### 如何开始 How it starts
+
+- 触发：已设置国家标志 cyber_birth_implants（来自 cyber.320 选项a）。
+  Trigger: country flag cyber_birth_implants set (from cyber.320 option a).
+
+### 剧情脉络 Story outline
+
+- 「家长控制」：选项——cyber_event_parental_control（灵性者另有加成）；cyber_event_parental_limited；cyber_event_parental_enforcers（威权加成）。
+  "Parental Controls": options: cyber_event_parental_control (extra for spiritualists); cyber_event_parental_limited; cyber_event_parental_enforcers (authoritarian bonus).
+
+
+
+
+
+### 审阅记录 Review notes
+
+- 审阅 Reviewed 2026-10-13
+- 来源 Sources：`events/machine_age_situation_events_1.txt:3369-3438`；`common/on_actions/00_on_actions.txt`
+
+## 知识传输 / Knowledge Transfer
+
+
+
+### 剧情脉络 Story outline
+
+- 「知识传输」：选项——工程/物理/社会三类知识修正之一，或团结奖励。
+  "Knowledge Transfer": options: an engineering, physics or society knowledge modifier, or a unity reward.
+
+
+
+
+
+### 审阅记录 Review notes
+
+- 审阅 Reviewed 2026-10-13
+- 来源 Sources：`events/machine_age_situation_events_1.txt:3441-3529`；`common/on_actions/00_on_actions.txt`
+
+## 离散化的爱 / Decentralized Love
+
+### 如何开始 How it starts
+
+- 触发：不是意识集合体，也不是狂热威权或狂热平等主义。
+  Trigger: not Gestalt Consciousness, and neither fanatic authoritarian nor fanatic egalitarian.
+
+### 剧情脉络 Story outline
+
+- 「去中心化的爱」：选项——decentralized_families（平等主义加成）或 centralized_families（威权/巨型企业加成）。
+  "Decentralized Love": options: decentralized_families (egalitarian bonus) or centralized_families (authoritarian / megacorp bonus).
+
+
+
+
+
+### 审阅记录 Review notes
+
+- 审阅 Reviewed 2026-10-13
+- 来源 Sources：`events/machine_age_situation_events_1.txt:3533-3629`；`common/on_actions/00_on_actions.txt`
+
+## 我心何向 / Where Our Hearts Will Take Us
+
+### 如何开始 How it starts
+
+- 触发：拥有同时带“赛博格”与“游牧”特质的物种。
+  Trigger: an owned species with both the Cybernetic and Nomadic traits.
+
+### 剧情脉络 Story outline
+
+- 「心之所向」：选项——cyber_wanderers 修正（巨型企业另有）；中性选项；追踪游民（cyber_wanderers_tracked，威权加成）。
+  "Where Our Hearts Will Take Us": options: cyber_wanderers modifier (megacorp variant); a neutral option; tracking the wanderers (cyber_wanderers_tracked, authoritarian bonus).
+- 选项后180+随机100天由 cyber.1000 衔接。
+  Followed by cyber.1000 after 180 days (+ random 100).
+
+
+
+
+
+### 审阅记录 Review notes
+
+- 审阅 Reviewed 2026-10-13
+- 来源 Sources：`events/machine_age_situation_events_1.txt:4100-4216`；`common/on_actions/00_on_actions.txt`
 
 ## 帝国万岁 / Long Live the Empire
 
@@ -906,25 +816,17 @@ Adopting the *Cybernetics* traditions picks one of three versions by DLC and emp
 - 来源 Sources：events/machine_age_situation_events_1.txt:5932-6094
 - 说明：这十个最终事件（cyber/synth 1505–1525）不在任何审阅者的分配列表中，作为连带内容一并审阅。
   Note: these ten final events (cyber/synth 1505-1525) are in no reviewer's assignment list and were reviewed as part of the same chains.
-- 已核对：触发条件、选项效果；编译树与脚本一致。
-  Checked: trigger conditions and option effects; the compiled tree matches the script.
 
 ## 社会2.0 / Society 2.0
 
-### 如何开始 How it starts
 
-- “未来冲击”事件链的终点：休闲/社会事件结束后180+随机90天，隐藏事件 cyber.1500 按政体权威（switch has_authority）分发：民主 1505、寡头 1510、独裁 1515、帝制 1520、企业 1525。
-  End of the "Future Shock" chain: 180 days (+ random 90) after the leisure/society event hidden cyber.1500 switches on has_authority: democratic 1505, oligarchic 1510, dictatorial 1515, imperial 1520, corporate 1525.
 
 ### 剧情脉络 Story outline
 
 - 「民主政体」的最终事件：国家选择个人主义（cyber_individualist）或集体主义（cyber_collectivist）的网络化取向，设置相应国家标志；另有一个保留现状的选项。
   The final event for democratic governments: the country picks an individualist (cyber_individualist) or collectivist (cyber_collectivist) orientation of cyberization and the matching country flag is set; a third option keeps the status quo.
 
-### 分支与结局 Branches and outcomes
 
-- 故事终点；五个政体版本互斥（由 has_authority 决定）。
-  The end of the chain; the five authority versions are exclusive (by has_authority).
 
 ### 条件与文明差异 Conditions and variants
 
@@ -935,27 +837,17 @@ Adopting the *Cybernetics* traditions picks one of three versions by DLC and emp
 
 - 审阅 Reviewed 2026-10-13
 - 来源 Sources：events/machine_age_situation_events_1.txt:5576-5664
-- 说明：这十个最终事件（cyber/synth 1505–1525）不在任何审阅者的分配列表中，作为连带内容一并审阅。
-  Note: these ten final events (cyber/synth 1505-1525) are in no reviewer's assignment list and were reviewed as part of the same chains.
-- 已核对：触发条件、选项效果；编译树与脚本一致。
-  Checked: trigger conditions and option effects; the compiled tree matches the script.
 
 ## 权力结构重构 / Power Restructured
 
-### 如何开始 How it starts
 
-- “未来冲击”事件链的终点：休闲/社会事件结束后180+随机90天，隐藏事件 cyber.1500 按政体权威（switch has_authority）分发：民主 1505、寡头 1510、独裁 1515、帝制 1520、企业 1525。
-  End of the "Future Shock" chain: 180 days (+ random 90) after the leisure/society event hidden cyber.1500 switches on has_authority: democratic 1505, oligarchic 1510, dictatorial 1515, imperial 1520, corporate 1525.
 
 ### 剧情脉络 Story outline
 
 - 「寡头政体」的最终事件：国家选择个人主义（cyber_individualist）或集体主义（cyber_collectivist）的网络化取向，设置相应国家标志；另有一个保留现状的选项。
   The final event for oligarchic governments: the country picks an individualist (cyber_individualist) or collectivist (cyber_collectivist) orientation of cyberization and the matching country flag is set; a third option keeps the status quo.
 
-### 分支与结局 Branches and outcomes
 
-- 故事终点；五个政体版本互斥（由 has_authority 决定）。
-  The end of the chain; the five authority versions are exclusive (by has_authority).
 
 ### 条件与文明差异 Conditions and variants
 
@@ -966,27 +858,17 @@ Adopting the *Cybernetics* traditions picks one of three versions by DLC and emp
 
 - 审阅 Reviewed 2026-10-13
 - 来源 Sources：events/machine_age_situation_events_1.txt:5665-5760
-- 说明：这十个最终事件（cyber/synth 1505–1525）不在任何审阅者的分配列表中，作为连带内容一并审阅。
-  Note: these ten final events (cyber/synth 1505-1525) are in no reviewer's assignment list and were reviewed as part of the same chains.
-- 已核对：触发条件、选项效果；编译树与脚本一致。
-  Checked: trigger conditions and option effects; the compiled tree matches the script.
 
 ## 人群控制 / Crowd Controlled
 
-### 如何开始 How it starts
 
-- “未来冲击”事件链的终点：休闲/社会事件结束后180+随机90天，隐藏事件 cyber.1500 按政体权威（switch has_authority）分发：民主 1505、寡头 1510、独裁 1515、帝制 1520、企业 1525。
-  End of the "Future Shock" chain: 180 days (+ random 90) after the leisure/society event hidden cyber.1500 switches on has_authority: democratic 1505, oligarchic 1510, dictatorial 1515, imperial 1520, corporate 1525.
 
 ### 剧情脉络 Story outline
 
 - 「独裁政体」的最终事件：国家选择个人主义（cyber_individualist）或集体主义（cyber_collectivist）的网络化取向，设置相应国家标志；独裁者按统治者类型（官员/指挥官/科学家/空缺）出现不同的集体主义选项；另有一个保留现状的选项。
   The final event for dictatorial governments: the country picks an individualist (cyber_individualist) or collectivist (cyber_collectivist) orientation of cyberization and the matching country flag is set; dictatorships get different collectivist options by ruler type (official / commander / scientist / vacant); a third option keeps the status quo.
 
-### 分支与结局 Branches and outcomes
 
-- 故事终点；五个政体版本互斥（由 has_authority 决定）。
-  The end of the chain; the five authority versions are exclusive (by has_authority).
 
 ### 条件与文明差异 Conditions and variants
 
@@ -997,27 +879,17 @@ Adopting the *Cybernetics* traditions picks one of three versions by DLC and emp
 
 - 审阅 Reviewed 2026-10-13
 - 来源 Sources：events/machine_age_situation_events_1.txt:5761-5931
-- 说明：这十个最终事件（cyber/synth 1505–1525）不在任何审阅者的分配列表中，作为连带内容一并审阅。
-  Note: these ten final events (cyber/synth 1505-1525) are in no reviewer's assignment list and were reviewed as part of the same chains.
-- 已核对：触发条件、选项效果；编译树与脚本一致。
-  Checked: trigger conditions and option effects; the compiled tree matches the script.
 
 ## 植入体入股 / Implants Incorporated
 
-### 如何开始 How it starts
 
-- “未来冲击”事件链的终点：休闲/社会事件结束后180+随机90天，隐藏事件 cyber.1500 按政体权威（switch has_authority）分发：民主 1505、寡头 1510、独裁 1515、帝制 1520、企业 1525。
-  End of the "Future Shock" chain: 180 days (+ random 90) after the leisure/society event hidden cyber.1500 switches on has_authority: democratic 1505, oligarchic 1510, dictatorial 1515, imperial 1520, corporate 1525.
 
 ### 剧情脉络 Story outline
 
 - 「企业政体」的最终事件：国家选择个人主义（cyber_individualist）或集体主义（cyber_collectivist）的网络化取向，设置相应国家标志；另有一个保留现状的选项。
   The final event for corporate governments: the country picks an individualist (cyber_individualist) or collectivist (cyber_collectivist) orientation of cyberization and the matching country flag is set; a third option keeps the status quo.
 
-### 分支与结局 Branches and outcomes
 
-- 故事终点；五个政体版本互斥（由 has_authority 决定）。
-  The end of the chain; the five authority versions are exclusive (by has_authority).
 
 ### 条件与文明差异 Conditions and variants
 
@@ -1028,255 +900,6 @@ Adopting the *Cybernetics* traditions picks one of three versions by DLC and emp
 
 - 审阅 Reviewed 2026-10-13
 - 来源 Sources：events/machine_age_situation_events_1.txt:6095-6200
-- 说明：这十个最终事件（cyber/synth 1505–1525）不在任何审阅者的分配列表中，作为连带内容一并审阅。
-  Note: these ten final events (cyber/synth 1505-1525) are in no reviewer's assignment list and were reviewed as part of the same chains.
-- 已核对：触发条件、选项效果；编译树与脚本一致。
-  Checked: trigger conditions and option effects; the compiled tree matches the script.
-
-## 方便极乐 / Instant Bliss
-
-### 如何开始 How it starts
-
-- “未来冲击”事件链中段：网络化局势结束后 cyber.500 选出 505–525 之一，约180+随机90天后隐藏事件 cyber.600 从 on_futureshock_chain_work_family_events_list（11个事件，权重各5：工作 610/615/625/655，家庭 805/810/815/820/830/840/855）抽取一个。
-  Middle of the "Future Shock" event chain: after the Cyberization situation ends cyber.500 picks one of 505-525; about 180 days (+ random 90) later hidden cyber.600 draws one event from on_futureshock_chain_work_family_events_list (11 events, weight 5 each: work 610/615/625/655, family 805/810/815/820/830/840/855).
-- 无额外触发条件（仅池抽取）。
-  No extra trigger (pool draw only).
-
-### 剧情脉络 Story outline
-
-- 「即时幸福」：虚拟世界的诱惑使工人偷懒。选项——商业化、地下化（均改变能量与变量）或监管（cyber_event_bliss_regulate）。
-  "Instant Bliss": virtual-world temptation makes workers slack. Options: commercialize or let it go underground (both change energy and a variable) or regulate it (cyber_event_bliss_regulate).
-- 选项后180+随机90天由 cyber.1000 抽取休闲/社会事件。
-  After the option, cyber.1000 draws a leisure/society event 180 days (+ random 90) later.
-
-### 分支与结局 Branches and outcomes
-
-- 单个窗口（无后续或只通向共享结局）；选项互斥，只能选一个。
-  A single window (no follow-up, or only into the shared ending); options are exclusive, only one is chosen.
-
-### 条件与文明差异 Conditions and variants
-
-- 选项集合随帝国的伦理、权威、政体特质而变，见条件。
-  The available options vary with ethics, authority and civics, see the conditions.
-
-### 审阅记录 Review notes
-
-- 审阅 Reviewed 2026-10-13
-- 来源 Sources：`events/machine_age_situation_events_1.txt:2916-3002`；`common/on_actions/00_on_actions.txt`
-- 已核对：来源池与权重、触发条件、选项分支与目标事件。
-  Checked: source pool and weights, trigger conditions, option branches and target events.
-- 未逐行核对选项的数值收益，只记录其性质（修正名、资源、标志）。
-  Option numbers were not checked line by line; only their nature (modifier names, resources, flags) is recorded.
-
-## 工作生活分离 / Work-Life Divide
-
-### 如何开始 How it starts
-
-- “未来冲击”事件链中段：网络化局势结束后 cyber.500 选出 505–525 之一，约180+随机90天后隐藏事件 cyber.600 从 on_futureshock_chain_work_family_events_list（11个事件，权重各5：工作 610/615/625/655，家庭 805/810/815/820/830/840/855）抽取一个。
-  Middle of the "Future Shock" event chain: after the Cyberization situation ends cyber.500 picks one of 505-525; about 180 days (+ random 90) later hidden cyber.600 draws one event from on_futureshock_chain_work_family_events_list (11 events, weight 5 each: work 610/615/625/655, family 805/810/815/820/830/840/855).
-- 无额外触发条件。
-  No extra trigger.
-
-### 剧情脉络 Story outline
-
-- 「工作与生活分离」：选项——自行安排（cyber_event_worklife_own，平等主义/巨型企业有加成）；休假（_leave）；隔离（_isolate）。
-  "Work-Life Divide": options: workers manage themselves (cyber_event_worklife_own; bonus for egalitarian / megacorp); leave (_leave); isolate (_isolate).
-- 选项后由 cyber.1000 衔接。
-  Followed by cyber.1000.
-
-### 分支与结局 Branches and outcomes
-
-- 单个窗口（无后续或只通向共享结局）；选项互斥，只能选一个。
-  A single window (no follow-up, or only into the shared ending); options are exclusive, only one is chosen.
-
-### 条件与文明差异 Conditions and variants
-
-- 选项集合随帝国的伦理、权威、政体特质而变，见条件。
-  The available options vary with ethics, authority and civics, see the conditions.
-
-### 审阅记录 Review notes
-
-- 审阅 Reviewed 2026-10-13
-- 来源 Sources：`events/machine_age_situation_events_1.txt:3005-3078`；`common/on_actions/00_on_actions.txt`
-- 已核对：来源池与权重、触发条件、选项分支与目标事件。
-  Checked: source pool and weights, trigger conditions, option branches and target events.
-- 未逐行核对选项的数值收益，只记录其性质（修正名、资源、标志）。
-  Option numbers were not checked line by line; only their nature (modifier names, resources, flags) is recorded.
-
-## 付费订阅 / Subscription Based Monetization
-
-### 如何开始 How it starts
-
-- “未来冲击”事件链中段：网络化局势结束后 cyber.500 选出 505–525 之一，约180+随机90天后隐藏事件 cyber.600 从 on_futureshock_chain_work_family_events_list（11个事件，权重各5：工作 610/615/625/655，家庭 805/810/815/820/830/840/855）抽取一个。
-  Middle of the "Future Shock" event chain: after the Cyberization situation ends cyber.500 picks one of 505-525; about 180 days (+ random 90) later hidden cyber.600 draws one event from on_futureshock_chain_work_family_events_list (11 events, weight 5 each: work 610/615/625/655, family 805/810/815/820/830/840/855).
-- 无额外触发条件。
-  No extra trigger.
-
-### 剧情脉络 Story outline
-
-- 「订阅制变现」：选项——禁止（cyber_subscription_ban）；允许订阅模式（巨型企业另有版本）；限制（cyber_subscription_limited）。
-  "Subscription Based Monetization": options: ban it (cyber_subscription_ban); allow the subscription model (a megacorp variant exists); limit it (cyber_subscription_limited).
-- 选项后由 cyber.1000 衔接。
-  Followed by cyber.1000.
-
-### 分支与结局 Branches and outcomes
-
-- 单个窗口（无后续或只通向共享结局）；选项互斥，只能选一个。
-  A single window (no follow-up, or only into the shared ending); options are exclusive, only one is chosen.
-
-### 条件与文明差异 Conditions and variants
-
-- 选项集合随帝国的伦理、权威、政体特质而变，见条件。
-  The available options vary with ethics, authority and civics, see the conditions.
-
-### 审阅记录 Review notes
-
-- 审阅 Reviewed 2026-10-13
-- 来源 Sources：`events/machine_age_situation_events_1.txt:3083-3173`；`common/on_actions/00_on_actions.txt`
-- 已核对：来源池与权重、触发条件、选项分支与目标事件。
-  Checked: source pool and weights, trigger conditions, option branches and target events.
-- 未逐行核对选项的数值收益，只记录其性质（修正名、资源、标志）。
-  Option numbers were not checked line by line; only their nature (modifier names, resources, flags) is recorded.
-
-## 家长控制 / Parental Controls
-
-### 如何开始 How it starts
-
-- “未来冲击”事件链中段：网络化局势结束后 cyber.500 选出 505–525 之一，约180+随机90天后隐藏事件 cyber.600 从 on_futureshock_chain_work_family_events_list（11个事件，权重各5：工作 610/615/625/655，家庭 805/810/815/820/830/840/855）抽取一个。
-  Middle of the "Future Shock" event chain: after the Cyberization situation ends cyber.500 picks one of 505-525; about 180 days (+ random 90) later hidden cyber.600 draws one event from on_futureshock_chain_work_family_events_list (11 events, weight 5 each: work 610/615/625/655, family 805/810/815/820/830/840/855).
-- 触发：已设置国家标志 cyber_birth_implants（来自 cyber.320 选项a）。
-  Trigger: country flag cyber_birth_implants set (from cyber.320 option a).
-
-### 剧情脉络 Story outline
-
-- 「家长控制」：选项——cyber_event_parental_control（灵性者另有加成）；cyber_event_parental_limited；cyber_event_parental_enforcers（威权加成）。
-  "Parental Controls": options: cyber_event_parental_control (extra for spiritualists); cyber_event_parental_limited; cyber_event_parental_enforcers (authoritarian bonus).
-- 选项后由 cyber.1000 衔接。
-  Followed by cyber.1000.
-
-### 分支与结局 Branches and outcomes
-
-- 单个窗口（无后续或只通向共享结局）；选项互斥，只能选一个。
-  A single window (no follow-up, or only into the shared ending); options are exclusive, only one is chosen.
-
-### 条件与文明差异 Conditions and variants
-
-- 选项集合随帝国的伦理、权威、政体特质而变，见条件。
-  The available options vary with ethics, authority and civics, see the conditions.
-
-### 审阅记录 Review notes
-
-- 审阅 Reviewed 2026-10-13
-- 来源 Sources：`events/machine_age_situation_events_1.txt:3369-3438`；`common/on_actions/00_on_actions.txt`
-- 已核对：来源池与权重、触发条件、选项分支与目标事件。
-  Checked: source pool and weights, trigger conditions, option branches and target events.
-- 未逐行核对选项的数值收益，只记录其性质（修正名、资源、标志）。
-  Option numbers were not checked line by line; only their nature (modifier names, resources, flags) is recorded.
-
-## 知识传输 / Knowledge Transfer
-
-### 如何开始 How it starts
-
-- “未来冲击”事件链中段：网络化局势结束后 cyber.500 选出 505–525 之一，约180+随机90天后隐藏事件 cyber.600 从 on_futureshock_chain_work_family_events_list（11个事件，权重各5：工作 610/615/625/655，家庭 805/810/815/820/830/840/855）抽取一个。
-  Middle of the "Future Shock" event chain: after the Cyberization situation ends cyber.500 picks one of 505-525; about 180 days (+ random 90) later hidden cyber.600 draws one event from on_futureshock_chain_work_family_events_list (11 events, weight 5 each: work 610/615/625/655, family 805/810/815/820/830/840/855).
-- 无额外触发条件。
-  No extra trigger.
-
-### 剧情脉络 Story outline
-
-- 「知识传输」：选项——工程/物理/社会三类知识修正之一，或团结奖励。
-  "Knowledge Transfer": options: an engineering, physics or society knowledge modifier, or a unity reward.
-- 选项后由 cyber.1000 衔接。
-  Followed by cyber.1000.
-
-### 分支与结局 Branches and outcomes
-
-- 单个窗口（无后续或只通向共享结局）；选项互斥，只能选一个。
-  A single window (no follow-up, or only into the shared ending); options are exclusive, only one is chosen.
-
-### 条件与文明差异 Conditions and variants
-
-- 选项集合随帝国的伦理、权威、政体特质而变，见条件。
-  The available options vary with ethics, authority and civics, see the conditions.
-
-### 审阅记录 Review notes
-
-- 审阅 Reviewed 2026-10-13
-- 来源 Sources：`events/machine_age_situation_events_1.txt:3441-3529`；`common/on_actions/00_on_actions.txt`
-- 已核对：来源池与权重、触发条件、选项分支与目标事件。
-  Checked: source pool and weights, trigger conditions, option branches and target events.
-- 未逐行核对选项的数值收益，只记录其性质（修正名、资源、标志）。
-  Option numbers were not checked line by line; only their nature (modifier names, resources, flags) is recorded.
-
-## 离散化的爱 / Decentralized Love
-
-### 如何开始 How it starts
-
-- “未来冲击”事件链中段：网络化局势结束后 cyber.500 选出 505–525 之一，约180+随机90天后隐藏事件 cyber.600 从 on_futureshock_chain_work_family_events_list（11个事件，权重各5：工作 610/615/625/655，家庭 805/810/815/820/830/840/855）抽取一个。
-  Middle of the "Future Shock" event chain: after the Cyberization situation ends cyber.500 picks one of 505-525; about 180 days (+ random 90) later hidden cyber.600 draws one event from on_futureshock_chain_work_family_events_list (11 events, weight 5 each: work 610/615/625/655, family 805/810/815/820/830/840/855).
-- 触发：不是意识集合体，也不是狂热威权或狂热平等主义。
-  Trigger: not Gestalt Consciousness, and neither fanatic authoritarian nor fanatic egalitarian.
-
-### 剧情脉络 Story outline
-
-- 「去中心化的爱」：选项——decentralized_families（平等主义加成）或 centralized_families（威权/巨型企业加成）。
-  "Decentralized Love": options: decentralized_families (egalitarian bonus) or centralized_families (authoritarian / megacorp bonus).
-- 选项后由 cyber.1000 衔接。
-  Followed by cyber.1000.
-
-### 分支与结局 Branches and outcomes
-
-- 单个窗口（无后续或只通向共享结局）；选项互斥，只能选一个。
-  A single window (no follow-up, or only into the shared ending); options are exclusive, only one is chosen.
-
-### 条件与文明差异 Conditions and variants
-
-- 选项集合随帝国的伦理、权威、政体特质而变，见条件。
-  The available options vary with ethics, authority and civics, see the conditions.
-
-### 审阅记录 Review notes
-
-- 审阅 Reviewed 2026-10-13
-- 来源 Sources：`events/machine_age_situation_events_1.txt:3533-3629`；`common/on_actions/00_on_actions.txt`
-- 已核对：来源池与权重、触发条件、选项分支与目标事件。
-  Checked: source pool and weights, trigger conditions, option branches and target events.
-- 未逐行核对选项的数值收益，只记录其性质（修正名、资源、标志）。
-  Option numbers were not checked line by line; only their nature (modifier names, resources, flags) is recorded.
-
-## 我心何向 / Where Our Hearts Will Take Us
-
-### 如何开始 How it starts
-
-- “未来冲击”事件链中段：网络化局势结束后 cyber.500 选出 505–525 之一，约180+随机90天后隐藏事件 cyber.600 从 on_futureshock_chain_work_family_events_list（11个事件，权重各5：工作 610/615/625/655，家庭 805/810/815/820/830/840/855）抽取一个。
-  Middle of the "Future Shock" event chain: after the Cyberization situation ends cyber.500 picks one of 505-525; about 180 days (+ random 90) later hidden cyber.600 draws one event from on_futureshock_chain_work_family_events_list (11 events, weight 5 each: work 610/615/625/655, family 805/810/815/820/830/840/855).
-- 触发：拥有同时带“赛博格”与“游牧”特质的物种。
-  Trigger: an owned species with both the Cybernetic and Nomadic traits.
-
-### 剧情脉络 Story outline
-
-- 「心之所向」：选项——cyber_wanderers 修正（巨型企业另有）；中性选项；追踪游民（cyber_wanderers_tracked，威权加成）。
-  "Where Our Hearts Will Take Us": options: cyber_wanderers modifier (megacorp variant); a neutral option; tracking the wanderers (cyber_wanderers_tracked, authoritarian bonus).
-- 选项后180+随机100天由 cyber.1000 衔接。
-  Followed by cyber.1000 after 180 days (+ random 100).
-
-### 分支与结局 Branches and outcomes
-
-- 单个窗口（无后续或只通向共享结局）；选项互斥，只能选一个。
-  A single window (no follow-up, or only into the shared ending); options are exclusive, only one is chosen.
-
-### 条件与文明差异 Conditions and variants
-
-- 选项集合随帝国的伦理、权威、政体特质而变，见条件。
-  The available options vary with ethics, authority and civics, see the conditions.
-
-### 审阅记录 Review notes
-
-- 审阅 Reviewed 2026-10-13
-- 来源 Sources：`events/machine_age_situation_events_1.txt:4100-4216`；`common/on_actions/00_on_actions.txt`
-- 已核对：来源池与权重、触发条件、选项分支与目标事件。
-  Checked: source pool and weights, trigger conditions, option branches and target events.
-- 未逐行核对选项的数值收益，只记录其性质（修正名、资源、标志）。
-  Option numbers were not checked line by line; only their nature (modifier names, resources, flags) is recorded.
 
 ## 审阅记录 Review notes
 

@@ -1,9 +1,13 @@
-# 间谍网络：特工准备就绪 / Spy Network: Operatives Ready
+# 目标文明：特工准备就绪 / Target Civilization: Operatives Ready
 - 分类 Category：文明纪事 Society (C7) · 间谍行动结局（前FTL）pre-FTL espionage operation finale
 
 ## 如何开始 How it starts
 
 玩家对前FTL文明发动“渗透政府”行动（`operation_infiltrate_government`，`pre_ftl_operations.txt:597-745`），完成最后一章后触发本事件。行动章节：每个针对前FTL文明的间谍行动由 3–4 个章节组成，前几章触发隐藏占位事件 preftl_operation.100，最后一章触发本事件。章节检定失败时（pre_ftl_espionage_operation_on_roll_failed，`espionage_event_effects.txt:2840–2906`），有 10/400 的概率（无“外貌改造”科技时 ×1.5；同一行动 120 天内最多一次）从随机事件池抽取插曲（3000–3105）；插曲的选项会改变行动的成功度变量 pre_ftl_operation_success（±1/±2），最终事件按该变量选择结果档：>2 极佳，>0 良好，=0 标准，<0 糟糕（`first_contact_dlc_effects.txt:3093–3130`）。 / The player runs the “Infiltrate Government” operation (operation_infiltrate_government) against a pre-FTL country; completing its last chapter fires this event. Operation chapters: each espionage operation against a pre-FTL country has 3–4 chapters; the early ones fire the hidden placeholder preftl_operation.100 and the last one fires this event. When a chapter roll fails there is a 10-in-400 chance (×1.5 without the appearance-modding tech; at most once per 120 days per operation) to draw an interlude (3000–3105); interlude options change the success variable pre_ftl_operation_success (±1 / ±2). The finale then picks an outcome tier: >2 great, >0 good, =0 standard, <0 poor.
+
+本篇合并了两条前FTL间谍行动的终局：“渗透政府”（上）与“渗透蜂巢”（下，“目标蜂巢：节点整合”一节）。两者的章节、检定失败插曲与成功度规则相同，只是目标类型不同；终局按成功度分四档。
+
+This guide merges the finales of two pre-FTL espionage operations: Infiltrate Government (above) and Infiltrate Hive (the "Target Hive: Nodes Subsumed" section below). Both share chapters, failure interludes and the success rule; only the target type differs, and the finale has four tiers by success.
 
 ## 剧情脉络 Story outline
 
@@ -17,11 +21,11 @@
 
 结局文本因观察者类型（普通/蜂巢/机械）、目标是否前工业时代而异。/ Text varies with the owner type and the target’s era.
 
-## [from.GetName]：节点整合 / [from.GetName]: Nodes Subsumed
+## 目标蜂巢：节点整合 / Target Hive: Nodes Subsumed
 
 ### 如何开始 How it starts
 
-玩家对前FTL文明发动“渗透蜂巢”行动（`operation_infiltrate_hive`，`pre_ftl_operations.txt:746-897`），完成最后一章后触发本事件。行动章节：每个针对前FTL文明的间谍行动由 3–4 个章节组成，前几章触发隐藏占位事件 preftl_operation.100，最后一章触发本事件。章节检定失败时（pre_ftl_espionage_operation_on_roll_failed，`espionage_event_effects.txt:2840–2906`），有 10/400 的概率（无“外貌改造”科技时 ×1.5；同一行动 120 天内最多一次）从随机事件池抽取插曲（3000–3105）；插曲的选项会改变行动的成功度变量 pre_ftl_operation_success（±1/±2），最终事件按该变量选择结果档：>2 极佳，>0 良好，=0 标准，<0 糟糕（`first_contact_dlc_effects.txt:3093–3130`）。 / The player runs the “Infiltrate Hive” operation (operation_infiltrate_hive) against a pre-FTL country; completing its last chapter fires this event. Operation chapters: each espionage operation against a pre-FTL country has 3–4 chapters; the early ones fire the hidden placeholder preftl_operation.100 and the last one fires this event. When a chapter roll fails there is a 10-in-400 chance (×1.5 without the appearance-modding tech; at most once per 120 days per operation) to draw an interlude (3000–3105); interlude options change the success variable pre_ftl_operation_success (±1 / ±2). The finale then picks an outcome tier: >2 great, >0 good, =0 standard, <0 poor.
+玩家对前FTL蜂巢发动“渗透蜂巢”行动（`operation_infiltrate_hive`，`pre_ftl_operations.txt:746-897`），章节、检定与成功度规则同上；完成最后一章后触发本事件。The player runs the “Infiltrate Hive” operation (operation_infiltrate_hive) against a pre-FTL hive; its chapters, roll failures and success rule are as above; completing its last chapter fires this event.
 
 ### 剧情脉络 Story outline
 
@@ -48,5 +52,5 @@
 - 来源 Sources：`events/first_contact_dlc_operations_events.txt:28-253` · `common/espionage_operation_types/pre_ftl_operations.txt:597-745` · `common/scripted_effects/espionage_event_effects.txt:2840-2906` · `common/scripted_effects/first_contact_dlc_effects.txt:3093-3130`
 - 已核对 Checked：终结事件、行动类型、成功度判定与对应章节定义。/ Finale, operation type, success rule and chapter definitions.
 - 审阅改动 Changes：原编译草稿结构正确；补充了行动背景、成功度规则与各档位。/ The compiled structure was correct; operation background, the success rule and tiers added.
-- 2026-12-10 并入「[from.GetName]：节点整合」（原 `event-preftl-operation-1060`）。
-  2026-12-10 merged in "[from.GetName]: Nodes Subsumed" (formerly `event-preftl-operation-1060`).
+- 2026-12-10 并入「目标蜂巢：节点整合」（原 `event-preftl-operation-1060`）。
+  2026-12-10 merged in "Target Hive: Nodes Subsumed" (formerly `event-preftl-operation-1060`).
