@@ -66,7 +66,53 @@ ship, planet, star system, species or empire.
   - the compiler or reader changes are documented in `docs/refine/README.md`;
   - you have spot-checked about 20 stories of different kinds in both languages.
 
-## 4. Review the UI (every surface and state)
+## 4. Smooth out reading (the user's reading request)
+
+The user wants this release to fix the friction they hit while reading.
+
+### The known bug: the story map loses the reader
+
+When the reader picks a choice and moves to the next chapter, the story map card on the left often jumps somewhere the
+current chapter is no longer visible. The user then has to drag the map back by hand.
+
+- **Required behaviour.** After every chapter change, the current node is in view, with a little of the path that led
+  there and the next options where they fit. Chapter changes include:
+  - choosing an option;
+  - following a continuation;
+  - Back;
+  - "another way in";
+  - clicking a node on the map;
+  - opening a story or switching to another one;
+  - restoring saved progress.
+- **Panning.** The map pans there smoothly (instantly with reduced motion). It never moves the node off screen, and it
+  never jumps when the node is already well in view.
+- **The reader's own panning.** If the reader has just dragged or zoomed the map themselves, respect that until the
+  next chapter change.
+- **Where to look.**
+  - `centerOn` in `src/flow-surface.js` and the code that calls it after updates;
+  - how the view is computed when the layout changes size: a new story, folded groups that open, the expanded
+    overlay, the phone layout.
+- **Proof.**
+  - Reproduce the bug first, in a script.
+  - Fix it.
+  - Add a browser check that walks a long branching story, for example an origin or a large precursor chain, through
+    many choices. After each step, assert that the current node's box lies inside the visible map area. Do this at
+    desktop and phone sizes, and with the expanded map.
+
+### Then the rest of the reading journey
+
+Read like a user through about 15 long stories of different kinds, in both languages, on desktop and phone. Fix
+anything that breaks the flow, for example:
+- focus or scroll position lost after a choice;
+- text jumping;
+- slow chapter changes;
+- unclear or missing ways back or onward;
+- conditions that read like system text;
+- the map and the text disagreeing about where you are.
+
+Record what you found and fixed in `REPORT.md`.
+
+## 5. Review the UI (every surface and state)
 
 You may open browsers in this release: Playwright screenshots and the built-in browser are both fine.
 
@@ -92,7 +138,7 @@ You may open browsers in this release: Playwright screenshots and the built-in b
 - **What to fix:** anything that looks wrong, reads badly, feels system-like or breaks. Every change to interface text
   updates both languages.
 
-## 5. Test thoroughly (the user asked for this; light testing does not apply here)
+## 6. Test thoroughly (the user asked for this; light testing does not apply here)
 
 - **Unit tests and audits:**
   - Node and Python tests;
@@ -113,7 +159,7 @@ You may open browsers in this release: Playwright screenshots and the built-in b
   - Fix real failures.
   - For any check that cannot run, record the reason.
 
-## 6. Wrap up
+## 7. Wrap up
 
 - Update the "Current status" section of HANDOFF for v5: version, story count, test counts and limits.
 - In `docs/refine/v5/REPORT.md`, record:
@@ -125,7 +171,7 @@ You may open browsers in this release: Playwright screenshots and the built-in b
 
 ## Done when
 
-- Steps 1–6 are complete, with evidence in `REPORT.md`.
+- Steps 1–7 are complete, with evidence in `REPORT.md`.
 - CI is green on `main`.
 - Every local check passes, or the reason it cannot run is recorded.
 - You have reported to the user and asked whether to publish.
