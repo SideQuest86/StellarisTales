@@ -1,0 +1,144 @@
+{
+ "merges": [
+  {
+   "target": "event-observation-100",
+   "absorb": [
+    "event-observation-1400"
+   ],
+   "reason": "Same pre-FTL observation pool (on_actions 00_on_actions.txt:140-200); three of its four windows (observation.1402/1404/1406) are already chapters of the target"
+  },
+  {
+   "target": "rift-microverse",
+   "absorb": [
+    "event-astral-planes-6005"
+   ],
+   "lead": "event-astral-planes-6005",
+   "reason": "Lead-in: astral_planes.6008 splits the unstable astral scar into the Microverse rift (events/astral_planes_events.txt:4155, split_astral_scar = { ID = microverse })"
+  },
+  {
+   "target": "event-planet-destruction-100",
+   "absorb": [
+    "event-planet-destruction-600"
+   ],
+   "reason": "Another outcome of the same planet-destruction pool (common/on_actions/01_planet_destruction.txt): a fallen empire outraged by a destroyed holy world"
+  },
+  {
+   "target": "event-marauder-1",
+   "absorb": [
+    "event-marauder-4"
+   ],
+   "reason": "The end of a marauder empire and its aftermath (refugees, vengeance), the ending of the marauder story (events/marauder_events.txt:330-1065)"
+  },
+  {
+   "target": "great-khan",
+   "absorb": [
+    "event-marauder-505"
+   ],
+   "reason": "The Great Khan's defeat and presumed death, the ending of the Great Khan story"
+  },
+  {
+   "target": "event-fallen-empires-tasks-14",
+   "absorb": [
+    "event-fallen-empires-tasks-7"
+   ],
+   "reason": "Another task of the same fallen empire task pool (00_on_actions.txt:597-602) whose other tasks the target already holds"
+  },
+  {
+   "target": "event-first-contact-250",
+   "absorb": [
+    "event-first-contact-1110"
+   ],
+   "reason": "Follow-up: first_contact.290 leads to first_contact.1100/1105/1110, the study of the captured aliens"
+  },
+  {
+   "target": "event-preftl-operation-1035",
+   "absorb": [
+    "event-preftl-operation-1025"
+   ],
+   "lead": "event-preftl-operation-1025",
+   "reason": "Lead-in: preftl.1025 (pre-FTL robot uprising won) notifies the observer with preftl.1035 (first_contact_dlc_situation_events.txt:1660)"
+  },
+  {
+   "target": "event-preftl-operation-1000",
+   "absorb": [
+    "event-preftl-operation-1060"
+   ],
+   "reason": "Two outcomes of one infiltration operation (preftl.1000 operatives ready, preftl.1060 nodes subsumed for gestalts): same opening, shared windows preftl.10050/10150"
+  },
+  {
+   "target": "event-arkship-140",
+   "absorb": [
+    "event-arkship-1160"
+   ],
+   "lead": "event-arkship-1160",
+   "reason": "Lead-in: arkship.1160 sets arkship_black_hole_phenomenon_flag, which picks arkship.140's own opening text (nomads_arkship_events.txt:1883-1890)"
+  },
+  {
+   "target": "event-shroud-3000",
+   "absorb": [
+    "event-shroud-3005",
+    "event-shroud-3010",
+    "event-shroud-3015",
+    "event-shroud-3020",
+    "event-shroud-3025",
+    "event-shroud-3030",
+    "event-shroud-3035",
+    "event-shroud-3040",
+    "event-shroud-3045",
+    "event-shroud-3050",
+    "event-shroud-3055",
+    "event-shroud-3060",
+    "event-shroud-3065",
+    "event-shroud-3070",
+    "event-shroud-3100",
+    "event-shroud-3105",
+    "event-shroud-3110",
+    "event-shroud-3115",
+    "event-shroud-3120",
+    "event-shroud-3200",
+    "event-shroud-3210",
+    "event-shroud-3220",
+    "event-shroud-3230",
+    "event-shroud-3240",
+    "event-shroud-3250",
+    "event-shroud-3260",
+    "event-shroud-3270"
+   ],
+   "title": {
+    "zh": "灵潜失手",
+    "en": "Failed Delves"
+   },
+   "reason": "One pool: on_patron_delve_failed fires one of 28 events x 100 (common/on_actions/00_on_actions.txt:5956-5987); the title uses the game's own term for a Delve (DELVE: 灵潜 / Delve)"
+  },
+  {
+   "target": "anomaly-life-toxic-category",
+   "absorb": [
+    "anomaly-life-frozen-category",
+    "anomaly-life-gasgiant-category"
+   ],
+   "reason": "The two Life Signs (生命迹象) anomalies left beside the three merged in v4.18.0: same game title, same anomaly file (00_anomaly_categories.txt:257, 526)"
+  },
+  {
+   "target": "mercenary-enclave",
+   "absorb": [
+    "event-enclave-2045",
+    "event-enclave-2059"
+   ],
+   "reason": "The mercenary enclave contract cycle: an offer to be hired before another empire buys them (enclave.2050) and the contract ending (enclave.2060 / shroud.6878, the same window twice)"
+  }
+ ],
+ "drops": [
+  {
+   "id": "event-syndaw-21",
+   "reason": "Unit Lost: three one-window malfunction notices for a machine leader (syndaw.21/25/26), no scene"
+  },
+  {
+   "id": "event-first-contact-critters-1000",
+   "reason": "Its two windows (marauder.526, marauder.502) are chapters of the Great Khan story"
+  },
+  {
+   "id": "event-leviathans-140",
+   "reason": "Four one-window notices that a trading enclave headquarters was destroyed (leviathans.141-144)"
+  }
+ ]
+}

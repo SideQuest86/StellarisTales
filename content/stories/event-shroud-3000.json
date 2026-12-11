@@ -11,8 +11,174 @@
   "sources": [
    "events/shroud_events.txt:4151-4280",
    "common/on_actions/00_on_actions.txt:5819-5854 (on_patron_delve_failed: 28 events × 100, utopia.3002 × 1)",
-   "common/scripted_variables/09_scripted_variables_shroud.txt:8,109-114 (attunement ±50/100/200; 30-year retrigger 10800 days)"
+   "common/scripted_variables/09_scripted_variables_shroud.txt:8,109-114 (attunement ±50/100/200; 30-year retrigger 10800 days)",
+   "events/shroud_events.txt:4284-4446",
+   "events/shroud_events.txt:4450-4588",
+   "events/shroud_events.txt:4592-4721",
+   "events/shroud_events.txt:4725-4877",
+   "events/shroud_events.txt:4881-5148",
+   "events/shroud_events.txt:5152-5281",
+   "events/shroud_events.txt:5285-5399",
+   "events/shroud_events.txt:5403-5532",
+   "events/shroud_events.txt:5536-5668",
+   "events/shroud_events.txt:5672-5856",
+   "events/shroud_events.txt:5860-6060",
+   "events/shroud_events.txt:6064-6394",
+   "events/shroud_events.txt:6433-6738",
+   "events/shroud_events.txt:6742-7065",
+   "events/shroud_events.txt:7069-7215",
+   "common/script_values (delve_success_chance_from_techs, non_component_delve_roll)",
+   "events/shroud_events.txt:7219-7386",
+   "events/shroud_events.txt:7557-7714",
+   "events/shroud_events.txt:7389-7553",
+   "events/shroud_events.txt:7716-7850",
+   "events/shroud_events.txt:7854-7886",
+   "events/shroud_events.txt:7889-7935",
+   "events/shroud_events.txt:7938-7970",
+   "events/shroud_events.txt:7973-8005",
+   "events/shroud_events.txt:8008-8040",
+   "events/shroud_events.txt:8043-8086",
+   "events/shroud_events.txt:8089-8121",
+   "events/shroud_events.txt:8124-8156"
   ],
-  "guide": "public/summaries/event-shroud-3000.md"
+  "guide": "public/summaries/event-shroud-3000.md",
+  "uncertain": [
+   "Tooltip says all leaders; the effect is limited to has_psionic_leader_trait = yes (events/shroud_events.txt:8074-8083)."
+  ]
+ },
+ "absorbed": [
+  "event-shroud-3005",
+  "event-shroud-3010",
+  "event-shroud-3015",
+  "event-shroud-3020",
+  "event-shroud-3025",
+  "event-shroud-3030",
+  "event-shroud-3035",
+  "event-shroud-3040",
+  "event-shroud-3045",
+  "event-shroud-3050",
+  "event-shroud-3055",
+  "event-shroud-3060",
+  "event-shroud-3065",
+  "event-shroud-3070",
+  "event-shroud-3100",
+  "event-shroud-3105",
+  "event-shroud-3110",
+  "event-shroud-3115",
+  "event-shroud-3120",
+  "event-shroud-3200",
+  "event-shroud-3210",
+  "event-shroud-3220",
+  "event-shroud-3230",
+  "event-shroud-3240",
+  "event-shroud-3250",
+  "event-shroud-3260",
+  "event-shroud-3270"
+ ],
+ "nodeLabels": {
+  "shroud.3063": {
+   "zh": "5年后领袖归来",
+   "en": "Leader returns after 5 years"
+  }
+ },
+ "placeholderDocs": {
+  "shroud.3063": {
+   "from.GetName": {
+    "zh": "这位领袖",
+    "en": "the leader",
+    "note": {
+     "zh": "游戏里这里会出现回归的领袖的名字。",
+     "en": "In the game, the name of the returning leader appears here."
+    }
+   }
+  }
+ },
+ "groups": [
+  {
+   "kind": "exclusive",
+   "members": [
+    "shroud.3101",
+    "shroud.3102"
+   ],
+   "label": {
+    "zh": "成功或失败",
+    "en": "Success or failure"
+   },
+   "note": {
+    "zh": "基础60:40，成功权重随灵能科技增加，失败权重在持有泽珞水晶时减半。",
+    "en": "Base 60:40; success grows with psionic techs; failure halves with the Zro Crystal."
+   }
+  },
+  {
+   "kind": "exclusive",
+   "members": [
+    "shroud.3106",
+    "shroud.3107"
+   ],
+   "label": {
+    "zh": "成功或失败",
+    "en": "Success or failure"
+   }
+  },
+  {
+   "kind": "exclusive",
+   "members": [
+    "shroud.3111",
+    "shroud.3112"
+   ],
+   "label": {
+    "zh": "成功或失败",
+    "en": "Success or failure"
+   }
+  },
+  {
+   "kind": "exclusive",
+   "members": [
+    "shroud.3116",
+    "shroud.3117"
+   ],
+   "label": {
+    "zh": "成功或失败",
+    "en": "Success or failure"
+   }
+  }
+ ],
+ "family": {
+  "title": {
+   "zh": "灵潜失手",
+   "en": "Failed Delves"
+  },
+  "category": "stories",
+  "start": "shroud.3000",
+  "members": [
+   "shroud.3000",
+   "shroud.3005",
+   "shroud.3010",
+   "shroud.3015",
+   "shroud.3020",
+   "shroud.3025",
+   "shroud.3030",
+   "shroud.3035",
+   "shroud.3040",
+   "shroud.3045",
+   "shroud.3050",
+   "shroud.3055",
+   "shroud.3060",
+   "shroud.3065",
+   "shroud.3070",
+   "shroud.3100",
+   "shroud.3105",
+   "shroud.3110",
+   "shroud.3115",
+   "shroud.3120",
+   "shroud.3200",
+   "shroud.3210",
+   "shroud.3220",
+   "shroud.3230",
+   "shroud.3240",
+   "shroud.3250",
+   "shroud.3260",
+   "shroud.3270"
+  ]
  }
 }

@@ -17,6 +17,22 @@
     "zh": "106 选项在隐藏随机中各 33%；3205 在“机械主义者”起源为 0。",
     "en": "106’s hidden roll, 33% each; 3205 is 0 for Mechanists."
    }
+  },
+  {
+   "kind": "exclusive",
+   "members": [
+    "observation.1402",
+    "observation.1404",
+    "observation.1406"
+   ],
+   "label": {
+    "zh": "核战争的三种后果",
+    "en": "Three nuclear-war results"
+   },
+   "note": {
+    "zh": "权重约 5:5:200（非军国者前两项 ×0.5）。",
+    "en": "Weights ≈5:5:200 (the first two ×0.5 for non-militarist countries)."
+   }
   }
  ],
  "notes": [
@@ -39,7 +55,8 @@
    "events/observation_events.txt:579-1383",
    "events/observation_events.txt:999-1069",
    "common/special_projects/00_projects_1.txt:736-760",
-   "common/on_actions/00_on_actions.txt:140-200"
+   "common/on_actions/00_on_actions.txt:140-200",
+   "events/observation_events.txt:3644-4105"
   ],
   "uncertain": [],
   "guide": "public/summaries/event-observation-100.md"
@@ -159,7 +176,30 @@
    "pre_ftl_planet.GetPlanetHabitat": {
     "zh": "行星",
     "en": "planet"
+   },
+   "pre_ftl_country.GetName": {
+    "zh": "这个前FTL文明",
+    "en": "the pre-FTL civilisation",
+    "note": {
+     "zh": "游戏里这里会出现这个前FTL文明的名称。",
+     "en": "In the game, the name of the pre-FTL civilisation appears here."
+    }
    }
   }
+ },
+ "absorbed": [
+  "event-observation-1400"
+ ],
+ "family": {
+  "title": {
+   "zh": "科学家失踪",
+   "en": "Missing Scientist"
+  },
+  "category": "society",
+  "start": "observation.101",
+  "members": [
+   "observation.100",
+   "observation.1400"
+  ]
  }
 }

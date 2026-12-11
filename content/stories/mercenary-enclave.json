@@ -40,7 +40,9 @@
    "enclave.2040",
    "enclave.2",
    "enclave.23",
-   "enclave.27"
+   "enclave.27",
+   "enclave.2045",
+   "enclave.2059"
   ]
  },
  "nodeLabels": {
@@ -91,6 +93,14 @@
   "situations:mercenary_dividends": {
    "zh": "佣兵分红（循环）",
    "en": "Mercenary dividends (repeating)"
+  },
+  "enclave.2060": {
+   "zh": "佣兵舰队合约到期",
+   "en": "Mercenary contract ended"
+  },
+  "shroud.6878": {
+   "zh": "灵督舰队合约到期",
+   "en": "Mindwarden contract ended"
   }
  },
  "notes": [
@@ -129,6 +139,18 @@
    "kind": "review",
    "zh": "审阅注：佣兵城邦空间站卷入战斗时（on_entering_battle，00_on_actions.txt:1378，enclave.27），城邦召回已出租舰队；若租用方不是攻击者，1天后向其发出本通知并退款（overlord_enclaves_events.txt:352-397）。灵督城邦使用另一套文本。",
    "en": "Review note: when a mercenary enclave station enters battle (on_entering_battle, 00_on_actions.txt:1378, enclave.27) the enclave recalls its leased fleet; if the client is not the attacker it gets this notice with a refund one day later (overlord_enclaves_events.txt:352-397). Mindwarden enclaves use their own wording."
+  },
+  {
+   "doc": "enclave.2050",
+   "kind": "review",
+   "zh": "审阅注：每两年检查（on_bi_yearly_pulse，00_on_actions.txt:273）：大可汗在世且有佣兵城邦未出租舰队时，若城邦所在星系的拥有者是AI，可汗直接雇佣；否则向该拥有者发出本通知。无论如何回复，60天（无礼回绝为7天）后若仍无人租用，隐藏事件enclave.2051让可汗租走主力舰队（1510天）。",
+   "en": "Review note: bi-yearly check (on_bi_yearly_pulse, 00_on_actions.txt:273): with the Great Khan alive and a mercenary enclave whose fleet is not leased, the Khan hires it directly if the enclave's system owner is an AI; otherwise that owner gets this notice. Whatever the answer, if nobody has leased the fleet after 60 days (7 if rudely refused), hidden enclave.2051 gives the main fleet to the Khan for 1510 days."
+  },
+  {
+   "doc": "shroud.6878",
+   "kind": "review",
+   "zh": "审阅注：选择“打开通信频道”会打开灵督城邦自己的联络菜单（shroud.4201，属“灵督”起源内容），此处不展开。",
+   "en": "Review note: 'open communications' opens the Mindwarden enclave's own contact menu (shroud.4201, Mindwardens origin content); not expanded here."
   }
  ],
  "review": {
@@ -143,9 +165,13 @@
    "events/overlord_enclaves_events.txt",
    "common/situations/03_AI_empire_situations.txt",
    "common/scripted_effects/enclave_effects.txt",
-   "common/on_actions/00_on_actions.txt"
+   "common/on_actions/00_on_actions.txt",
+   "events/shroud_events.txt"
   ],
-  "guide": "public/summaries/mercenary-enclave.md"
+  "guide": "public/summaries/mercenary-enclave.md",
+  "uncertain": [
+   "The Mindwarden-variant renewal link is suppressed until the Mindwarden menu has an owning family (ledger request 3)."
+  ]
  },
  "placeholders": {
   "mercenary_enclave_country.GetName": {
@@ -245,12 +271,52 @@
      "en": "In the game, the mercenary enclave's name appears here."
     }
    }
+  },
+  "enclave.2050": {
+   "khan_country.GetName": {
+    "zh": "那个帝国",
+    "en": "the other empire",
+    "note": {
+     "zh": "游戏里这里会出现那个帝国的名称。",
+     "en": "In the game, that empire's name appears here."
+    }
+   },
+   "mercenary_enclave_country.GetName": {
+    "zh": "佣兵城邦",
+    "en": "the mercenary enclave",
+    "note": {
+     "zh": "游戏里这里会出现佣兵城邦的名称。",
+     "en": "In the game, the mercenary enclave's name appears here."
+    }
+   }
+  },
+  "shroud.6878": {
+   "event_target:mercenary_enclave_country.GetName": {
+    "zh": "佣兵城邦",
+    "en": "mercenary enclave",
+    "note": {
+     "zh": "游戏里这里会出现佣兵城邦的名称。",
+     "en": "In the game, the mercenary enclave's name appears here."
+    }
+   }
+  },
+  "enclave.2060": {
+   "event_target:mercenary_enclave_country.GetName": {
+    "zh": "佣兵城邦",
+    "en": "mercenary enclave",
+    "note": {
+     "zh": "游戏里这里会出现佣兵城邦的名称。",
+     "en": "In the game, the mercenary enclave's name appears here."
+    }
+   }
   }
  },
  "absorbed": [
   "event-enclave-2",
   "event-enclave-23",
-  "event-enclave-27"
+  "event-enclave-27",
+  "event-enclave-2045",
+  "event-enclave-2059"
  ],
  "groups": [
   {
@@ -266,6 +332,21 @@
    "note": {
     "zh": "enclave.23（on_ship_destroyed_victim，00_on_actions.txt:1423）：摧毁者收到enclave.25（+2000合金/能量），其他有通讯的帝国收到enclave.26；建立者另有台词。",
     "en": "enclave.23 (on_ship_destroyed_victim, 00_on_actions.txt:1423): the destroyer gets enclave.25 (+2000 alloys/energy), every other empire in contact gets enclave.26; the founder has its own reply."
+   }
+  },
+  {
+   "kind": "exclusive",
+   "members": [
+    "enclave.2060",
+    "shroud.6878"
+   ],
+   "label": {
+    "zh": "按佣兵城邦类型二选一",
+    "en": "One of two notices, by enclave type"
+   },
+   "note": {
+    "zh": "enclave.2059：若出租方是灵督城邦则发shroud.6878，否则发enclave.2060（overlord_enclaves_events.txt:3937-3976）。",
+    "en": "enclave.2059: Mindwarden enclave -> shroud.6878, otherwise enclave.2060 (overlord_enclaves_events.txt:3937-3976)."
    }
   }
  ],
@@ -292,5 +373,55 @@
    },
    "evidence": "overlord_enclaves_events.txt:264-271"
   }
- }
+ },
+ "suppress": [
+  {
+   "from": "shroud.6878",
+   "to": "shroud.4205",
+   "option": "enclave.2060.b",
+   "evidence": "shroud.6878.b -> hidden router shroud.4201 (shroud_events.txt:11684-11736) opens the Mindwarden enclave's own contact menu (Mindwardens origin content, no owning family yet; see C6 ledger request 3). Not a continuation of this notice."
+  },
+  {
+   "from": "shroud.6878",
+   "to": "shroud.4300",
+   "option": "enclave.2060.b",
+   "evidence": "shroud.6878.b -> hidden router shroud.4201 (shroud_events.txt:11684-11736) opens the Mindwarden enclave's own contact menu (Mindwardens origin content, no owning family yet; see C6 ledger request 3). Not a continuation of this notice."
+  },
+  {
+   "from": "shroud.6878",
+   "to": "shroud.4320",
+   "option": "enclave.2060.b",
+   "evidence": "shroud.6878.b -> hidden router shroud.4201 (shroud_events.txt:11684-11736) opens the Mindwarden enclave's own contact menu (Mindwardens origin content, no owning family yet; see C6 ledger request 3). Not a continuation of this notice."
+  },
+  {
+   "from": "shroud.6878",
+   "to": "shroud.4340",
+   "option": "enclave.2060.b",
+   "evidence": "shroud.6878.b -> hidden router shroud.4201 (shroud_events.txt:11684-11736) opens the Mindwarden enclave's own contact menu (Mindwardens origin content, no owning family yet; see C6 ledger request 3). Not a continuation of this notice."
+  },
+  {
+   "from": "shroud.6878",
+   "to": "shroud.4350",
+   "option": "enclave.2060.b",
+   "evidence": "shroud.6878.b -> hidden router shroud.4201 (shroud_events.txt:11684-11736) opens the Mindwarden enclave's own contact menu (Mindwardens origin content, no owning family yet; see C6 ledger request 3). Not a continuation of this notice."
+  },
+  {
+   "from": "shroud.6878",
+   "to": "shroud.6851",
+   "option": "enclave.2060.b",
+   "evidence": "shroud.6878.b -> hidden router shroud.4201 (shroud_events.txt:11684-11736) opens the Mindwarden enclave's own contact menu (Mindwardens origin content, no owning family yet; see C6 ledger request 3). Not a continuation of this notice."
+  },
+  {
+   "from": "shroud.6878",
+   "to": "shroud.6852",
+   "option": "enclave.2060.b",
+   "evidence": "shroud.6878.b -> hidden router shroud.4201 (shroud_events.txt:11684-11736) opens the Mindwarden enclave's own contact menu (Mindwardens origin content, no owning family yet; see C6 ledger request 3). Not a continuation of this notice."
+  },
+  {
+   "from": "shroud.6878",
+   "to": "shroud.6853",
+   "option": "enclave.2060.b",
+   "evidence": "shroud.6878.b -> hidden router shroud.4201 (shroud_events.txt:11684-11736) opens the Mindwarden enclave's own contact menu (Mindwardens origin content, no owning family yet; see C6 ledger request 3). Not a continuation of this notice."
+  }
+ ]
 }

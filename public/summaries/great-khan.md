@@ -67,6 +67,37 @@ Three entries lead to the same notice 513:
 - r3-integrate（2026-10-13）：并入原 event-marauder-711（补漏路径）：on_leader_death（00_on_actions.txt:2386）触发隐藏 marauder.711（events/marauder_events.txt:10254-10281），死者带 great_khan 领袖标记时补设全局标记 great_khan_dead、清理可汗领袖，10天后 marauder.712（若尚未处理死亡：按年老死亡处理）→ 玩家通知 marauder.513，200–300天后 marauder.600 决定部落未来；与 511/514 的自然死亡路径互斥（khan_dead_event_fine 标记）。
   r3-integrate (2026-10-13): Folded in the former event-marauder-711 (failsafe path): on_leader_death (00_on_actions.txt:2386) fires hidden marauder.711 (events/marauder_events.txt:10254-10281); for a great_khan leader it sets the global flag great_khan_dead and clears the Khan leader, 10 days later marauder.712 (treats the death as old age if not yet handled) -> player notice marauder.513, 200-300 days later marauder.600 decides the horde's future; exclusive with the natural-death path of 511/514 (khan_dead_event_fine flag).
 
+## 大可汗战败 / Great Khan Meets Defeat
+
+### 如何开始 How it starts
+
+on_ship_destroyed_victim（common/on_actions/00_on_actions.txt:1413）触发隐藏事件 marauder.505（events/marauder_events.txt:7618-7655）：觉醒的劫掠者（awakened_marauders）的大可汗旗舰所在舰队被全歼，且全局标记 great_khan_defeated_once 尚未设置。
+Hidden marauder.505 runs when the Great Khan's fleet is wiped out for the first time.
+
+### 剧情脉络 Story outline
+
+1. 505 设标记并流放可汗，向所有玩家国发 marauder.506 “大可汗战败”（可汗并非不可战胜）。 Players are told in 506.
+2. 180–360 天后全局事件国家触发隐藏 marauder.523：如果发送者仍存在 → marauder.507（创建可汗的第二支舰队和陆军）→ 玩家收到 marauder.508 “大可汗归来”（可汗的外交消息，按是否为附庸/灭绝者而三种正文）；否则玩家收到 marauder.524 “大可汗被视为已死”。
+   180-360 days later hidden 523 either revives the Khan (507 -> player notice 508) or announces 524.
+3. 第二次战败走 marauder.509（见“大可汗之死”的后续故事）。 The second defeat is hidden 509 (death story).
+
+### 分支与结局 Branches and outcomes
+
+- 508 与 524 互斥（归来 / 被视为已死）。 508 and 524 are exclusive.
+- 524 的两个选项按玩家身份（普通 / 其他）出现。 524's options depend on the player.
+
+### 条件与文明差异 Conditions and variants
+
+- 508 的三种正文：卫星国/反叛卫星国、普通国家、灭绝类政体。 508 has three texts (satrapy, ordinary, genocidal).
+
+### 审阅记录 Review notes
+
+- 审阅 Reviewed 2026-10-13
+- 来源 Sources：events/marauder_events.txt, common/on_actions/00_on_actions.txt
+- 已核对 Checked：marauder.505-508、523、524 的触发与分派。
+- 不确定 Uncertain：523 中 exists = from 的 from 在脚本里是 505 的发起国；未能从文件独立证实 524 的具体出现条件（when 'from' no longer exists）。
+  The exact scope of 'from' in marauder.523 was not verified.
+
 ## 审阅记录 Review notes
 
 - 审阅 Reviewed 2026-10-12
@@ -79,3 +110,5 @@ Three entries lead to the same notice 513:
   Open questions: The first defeat (505/506/508/524) and death by age (511-514) belong to stories owned by another reviewer and are only referenced here; merging them into this family is suggested.
 - 2026-12-09 并入「大可汗之死」（原 `event-marauder-511`）。
   2026-12-09 merged in "The Death of the Great Khan" (formerly `event-marauder-511`).
+- 2026-12-10 并入「大可汗战败」（原 `event-marauder-505`）。
+  2026-12-10 merged in "Great Khan Meets Defeat" (formerly `event-marauder-505`).

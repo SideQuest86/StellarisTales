@@ -16,7 +16,18 @@
    "events/anomaly_events_1.txt:79 (anomaly.10)",
    "events/anomaly_events_4.txt:2703 (anomaly.6825)",
    "common/anomalies/00_anomaly_categories.txt:547",
-   "events/anomaly_events_1.txt:4759 (anomaly.695)"
+   "events/anomaly_events_1.txt:4759 (anomaly.695)",
+   "common/anomalies/00_anomaly_categories.txt:526",
+   "events/anomaly_events_2.txt:42 (anomaly.2510)",
+   "common/special_projects/00_projects_1.txt (SEA_EXPEDITION_PROJECT)",
+   "events/anomaly_events_2.txt:90 (anomaly.2512)",
+   "events/anomaly_events_2.txt:141 (anomaly.2513)",
+   "events/anomaly_events_4.txt:3369 (anomaly.6900)",
+   "common/anomalies/00_anomaly_categories.txt:257",
+   "events/anomaly_events_1.txt:3871 (anomaly.300)",
+   "events/anomaly_events_4.txt:2851 (anomaly.6845)",
+   "common/special_projects/00_projects_3.txt (GAS_RESTORATION)",
+   "events/anomaly_events_4.txt:2914 (anomaly.6850)"
   ],
   "uncertain": [],
   "guide": "public/summaries/anomaly-life-toxic-category.md"
@@ -49,11 +60,97 @@
      "en": "In the game, this asteroid's name appears here."
     }
    }
+  },
+  "anomaly.2510": {
+   "Root.GetLeaderName": {
+    "zh": "科学家",
+    "en": "scientist",
+    "note": {
+     "zh": "游戏里这里会出现首席科学家的姓名。",
+     "en": "In the game, the lead scientist's name appears here."
+    }
+   }
+  },
+  "anomaly.2512": {
+   "Root.GetLeaderName": {
+    "zh": "科学家",
+    "en": "scientist",
+    "note": {
+     "zh": "游戏里这里会出现首席科学家的姓名。",
+     "en": "In the game, the lead scientist's name appears here."
+    }
+   }
+  },
+  "anomaly.2513": {
+   "Root.GetLeaderName": {
+    "zh": "科学家",
+    "en": "scientist",
+    "note": {
+     "zh": "游戏里这里会出现首席科学家的姓名。",
+     "en": "In the game, the lead scientist's name appears here."
+    }
+   }
+  },
+  "anomaly.6900": {
+   "Owner.Capital.GetName": {
+    "zh": "我们的首都",
+    "en": "our capital",
+    "note": {
+     "zh": "游戏里这里会出现你的首都星球的名称。",
+     "en": "In the game, the name of your capital planet appears here."
+    }
+   }
+  },
+  "special_projects:SEA_EXPEDITION_PROJECT": {
+   "From.GetName": {
+    "zh": "这颗星球",
+    "en": "this planet",
+    "note": {
+     "zh": "游戏里这里会出现这颗星球的名称。",
+     "en": "In the game, this planet's name appears here."
+    }
+   }
+  },
+  "anomaly.300": {
+   "From.GetName": {
+    "zh": "",
+    "en": "",
+    "omit": [
+     "en",
+     "zh"
+    ],
+    "note": {
+     "zh": "游戏里这里会出现这颗气态巨行星的名称。",
+     "en": "In the game, the gas giant's name appears here."
+    }
+   }
+  },
+  "anomaly.6850": {
+   "FromFromFrom.GetName": {
+    "zh": "那颗气态巨行星",
+    "en": "that gas giant",
+    "note": {
+     "zh": "游戏里这里会出现这颗气态巨行星的名称。",
+     "en": "In the game, the gas giant's name appears here."
+    }
+   }
+  },
+  "special_projects:GAS_RESTORATION": {
+   "From.GetName": {
+    "zh": "这颗气态巨行星",
+    "en": "this gas giant",
+    "note": {
+     "zh": "游戏里这里会出现这颗气态巨行星的名称。",
+     "en": "In the game, this gas giant's name appears here."
+    }
+   }
   }
  },
  "absorbed": [
   "anomaly-life-asteroid-category",
-  "anomaly-life-barren-category"
+  "anomaly-life-barren-category",
+  "anomaly-life-frozen-category",
+  "anomaly-life-gasgiant-category"
  ],
  "family": {
   "title": {
@@ -65,7 +162,9 @@
   "members": [
    "anomalies:life_toxic_category",
    "anomalies:life_asteroid_category",
-   "anomalies:life_barren_category"
+   "anomalies:life_barren_category",
+   "anomalies:life_frozen_category",
+   "anomalies:life_gasgiant_category"
   ]
  }
 }

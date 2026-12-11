@@ -99,6 +99,58 @@ One window: the contract is ended under "clause 285b.15", the fleet returns home
 - 来源 Sources：events/overlord_enclaves_events.txt:352（enclave.27）, :400（enclave.29）; common/on_actions/00_on_actions.txt:1378
 已核对触发条件、退款效果与变体文本。覆盖完整。Checked trigger, refund and text variants. Coverage complete.
 
+## 不应拒绝的交易 / A Deal We Should Not Refuse
+
+### 如何开始 How it starts
+每两年检查一次：大可汗（觉醒掠夺者）存在且未死，并有某个佣兵城邦的舰队未出租。若该城邦所在星系属于 AI，可汗直接雇走舰队，不出现窗口；若属于玩家，则该玩家收到本通知。
+Bi-yearly check: the Great Khan exists and lives, and some mercenary enclave has no leased fleet. If the enclave's system belongs to an AI the Khan simply hires the fleet; if it belongs to a player, that player gets this notice.
+
+### 剧情脉络 Story outline
+城邦告知：可汗提出了“无法拒绝”的报价，除非两个月内另有雇主。
+The enclave reports the Khan's offer and asks for a counter-hire within two months.
+
+### 分支与结局 Branches and outcomes
+- 联络该城邦：打开“佣兵城邦”联络菜单（跨故事链接），可抢先租下舰队；60天后检查。Contact them: opens the Mercenary Enclave menu to hire the fleet first; checked after 60 days.
+- 暂时负担不起：60天后检查。Cannot afford it: checked after 60 days.
+- 斥为叛徒：7天后检查。Call them traitors: checked after 7 days.
+- 检查（隐藏 enclave.2051）：若舰队仍未被租用，主力舰队交给可汗1510天并跟随可汗舰队。The hidden check gives the still-unleased main fleet to the Khan for 1510 days.
+
+### 审阅记录 Review notes
+
+- 审阅 Reviewed 2026-10-12（C6）
+- 来源 Sources：events/overlord_enclaves_events.txt:3667（enclave.2045）, :3776（enclave.2050）, :3816（enclave.2051）; common/on_actions/00_on_actions.txt:273
+已核对触发条件、AI/玩家分支、三个选项的延迟与 enclave.2051 效果。覆盖完整。
+Checked trigger, AI/player split, the three options' delays and enclave.2051. Coverage complete.
+
+## 舰队合约到期 / Fleet Contract Ended
+
+### 如何开始 How it starts
+从佣兵城邦租用的舰队合约到期时（on_fleet_contract_expired），隐藏事件 enclave.2059 检查租用方为玩家、出租方为佣兵城邦后，向租用方发出通知。
+When a fleet leased from a mercenary enclave reaches the end of its contract (on_fleet_contract_expired), hidden enclave.2059 checks that the client is a player and the owner a mercenary enclave, then notifies the client.
+
+### 剧情脉络 Story outline
+单窗口通知，按出租城邦类型二选一（互斥）：
+One notice, chosen by enclave type (exclusive):
+- 普通佣兵城邦 → enclave.2060“舰队合约到期”。Ordinary mercenary enclave → enclave.2060.
+- 灵督城邦 → shroud.6878（同标题，灵督画面）。Mindwarden enclave → shroud.6878 (same title, Mindwarden art).
+
+### 分支与结局 Branches and outcomes
+- “是的，打开通信频道”：普通城邦打开“佣兵城邦”联络菜单（跨故事链接，可在那里续约）；灵督城邦打开其自身菜单（灵督起源内容，此处未展开）。
+  'Yes, open communications' opens the Mercenary Enclave contact menu (cross-story link, where the lease can be renewed); for a Mindwarden enclave it opens that enclave's own menu (Mindwardens origin content, not expanded here).
+- “这次就不了”：舰队离开，结束。'Not at this time': the fleet departs.
+
+### 条件与文明差异 Conditions and variants
+仅玩家租用方会收到；AI 无通知。Only player clients receive it.
+
+### 审阅记录 Review notes
+
+- 审阅 Reviewed 2026-10-12（C6）
+- 来源 Sources：events/overlord_enclaves_events.txt:3937（enclave.2059）, :3979（enclave.2060）; events/shroud_events.txt:19269（shroud.6878）; common/on_actions/00_on_actions.txt:1837
+- 已核对 enclave.2059 的 if/else、两份通知的选项，以及 on_action 位置。Checked the if/else in enclave.2059, both notices' options and the on_action.
+- 更正：草稿把灵督城邦的整套联络菜单（约40个窗口）嵌入本故事；已用 suppress 断开，并在台账中请求为该菜单建立独立故事族，届时应删除这些 suppress 以恢复跨故事链接。
+  Correction: the draft embedded the whole Mindwarden contact menu (~40 windows); those edges are suppressed pending a Mindwarden-menu family (ledger request 3), after which the suppressions should be removed.
+- 覆盖完整。Coverage complete.
+
 ## 审阅记录 Review notes
 
 - 审阅 Reviewed 2026-10-12（C6）
@@ -115,3 +167,7 @@ One window: the contract is ended under "clause 285b.15", the fleet returns home
   2026-12-09 merged in "Mercenary Enclave Destroyed" (formerly `event-enclave-23`).
 - 2026-12-09 并入「舰队紧急召回」（原 `event-enclave-27`）。
   2026-12-09 merged in "Emergency Fleet Recall" (formerly `event-enclave-27`).
+- 2026-12-10 并入「不应拒绝的交易」（原 `event-enclave-2045`）。
+  2026-12-10 merged in "A Deal We Should Not Refuse" (formerly `event-enclave-2045`).
+- 2026-12-10 并入「舰队合约到期」（原 `event-enclave-2059`）。
+  2026-12-10 merged in "Fleet Contract Ended" (formerly `event-enclave-2059`).

@@ -25,7 +25,10 @@
    "first_contact.321",
    "first_contact.322",
    "first_contact.330",
-   "first_contact.332"
+   "first_contact.332",
+   "first_contact.1110",
+   "first_contact.1100",
+   "first_contact.1105"
   ]
  },
  "titleFrom": "first_contact.250",
@@ -313,7 +316,12 @@
   },
   "sources": [
    "events/first_contact_events.txt:2379-4800",
-   "common/first_contact/00_first_contact.txt:1134-1545"
+   "common/first_contact/00_first_contact.txt:1134-1545",
+   "events/first_contact_events.txt:8194-8286",
+   "common/scripted_effects/first_contact_effects.txt:167-215",
+   "common/first_contact/00_first_contact.txt:1325-1425",
+   "events/first_contact_events.txt:8070-8095",
+   "events/first_contact_events.txt:8096-8193"
   ],
   "uncertain": [
    "first_contact_can_capture_ship 等条件的内部定义在引擎/脚本触发器中，未展开。 / Internal definitions of triggers such as first_contact_can_capture_ship were not expanded."
@@ -477,6 +485,97 @@
      "en": "In the game, your government appears here."
     }
    }
+  },
+  "first_contact.1110": {
+   "This.ContactCountry.GetName": {
+    "zh": "未知外星人",
+    "en": "unknown aliens",
+    "note": {
+     "zh": "游戏里这里会出现这个未知文明的暂用代称。",
+     "en": "In the game, the provisional designation of this unknown civilisation appears here."
+    }
+   },
+   "This.ContactCountry.GetRealName": {
+    "zh": "这个文明",
+    "en": "civilisation",
+    "note": {
+     "zh": "游戏里这里会出现这个外星文明的真实名称。",
+     "en": "In the game, the real name of this alien civilisation appears here."
+    }
+   },
+   "contact_country.GetAdj": {
+    "zh": "未知",
+    "en": "unknown",
+    "note": {
+     "zh": "游戏里这里会出现这个外星势力的形容词。",
+     "en": "In the game, the adjective for this alien power appears here."
+    }
+   },
+   "contact_country.GetName": {
+    "zh": "未知外星人",
+    "en": "unknown aliens",
+    "note": {
+     "zh": "游戏里这里会出现这个外星势力的代称。",
+     "en": "In the game, the working name of this alien power appears here."
+    }
+   }
+  },
+  "first_contact.1100": {
+   "contact_country.GetName": {
+    "zh": "未知外星人",
+    "en": "unknown aliens",
+    "note": {
+     "zh": "游戏里这里会出现这个外星势力的代称。",
+     "en": "In the game, the working name of this alien power appears here."
+    }
+   }
+  },
+  "first_contact.1105": {
+   "contact_country.GetAdj": {
+    "zh": "未知",
+    "en": "unknown",
+    "note": {
+     "zh": "游戏里这里会出现这个外星势力的形容词。",
+     "en": "In the game, the adjective for this alien power appears here."
+    }
+   },
+   "contact_country.GetName": {
+    "zh": "集体",
+    "en": "collective",
+    "note": {
+     "zh": "游戏里这里会出现这个外星群体的名称。",
+     "en": "In the game, the name of this alien group appears here."
+    }
+   },
+   "contact_country.GetSpeciesEarNamePlural": {
+    "zh": "耳朵",
+    "en": "ears",
+    "note": {
+     "zh": "游戏里这里会出现这个外星物种耳朵的名称。",
+     "en": "In the game, the name of this alien species' ears appears here."
+    }
+   },
+   "contact_country.GetSpeciesHandNamePlural": {
+    "zh": "手",
+    "en": "hands",
+    "note": {
+     "zh": "游戏里这里会出现这个外星物种手的名称。",
+     "en": "In the game, the name of this alien species' hands appears here."
+    }
+   },
+   "contact_country.GetSpeciesOrganNamePlural": {
+    "zh": "器官",
+    "en": "organs",
+    "note": {
+     "zh": "游戏里这里会出现这个外星物种器官的名称。",
+     "en": "In the game, the name of this alien species' organs appears here."
+    }
+   }
   }
- }
+ },
+ "absorbed": [
+  "event-first-contact-1110",
+  "event-first-contact-1100",
+  "event-first-contact-1105"
+ ]
 }

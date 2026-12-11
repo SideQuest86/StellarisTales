@@ -6,14 +6,15 @@
    "en": "The Eternal Chorus"
   },
   "category": "stories",
-  "start": "arkship.140",
+  "start": "arkship.1160",
   "members": [
    "arkship.140",
    "event_chains:arkship_eternal_chorus_chain",
    "arkship.141",
    "arkship.142",
    "arkship.150",
-   "special_projects:ARKSHIP_ETERNAL_CHORUS_PROJECT"
+   "special_projects:ARKSHIP_ETERNAL_CHORUS_PROJECT",
+   "arkship.1160"
   ]
  },
  "bridges": [
@@ -60,7 +61,8 @@
    "events/nomads_arkship_events.txt",
    "common/missions/missions/02_contracts.txt",
    "common/special_projects/06_projects_nomads.txt",
-   "common/on_actions/00_on_actions.txt"
+   "common/on_actions/00_on_actions.txt",
+   "common/scripted_variables/10_scripted_variables_nomads.txt"
   ],
   "guide": "public/summaries/event-arkship-140.md",
   "uncertain": [
@@ -95,9 +97,27 @@
      "en": "In the game, the name of the Eternal Chorus leader appears here."
     }
    }
+  },
+  "arkship.1160": {
+   "Root.GetName": {
+    "zh": "",
+    "en": "this ship",
+    "omit": [
+     "zh"
+    ]
+   },
+   "solar_system.GetName": {
+    "zh": "此",
+    "en": "star",
+    "note": {
+     "zh": "游戏里这里会出现这个星系的名称。",
+     "en": "In the game, this star system's name appears here."
+    }
+   }
   }
  },
  "absorbed": [
-  "project-arkship-eternal-chorus-project"
+  "project-arkship-eternal-chorus-project",
+  "event-arkship-1160"
  ]
 }

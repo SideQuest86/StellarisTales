@@ -6,9 +6,10 @@
    "en": "The Microverse"
   },
   "category": "rifts",
-  "start": "astral_rifts:microverse",
+  "start": "special_projects:ASTRAL_SCAR_INSTABILITY",
   "members": [
-   "astral_rifts:microverse"
+   "astral_rifts:microverse",
+   "astral_planes.6005"
   ]
  },
  "category": "rifts",
@@ -45,6 +46,28 @@
     "en": "A star's reverse birth is recorded from end to beginning; the exploration ends with 10 years of “A Star is Born”."
    },
    "evidence": "events/astral_rifts_1_events.txt:846-868"
+  },
+  "astral_planes.6007": {
+   "label": {
+    "zh": "缝死细缝：星界丝缕",
+    "en": "Stitched shut: astral threads"
+   },
+   "note": {
+    "zh": "细缝被封闭并从星系中移除；获得大量星界丝缕与物理研究。",
+    "en": "The scar is sealed and removed from the system; a large astral thread reward and physics research."
+   },
+   "evidence": "events/astral_planes_events.txt:4081-4115"
+  },
+  "astral_planes.6009": {
+   "label": {
+    "zh": "星界坍缩",
+    "en": "Astral Collapse"
+   },
+   "note": {
+    "zh": "项目超时：细缝向内坍缩并消失，抛出少量星界丝缕。",
+    "en": "The project expired: the scar collapses inward and disappears, releasing a small amount of astral threads."
+   },
+   "evidence": "common/special_projects/02_projects_astral_planes.txt:46-50; events/astral_planes_events.txt:4139-4165"
   }
  },
  "notes": [
@@ -53,6 +76,12 @@
    "kind": "review",
    "zh": "两种来源：随机裂隙池抽取（权重 0.5，帝国已发现“不稳定星界细缝”后为 0），或在“不稳定星界细缝”事件中选择“把它炸开”，把细缝直接撕成本裂隙（astral_planes.6008）。",
    "en": "Two sources: a draw from the random rift pool (weight 0.5, 0 once the empire has found an Astral Scar Instability), or choosing “Blow it open.” in the Astral Scar Instability events, which splits the scar directly into this rift (astral_planes.6008)."
+  },
+  {
+   "doc": "special_projects:ASTRAL_SCAR_INSTABILITY",
+   "kind": "review",
+   "zh": "触发：科研船勘察一处星界细缝时（on_survey_planet → 隐藏事件 astral_planes.6005），帝国需已掌握星界采集与裂隙探球科技、境内有星界细缝、尚未探索过“微型宇宙”、且此前未发现过这种不稳定；满足时 80% 概率开启本项目，20% 什么也不发生。",
+   "en": "Trigger: when a science ship surveys an Astral Scar (on_survey_planet → hidden event astral_planes.6005), if the empire has Astral Harvesting and Rift Sphere, owns a scar within its borders, has not explored the Microverse and has not found an instability before: 80% chance to open this project, 20% nothing."
   }
  ],
  "review": {
@@ -66,9 +95,62 @@
   "sources": [
    "common/astral_rifts/00_astral_rifts.txt",
    "events/astral_rifts_1_events.txt",
-   "events/astral_planes_events.txt"
+   "events/astral_planes_events.txt",
+   "common/special_projects/02_projects_astral_planes.txt",
+   "common/on_actions/00_on_actions.txt",
+   "common/scripted_effects/astral_planes_effects.txt"
   ],
   "uncertain": [],
   "guide": "public/summaries/rift-microverse.md"
- }
+ },
+ "bridges": [
+  {
+   "from": "astral_planes.6008",
+   "to": "astral_rifts:microverse",
+   "conditional": false,
+   "label": {
+    "zh": "细缝被撕开成“微型宇宙”裂隙",
+    "en": "The scar opens as the Microverse rift"
+   },
+   "evidence": "events/astral_planes_events.txt:4127-4135 (6008 option: from = { split_astral_scar = { ID = microverse } }); common/scripted_effects/astral_planes_effects.txt:49-85 split_astral_scar -> spawn_astral_rift id = $ID$; rift definition common/astral_rifts/00_astral_rifts.txt:139"
+  }
+ ],
+ "groups": [
+  {
+   "kind": "exclusive",
+   "members": [
+    "astral_planes.6006",
+    "astral_planes.6009"
+   ],
+   "label": {
+    "zh": "项目完成或超时",
+    "en": "Project done or expired"
+   },
+   "note": {
+    "zh": "特殊项目 60 天、限时 1080 天：按时完成进入 6006，超时失败则细缝自行坍缩（6009）。",
+    "en": "The special project takes 60 days with a 1080-day limit: completing it opens 6006; if it expires the scar collapses on its own (6009)."
+   }
+  }
+ ],
+ "nodeLabels": {
+  "astral_planes.6008": {
+   "zh": "把细缝炸开",
+   "en": "The scar blown open"
+  }
+ },
+ "placeholderDocs": {
+  "astral_planes.6009": {
+   "FromFromFromFrom.System.GetName": {
+    "zh": "那个星系",
+    "en": "that system",
+    "note": {
+     "zh": "游戏里这里会出现那个星系的名称。",
+     "en": "In the game, the name of that system appears here."
+    }
+   }
+  }
+ },
+ "absorbed": [
+  "event-astral-planes-6005"
+ ]
 }

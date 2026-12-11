@@ -18,7 +18,14 @@
    "fallen_empires_tasks.1",
    "fallen_empires_tasks.21",
    "fallen_empires_tasks.23",
-   "fallen_empires_tasks.3"
+   "fallen_empires_tasks.3",
+   "fallen_empires_tasks.8",
+   "fallen_empires_tasks.7",
+   "fallen_empires_tasks.10",
+   "fallen_empires_tasks.11",
+   "fallen_empires_tasks.12",
+   "fallen_empires_tasks.13",
+   "event_chains:fe_stop_atrocity_task_chain"
   ]
  },
  "bridges": [
@@ -54,6 +61,39 @@
     "en": "We grant AI rights or servitude ourselves (mean 10 days)"
    },
    "evidence": "events/fallen_empire_tasks_events.txt:1789-1845 trigger: ai_full_rights or ai_servitude for the task-taker; mean_time_to_happen 10 days"
+  },
+  {
+   "from": "fallen_empires_tasks.8",
+   "choice": "fallen_empires_tasks.8.a",
+   "to": "fallen_empires_tasks.10",
+   "conditional": true,
+   "label": {
+    "zh": "7200天计时器到期，且未在战争中",
+    "en": "The 7200-day timer runs out while not at war"
+   },
+   "evidence": "events/fallen_empire_tasks_events.txt:1115-1121,1181-1230 option a sets fe_task_stop_atrocity_timer for 7200 days; fallen_empires_tasks.10 needs the timer gone and is_at_war = no"
+  },
+  {
+   "from": "fallen_empires_tasks.8",
+   "choice": "fallen_empires_tasks.8.a",
+   "to": "fallen_empires_tasks.11",
+   "conditional": true,
+   "label": {
+    "zh": "对象国禁止了清洗（平均10天）",
+    "en": "The target bans purging (mean 10 days)"
+   },
+   "evidence": "events/fallen_empire_tasks_events.txt:1233-1285 trigger: a country with fe_task_stop_atrocity_target now has allows_purge = no; mean_time_to_happen 10 days"
+  },
+  {
+   "from": "fallen_empires_tasks.8",
+   "choice": "fallen_empires_tasks.8.a",
+   "to": "fallen_empires_tasks.13",
+   "conditional": true,
+   "label": {
+    "zh": "我方自己允许清洗（平均10天）",
+    "en": "We ourselves allow purging (mean 10 days)"
+   },
+   "evidence": "events/fallen_empire_tasks_events.txt:1337-1390 trigger: allows_purge = yes for the task-taker; mean_time_to_happen 10 days"
   }
  ],
  "groups": [
@@ -63,6 +103,18 @@
     "fallen_empires_tasks.17",
     "fallen_empires_tasks.18",
     "fallen_empires_tasks.20"
+   ],
+   "label": {
+    "zh": "任务的失败结局",
+    "en": "Failure endings"
+   }
+  },
+  {
+   "kind": "exclusive",
+   "members": [
+    "fallen_empires_tasks.10",
+    "fallen_empires_tasks.11",
+    "fallen_empires_tasks.13"
    ],
    "label": {
     "zh": "任务的失败结局",
@@ -88,7 +140,9 @@
    "events/fallen_empire_tasks_events.txt:2023-2152",
    "common/on_actions/00_on_actions.txt:602",
    "events/fallen_empire_tasks_events.txt:704-953",
-   "common/on_actions/00_on_actions.txt:598"
+   "common/on_actions/00_on_actions.txt:598",
+   "events/fallen_empire_tasks_events.txt:955-1390",
+   "common/on_actions/00_on_actions.txt:599"
   ],
   "uncertain": [],
   "guide": "public/summaries/event-fallen-empires-tasks-14.md",
@@ -286,12 +340,147 @@
      "en": "In the game, the plural name of your species appears here."
     }
    }
+  },
+  "event_chains:fe_stop_atrocity_task_chain": {
+   "FallenEmpireTaskOrigin.GetName": {
+    "zh": "堕落帝国",
+    "en": "the fallen empires",
+    "note": {
+     "zh": "游戏里这里会出现堕落帝国的名称。",
+     "en": "In the game, the name of the fallen empire appears here."
+    }
+   },
+   "FallenEmpireTaskTarget.GetName": {
+    "zh": "那个帝国",
+    "en": "rogue empire",
+    "note": {
+     "zh": "游戏里这里会出现那个帝国的名称。",
+     "en": "In the game, the name of that empire appears here."
+    }
+   }
+  },
+  "fallen_empires_tasks.8": {
+   "From.GetName": {
+    "zh": "你们的帝国",
+    "en": "your empire"
+   },
+   "FallenEmpireTaskOrigin.GetName": {
+    "zh": "堕落帝国",
+    "en": "the fallen empire",
+    "note": {
+     "zh": "游戏里这里会出现堕落帝国的名称。",
+     "en": "In the game, the name of the fallen empire appears here."
+    }
+   },
+   "FallenEmpireTaskTarget.GetName": {
+    "zh": "那个帝国",
+    "en": "rogue empire",
+    "note": {
+     "zh": "游戏里这里会出现那个帝国的名称。",
+     "en": "In the game, the name of that empire appears here."
+    }
+   },
+   "From.GetSpeciesNamePluralCompliment": {
+    "zh": "公民",
+    "en": "citizens",
+    "note": {
+     "zh": "游戏里这里会出现对方物种的称呼。",
+     "en": "In the game, the form of address for the other empire's species appears here."
+    }
+   }
+  },
+  "fallen_empires_tasks.10": {
+   "FallenEmpireTaskOrigin.GetName": {
+    "zh": "堕落帝国",
+    "en": "the fallen empire",
+    "note": {
+     "zh": "游戏里这里会出现堕落帝国的名称。",
+     "en": "In the game, the name of the fallen empire appears here."
+    }
+   },
+   "FallenEmpireTaskTarget.GetName": {
+    "zh": "那个帝国",
+    "en": "rogue empire",
+    "note": {
+     "zh": "游戏里这里会出现那个帝国的名称。",
+     "en": "In the game, the name of that empire appears here."
+    }
+   },
+   "From.GetSpeciesName": {
+    "zh": "生物",
+    "en": "creature",
+    "note": {
+     "zh": "游戏里这里会出现对方物种的名称。",
+     "en": "In the game, the name of the other empire's species appears here."
+    }
+   }
+  },
+  "fallen_empires_tasks.11": {
+   "FallenEmpireTaskOrigin.GetName": {
+    "zh": "堕落帝国",
+    "en": "the fallen empire",
+    "note": {
+     "zh": "游戏里这里会出现堕落帝国的名称。",
+     "en": "In the game, the name of the fallen empire appears here."
+    }
+   },
+   "FallenEmpireTaskTarget.GetName": {
+    "zh": "那个帝国",
+    "en": "rogue empire",
+    "note": {
+     "zh": "游戏里这里会出现那个帝国的名称。",
+     "en": "In the game, the name of that empire appears here."
+    }
+   },
+   "FallenEmpireTaskTarget.GetSpeciesName": {
+    "zh": "那个物种",
+    "en": "rogue species",
+    "note": {
+     "zh": "游戏里这里会出现那个物种的名称。",
+     "en": "In the game, the name of that species appears here."
+    }
+   },
+   "From.GetSpeciesName": {
+    "zh": "生物",
+    "en": "creature",
+    "note": {
+     "zh": "游戏里这里会出现对方物种的名称。",
+     "en": "In the game, the name of the other empire's species appears here."
+    }
+   }
+  },
+  "fallen_empires_tasks.13": {
+   "FallenEmpireTaskOrigin.GetName": {
+    "zh": "堕落帝国",
+    "en": "the fallen empire",
+    "note": {
+     "zh": "游戏里这里会出现堕落帝国的名称。",
+     "en": "In the game, the name of the fallen empire appears here."
+    }
+   },
+   "FallenEmpireTaskTarget.GetName": {
+    "zh": "那个帝国",
+    "en": "rogue empire",
+    "note": {
+     "zh": "游戏里这里会出现那个帝国的名称。",
+     "en": "In the game, the name of that empire appears here."
+    }
+   },
+   "From.GetSpeciesName": {
+    "zh": "生物",
+    "en": "creature",
+    "note": {
+     "zh": "游戏里这里会出现对方物种的名称。",
+     "en": "In the game, the name of the other empire's species appears here."
+    }
+   }
   }
  },
  "absorbed": [
   "event-fallen-empires-tasks-1",
   "event-fallen-empires-tasks-21",
   "event-fallen-empires-tasks-23",
-  "event-fallen-empires-tasks-3"
+  "event-fallen-empires-tasks-3",
+  "event-fallen-empires-tasks-7"
  ]
 }

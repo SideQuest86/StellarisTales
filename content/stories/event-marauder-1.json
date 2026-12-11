@@ -29,7 +29,8 @@
    "marauder.750",
    "marauder.755",
    "marauder.760",
-   "marauder.765"
+   "marauder.765",
+   "marauder.4"
   ]
  },
  "bridges": [
@@ -96,6 +97,26 @@
   "marauder.765": {
    "zh": "可汗后裔：附庸氏族",
    "en": "Heirs of the Khan: vassal clan"
+  },
+  "marauder.5": {
+   "zh": "氏族覆灭（全体通告）",
+   "en": "Clan destroyed (to all)"
+  },
+  "marauder.10": {
+   "zh": "难民抵达",
+   "en": "Refugees arrive"
+  },
+  "marauder.76": {
+   "zh": "佣兵雇主：佣兵消失",
+   "en": "Mercenary hirers: mercenaries vanish"
+  },
+  "nomads.700": {
+   "zh": "可汗后裔：寻求复仇",
+   "en": "Heirs of the Khan: revenge"
+  },
+  "marauder.6": {
+   "zh": "击毁者：佣兵复仇",
+   "en": "Destroyer: mercenary vengeance"
   }
  },
  "review": {
@@ -110,7 +131,11 @@
    "events/marauder_events.txt:12-228 (contact router marauder.1)",
    "events/marauder_events.txt:230-329",
    "events/marauder_events.txt:1066-3800",
-   "common/on_actions/00_on_actions.txt:729,96,2385,2423"
+   "common/on_actions/00_on_actions.txt:729,96,2385,2423",
+   "events/marauder_events.txt:330-1065",
+   "events/marauder_events.txt:3596-3676",
+   "events/nomads_events_1.txt:6803",
+   "common/on_actions/00_on_actions.txt:1409"
   ],
   "uncertain": [],
   "guide": "public/summaries/event-marauder-1.md",
@@ -391,6 +416,77 @@
      "en": "In the game, your people's name appears here."
     }
    }
+  },
+  "marauder.10": {
+   "Root.GetName": {
+    "zh": "这颗星球",
+    "en": "this planet",
+    "note": {
+     "zh": "游戏里这里会出现这颗星球的名称。",
+     "en": "In the game, this planet's name appears here."
+    }
+   }
+  },
+  "marauder.5": {
+   "From.GetSpeciesName": {
+    "zh": "该物种",
+    "en": "marauder"
+   },
+   "From.GetSpeciesNamePlural": {
+    "zh": "该物种",
+    "en": "marauders"
+   },
+   "marauder_killer.GetName": {
+    "zh": "进攻的帝国",
+    "en": "the attacking empire",
+    "note": {
+     "zh": "游戏里这里会出现消灭掠夺者的帝国的名称。",
+     "en": "In the game, the name of the empire that destroyed the marauders appears here."
+    }
+   },
+   "From.GetName": {
+    "zh": "那个掠夺者帝国",
+    "en": "the marauder empire",
+    "note": {
+     "zh": "游戏里这里会出现那个掠夺者帝国的名称。",
+     "en": "In the game, the marauder empire's name appears here."
+    }
+   }
+  },
+  "marauder.502": {
+   "raider_khanate.GetRulerTitle": {
+    "zh": "统治者",
+    "en": "ruler"
+   }
+  },
+  "marauder.7": {
+   "Root.GetName": {
+    "zh": "你们的帝国",
+    "en": "your empire"
+   }
+  },
+  "marauder.6": {
+   "attacked_system.GetName": {
+    "zh": "这个星系",
+    "en": "the star",
+    "note": {
+     "zh": "游戏里这里会出现这个星系的名称。",
+     "en": "In the game, the name of this star system appears here."
+    }
+   }
+  },
+  "marauder.8": {
+   "From.GetName": {
+    "zh": "那个掠夺者帝国",
+    "en": "the marauder empire",
+    "note": {
+     "zh": "游戏里这里会出现那个掠夺者帝国的名称。",
+     "en": "In the game, the marauder empire's name appears here."
+    }
+   }
   }
- }
+ },
+ "absorbed": [
+  "event-marauder-4"
+ ]
 }
