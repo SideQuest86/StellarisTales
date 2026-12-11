@@ -746,6 +746,10 @@ class Compiler:
         out = {}
         for key, wording in names.items():
             chosen = doc.get(key) or story.get(key) or doc_ci.get(key.lower()) or story_ci.get(key.lower())
+            # A per-document entry that only says which referent the key names ({"referent": "the anomaly planet"}, for the
+            # reader's sample names) keeps the story's wording.
+            if chosen and set(chosen) == {'referent'}:
+                chosen = {**(story.get(key) or story_ci.get(key.lower()) or {}), **chosen}
             if chosen:
                 omit = chosen.get('omit') or []
                 merged = {k: chosen[k] for k in ('zh', 'en') if chosen.get(k) or k in omit}
@@ -757,6 +761,8 @@ class Compiler:
                 note = chosen.get('note') or wording.get('note')
                 if note:
                     merged['note'] = note
+                if chosen.get('referent'):
+                    merged['referent'] = chosen['referent']
                 out[key] = merged
             else:
                 out[key] = wording

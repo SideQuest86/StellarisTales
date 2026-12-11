@@ -167,3 +167,48 @@ test("a real story's names do not depend on the order the reader asks for them",
     }
   }
 });
+
+test("one planet reached by different keys is one name; two in one chapter are two", () => {
+  // the L-Cluster anomaly's planet is [From.GetName] there and [gray_homeworld.GetName] in Gray's call (graygoo.400 saves it)
+  const story = JSON.parse(readFileSync(new URL("../public/stories/lcluster-gray.json", import.meta.url), "utf8"));
+  const s = storySampler(pools, story.id, own, story.chapters);
+  const at = (id, key) => { const c = story.chapters.find((x) => x.id === id); return s(key, c.names[key]).en; };
+  assert.equal(at("anomalies:disco_gray_cat", "From.GetName"), at("graygoo.405", "gray_homeworld.GetName"));
+  assert.equal(at("graygoo.400", "From.GetName"), at("graygoo.405", "gray_homeworld.GetName"));
+  // "the planet" and "this world" are the same planet as "this planet"; "that planet" is another
+  const planet = { zh: "这颗星球", en: "this planet" };
+  const chapters = [
+    { id: "a.1", texts: [{ en: "[From.GetName]", zh: "[From.GetName]" }], names: { "From.GetName": planet } },
+    { id: "a.2", texts: [{ en: "[Root.GetName]", zh: "[Root.GetName]" }], names: { "Root.GetName": { zh: "这颗星球", en: "the planet" } } },
+    { id: "a.3", texts: [{ en: "[x.GetName] [y.GetName] [z.GetName]", zh: "" }],
+      names: { "x.GetName": { ...planet }, "y.GetName": { ...planet }, "z.GetName": { zh: "那颗星球", en: "that planet" } } },
+  ];
+  const t = storySampler(pools, "test-planets", own, chapters);
+  const one = t("From.GetName", chapters[0].names["From.GetName"]).en;
+  assert.equal(t("Root.GetName", chapters[1].names["Root.GetName"]).en, one);
+  const x = t("x.GetName", chapters[2].names["x.GetName"]).en, y = t("y.GetName", chapters[2].names["y.GetName"]).en;
+  assert.ok(x === one || y === one, "one of the two is the story's planet");
+  assert.notEqual(x, y, "two planets in one chapter");
+  assert.notEqual(t("z.GetName", chapters[2].names["z.GetName"]).en, one);
+});
+
+test("a merged story's openings name their own planets; the route's opening decides a shared chapter", () => {
+  // the debris field and the atomic clock are two anomalies, two planets, in one story
+  const story = JSON.parse(readFileSync(new URL("../public/stories/anomaly-ast-debris-field-1-cat-2.json", import.meta.url), "utf8"));
+  const chapter = (id) => story.chapters.find((x) => x.id === id);
+  const s = storySampler(pools, story.story.id, own, story.chapters, { tree: story.story.tree });
+  const debris = s("Root.GetName", chapter("anomalies:ast_debris_field_1_cat_2").names["Root.GetName"]).en;
+  const clock = s("Root.GetName", chapter("anomalies:atomic_clock_cat").names["Root.GetName"]).en;
+  assert.notEqual(debris, clock);
+  assert.equal(s("From.GetName", chapter("distar.1080").names["From.GetName"]).en, debris);
+  assert.equal(s("From.GetName", chapter("distar.1045").names["From.GetName"]).en, clock);
+  // a chapter both openings reach takes the reader's opening's names
+  const tree = { nodes: { n0: { children: ["n1", "n2"] }, n1: { doc: "a", children: ["n3"] }, n2: { doc: "b", children: ["n4"] }, n3: { doc: "c" }, n4: { doc: "c" } } };
+  const planet = () => ({ zh: "这颗星球", en: "this planet" });
+  const chapters = ["a", "b", "c"].map((id) => ({ id, texts: [{ en: "[From.GetName]", zh: "[From.GetName]" }], names: { "From.GetName": planet() } }));
+  const name = (opening, id) => storySampler(pools, "shared", own, chapters, { tree, opening })("From.GetName", chapters.find((c) => c.id === id).names["From.GetName"]).en;
+  assert.notEqual(name("a", "a"), name("a", "b"));
+  assert.equal(name("a", "c"), name("a", "a"));
+  assert.equal(name("b", "c"), name("b", "b"));
+  assert.equal(name(null, "c"), name("a", "a"), "opened on its own: the first opening's");
+});

@@ -107,12 +107,15 @@ function loadNames() {
 }
 // Sample names for the open story (v5): one empire, planet, system, species, person or ship the game names from a save reads as a
 // name from the game's own lists, the same in every chapter and both languages; "off" in the empire profile keeps the phrases.
+// A merged story's openings are readings of their own: the route's opening decides whose planet "this planet" is.
 function openSampler() {
   if (sampleChoice === "off" || !samplePools || !dossier) return null;
-  const key = `${dossier.story.id}|${sampleChoice}`;
+  const first = trail[0]?.story === dossier.story.id ? trail[0].chapter : "";
+  const opening = first && (dossier.story.tree?.nodes?.n0?.children || []).some((n) => dossier.story.tree.nodes[n]?.doc === first) ? first : "";
+  const key = `${dossier.story.id}|${sampleChoice}|${opening}`;
   if (key !== samplerKey) {
     samplerKey = key;
-    sampler = storySampler(samplePools, dossier.story.id, ownEmpire(samplePools, sampleChoice), dossier.chapters);
+    sampler = storySampler(samplePools, dossier.story.id, ownEmpire(samplePools, sampleChoice), dossier.chapters, { tree: dossier.story.tree, opening: opening || null });
   }
   return sampler;
 }
