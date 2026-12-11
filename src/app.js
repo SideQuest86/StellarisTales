@@ -1,5 +1,6 @@
 import { installNameTooltips } from "./name-tooltip.js";
 import { titleCaseNames, fillNames, cleanRefs } from "./name-fill.js";
+import { storySampler, ownEmpire } from "./sample-names.js";
 import { guideElement } from "./markdown.js";
 import { renderEffects, bindEffects, withoutSaid } from "./effects-panel.js";
 import { createSearch } from "./search.js";
@@ -66,6 +67,7 @@ let lang = document.documentElement.lang === "en" ? "en" : "zh", // set before f
 // conditions per reading session, flags derived from the path. Docs on a path therefore never contradict.
 let profile = {},
   profileNames = {},
+  sampleChoice = "", // the empire profile's sample empire (a key of sample-names.json `empires`; "" the first; "off" no samples)
   assumptions = {},
   storyFlagSet = new Set(),
   docMap = new Map();
@@ -74,6 +76,7 @@ try {
   reducedPreference = localStorage.getItem("st-motion") === "reduced";
   profile = JSON.parse(localStorage.getItem("st-profile") || "{}");
   profileNames = JSON.parse(localStorage.getItem("st-profile-names") || "{}");
+  sampleChoice = localStorage.getItem("st-samples") || "";
 } catch {}
 installNameTooltips();
 const T = (zh, en) => (lang === "en" ? en : zh);
@@ -92,15 +95,32 @@ function local(value) {
 // names are wrapped in private-use markers so the reader can show them as annotations, not as original prose.
 let names = {}, namesLoading = null;
 const OPEN = "\uE000", CLOSE = "\uE001";
+// (the sample names' pools arrive with them: public/data/sample-names.json, src/sample-names.js; without them the reader
+// shows the neutral phrases)
+let samplePools = null, sampler = null, samplerKey = "";
 function loadNames() {
-  namesLoading ||= json("stories/names.json").then((n) => (names = n)).catch(() => { namesLoading = null; });
+  namesLoading ||= Promise.all([
+    json("stories/names.json").then((n) => (names = n)),
+    json("data/sample-names.json").then((p) => (samplePools = p)).catch(() => null),
+  ]).catch(() => { namesLoading = null; });
   return namesLoading;
+}
+// Sample names for the open story (v5): one empire, planet, system, species, person or ship the game names from a save reads as a
+// name from the game's own lists, the same in every chapter and both languages; "off" in the empire profile keeps the phrases.
+function openSampler() {
+  if (sampleChoice === "off" || !samplePools || !dossier) return null;
+  const key = `${dossier.story.id}|${sampleChoice}`;
+  if (key !== samplerKey) {
+    samplerKey = key;
+    sampler = storySampler(samplePools, dossier.story.id, ownEmpire(samplePools, sampleChoice), dossier.chapters);
+  }
+  return sampler;
 }
 let nameContext = null; // the reading context of the doc being rendered (computed once per render)
 let guideState = null; // the reading guide's open state and view across a language switch (renderChapter)
 // Substitution rules live in src/name-fill.js (shared with the review tools in scripts/refine/).
 const fill = (s, depth = 0, nested = null) =>
-  fillNames(s, { lang, chapterNames: chapter?.names, names, evaluate, ctx: nameContext || { profile, assumptions }, nested, depth });
+  fillNames(s, { lang, chapterNames: chapter?.names, names, evaluate, ctx: nameContext || { profile, assumptions }, nested, depth, sample: openSampler() });
 function prose(s, keepMarks = false) {
   const text = cleanRefs(fill(String(s || "")), lang)
     .replace(/§./g, "")
@@ -117,8 +137,9 @@ function prose(s, keepMarks = false) {
 }
 // Plain text of another document's (or a specimen's) game text, worded with that document's own reviewed names
 // (search snippets): prose() uses the open chapter's names.
-function proseWith(s, chapterNames, titled = false, l = lang) {
-  const filled = cleanRefs(fillNames(String(s || ""), { lang: l, chapterNames, names, evaluate, ctx: { profile, assumptions } }), l)
+// (`sample`: the open story's sample names, for its own chapters' titles and map; search snippets and other stories use the phrases)
+function proseWith(s, chapterNames, titled = false, l = lang, sample = null) {
+  const filled = cleanRefs(fillNames(String(s || ""), { lang: l, chapterNames, names, evaluate, ctx: { profile, assumptions }, sample }), l)
     .replace(/§./g, "").replace(/£([^£]+)£/g, "").replace(/<[^>]*>/g, "");
   const text = titled ? titleCase(filled, l) : filled;
   return text.replace(/[^]*/g, "").replace(//g, "").replace(//g, "");
@@ -126,7 +147,7 @@ function proseWith(s, chapterNames, titled = false, l = lang) {
 // A title outside the open chapter (captions, slates, lists, links): the game's names filled in with that story's or
 // chapter's own wording, not the open chapter's. A story's title uses its index entry's reviewed `names`. (In another language l
 // when it has one: a guide's other-language half names its links in that language.)
-const titleWith = (title, chapterNames, l = lang) => typeset(title?.[l] ? proseWith(title[l], chapterNames, true, l) : proseWith(local(title), chapterNames, true));
+const titleWith = (title, chapterNames, l = lang, sample = null) => typeset(title?.[l] ? proseWith(title[l], chapterNames, true, l, sample) : proseWith(local(title), chapterNames, true, lang, sample));
 // An English title in title case keeps it where the game fills in a name ("This System Stripped of Galactic Market Headquarters",
 // "Drug Cartels Clash on This Planet"); a sentence-case title, or Chinese, is left as it is.
 function titleCase(s, l = lang) {
@@ -137,7 +158,7 @@ function titleCase(s, l = lang) {
 function otherTitle(title) {
   const other = lang === "zh" ? "en" : "zh", text = title?.[other];
   if (!text || text === title[lang]) return "";
-  const filled = cleanRefs(fillNames(text, { lang: other, chapterNames: chapter?.names, names, evaluate, ctx: nameContext || { profile, assumptions } }), other)
+  const filled = cleanRefs(fillNames(text, { lang: other, chapterNames: chapter?.names, names, evaluate, ctx: nameContext || { profile, assumptions }, sample: openSampler() }), other)
     .replace(/[^]*/g, "").replace(/[]/g, "")
     .replace(/§./g, "").replace(/£[^£]+£/g, "").replace(/<[^>]*>/g, "").trim();
   if (!filled || filled === local(title) || /这个名字|\bthis name\b|……|…|[[\]$]/.test(filled) || /(?:\b(?:the|a|an|of|our|their|to|from|in|on)|[,，的之])$/i.test(filled)) return "";
@@ -145,7 +166,7 @@ function otherTitle(title) {
 }
 // The story map's words, filled with the reviewed names of the chapter they belong to (flow-surface passes them); without
 // a chapter, the open one's.
-const mapProse = (s, chapterNames) => (chapterNames ? typeset(proseWith(s, chapterNames)) : prose(s));
+const mapProse = (s, chapterNames) => (chapterNames ? typeset(proseWith(s, chapterNames, false, lang, openSampler())) : prose(s));
 // A condition in words. Its labels are the game's own tooltips, so they carry icons and names the game fills in ("£opinion£",
 // "[enclave_country.GetName]"): they read through prose() like the text.
 // (a flag with no name is left out: "If: earlier events" told a reader nothing, and an alternative made only of such flags leaves the
@@ -680,7 +701,7 @@ async function goChapter(id, storyId, back = false, sets = null) {
 }
 function titleFor(id, storyId) {
   const c = docMap.get(id);
-  if (c) return titleWith(c.title, c.names) || T("篇章", "Chapter");
+  if (c) return titleWith(c.title, c.names, lang, openSampler()) || T("篇章", "Chapter");
   const other = storyById.get(storyId || recordToStory[id]);
   return other ? storyName(other) : T("继续", "Continue");
 }
@@ -954,6 +975,11 @@ function profilePanel() {
   axes.push(`<label><span>${esc(T("政体", "Authority"))}</span><select data-profile-set="authorities">${option("", T("未指定", "Unspecified"), !auth)}${profileOptions.authorities.map((a) => option(a.key, local(a.label), a.key === auth)).join("")}</select></label>`);
   const origin = profileOptions.origins.find((o) => profile[o.key])?.key || "";
   axes.push(`<label><span>${esc(T("起源", "Origin"))}</span><select data-profile-set="origins">${option("", T("未指定", "Unspecified"), !origin)}${profileOptions.origins.map((o) => option(o.key, local(o.label), o.key === origin)).join("")}</select></label>`);
+  // Sample names (v5): the ready-made empire whose names stand in for yours, or none (the neutral phrases).
+  if (samplePools?.empires?.length) {
+    const current = sampleChoice === "off" ? "off" : ownEmpire(samplePools, sampleChoice)?.key;
+    axes.push(`<label class="profile-samples"><span>${esc(T("示例名称", "Sample names"))}</span><select data-profile-samples>${samplePools.empires.map((e) => option(e.key, `${local(e.empire)} · ${local(e.species)}`, e.key === current)).join("")}${option("off", T("不用示例名称", "No sample names"), current === "off")}</select></label>`);
+  }
   return `<div class="profile-panel" id="profile-panel"><p>${esc(T("按所选文明显示相关文本与选项；未设定的项显示全部可能。", "Text and options follow the empire set here; anything unset shows every possibility."))}</p>${axes.join("")}</div>`;
 }
 function setProfileGroup(list, key) {
@@ -976,10 +1002,15 @@ function onProfileChange(target) {
     else profile[profileOptions.gestalt.key] = target.value === "yes";
     profileNames[profileOptions.gestalt.key] = profileOptions.gestalt.label;
   } else if (target.dataset.profileSet) setProfileGroup(profileOptions[target.dataset.profileSet], target.value);
+  else if (target.dataset.profileSamples !== undefined) {
+    sampleChoice = target.value;
+    remember("st-samples", sampleChoice);
+    flowSurface.wordsChanged();
+  }
   remember("st-profile", JSON.stringify(profile));
   remember("st-profile-names", JSON.stringify(profileNames));
   renderChapter(true);
-  document.querySelector(`[data-profile-axis="${target.dataset.profileAxis}"], [data-profile-set="${target.dataset.profileSet}"], [data-profile-gestalt]`)?.focus({ preventScroll: true });
+  document.querySelector(target.dataset.profileSamples !== undefined ? "[data-profile-samples]" : `[data-profile-axis="${target.dataset.profileAxis}"], [data-profile-set="${target.dataset.profileSet}"], [data-profile-gestalt]`)?.focus({ preventScroll: true });
 }
 document.addEventListener("change", (e) => {
   if (e.target.closest(".profile-panel select")) onProfileChange(e.target);
@@ -1292,7 +1323,7 @@ function renderChapter(preservePosition = false) {
   const optionText = optionHtml.map((h) => h.replace(/<[^>]*>/g, "").trim());
   const nth = optionText.map((t, i) => (optionText.filter((u) => u === t).length > 1 ? optionText.slice(0, i + 1).filter((u) => u === t).length : 0));
   $("#reading-content").innerHTML =
-    `${r.image ? `<div class="chapter-art${chapterChanged ? "" : " same-chapter"}"><img src="${asset(r.image)}"${/^art\//.test(r.image) ? ` srcset="${asset(r.image)} 1x, ${asset(r.image.replace(/^art\//, "art-hd/"))} 2x"` : ""} alt="" loading="lazy" decoding="async"/></div>` : ""}<article class="chapter-document" data-doc="${esc(r.id)}">${trail.length > 1 ? `<div class="reader-trail"><button id="reading-back">${esc(T("← 上一章", "← Previous chapter"))}</button>${fromChip()}<button id="reading-restart" class="reading-restart">${esc(T("重新开始", "Start over"))}</button></div>` : ""}${caption ? `<div class="chapter-eyebrow"><span>${esc(caption)}</span></div>` : ""}<h1 id="reader-title" tabindex="-1">${esc(titleWith(r.title, chapter?.names) || (r.id === story.start && storyName(story)) || T("插曲", "Interlude"))}</h1>${profileSummary(/* [UI] other-language title as a quiet subtitle */ otherTitle(r.title) ? `<p class="reader-subtitle" lang="${lang === "zh" ? "en" : "zh-CN"}">${esc(otherTitle(r.title))}</p>` : "")}${readingTabs}${body.tabs}${introTabs}<div class="narrative">${body.html}${situation ? "" : sections.map((t) => `<section><p>${paragraph(local(t))}</p></section>`).join("")}</div><section class="choices">${r.choices.length ? `<div class="section-heading"><span>${esc(T("你的选择", "Your choices"))}</span><i></i></div>${sharedWhenNote}` : ""}${r.choices.map((c, i) => `<div class="choice${c.allowed === false ? " unavailable" : ""}"><button class="choice-button" data-choice="${i}" data-choice-source="${c.index}" aria-expanded="false"${c.allowed === false ? ' aria-disabled="true"' : ""}><span class="choice-symbol" aria-hidden="true">◇</span><span>${optionHtml[i]}${nth[i] ? `<small class="choice-nth">${esc(T(`（${nth[i]}）`, ` (${nth[i]})`))}</small>` : ""}</span><b aria-hidden="true">→</b></button>${choiceNote(c, i)}<div class="choice-response" aria-live="polite" hidden>${responseFor(c)}</div></div>`).join("")}</section>${continuation ? `<section class="continuation"><div class="section-heading"><span>${esc(T("故事继续", "The story continues"))}</span><i></i></div>${continuation}</section>` : ""}${groupPanel}${alsoInHtml}<div class="chapter-end">${nextReading}<button class="chapter-directory-link">${esc(T("剧情脉络", "Story map"))}</button></div>${situationPanel}${notes}</article>`; // reviewer notes join the foot panels: the text runs straight into its choices
+    `${r.image ? `<div class="chapter-art${chapterChanged ? "" : " same-chapter"}"><img src="${asset(r.image)}"${/^art\//.test(r.image) ? ` srcset="${asset(r.image)} 1x, ${asset(r.image.replace(/^art\//, "art-hd/"))} 2x"` : ""} alt="" loading="lazy" decoding="async"/></div>` : ""}<article class="chapter-document" data-doc="${esc(r.id)}">${trail.length > 1 ? `<div class="reader-trail"><button id="reading-back">${esc(T("← 上一章", "← Previous chapter"))}</button>${fromChip()}<button id="reading-restart" class="reading-restart">${esc(T("重新开始", "Start over"))}</button></div>` : ""}${caption ? `<div class="chapter-eyebrow"><span>${esc(caption)}</span></div>` : ""}<h1 id="reader-title" tabindex="-1">${esc(titleWith(r.title, chapter?.names, lang, openSampler()) || (r.id === story.start && storyName(story)) || T("插曲", "Interlude"))}</h1>${profileSummary(/* [UI] other-language title as a quiet subtitle */ otherTitle(r.title) ? `<p class="reader-subtitle" lang="${lang === "zh" ? "en" : "zh-CN"}">${esc(otherTitle(r.title))}</p>` : "")}${readingTabs}${body.tabs}${introTabs}<div class="narrative">${body.html}${situation ? "" : sections.map((t) => `<section><p>${paragraph(local(t))}</p></section>`).join("")}</div><section class="choices">${r.choices.length ? `<div class="section-heading"><span>${esc(T("你的选择", "Your choices"))}</span><i></i></div>${sharedWhenNote}` : ""}${r.choices.map((c, i) => `<div class="choice${c.allowed === false ? " unavailable" : ""}"><button class="choice-button" data-choice="${i}" data-choice-source="${c.index}" aria-expanded="false"${c.allowed === false ? ' aria-disabled="true"' : ""}><span class="choice-symbol" aria-hidden="true">◇</span><span>${optionHtml[i]}${nth[i] ? `<small class="choice-nth">${esc(T(`（${nth[i]}）`, ` (${nth[i]})`))}</small>` : ""}</span><b aria-hidden="true">→</b></button>${choiceNote(c, i)}<div class="choice-response" aria-live="polite" hidden>${responseFor(c)}</div></div>`).join("")}</section>${continuation ? `<section class="continuation"><div class="section-heading"><span>${esc(T("故事继续", "The story continues"))}</span><i></i></div>${continuation}</section>` : ""}${groupPanel}${alsoInHtml}<div class="chapter-end">${nextReading}<button class="chapter-directory-link">${esc(T("剧情脉络", "Story map"))}</button></div>${situationPanel}${notes}</article>`; // reviewer notes join the foot panels: the text runs straight into its choices
   for (const p of $("#reading-content").querySelectorAll(".narrative p"))
     if (/^[“‘]/.test(p.textContent) && !p.firstElementChild?.matches(".lead-line")) p.classList.add("q-open");
   showSpecimenLinks(r.id);

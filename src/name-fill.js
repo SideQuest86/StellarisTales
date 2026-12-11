@@ -3,6 +3,7 @@
 // is what the site shows. Original text is never changed; substitutions are wrapped in private-use markers
 // OPEN note SEP text CLOSE so the reader can annotate them (hover/focus/tap note) — see src/name-tooltip.js.
 import { GENERIC_NOTE, SCRIPTED_NOTE } from "./name-tooltip.js";
+import { sampleNote } from "./sample-names.js";
 
 export const OPEN = "", SEP = "", CLOSE = "", OMIT = "";
 
@@ -19,10 +20,15 @@ const SPAN = "\\uE000[^\\uE002]*\\uE002[^\\uE001]*\\uE001";
 
 /**
  * Fill placeholders in one string.
- * opts: { lang: "zh"|"en", chapterNames, names (public/stories/names.json), evaluate(when, ctx), ctx, nested, depth }
+ * opts: { lang: "zh"|"en", chapterNames, names (public/stories/names.json), evaluate(when, ctx), ctx, nested, depth,
+ *         sample(key, entry) -> {zh, en, kind} | null (src/sample-names.js storySampler; the reader only, never search) }
+ * A sample name replaces the reviewed phrase of a placeholder that names one empire, planet, system, species, person or ship.
+ * It is a proper name in the game's own sentence, so it goes in as the game would put it (no neutral-phrase grammar), and
+ * stays opaque to the clean-up passes below (a private token until the end): "a scientist by the name of John Smith".
  */
 export function fillNames(s, opts) {
-  const { lang, chapterNames, names = {}, evaluate, ctx, nested = null, depth = 0 } = opts;
+  const { lang, chapterNames, names = {}, evaluate, ctx, nested = null, depth = 0, sample = null } = opts;
+  const samples = [];
   const local = (v) => v?.[lang] || v?.zh || v?.en || "";
   const T = (zh, en) => (lang === "en" ? en : zh);
   const note = (own, scripted) => String(local(own?.note || (scripted ? SCRIPTED_NOTE : GENERIC_NOTE))).replace(/[-]/g, "");
@@ -44,6 +50,7 @@ export function fillNames(s, opts) {
     let text, n;
     // Inside scripted text the scripted name's own wording applies first (names.json `names`).
     let own = nested?.[key] || chapterNames?.[key];
+    const entry = own; // (as compiled: a sample is assigned to the entry, before any per-position variant)
     // One key in several grammatical positions of one document: a reviewed variant is chosen by the exact text right
     // before ("before": the preceding text ends with it) or after ("after": the following text starts with it).
     if (own?.variants) {
@@ -54,6 +61,15 @@ export function fillNames(s, opts) {
     const tail = key.split("|")[0].split(".").at(-1);
     // Reviewed as "omit" for this language: the sentence reads naturally without the name.
     if (own && own[lang] === "" && own.omit?.includes(lang)) return (art || "") + OMIT + (after || "");
+    const named = own && sample ? sample(key, entry, { before: whole.slice(0, offset) + (art || "") }) : null;
+    if (named?.[lang]) {
+      samples.push(OPEN + sampleNote(own, lang, named.kind).replace(/[\uE000-\uE007]/g, "") + SEP + named[lang] + CLOSE);
+      // (an article before a person's or a world's name goes, "the John Smith"; an empire's or a ship's keeps it, and so does
+      // a name used before its noun, "the Vega system")
+      const noun = /^\s+[a-z]/.test(whole.slice(offset + match.length));
+      const lead = art && !noun && !/^(?:empire|ship)$/.test(named.kind) ? "" : art || "";
+      return lead + "\uE006" + (samples.length - 1) + "\uE007" + (after || "");
+    }
     if (own) { text = local(own); n = note(own, false); }
     // A scripted value with no wording at all (a number the game computes, e.g. a growth factor) is left out.
     else if (names[tail] && !names[tail].default && !names[tail].variants.some((v) => local(v.text))) return (art || "") + OMIT + (after || "");
@@ -187,7 +203,8 @@ export function fillNames(s, opts) {
     .replace(/\b[Tt]he the operation/g, (m) => m[0] + "he operation")
     .replace(/(^|[.!?]["”’']?\s+)the operation/g, "$1The operation")
     .replace(/ (?= )/g, "")
-    .replace(//g, "");
+    .replace(//g, "")
+    .replace(/\uE006(\d+)\uE007/g, (_, i) => samples[Number(i)]);
 }
 
 /**
