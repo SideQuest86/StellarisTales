@@ -96,6 +96,7 @@ for (const size of sizes) for (const lang of langs) {
   await page.waitForTimeout(600);
   await shot(page, ctx, "10-playlist");
   // Offline: story download fails.
+  await page.keyboard.press("Escape");
   await page.route("**/stories/cetana.json", (r) => r.abort());
   await page.goto(base + "#story=cetana", { waitUntil: "domcontentloaded" });
   await page.waitForTimeout(3000);

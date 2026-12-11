@@ -4309,3 +4309,26 @@ mark.search-mark { padding: 0; color: inherit; background: #68775a59; border-bot
   [aria-pressed="true"] { outline: 2px solid Highlight; outline-offset: -2px; }
   .reader-panel { background: Canvas; }
 }
+/* v5: a landscape phone (≈390 px tall) showed one search result under the dialog's heading and field. On short screens the
+   dialog sits near the top, its heading and field are tighter, and the list takes the rest of the height. */
+@media (max-height: 520px) {
+  #search-dialog {
+    margin-top: 8px;
+    max-height: calc(100dvh - 16px);
+    padding-top: 10px;
+  }
+  .search-heading h2 {
+    font-size: 17px;
+  }
+  .search-field {
+    margin-top: 2px;
+    padding: 4px 0 6px;
+  }
+  #search-count {
+    margin-top: 6px;
+  }
+  #search-results {
+    max-height: calc(100dvh - 150px);
+    padding-bottom: 16px;
+  }
+}
