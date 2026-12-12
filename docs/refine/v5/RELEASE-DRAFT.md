@@ -1,20 +1,23 @@
-# v5.0.0 — draft release notes
+# v5.0.0 — release notes
 
-Not in `RELEASE` yet: it goes there only when the user says "publish". The text below is the proposed entry.
+Published in `RELEASE` on 2026-12-11, on the user's word.
 
 ---
 
-v5.0.0 — 2026-12-10
+v5.0.0 — 2026-12-11
 
 The last full review before release. Names, reading and the archive itself.
 
 Names. Where the game fills in the name of one empire, planet, star system, species, person or ship, the reader now shows a
 name from the game's own name lists instead of a neutral phrase: 「科学专员格雷格·弥尔顿」 / "Science Officer Greg Milton",
-「上辅IV」 / "Gianfar IV". Each name stays the same in every chapter of a story, in both languages and on every visit, and is
-underlined with a note that it is an example and that in the game your game decides it. Your own empire, capital, species and
-ruler are one sample throughout the archive — the United Nations of Earth unless you pick another of the game's ready-made
-empires under Empire profile → Sample names, where "No sample names" brings back the phrases. 5,683 of the 9,666 names
-on the shelves read this way; plurals, titles and pronouns stay as they were. Search never shows sample names.
+「上辅IV」 / "Gianfar IV". A thing keeps its name in every chapter of a route, in both languages and on every visit, however
+the game refers to it, and names that belong together agree: an empire's name, species, adjective, ruler, homeworld and
+ships come from one of the game's ready-made empires, and a planet is named after its own system's star. Each name is
+underlined with a note that it is an example and that in the game your game decides it. Your own empire, capital, home
+system, species and ruler are one sample throughout the archive — the United Nations of Earth unless you pick another of
+the game's ready-made empires under Empire profile → Sample names, where "No sample names" brings back the phrases. 5,767
+of the 9,634 placeholders on the shelves read this way; titles, pronouns, and fallen, awakened, crisis and pre-FTL empires
+stay as they were. Search never shows sample names.
 
 Reading. The story map keeps your chapter in view: after a choice, Back, another way in or a click on the map it pans to where
 you are, and it no longer flies off after you have dragged it (a rebuild doubled the map's offset). A choice that ends its
@@ -30,5 +33,6 @@ on a pre-FTL world and the report it sends; the arkship’s black hole and the E
 notices leave the shelves (they still open from links). The guide of every merged story now reads as one story, and no guide
 shows a script key or a story that no longer exists.
 
-Every check passed locally on this build: Node and Python tests, the content, guide, category and display audits, smoke in
-Chrome and WebKit, the map-follow and reading-journey checks and every browser suite (docs/refine/v5/REPORT.md).
+Checked locally on this build: Node and Python tests, the content, guide, category, display and sample-name audits, smoke in
+Chrome and WebKit, and the map-follow, reading-journey, progress, search and reader checks. The other browser suites passed
+on the v5 build of 2026-12-10, before the last pass over the names (docs/refine/v5/REPORT.md).

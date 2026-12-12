@@ -32,9 +32,8 @@ keyboard access, responsive layout, reduced motion; smooth on Windows using the 
 This section is the single source for version, status and test counts. Everything below "History" is dated
 evidence from earlier rounds and is not updated.
 
-- **v5 (2026-12-10): the last review before release, ready to publish, not yet published.** `main` carries v5.0.0's
-  work; `RELEASE` still names v4.18.0 and the live site serves v4.18.0 until the user says "publish". Proposed notes:
-  `docs/refine/v5/RELEASE-DRAFT.md`; everything done and every check's result: `docs/refine/v5/REPORT.md`. In short:
+- **v5.0.0 (2026-12-11): the last review before release, published on the user's word.** Notes: `RELEASE`;
+  everything done and every check's result: `docs/refine/v5/REPORT.md`. In short:
   sample names from the game's name lists for placeholders (`src/sample-names.js`, `public/data/sample-names.json`,
   docs/refine/README.md "Sample names (v5)"; switch in Empire profile → Sample names); the story map keeps the current
   chapter in view (bug fixed in `src/flow-surface.js`, guarded by `scripts/verify-map-follow.mjs`); a choice ending its
@@ -42,11 +41,11 @@ evidence from earlier rounds and is not updated.
   (`docs/refine/v5/decisions.json`); 74 guides reworked. New checks: `scripts/audit-display.mjs`,
   `scripts/verify-map-follow.mjs`, `scripts/verify-reading-journey.mjs`, `scripts/probe/surfaces.mjs` + `sheet.py`;
   `scripts/v5-checks.sh` runs every check in sequence (logs in `verification/v5/checks/`).
-- **Version:** v4.18.0 live (release notes in `RELEASE`); v5.0.0 prepared on `main`. **Live:** https://sidequest86.github.io/StellarisTales/
+- **Version:** v5.0.0 (release notes in `RELEASE`). **Live:** https://sidequest86.github.io/StellarisTales/
   (verification of the live build: "Live:" line at the end of this section).
 - **Content (v5):** 765 stories on the shelves (1,138 compiled; v4.18.0: 802 / 1,179; docs/refine/compress/README.md and
   docs/refine/v5/REPORT.md), 8,668 readable documents; 258 Grand Archive specimens, each with an unofficial 3D model.
-- **Tests (v5, 2026-12-10):** Node 159 (`node --test tests/*.test.mjs`), Python 45 (`python -m unittest discover -s tests`);
+- **Tests (v5, 2026-12-11):** Node 164 (`node --test tests/*.test.mjs`), Python 45 (`python -m unittest discover -s tests`);
   the browser suites' results are in docs/refine/v5/REPORT.md step 6. The test counts of the round-4 entry below are history.
 - **Release gate:** `.github/workflows/pages.yml` runs `npm test`, the category audit, the build and then the browser
   smoke checks `scripts/smoke.mjs` (bundled Chromium, headless); any failure stops the job before the Pages artifact

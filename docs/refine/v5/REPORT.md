@@ -65,7 +65,7 @@ The last full review of the stories and the interface before release, and a thor
 Documented in `docs/refine/README.md`, "Sample names (v5)". In short:
 - 42 of the game's ready-made empires, 39 name lists and 240 star names, all with the game's Chinese and English text
   (`scripts/sample_names.py` → `public/data/sample-names.json`).
-- What gets a name is read from the getter and the reviewed phrase: **5,683 of 9,666** placeholder uses on the shelves.
+- What gets a name is read from the getter and the reviewed phrase: **5,767 of 9,634** placeholder uses on the shelves.
   Plurals, adjectives, titles, pronouns, enclaves and omitted phrases stay as phrases.
 - Names are stable per story (FNV-1a of the story id and what is named, assigned once for the whole story in a fixed order,
   never in the order the reader happens to need them), the same in both languages, distinct within a story.
@@ -207,12 +207,13 @@ Failures found and what was done:
 ## 7. Wrap-up
 
 - HANDOFF "Current status" updated for v5 (version state, 765 / 1,138 stories, tests, where everything is).
-- Release notes drafted in `docs/refine/v5/RELEASE-DRAFT.md`; `RELEASE` not edited, nothing deployed.
+- Release notes drafted in `docs/refine/v5/RELEASE-DRAFT.md`; held until the user said "publish"
+  (2026-12-11), then copied into `RELEASE`.
 - Everything committed and pushed to `main` (last code commit `8276f9af`). **Archive CI on `main`: passing** (the workflow badge, read once at 7:55 PM PST after the push; recompile identical to the committed output, Node and Python tests, category audit, build and smoke in CI). The commit that adds this line changes only this report.
 
 ## Remaining risks
 
-- **Sample names are a new layer of wording.** 5,683 placeholder uses now read as names; 21 stories were checked by eye in
+- **Sample names are a new layer of wording.** 5,767 placeholder uses now read as names; 21 stories were checked by eye in
   both languages and the rules are unit-tested, but not every sentence was read. A sentence that reads oddly with a name can
   be fixed by reviewed wording (`placeholders` / `placeholderDocs` with `omit`, which keeps the phrase there) or switched off
   by the reader.
