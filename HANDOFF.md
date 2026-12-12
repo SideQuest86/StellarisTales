@@ -41,6 +41,8 @@ evidence from earlier rounds and is not updated.
   (`docs/refine/v5/decisions.json`); 74 guides reworked. New checks: `scripts/audit-display.mjs`,
   `scripts/verify-map-follow.mjs`, `scripts/verify-reading-journey.mjs`, `scripts/probe/surfaces.mjs` + `sheet.py`;
   `scripts/v5-checks.sh` runs every check in sequence (logs in `verification/v5/checks/`).
+- **Live v5.0.0** (`4c7ca580`, tag `v5.0.0`), Publish + Archive CI green, verified live 2026-12-11 (PST): smoke 15/15 against the live
+  site; 765 stories; app.js, sample-names.js, the name pools and the story index identical to the local build.
 - **Version:** v5.0.0 (release notes in `RELEASE`). **Live:** https://sidequest86.github.io/StellarisTales/
   (verification of the live build: "Live:" line at the end of this section).
 - **Content (v5):** 765 stories on the shelves (1,138 compiled; v4.18.0: 802 / 1,179; docs/refine/compress/README.md and
