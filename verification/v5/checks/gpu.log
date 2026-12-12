@@ -1,8 +1,8 @@
 ok   discrete               tier {"kind":"discrete","tier":"high","adapter":"ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"}
 ok   discrete               idle archive draws nothing 0
-ok   discrete               breathing frame rate (cap high) 180.3
-ok   discrete               breathing fades and the loop stops 6
-ok   discrete               motion frame rate 178.9
+ok   discrete               breathing frame rate (cap high) 170.7
+ok   discrete               breathing fades and the loop stops 6.1
+ok   discrete               motion frame rate 161.5
 ok   discrete               hidden page draws nothing {"frames":0,"pending":false}
 ok   discrete               visible again: the archive resumes null
 ok   discrete               covered by museum draws nothing 0
@@ -11,9 +11,9 @@ ok   discrete               notice shown only where it helps false
 ok   discrete               reduced motion: no breathing 0
 ok   integrated             tier {"kind":"integrated","tier":"low","adapter":"ANGLE (Intel, Intel(R) Graphics (0x00007D67) Direct3D11 vs_5_0 ps_5_0, D3D11)"}
 ok   integrated             idle archive draws nothing 0
-ok   integrated             breathing frame rate (cap low) 36
-ok   integrated             breathing fades and the loop stops 6.1
-ok   integrated             motion frame rate 60.6
+ok   integrated             breathing frame rate (cap low) 34
+ok   integrated             breathing fades and the loop stops 7.8
+ok   integrated             motion frame rate 56.4
 ok   integrated             hidden page draws nothing {"frames":0,"pending":false}
 ok   integrated             visible again: the archive resumes null
 ok   integrated             covered by museum draws nothing 0
@@ -28,9 +28,9 @@ ok   integrated             notice fits a 390 px window below the categories {"b
 ok   integrated             reduced motion: no breathing 0
 ok   fake-integrated        tier {"kind":"integrated","tier":"low","adapter":"ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"}
 ok   fake-integrated        idle archive draws nothing 0
-ok   fake-integrated        breathing frame rate (cap low) 36
+ok   fake-integrated        breathing frame rate (cap low) 34.3
 ok   fake-integrated        breathing fades and the loop stops 6.1
-ok   fake-integrated        motion frame rate 59.1
+ok   fake-integrated        motion frame rate 56.9
 ok   fake-integrated        hidden page draws nothing {"frames":0,"pending":false}
 ok   fake-integrated        visible again: the archive resumes null
 ok   fake-integrated        covered by museum draws nothing 0
@@ -47,7 +47,7 @@ ok   fake-software          tier {"kind":"software","tier":"minimal","adapter":"
 ok   fake-software          idle archive draws nothing 0
 ok   fake-software          breathing frame rate (cap minimal) 0
 ok   fake-software          breathing fades and the loop stops 0
-ok   fake-software          motion frame rate 35.9
+ok   fake-software          motion frame rate 33.3
 ok   fake-software          hidden page draws nothing {"frames":0,"pending":false}
 ok   fake-software          visible again: the archive resumes null
 ok   fake-software          covered by museum draws nothing 0

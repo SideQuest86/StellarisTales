@@ -221,6 +221,31 @@ Failures found and what was done:
 - **Every other check rerun on the released build just after the release** (2026-12-11 11:56 PM to 2026-12-12 12:23 AM PST, step 6).
   Archive CI run 221 (`aaf81a2a`) green; run 220 was cancelled by that newer push.
 
+## 8. The long stories read through (2026-12-12, v5.0.1)
+
+Step 4's journey was a scripted walk with its screens read by eye; nobody had read the stories' text to the end. Done after the
+release: `scripts/probe/reading-transcript.mjs` walks the same 16 stories in the real page along up to three routes each and
+writes down what the screen shows, the same steps in both languages (about 250 chapters, 32 files). Eight Sonnet readers (low
+effort) read every line; eight more checked each finding against the data and the game. 42 findings, 24 held; fixed or declined:
+
+- **Fixed in the reader:** words in `<…>` were stripped as if they were tags (88 chapters, 34 stories); empty chapters after options
+  passed over (an unchosen option's flags now count as unknown, and a chapter whose tellings are all ruled out offers them);
+  ways in for another kind of empire; journal cards with a way on; merged look-alike options keep all conditions; "以下情形除外"
+  for a requirement that is a negated sentence; one panel for several editor's notes; the noun of a bare title before a name.
+- **Fixed in the compiler:** `clean()` dropped an opening "WARNING:" / "警告：" line, and with it whole opening paragraphs of two
+  situations.
+- **Fixed in the captions:** 13 project-progress links, "MTTH" in English captions, the wrecked fleet (Cetana), the Opus Sentinel,
+  the agendas' names (Legendary Leader).
+- **Left:** numbered tellings where the condition has no short name; a header whose list the game computes ("Pops on X:"); captions
+  shortened to tell two chapters of one title apart; the space after a "Case 1" badge (it is a button on the page).
+- The 12 most affected stories were recorded again after the fixes; the coordinator spot-checked them.
+
+All 28 checks of `scripts/v5-checks.sh` passed on the fixed build (2026-12-12; Node 168, map-follow 511/0, 8,282 documents with 0
+failures, GPU 62/0), then smoke in both engines and both layout suites again after the font rebuild.
+
+**The game was updated** on this machine to v4.6.1 (the archive is built from v4.5.2). A trial extraction held 94 stories not in the
+archive (91 `forceofwill`, 3 origins); it was undone and nothing of it is in this release.
+
 ## Remaining risks
 
 - **Sample names are a new layer of wording.** 5,767 placeholder uses now read as names; 21 stories were checked by eye in

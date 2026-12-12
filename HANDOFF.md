@@ -41,13 +41,17 @@ evidence from earlier rounds and is not updated.
   (`docs/refine/v5/decisions.json`); 74 guides reworked. New checks: `scripts/audit-display.mjs`,
   `scripts/verify-map-follow.mjs`, `scripts/verify-reading-journey.mjs`, `scripts/probe/surfaces.mjs` + `sheet.py`;
   `scripts/v5-checks.sh` runs every check in sequence (logs in `verification/v5/checks/`).
+- **v5.0.1 (2026-12-12):** game text in `<…>` and opening warnings restored, no empty chapters; REPORT.md step 8.
+- **The installed game is now v4.6.1; the archive's data is v4.5.2.** Do not run `scripts/extract.py` for a small fix: it brings in 94
+  unreviewed stories (`event-forceofwill-*`, origin_golden_generation, origin_lost_makers, origin_great_mosaic). `source_graph.py`
+  now knows on_progress_25/50/75, which takes effect at the next extraction (13 captions stand in for it).
 - **Live v5.0.0** (`4c7ca580`, tag `v5.0.0`), Publish + Archive CI green, verified live 2026-12-11 (PST): smoke 15/15 against the live
   site; 765 stories; app.js, sample-names.js, the name pools and the story index identical to the local build.
-- **Version:** v5.0.0 (release notes in `RELEASE`). **Live:** https://sidequest86.github.io/StellarisTales/
+- **Version:** v5.0.1 (release notes in `RELEASE`). **Live:** https://sidequest86.github.io/StellarisTales/
   (verification of the live build: "Live:" line at the end of this section).
 - **Content (v5):** 765 stories on the shelves (1,138 compiled; v4.18.0: 802 / 1,179; docs/refine/compress/README.md and
   docs/refine/v5/REPORT.md), 8,668 readable documents; 258 Grand Archive specimens, each with an unofficial 3D model.
-- **Tests (v5, 2026-12-11):** Node 164 (`node --test tests/*.test.mjs`), Python 45 (`python -m unittest discover -s tests`);
+- **Tests (v5.0.1, 2026-12-12):** Node 168 (`node --test tests/*.test.mjs`), Python 45 (`python -m unittest discover -s tests`);
   the browser suites' results are in docs/refine/v5/REPORT.md step 6. The test counts of the round-4 entry below are history.
 - **Release gate:** `.github/workflows/pages.yml` runs `npm test`, the category audit, the build and then the browser
   smoke checks `scripts/smoke.mjs` (bundled Chromium, headless); any failure stops the job before the Pages artifact
