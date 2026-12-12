@@ -184,7 +184,7 @@
    "conditional": true,
    "label": {
     "zh": "击毁7支以上虫群舰队且哨兵舰船多于30艘：赠舰提议（平均100个月）",
-    "en": "After destroying 7+ swarm fleets, while the Sentinels have 30+ ships: a fleet offer (MTTH 100 months)"
+    "en": "After destroying 7+ swarm fleets, while the Sentinels have 30+ ships: a fleet offer (100 months on average)"
    },
    "evidence": "events/crisis_events_1.txt:1949-1986 crisis.71 MTTH 100 months requires sentinels_founded, swarm_fleet_kills > 6 (counted by crisis.70 on on_fleet_destroyed_perp, common/on_actions/00_on_actions.txt:1635), Sentinels with > 30 ships and not at war with you; once per empire"
   },
@@ -243,7 +243,7 @@
    "conditional": true,
    "label": {
     "zh": "灵能物种帝国：被俘虫后躁动（平均100年）",
-    "en": "Psionic species: the captured Queen grows restless (MTTH 100 years)"
+    "en": "Psionic species: the captured Queen grows restless (100 years on average)"
    },
    "evidence": "events/crisis_events_1.txt:3887-3947 crisis.234 MTTH 100 years requires prethoryn_main_invasion, has_crisis = no, a psionic main species and a leader with captured_queen (set by crisis.105.a at L2415); once per empire"
   },

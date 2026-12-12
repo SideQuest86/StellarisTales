@@ -42,6 +42,7 @@ export function atomValue(atom, ctx) {
   if (atom.type === "identity") return identityValue(atom, ctx.profile || {});
   if (atom.type === "flag") {
     if (ctx.flags?.has(atom.name)) return atom.value === true;
+    if (ctx.open?.has(atom.name)) return null;
     if (ctx.cleared?.has(atom.name)) return atom.value === false;
     // A flag only this story sets, never set on the path so far, is known to be absent — but only when the reader
     // followed the story from one of its entries (a document opened directly has no known path), and only for a
@@ -71,9 +72,10 @@ export function evaluate(dnf, ctx) {
   return unknown ? null : false;
 }
 
-/** Flags known after walking the path: [{chapter, choice?}] steps resolved against their docs. */
+/** Flags known after walking the path: [{chapter, choice?}] steps resolved against their docs. `open`: flags that options of a
+ *  chapter read on without choosing (its shared "The story continues") could have set: neither known set nor known absent. */
 export function pathFlags(steps, docOf) {
-  const flags = new Set(), cleared = new Set();
+  const flags = new Set(), cleared = new Set(), open = new Set();
   for (const step of steps) {
     for (const f of step.sets || []) { flags.add(f); cleared.delete(f); } // set on the way (routers, project hooks)
     const doc = docOf(step);
@@ -82,8 +84,10 @@ export function pathFlags(steps, docOf) {
     const choice = step.choice !== undefined ? doc.choices?.find((c, i) => (step.choiceIndex ?? -1) === i || c.key === step.choice) : null;
     for (const f of choice?.sets || []) { flags.add(f); cleared.delete(f); }
     for (const f of choice?.clears || []) { cleared.add(f); flags.delete(f); }
+    if (choice) for (const f of choice.sets || []) open.delete(f);
+    else for (const c of doc.choices || []) for (const f of [...(c.sets || []), ...(c.clears || [])]) open.add(f);
   }
-  return { flags, cleared };
+  return { flags, cleared, open };
 }
 
 /** Every flag that some doc or option of the story can set: absence of those is meaningful on a path. */
@@ -131,6 +135,12 @@ export function resolveBody(doc, ctx) {
     flush();
     passages.push({ status, when: passage.when || null, paragraphs: pieces });
   }
+  // Every telling ruled out (a path the archive follows but the game's flags do not): the game does have a text here, so its
+  // tellings stay readable as alternatives instead of a chapter with nothing under its title.
+  if (!passages.length && doc.body.length && !ctx.lenient) {
+    const tellings = resolveBody(doc, { lenient: true });
+    return tellings.length > 1 ? tellings.map((p) => ({ ...p, status: null })) : tellings;
+  }
   // A passage that certainly applies hides the ones that only might (the game shows one description).
   const certain = passages.filter((p) => p.status === true);
   return certain.length ? certain : passages;
@@ -154,6 +164,20 @@ export function resolveChoices(doc, ctx) {
     twin.visible = either(twin.visible, c.visible);
     twin.allowed = either(twin.allowed, c.allowed);
     twin.when = twin.when && c.when ? [...twin.when, ...c.when] : null;
+  }
+  return out;
+}
+
+/** Options that say the same and lead to the same (`alike`) are one button, shown when any of them shows and under all their
+ *  conditions: the machine's and the hive's "了解。" are one in Chinese, for either of them. */
+export function mergeAlike(choices, alike) {
+  const out = [];
+  const either = (a, b) => (a === true || b === true ? true : a === false && b === false ? false : null);
+  for (const c of choices) {
+    const at = out.findIndex((o) => alike(o, c) && JSON.stringify(o.allow ?? null) === JSON.stringify(c.allow ?? null));
+    if (at < 0) { out.push(c); continue; }
+    const o = out[at];
+    out[at] = { ...o, visible: either(o.visible, c.visible), when: o.when && c.when ? [...o.when, ...c.when] : null };
   }
   return out;
 }

@@ -70,7 +70,17 @@ export function fillNames(s, opts) {
       const lead = art && !noun && !/^(?:empire|ship)$/.test(named.kind) ? "" : art || "";
       return lead + "\uE006" + (samples.length - 1) + "\uE007" + (after || "");
     }
-    if (own) { text = local(own); n = note(own, false); }
+    if (own) {
+      text = local(own); n = note(own, false);
+      // A title reviewed as a bare "our" / "我们的" leaves its noun to the name beside it ("our" + "ruler"); with a sample name
+      // there the title says the noun itself: "our ruler Dolores Muwanga", not "our Dolores Muwanga".
+      if (sample && /Title$/.test(tail) && /^(?:our|the|their|your|我们的|这位|那位|对方的|他们的)$/i.test(text.trim())) {
+        const beside = /^\s?\[([^\[\]]+)\]/.exec((after || "") + whole.slice(offset + match.length))?.[1];
+        const kin = beside && (nested?.[beside] || chapterNames?.[beside]);
+        if (kin && sample(beside, kin, { before: whole.slice(0, offset) })?.[lang])
+          text = text.trim() + (lang === "en" ? " " : "") + local(kin).replace(/^(?:(?:the|our|their|your|this|that)\s+|这位|那位|该|我们的)/i, "");
+      }
+    }
     // A scripted value with no wording at all (a number the game computes, e.g. a growth factor) is left out.
     else if (names[tail] && !names[tail].default && !names[tail].variants.some((v) => local(v.text))) return (art || "") + OMIT + (after || "");
     else if (names[tail]) { text = scripted(names[tail]).replace(/[^]*/g, "").replace(/[]/g, ""); n = note(null, true); }
@@ -237,6 +247,9 @@ export function specimenName(s, lang, placeholders) {
  * progress counters the engine fills in ($COUNT$/$REQUIRED$) read as a natural phrase; references the game itself never
  * defines (missing from its localisation; listed in docs/refine/AUDIT.md) are left out instead of showing a token.
  */
+// The game's display codes, dropped from the text: §x colours and £icon£ glyphs. Words in angle brackets are the game's own text,
+// not tags (a machine's "<Kill. Maim. Dismember>", "<<ERROR: DATA BLOCK CORRUPTED>"): kept, the callers escape them.
+export const stripCodes = (s) => String(s ?? "").replace(/§./g, "").replace(/£([^£]+)£/g, "");
 export function cleanRefs(s, lang) {
   return String(s || "")
     // A short label whose whole content was such a reference ("Reward:\n$mandate_influence_reward_t3$", the mandates) goes

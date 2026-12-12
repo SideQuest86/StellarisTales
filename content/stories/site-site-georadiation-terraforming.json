@@ -115,6 +115,17 @@
     "en": "After the GeoCorp fleet is destroyed (1 day later)"
    },
    "evidence": "events/extreme_frontiers_events.txt:5275 option fires hidden extreme_frontiers.1532 (create_geocorp_fleet, :5297-5312); on_fleet_destroyed_perp (common/on_actions/00_on_actions.txt:1692) fires hidden 1533 (:5319-5346) which sends 1534 after 1 day"
+  },
+  {
+   "from": "special_projects:GEORADIATION_ANALYSIS_PROJECT",
+   "to": "extreme_frontiers.1530",
+   "annotate": true,
+   "conditional": false,
+   "label": {
+    "zh": "项目进度达到 25% 时",
+    "en": "When the project is 25% done"
+   },
+   "evidence": "common/special_projects/05_projects_extreme_frontiers.txt:361-362 on_progress_25"
   }
  ],
  "placeholderDocs": {

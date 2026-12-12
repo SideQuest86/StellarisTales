@@ -23,7 +23,7 @@
    "conditional": true,
    "label": {
     "zh": "物种带有“灵能潜势”时随机发生（平均220个月）：非格式塔有机帝国",
-    "en": "While the species is Latent Psionic, at random (MTTH 220 months): organic non-gestalt empire"
+    "en": "While the species is Latent Psionic, at random (220 months on average): organic non-gestalt empire"
    },
    "evidence": "events/utopia_on_action_events.txt:1568-1628 utopia.2605 hidden, mean_time_to_happen months = 220, requires owner_species is_latent_psionic_species and a same-species leader without psionic/chosen trait; immediate: is_robot_empire = no and is_gestalt = no -> 2606. 2600's option grants the latent psionic trait (1371-1373 tooltip add_latent_psionic_trait)"
   },

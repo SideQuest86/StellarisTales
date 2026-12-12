@@ -82,6 +82,17 @@
     "en": "Upgrade a Dyson Sphere to the Disco Sphere and finish it"
    },
    "evidence": "2048.a sets can_build_disco_sphere; common/megastructures/01_dyson_sphere.txt:1044-1133 dyson_sphere_disco (upgrade_from dyson_sphere_5, potential has_country_flag can_build_disco_sphere, 360 days) and :1137-1272 dyson_sphere_disco_restored; on_build_complete fires situation.2049"
+  },
+  {
+   "from": "special_projects:KALEIDOSCOPE_INFESTATION_FIRST",
+   "to": "situation.2005",
+   "annotate": true,
+   "conditional": false,
+   "label": {
+    "zh": "项目进度达到 50% 时",
+    "en": "When the project is 50% done"
+   },
+   "evidence": "common/special_projects/00_projects_nemesis.txt:639-641 on_progress_50"
   }
  ],
  "groups": [

@@ -1,5 +1,5 @@
 import { installNameTooltips } from "./name-tooltip.js";
-import { titleCaseNames, fillNames, cleanRefs } from "./name-fill.js";
+import { titleCaseNames, fillNames, cleanRefs, stripCodes } from "./name-fill.js";
 import { storySampler, ownEmpire } from "./sample-names.js";
 import { guideElement } from "./markdown.js";
 import { renderEffects, bindEffects, withoutSaid } from "./effects-panel.js";
@@ -17,7 +17,7 @@ import { createSeen } from "./seen.js";
 import { linkGuide } from "./guide-links.js";
 import { typeset, leadLine, markIds, noteBody } from "./typeset.js";
 import {
-  evaluate, resolveBody, resolveChoices, resolveEdges, pathFlags, storyFlags,
+  evaluate, resolveBody, resolveChoices, mergeAlike, resolveEdges, pathFlags, storyFlags,
   impliedFacts, applyFacts, describe, namedOnly, passageTabs, partingWords,
 } from "./reading.js";
 const $ = (q) => document.querySelector(q),
@@ -125,10 +125,7 @@ let guideState = null; // the reading guide's open state and view across a langu
 const fill = (s, depth = 0, nested = null) =>
   fillNames(s, { lang, chapterNames: chapter?.names, names, evaluate, ctx: nameContext || { profile, assumptions }, nested, depth, sample: openSampler() });
 function prose(s, keepMarks = false) {
-  const text = cleanRefs(fill(String(s || "")), lang)
-    .replace(/§./g, "")
-    .replace(/£([^£]+)£/g, "")
-    .replace(/<[^>]*>/g, "")
+  const text = stripCodes(cleanRefs(fill(String(s || "")), lang))
     // (brackets that held only an icon or a computed count say nothing: "头等舱旅客（£pop£ [GetPassengerWorkforce]）")
     .replace(/\s*[（(]\s*[）)]/g, "")
     // (Markdown's bold marks in the game's text are not shown as asterisks: "**Access Signal**")
@@ -142,8 +139,7 @@ function prose(s, keepMarks = false) {
 // (search snippets): prose() uses the open chapter's names.
 // (`sample`: the open story's sample names, for its own chapters' titles and map; search snippets and other stories use the phrases)
 function proseWith(s, chapterNames, titled = false, l = lang, sample = null) {
-  const filled = cleanRefs(fillNames(String(s || ""), { lang: l, chapterNames, names, evaluate, ctx: { profile, assumptions }, sample }), l)
-    .replace(/§./g, "").replace(/£([^£]+)£/g, "").replace(/<[^>]*>/g, "");
+  const filled = stripCodes(cleanRefs(fillNames(String(s || ""), { lang: l, chapterNames, names, evaluate, ctx: { profile, assumptions }, sample }), l));
   const text = titled ? titleCase(filled, l) : filled;
   return text.replace(/[^]*/g, "").replace(//g, "").replace(//g, "");
 }
@@ -161,9 +157,9 @@ function titleCase(s, l = lang) {
 function otherTitle(title) {
   const other = lang === "zh" ? "en" : "zh", text = title?.[other];
   if (!text || text === title[lang]) return "";
-  const filled = cleanRefs(fillNames(text, { lang: other, chapterNames: chapter?.names, names, evaluate, ctx: nameContext || { profile, assumptions }, sample: openSampler() }), other)
+  const filled = stripCodes(cleanRefs(fillNames(text, { lang: other, chapterNames: chapter?.names, names, evaluate, ctx: nameContext || { profile, assumptions }, sample: openSampler() }), other))
     .replace(/[^]*/g, "").replace(/[]/g, "")
-    .replace(/§./g, "").replace(/£[^£]+£/g, "").replace(/<[^>]*>/g, "").trim();
+    .trim();
   if (!filled || filled === local(title) || /这个名字|\bthis name\b|……|…|[[\]$]/.test(filled) || /(?:\b(?:the|a|an|of|our|their|to|from|in|on)|[,，的之])$/i.test(filled)) return "";
   return filled;
 }
@@ -735,6 +731,7 @@ function edgeFacts(e) {
   else if (e.kind === "random" && !e.group) notes.push(T("随机结果 · 基础概率", "Random outcome · base chance") + (e.modified ? T("，受条件调整", ", adjusted by conditions") : ""));
   else if (e.kind === "research") notes.push(T("研究完成后", "When the research completes"));
   else if (e.kind === "project") notes.push(T("项目结束后", "When the project ends"));
+  else if (e.hooks?.some((h) => /^on_progress_\d+$/.test(h))) { const p = e.hooks.find((h) => /^on_progress_\d+$/.test(h)).slice(12); notes.push(T(`进度达到 ${p}% 时`, `At ${p}% progress`)); }
   else if (e.kind === "failure") notes.push(T("失败时", "On failure"));
   else if (e.kind === "stage") notes.push(T("下一阶段", "Next stage"));
   else if (e.kind === "entry") notes.push(T("开端", "Opening"));
@@ -745,6 +742,17 @@ function edgeFacts(e) {
   if (e.story && e.story !== dossier.story.id) notes.push(T("进入另一则故事", "Leads into another story"));
   return { chance, modified: Boolean(e.modified), notes, delay: e.label ? "" : delayText(e.delay) };
 }
+// A card with no way on of its own (an event chain's entry in the journal) that the same choice opened beside the next chapter: the
+// story goes on there, so the reader is sent on instead of told that nothing further is recorded.
+function besideThis(current) {
+  const { nodes } = dossier.story.tree || {};
+  const from = trail.at(-2);
+  if (!nodes || from?.story !== dossier.story.id) return [];
+  const at = Object.values(nodes).find((n) => n.doc === current && nodes[n.parent]?.doc === from.chapter);
+  if (!at?.via) return [];
+  return (nodes[at.parent].children || []).map((k) => nodes[k]).filter((n) => n !== at && n.doc && n.doc !== current && !visitedChapters.has(n.doc)
+    && n.via && n.via.option === at.via.option && !n.via.group && !at.via.group && n.via.kind !== "random" && !n.via.when && docMap.has(n.doc)).slice(0, 3);
+}
 // At the end of a route in a story with several openings (a set of incidents merged into one story, a chain with another way
 // in): the first opening this reader has not read yet, before the next story of the shelf. An opening that is an alternative
 // of the one read (the same random or if/else group) is not offered: only one of them happens.
@@ -753,12 +761,18 @@ function otherOpening(current) {
   let at = Object.values(nodes).find((n) => n.doc === current && !n.ref);
   while (at && at.parent && at.parent !== root) at = nodes[at.parent];
   const group = at?.via?.group;
-  const next = nodes[root].children.map((k) => nodes[k])
-    .find((n) => n.doc && !n.ref && n !== at && !visitedChapters.has(n.doc) && !(group && n.via?.group === group));
+  // One the empire profile rules out is not offered; one only for another kind of empire ("Hive Mind") comes after those open to
+  // any, and says so.
+  const ctx = { profile, assumptions }, fits = (n) => (n.via?.when || []).every((w) => evaluate(w, ctx) !== false);
+  const named = (n) => (n.via?.when || []).filter((w) => evaluate(w, ctx) === null).map((w) => said(w)).filter(Boolean).join(T("；", "; "));
+  const open = nodes[root].children.map((k) => nodes[k])
+    .filter((n) => n.doc && !n.ref && n !== at && !visitedChapters.has(n.doc) && !(group && n.via?.group === group) && fits(n));
+  const next = open.find((n) => !named(n)) || open[0];
   if (!next) return "";
+  const only = named(next);
   const image = docMap.get(next.doc)?.image;
   const art = image && image !== chapter?.image ? `<img class="next-art" data-src="${asset(image)}" alt="" decoding="async">` : "";
-  return `<button class="next-chapter${art ? " has-art" : ""}" data-chapter="${esc(next.doc)}" data-story="${esc(dossier.story.id)}"><span class="next-text"><small>${esc(T("另一个入口", "Another way in"))}</small><span class="next-title">${esc(titleFor(next.doc))}</span></span>${art}<b aria-hidden="true">→</b></button>`;
+  return `<button class="next-chapter${art ? " has-art" : ""}" data-chapter="${esc(next.doc)}" data-story="${esc(dossier.story.id)}"><span class="next-text"><small>${esc(T("另一个入口", "Another way in") + (only ? T(`；仅限：${only}`, ` · only for: ${only}`) : ""))}</small><span class="next-title">${esc(titleFor(next.doc))}</span></span>${art}<b aria-hidden="true">→</b></button>`;
 }
 // At an ending: the next story of the same archive row, so a finished route leads on instead of stopping.
 function endingNext(story) {
@@ -926,12 +940,12 @@ function storyEntries(story) {
 function readingContext() {
   // Flags set by docs and options chosen earlier on the path (only steps inside the current story are known).
   const earlier = trail.slice(0, -1).filter((step) => step.story === dossier.story.id);
-  const { flags, cleared } = pathFlags(earlier, (step) => docMap.get(step.chapter));
-  for (const f of [...(trail.at(-1)?.sets || []), ...(chapter?.sets || [])]) { flags.add(f); cleared.delete(f); }
+  const { flags, cleared, open } = pathFlags(earlier, (step) => docMap.get(step.chapter));
+  for (const f of [...(trail.at(-1)?.sets || []), ...(chapter?.sets || [])]) { flags.add(f); cleared.delete(f); open.delete(f); }
   // Story-local flags can only be known absent if this reading started at one of the story's entries and stayed in it.
   const inStory = trail.filter((step) => step.story === dossier.story.id);
   const pathFromEntry = inStory.length === trail.length && storyEntries(dossier.story).has(trail[0]?.chapter);
-  return { profile, assumptions, flags, cleared, storyFlags: storyFlagSet, pathFromEntry };
+  return { profile, assumptions, flags, cleared, open, storyFlags: storyFlagSet, pathFromEntry };
 }
 function adopt(dnf) {
   // Choosing a reading implies facts; identity facts are kept archive-wide, the rest for this reading.
@@ -1183,15 +1197,9 @@ function renderChapter(preservePosition = false) {
   // Scroll offsets come from the passive scroll listener: reading or writing scrollTop here would force a
   // synchronous layout of the half-built reader (a second full layout in the opening frame).
   const scrollPosition = panelScroll;
-  r.choices = r.choices.filter(
-    (c, i, a) =>
-      a.findIndex(
-        (x) =>
-            local(x.label) === local(c.label) &&
-            JSON.stringify(x.responses) === JSON.stringify(c.responses) &&
-          JSON.stringify(x.next) === JSON.stringify(c.next),
-      ) === i,
-  );
+  const sameWords = (a, b) => local(a.label) === local(b.label) && JSON.stringify(a.responses) === JSON.stringify(b.responses)
+    && JSON.stringify(a.next) === JSON.stringify(b.next);
+  r.choices = mergeAlike(r.choices, sameWords);
   const story = dossier.story;
   $("#dossier-title").textContent = storyName(story);
   $("#dossier-size").textContent = T(`${story.chapters}篇`, `${story.chapters} ${story.chapters === 1 ? "chapter" : "chapters"}`);
@@ -1217,7 +1225,8 @@ function renderChapter(preservePosition = false) {
     nextReading = ""; // the "Your choices" heading above already says it
   } else if (!nextEdges.length) {
     // The way back sits under the line, not a scroll away at the chapter's top.
-    nextReading = (groupGoesOn ? "" : `<span class="reading-complete">${esc(T("此后再无记载。", "Nothing further is recorded."))}</span>`)
+    const beside = groupGoesOn ? [] : besideThis(r.id);
+    nextReading = beside.length ? beside.map((n) => `<button class="next-chapter" data-chapter="${esc(n.doc)}" data-story="${esc(dossier.story.id)}"><span class="next-text"><small>${esc(T("与此同时", "Meanwhile"))}</small><span class="next-title">${esc(titleFor(n.doc))}</span></span><b aria-hidden="true">→</b></button>`).join("") : (groupGoesOn ? "" : `<span class="reading-complete">${esc(T("此后再无记载。", "Nothing further is recorded."))}</span>`)
       + otherOpening(r.id)
       + (trail.length > 1 ? `<button type="button" class="route-back">${esc(T("← 上一章", "← Previous chapter"))}</button>` : "");
   } else nextReading = "";
@@ -1288,7 +1297,8 @@ function renderChapter(preservePosition = false) {
     : sharedNeed.loose ? T(`以下选项大多需要：${sharedNeed.text}`, `Most of these require: ${sharedNeed.text}`)
     : T(`除标注外，以下选项均需要：${sharedNeed.text}`, `Unless marked, these require: ${sharedNeed.text}`))}</small>` : "");
   // A condition that is one "unless …" stands as its own sentence ("Unless we already have …", not "Requires: unless …").
-  const unless = (s) => (/^unless /.test(s) && !/ · /.test(s) ? "U" + s.slice(1) : "");
+  // (Chinese: "以下情形除外：「…」", not "需要：并非「…」")
+  const unless = (s) => (/^unless /.test(s) && !/ · /.test(s) ? "U" + s.slice(1) : /^并非「[^」]*」$/.test(s) ? "以下情形除外：" + s.slice(2) : "");
   const choiceNote = (c, i) => {
     const notes = [];
     const when = whens[i], need = needs[i];
@@ -1321,7 +1331,9 @@ function renderChapter(preservePosition = false) {
   const reviewNote = (label, value, extra = "") =>
     `<details class="review-note${extra}"><summary>${esc(label)}</summary><p${value?.[lang] ? "" : ` lang="${lang === "en" ? "zh-CN" : "en"}"`}>${markIds(noteBody(local(value)), esc)}</p></details>`;
   const unreachable = chapter.unreachable ? reviewNote(T("编者注：原版脚本中无法自然触发", "Editor’s note: not reachable in the shipped game"), chapter.unreachable, " unreachable-note") : "";
-  const notes = unreachable + (chapter.notes || []).map((n) => reviewNote(T("编者注", "Editor’s note"), n)).join("");
+  // (several notes on one chapter share one panel: two closed "Editor's note" lines in a row read as a slip)
+  const noteList = (chapter.notes || []).map((n) => reviewNote(T("编者注", "Editor’s note"), n));
+  const notes = unreachable + (noteList.length > 1 ? noteList[0].replace("</details>", "") + noteList.slice(1).map((h) => h.replace(/^[\s\S]*?<\/summary>/, "").replace("</details>", "")).join("") + "</details>" : noteList.join(""));
   // A situation's other texts are its mechanics: stage and approach names, difficulty levels, what each approach does. They join
   // the foot panels, so its story paragraph runs straight on; elsewhere a section is prose and stays in the text.
   const situation = chapter.kind === "situation";

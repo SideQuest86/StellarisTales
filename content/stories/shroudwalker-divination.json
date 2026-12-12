@@ -580,5 +580,18 @@
     "referent": "f70-the-shattered-frontier-colony-planet-wit"
    }
   }
- }
+ },
+ "bridges": [
+  {
+   "from": "special_projects:SHATTERED_FRONTIER_ANOMALY",
+   "to": "enclave.5504",
+   "annotate": true,
+   "conditional": false,
+   "label": {
+    "zh": "项目进度达到 50% 时",
+    "en": "When the project is 50% done"
+   },
+   "evidence": "common/special_projects/00_projects_overlord.txt:412-413 on_progress_50"
+  }
+ ]
 }

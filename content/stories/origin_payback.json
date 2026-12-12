@@ -313,6 +313,17 @@
     "en": "Researching Frontier Health restores genetic healthcare"
    },
    "evidence": "events/origin_events_4.txt:2874-2878 4300 sets payback_ruined_gene_clinics; 4306 (:3164-3189) fires from on_tech_increased (common/on_actions/00_on_actions.txt:2704) for tech_frontier_health and ends the chain."
+  },
+  {
+   "from": "special_projects:PAYBACK_KESSLER_EFFECT",
+   "to": "origin.4930",
+   "annotate": true,
+   "conditional": false,
+   "label": {
+    "zh": "项目进度达到 50% 时",
+    "en": "When the project is 50% done"
+   },
+   "evidence": "common/special_projects/00_projects_first_contact_dlc.txt:56-57 on_progress_50"
   }
  ],
  "groups": [

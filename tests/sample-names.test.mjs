@@ -119,6 +119,15 @@ test("fillNames puts a sample in as a name, marked, with an example note in the 
   assert.equal(plainNames(fillNames("[Leader.GetName] reports.", { lang: "en", chapterNames })), "The scientist reports.");
 });
 
+test("a bare title before a sample name says its noun: our ruler Dolores Muwanga", () => {
+  const chapterNames = { "Root.Owner.Ruler.GetTitle": { zh: "我们的", en: "our" }, "Root.Owner.Ruler.GetRegnalName": { zh: "统治者", en: "ruler" } };
+  const sample = storySampler(pools, "test-story", own), s = "[Root.Owner.Ruler.GetTitle] [Root.Owner.Ruler.GetRegnalName]";
+  const ruler = sample("Root.Owner.Ruler.GetRegnalName", chapterNames["Root.Owner.Ruler.GetRegnalName"]);
+  assert.equal(plainNames(fillNames(`${s} has spoken.`, { lang: "en", chapterNames, sample })), `Our ruler ${ruler.en} has spoken.`);
+  assert.equal(plainNames(fillNames(`${s.replace(" ", "")}讲话了。`, { lang: "zh", chapterNames, sample })), `我们的统治者${ruler.zh}讲话了。`);
+  assert.equal(plainNames(fillNames(`${s} has spoken.`, { lang: "en", chapterNames })), "Our ruler has spoken.");
+});
+
 test("the reader turns samples off with the empire profile's setting (no sampler: phrases)", () => {
   const src = readFileSync(new URL("../src/app.js", import.meta.url), "utf8");
   assert.match(src, /sampleChoice === "off"/);

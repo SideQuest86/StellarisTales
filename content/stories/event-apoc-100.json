@@ -24,5 +24,18 @@
     "en": "In the game, the name of the other empire appears here."
    }
   }
- }
+ },
+ "bridges": [
+  {
+   "from": "special_projects:COLOSSUS_PROJECT",
+   "to": "apoc.110",
+   "annotate": true,
+   "conditional": false,
+   "label": {
+    "zh": "项目进度达到 50% 时",
+    "en": "When the project is 50% done"
+   },
+   "evidence": "common/special_projects/00_projects_apocalypse.txt:16-18 on_progress_50"
+  }
+ ]
 }

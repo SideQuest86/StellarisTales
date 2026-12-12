@@ -16,11 +16,11 @@ const LATIN = /[\p{Script=Latin}0-9]+/gu;
 const CJK = /[㐀-鿿]+/g;
 
 // Display markup that is never prose: [placeholder] tokens (filled from a save at display time), §x colour codes,
-// £icon£ glyphs, $REF$ references and tags.
+// £icon£ glyphs, $REF$ references; of words in angle brackets (a machine's "<<ERROR>") only the brackets.
 export function clean(s) {
   let t = String(s ?? "").replace(/§./g, "").replace(/£[^£\s]*£/g, " ").replace(/\$[A-Za-z0-9_|.:-]+\$/g, " ");
   for (let i = 0; i < 3 && t.includes("["); i++) t = t.replace(/\[[^\[\]]*\]/g, " ");
-  return t.replace(/[\[\]]/g, " ").replace(/<[^>]*>/g, " ").replace(/\\n/g, "\n");
+  return t.replace(/[\[\]]/g, " ").replace(/[<>]/g, " ").replace(/\\n/g, "\n");
 }
 
 export function stem(w) {

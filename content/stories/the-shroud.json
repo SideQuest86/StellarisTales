@@ -59,7 +59,7 @@
    "conditional": true,
    "label": {
     "zh": "契约副作用（平均15年）：45%，格式塔/机械帝国为0",
-    "en": "Covenant side effect (MTTH 15 years): 45%, 0 for gestalt/machine empires"
+    "en": "Covenant side effect (15 years on average): 45%, 0 for gestalt/machine empires"
    },
    "evidence": "events/utopia_shroud_events.txt:6955-6994 utopia.3330 hidden MTTH years=15, requires a covenant and no covenant_side_effects flag (set for 3600 days); Whisperers random_list 45/25/20/10"
   },
@@ -103,7 +103,7 @@
    "conditional": true,
    "label": {
     "zh": "契约副作用（平均15年）：15%",
-    "en": "Covenant side effect (MTTH 15 years): 15%"
+    "en": "Covenant side effect (15 years on average): 15%"
    },
    "evidence": "events/utopia_shroud_events.txt:6996-7007 utopia.3330 Eater random_list 15/30/30/15/10 -> 3335/3342/3336/3343/3337"
   },
@@ -158,7 +158,7 @@
    "conditional": true,
    "label": {
     "zh": "契约副作用（平均15年）：无“虚境之影”时必定是这一项",
-    "en": "Covenant side effect (MTTH 15 years): the only one without Shadows of the Shroud"
+    "en": "Covenant side effect (15 years on average): the only one without Shadows of the Shroud"
    },
    "evidence": "events/utopia_shroud_events.txt:7009-7031 utopia.3330 Instrument random_list 40 -> 3340; the 40 (3350) and 20 (3351) branches have factor 0 when has_shroud_dlc = no"
   },
@@ -191,7 +191,7 @@
    "conditional": true,
    "label": {
     "zh": "契约副作用（平均15年）：60%",
-    "en": "Covenant side effect (MTTH 15 years): 60%"
+    "en": "Covenant side effect (15 years on average): 60%"
    },
    "evidence": "events/utopia_shroud_events.txt:7033-7050 utopia.3330 Composer random_list 60/25/15 -> 3341/3346/3345"
   },
@@ -273,7 +273,7 @@
    "conditional": true,
    "label": {
     "zh": "天选者领袖在世；非企业帝国（帝制须为统治者或继承人）；平均10年",
-    "en": "A Chosen One leader; not a megacorp (imperial: ruler or heir); MTTH 10 years"
+    "en": "A Chosen One leader; not a megacorp (imperial: ruler or heir); 10 years on average"
    },
    "evidence": "events/utopia_shroud_events.txt:8620-8656 utopia.3400 trigger: default country, no chosen_one_ruler_event flag, democratic/oligarchic/dictatorial authority with a leader having any Chosen One trait, or imperial authority with that leader as heir; mean_time_to_happen months = 120. 3191 grants the Chosen trait"
   },
@@ -283,7 +283,7 @@
    "conditional": true,
    "label": {
     "zh": "契约天选者领袖在世；非企业帝国；平均10年",
-    "en": "A covenant Chosen One leader; not a megacorp; MTTH 10 years"
+    "en": "A covenant Chosen One leader; not a megacorp; 10 years on average"
    },
    "evidence": "events/utopia_shroud_events.txt:8620-8656 utopia.3400 requires has_any_chosen_one_leader_trait; events/utopia_on_action_events.txt:3693-3732 2682 grants the patron's chosen trait"
   },

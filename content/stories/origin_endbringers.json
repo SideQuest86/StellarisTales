@@ -131,6 +131,17 @@
     "en": "Third delve into the Shroud"
    },
    "evidence": "events/origin_events_shadows_shroud.txt:4624-4668 hidden 8410 fires 8440 at delve count 3."
+  },
+  {
+   "from": "special_projects:ENDBRINGERS_RESEARCH_PSIONIC_THEORY",
+   "to": "shroud.8200",
+   "annotate": true,
+   "conditional": false,
+   "label": {
+    "zh": "研究出灵能理论后，项目随之结束",
+    "en": "Once Psionic Theory is researched, which ends the project"
+   },
+   "evidence": "common/special_projects/04_projects_shroud.txt:613-620 abort trigger, on_cancel"
   }
  ],
  "groups": [

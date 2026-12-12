@@ -5,7 +5,7 @@
 //   node scripts/audit-display.mjs [--json verification/v5/display-audit.json] [--strict]
 // Reads public/stories (compiled) and public/summaries. --strict exits 1 on any finding in a visible story.
 import fs from "node:fs";
-import { fillNames, cleanRefs, plainNames } from "../src/name-fill.js";
+import { fillNames, cleanRefs, plainNames, stripCodes } from "../src/name-fill.js";
 import { evaluate } from "../src/reading.js";
 
 const args = process.argv.slice(2);
@@ -34,13 +34,13 @@ const RAW = [
 ];
 const FALLBACK = /这个名字|\bthis name\b/;
 const fill = (text, lang, chapterNames) =>
-  plainNames(cleanRefs(fillNames(String(text || ""), { lang, chapterNames, names, evaluate, ctx: { profile: {}, assumptions: {} } }), lang))
-    .replace(/§./g, "").replace(/£([^£]+)£/g, "").replace(/<[^>]*>/g, "");
+  stripCodes(plainNames(cleanRefs(fillNames(String(text || ""), { lang, chapterNames, names, evaluate, ctx: { profile: {}, assumptions: {} } }), lang)));
 function scan(story, where, value, chapterNames, opts = {}) {
   for (const lang of ["zh", "en"]) {
     const raw = value?.[lang];
     if (raw == null || raw === "") continue;
-    const text = opts.plain ? String(raw) : fill(raw, lang, chapterNames);
+    // (a malfunctioning machine's own words, distar.5064: "<<FAILING_TO_READ_SPECIES_NAME>>")
+    const text = (opts.plain ? String(raw) : fill(raw, lang, chapterNames)).replace(/<<[A-Z_]+>>/g, "");
     for (const [re, kind] of RAW) {
       if (kind === "snake_case key" && lang === "zh" && !/[a-z]_[a-z]/.test(text)) continue;
       const m = text.match(re);

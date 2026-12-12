@@ -76,9 +76,8 @@ def read(path):
 
 
 def clean(s):
-    text = re.sub(r'§.', '', s or '').strip()
-    text = re.sub(r'^(?:警告[：:]|WARNING:)[^\n]*(?:\n+|$)', '', text, flags=re.I)
-    return text.strip()
+    # (an origin's opening "WARNING: Challenging Origin" line is the game's text: kept, in both languages)
+    return re.sub(r'§.', '', s or '').strip()
 
 
 def bilingual(t):

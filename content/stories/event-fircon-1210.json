@@ -75,6 +75,28 @@
     "en": "Pacific ending: she joins as a scientist (60 days + random 30)"
    },
    "evidence": "first_contact_dlc_events.txt:619-656 (creates a psionic scientist leader, schedules 1231 and 1230)"
+  },
+  {
+   "from": "special_projects:THE_JAUNT_PROJECT",
+   "to": "fircon.1240",
+   "annotate": true,
+   "conditional": false,
+   "label": {
+    "zh": "项目进度达到 25% 时",
+    "en": "When the project is 25% done"
+   },
+   "evidence": "common/special_projects/00_projects_first_contact_dlc.txt:303-305 on_progress_25"
+  },
+  {
+   "from": "special_projects:THE_JAUNT_PROJECT",
+   "to": "fircon.1241",
+   "annotate": true,
+   "conditional": false,
+   "label": {
+    "zh": "项目进度达到 75% 时",
+    "en": "When the project is 75% done"
+   },
+   "evidence": "common/special_projects/00_projects_first_contact_dlc.txt:309-311"
   }
  ],
  "groups": [

@@ -12,7 +12,7 @@ import { buildSearchIndex } from "../scripts/build-search-index.mjs";
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 
 test("clean strips placeholders, colour codes, icons and references", () => {
-  assert.equal(clean("The [Root.GetName] §Ygold§! £energy£ of $REF$ <b>x</b>").replace(/\s+/g, " ").trim(), "The gold of x");
+  assert.equal(clean("The [Root.GetName] §Ygold§! £energy£ of $REF$ <<x>").replace(/\s+/g, " ").trim(), "The gold of x");
   assert.ok(!/[\[\]§£$]/.test(clean("[a.b|c [nested]] §R1§! $tech_x$ £minerals£")));
 });
 

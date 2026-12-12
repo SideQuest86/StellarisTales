@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { fillNames, plainNames, specimenName } from "../src/name-fill.js";
+import { fillNames, plainNames, specimenName, stripCodes } from "../src/name-fill.js";
 
 const names = {
   "X.GetName": { zh: "这颗星球", en: "this planet" },
@@ -141,4 +141,8 @@ test("a phrase that only repeats the word before it is left out", () => {
   assert.equal(f("我代表[E.GetName]无可争议的统治者[E.GetRulerName][E.GetRulerTitle]。"), "我代表帝国无可争议的统治者。");
   // (a different word keeps its phrase)
   assert.equal(f("无可争议的指挥官——[E.GetRulerTitle][E.GetRulerName]带来问候。"), "无可争议的指挥官——统治者带来问候。");
+});
+test("words the game puts in angle brackets are its text: only its display codes are dropped", () => {
+  assert.equal(stripCodes('soon they will "§Y<Kill. Maim. Dismember>§!" no more'), 'soon they will "<Kill. Maim. Dismember>" no more');
+  assert.equal(stripCodes("£trigger_no£ <<ERROR: DATA BLOCK CORRUPTED>"), " <<ERROR: DATA BLOCK CORRUPTED>");
 });

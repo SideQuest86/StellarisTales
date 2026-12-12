@@ -21,8 +21,8 @@
    "to": "crisis.8025",
    "conditional": true,
    "label": {
-    "zh": "舰队首次闯入风暴（尚无防护）：舰队重创并失踪，提前开放风暴研究",
-    "en": "A fleet of yours first enters the storm without protection: wrecked and sent home; the storm study opens early"
+    "zh": "舰队首次闯入风暴（尚无防护）：舰队重创，失踪返航；提前开放风暴研究",
+    "en": "A fleet of yours first enters the storm without protection: wrecked, then missing in action on its way home; the storm study opens early"
    },
    "evidence": "on_entering_system_fleet OA:1056 → hidden 8024 events/machine_age_crisis_events.txt:4052-4139 (storm system, controller lacks protected_from_queen_storm); first time (no wrecked_fleet_notification) fires 8025, later only a message. 8025 CURSES enables THE_SYNTH_QUEENS_STORM if not yet started events/machine_age_crisis_events.txt:4182-4198. Possible at any time until protection (9110/8516/war)."
   },
@@ -1144,6 +1144,17 @@
     "en": "After the deal, a transport ship sent to the Queen's titan opens the reshaping ritual"
    },
    "evidence": "24115.a sets synth_queen_took_the_animators_deal events/machine_age_crisis_events.txt:15284-15296; on_entering_system_fleet OA:1059 → hidden 24200 events/machine_age_crisis_events.txt:15338-15373 disables the titan and enables THE_SYNTH_QUEENS_RESHAPING_RITUAL (SP:420-441). Monthly 24000 events/machine_age_crisis_events.txt:14966-15032 aborts the ritual and re-enables the titan if she rebuilds her starbase with no hostile fleet present; re-entering fires 24200 again."
+  },
+  {
+   "from": "special_projects:THE_SYNTH_QUEENS_STORM_2",
+   "to": "crisis.9105",
+   "annotate": true,
+   "conditional": false,
+   "label": {
+    "zh": "项目进度达到 50% 时",
+    "en": "When the project is 50% done"
+   },
+   "evidence": "common/special_projects/04_projects_machine_age.txt:116-117 on_progress_50"
   }
  ],
  "suppress": [

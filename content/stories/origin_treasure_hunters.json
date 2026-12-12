@@ -707,6 +707,17 @@
     "en": "Checked every five years once the chart is complete: a trove is found 0-360 days later (nomads)"
    },
    "evidence": "events/grand_archive_events.txt:6396-6400 grand_archive.6000 sends nomadic Treasure Hunters to 6011 (waystation systems) instead of 6010."
+  },
+  {
+   "from": "special_projects:BLACK_NEEDLE_BASE_BOMBARD",
+   "to": "grand_archive.8103",
+   "annotate": true,
+   "conditional": false,
+   "label": {
+    "zh": "项目进度达到 25% 时",
+    "en": "When the project is 25% done"
+   },
+   "evidence": "common/special_projects/04_projects_grand_archive.txt:414-415 on_progress_25"
   }
  ],
  "dialogues": {

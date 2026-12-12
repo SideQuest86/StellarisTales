@@ -35,7 +35,7 @@
     "en": "Yearly check while no factions exist (3 in 5 chance, 20 days later)"
    },
    "unplugged.2495": {
-    "zh": "舰队首次进入有作品哨兵驻守的机械核心星系",
+    "zh": "舰队首次进入由奥普斯哨兵驻守的机械核心星系",
     "en": "A fleet first enters the machine core system guarded by the Opus Sentinel"
    }
   },
@@ -211,6 +211,28 @@
     "en": "(Other empires' view) an empire without this origin destroys the Opus Sentinel"
    },
    "evidence": "events/unplugged_events.txt:1939-1943 hidden 2400 sends 2403 to a destroyer without this origin (events/unplugged_events.txt:2002-2023)."
+  },
+  {
+   "from": "special_projects:UNPLUGGED_MACHINE_ARCHIVE",
+   "to": "unplugged.2430",
+   "annotate": true,
+   "conditional": false,
+   "label": {
+    "zh": "项目进度达到 50% 时",
+    "en": "When the project is 50% done"
+   },
+   "evidence": "common/special_projects/04_projects_unplugged.txt:83-84 on_progress_50"
+  },
+  {
+   "from": "special_projects:UNPLUGGED_MACHINE_ARCHIVE",
+   "to": "unplugged.2435",
+   "annotate": true,
+   "conditional": false,
+   "label": {
+    "zh": "项目进度达到 75% 时",
+    "en": "When the project is 75% done"
+   },
+   "evidence": "common/special_projects/04_projects_unplugged.txt:89-90 on_progress_75"
   }
  ],
  "suppress": [

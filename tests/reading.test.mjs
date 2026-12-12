@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { evaluate, resolveBody, resolveChoices, pathFlags, applyFacts, impliedFacts, atomKey, describe, namedOnly, passageTabs, partingWords } from "../src/reading.js";
+import { evaluate, resolveBody, resolveChoices, mergeAlike, pathFlags, applyFacts, impliedFacts, atomKey, describe, namedOnly, passageTabs, partingWords } from "../src/reading.js";
 
 const gestalt = (value) => ({ type: "identity", key: "ethic_gestalt_consciousness", value });
 const flag = (name, value = true) => ({ type: "flag", name, scope: "country", value });
@@ -203,4 +203,26 @@ test("a condition and its own negation: absorbed, and an always-true one says no
   // (one scope written two ways: "owner.species" and, in the negation, "owner/species")
   const C = { ...T, scope: "owner.species" }, notC = { ...notT, scope: "owner/species" };
   assert.equal(describe([[C], [notC, E]], "zh"), "节约 或 环保主义者");
+});
+test("read on past the options without choosing: their flags are open, and a chapter that has text always shows some", () => {
+  const flag = (name) => [[{ type: "flag", name, path: "", value: true }]];
+  const asked = { id: "a", choices: [{ key: "a.a", sets: ["jailed"] }, { key: "a.b", sets: ["spared"] }] };
+  const speech = { id: "b", texts: [{ en: "Jailed." }, { en: "Spared." }], body: [{ pieces: [{ text: 0 }], when: flag("jailed") }, { pieces: [{ text: 1 }], when: flag("spared") }] };
+  const storyFlags = new Set(["jailed", "spared"]);
+  const ctx = (steps) => ({ ...pathFlags(steps, () => asked), storyFlags, pathFromEntry: true });
+  // paragon.5060: "The story continues" under three options led to a chapter with nothing under its title.
+  assert.equal(resolveBody(speech, ctx([{ chapter: "a" }])).length, 2);
+  const chosen = resolveBody(speech, ctx([{ chapter: "a", choice: "a.a", choiceIndex: 0 }]));
+  assert.deepEqual(chosen.map((p) => p.paragraphs[0].parts[0].text.en), ["Jailed."]);
+  // Every telling ruled out by what is known: they are offered as alternatives, not dropped.
+  assert.equal(resolveBody(speech, { storyFlags, flags: new Set(), pathFromEntry: true }).length, 2);
+});
+
+test("options that read alike in one language are one button under both conditions", () => {
+  const when = (key) => [[{ type: "identity", key, value: true }]];
+  const list = [{ label: "了解。", visible: null, when: when("auth_machine_intelligence") }, { label: "了解。", visible: null, when: when("auth_hive_mind") }, { label: "有趣。", visible: null, when: null }];
+  const merged = mergeAlike(list, (a, b) => a.label === b.label);
+  assert.equal(merged.length, 2);
+  assert.deepEqual(merged[0].when.flat().map((a) => a.key), ["auth_machine_intelligence", "auth_hive_mind"]);
+  assert.equal(list[0].when.length, 1); // the story's own data is not changed
 });

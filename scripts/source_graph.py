@@ -28,7 +28,8 @@ HOOKS = {'immediate', 'after', 'on_success', 'on_fail', 'on_start', 'on_abort', 
          'on_enter', 'on_exit', 'on_progress_complete', 'on_fail_complete', 'on_monthly', 'on_select', 'on_complete',
          'on_built', 'on_build_complete', 'on_build_start', 'on_destroy', 'on_enabled', 'on_researched', 'effect',
          'active_effect', 'on_roll_failed', 'on_activate', 'on_unlock', 'on_queued', 'on_unqueued', 'on_finish',
-         'on_success_effect', 'on_create', 'on_expire', 'on_destroyed'}
+         'on_success_effect', 'on_create', 'on_expire', 'on_destroyed',
+         'on_progress_25', 'on_progress_50', 'on_progress_75'}
 DELAY = ('days', 'months', 'years', 'random', 'random_days')
 
 
