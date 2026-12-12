@@ -1,7 +1,8 @@
 // Adapter tiers, the graphics notice and idle/hidden/covered rendering, in headed Chrome on the real GPUs.
 //   STELLARIS_PLAYWRIGHT_PATH=<playwright/index.mjs> STELLARIS_PREVIEW_URL=http://127.0.0.1:4190/ node scripts/verify-gpu.mjs
-// Runs (each a fresh browser): "discrete" = --force-high-performance-gpu, "integrated" = no flag (on a hybrid Windows
-// laptop Chrome then uses the integrated GPU), plus ?gpu=integrated / ?gpu=software on the discrete GPU (faked
+// Runs (each a fresh browser): "discrete" = --force-high-performance-gpu, "integrated" = --force_low_power_gpu (the
+// real integrated GPU of a hybrid laptop; in Edge on Windows, since a per-app graphics preference for chrome.exe overrides
+// the flag; another browser channel: STELLARIS_INTEGRATED_CHANNEL), plus ?gpu=integrated / ?gpu=software on the discrete GPU (faked
 // classification). Writes verification/gpu/verify-gpu.json and screenshots of the notice.
 import assert from "node:assert/strict";
 import { mkdir, writeFile } from "node:fs/promises";
@@ -16,6 +17,7 @@ const BASE_ARGS = ["--use-angle=d3d11", "--enable-gpu-rasterization", "--ignore-
   // Window placement as in verify-ui-perf: STELLARIS_WINDOW_SIZE "w,h", STELLARIS_WINDOW_POSITION "x,y".
   `--window-size=${process.env.STELLARIS_WINDOW_SIZE || "1500,960"}`,
   ...(process.env.STELLARIS_WINDOW_POSITION ? [`--window-position=${process.env.STELLARIS_WINDOW_POSITION}`] : [])];
+const INTEGRATED_CHANNEL = process.env.STELLARIS_INTEGRATED_CHANNEL || (process.platform === "win32" ? "msedge" : "chrome");
 const report = { base, startedAt: new Date().toISOString(), runs: [], checks: [], errors: [] };
 const check = (run, name, ok, detail) => {
   report.checks.push({ run, name, ok: !!ok, detail });
@@ -33,7 +35,7 @@ const idle = (page, timeout = 30000) => page.waitForFunction(() => !window.__arc
 
 let current = null;
 async function run(name, { force, query = "", expect }) {
-  const browser = (current = await chromium.launch({ channel: "chrome", headless: false, args: [...BASE_ARGS, ...(force ? ["--force-high-performance-gpu"] : [])] }));
+  const browser = (current = await chromium.launch({ channel: force ? "chrome" : INTEGRATED_CHANNEL, headless: false, args: [...BASE_ARGS, force ? "--force-high-performance-gpu" : "--force_low_power_gpu"] }));
   const context = await browser.newContext({ viewport: null });
   const page = await context.newPage();
   page.on("pageerror", (e) => report.errors.push(`${name}: ${e.message}`));

@@ -180,13 +180,13 @@ ran on that same code.
 | All documents | `verify-all-docs.mjs` | **765 stories, 8,282 documents in the reader, 0 failures, 0 page errors** (after a fix, below) |
 | Layout | `verify-layout.mjs` | all checks passed |
 | Layout sweep | `verify-layout-sweep.mjs` | passed, 0 page errors |
-| GPU | `verify-gpu.mjs` | 52 passed, 4 failed — all four in the "integrated" run, see below |
+| GPU | `verify-gpu.mjs` | **62 passed, 0 failed**, on the RTX 5070 and on the real Intel integrated GPU (2026-12-12, after a test fix, below) |
 | UI performance | `verify-ui-perf.mjs` (headed, RTX 5070 Laptop, ANGLE D3D11, 170 Hz) | every interaction p50 5.9 ms; see below |
 | Sample-name audit (new) | `node scripts/audit-sample-names.mjs` | passed: 0 empires named from two ready-made empires |
 
 **Rerun on the released v5.0.0 build** (2026-12-11/12, after the naming pass; `verification/v5/checks/summary.txt`): all 28 checks
-of the runner. 27 passed with the results above; GPU again 52 passed, 4 failed, the same four "integrated" checks that this
-laptop cannot run (below). UI performance: every interaction p50 5.6 ms; longest single frame 217 ms, on opening a story.
+of the runner. 27 passed with the
+results above; GPU first failed the same four "integrated" checks, then passed in full once the test was fixed (below). UI performance: every interaction p50 5.6 ms; longest single frame 217 ms, on opening a story.
 
 Failures found and what was done:
 - **A real bug — `verify-all-docs`:** 35 documents showed nothing. One was real: `cyber.855` (Cybernetic incidents), a
@@ -203,9 +203,10 @@ Failures found and what was done:
 - **`verify-ui-perf`:** the test waited 30 s for "← Previous chapter" after opening a chapter by its address, where (since
   round 4) that button is rightly absent; it now uses the browser's Back there.
 - **`verify-gpu`:** the known timeout (clicking the notice after it folded into its chip) is fixed in the test. The 4 failures
-  left are the "integrated" run, which expects Chrome without `--force-high-performance-gpu` to land on the integrated GPU;
-  on this laptop it got the RTX 5070 (Windows' per-app GPU choice), so that run cannot happen here. The faked integrated and
-  software tiers (`?gpu=integrated|software`), including the notice checks, pass. Not a site failure; recorded.
+  left were the "integrated" run landing on the RTX 5070: a Windows graphics preference set for chrome.exe overrides Chrome's
+  own choice. The run now uses Edge with `--force_low_power_gpu`, which does get this laptop's Intel GPU, with no system
+  setting changed: the site recognises it, takes the low tier, caps breathing at 36 and motion at 60.6 frames/s, and shows
+  the graphics notice. A test problem, not a site failure.
 - **`verify-prewarm` and others:** the first runs failed only because `STELLARIS_PREVIEW_URL` was unset; the runner sets it.
 - **Firefox:** not run — Playwright's Firefox does not start on this machine (known since round 4).
 
@@ -231,7 +232,7 @@ Failures found and what was done:
   31 citations → 3 ranges).
 - **One long frame** on opening another story by address (235 ms once in ui-perf at 170 Hz, the story's first load); in-story
   chapter changes stay within a frame or two (journey max 120 ms in all).
-- **Not tested:** a physical phone, a low-end or integrated GPU (faked tiers only), Firefox, Safari itself (WebKit
+- **Not tested:** a physical phone, a low-end GPU (the integrated one is a recent Intel), Firefox, Safari itself (WebKit
   approximates it); no native-speaker proofread.
 - **Left as the game ships it:** 10 untitled windows ("Interlude"), two anomalies both called "Debris Field", the game's own
   "这个名字" phrases.

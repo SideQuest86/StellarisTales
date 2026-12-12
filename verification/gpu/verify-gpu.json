@@ -1,6 +1,6 @@
 {
   "base": "http://127.0.0.1:4173/",
-  "startedAt": "2026-12-12T08:19:24.910Z",
+  "startedAt": "2026-12-12T08:30:54.218Z",
   "runs": [
     {
       "name": "discrete",
@@ -9,14 +9,14 @@
       "kind": "discrete",
       "tier": "high",
       "forced": null,
-      "probeMs": 418.7,
+      "probeMs": 375.4,
       "pixelRatio": 1,
       "maxPixelRatio": 1,
       "antialias": true,
       "idleFramesIn2s": 0,
-      "breathingFps": 180,
-      "breathingStopsAfterS": 6.1,
-      "motionFps": 178.3,
+      "breathingFps": 180.33333333333334,
+      "breathingStopsAfterS": 6,
+      "motionFps": 178.9,
       "hiddenFramesIn1500ms": 0,
       "museumFramesIn1500ms": 0,
       "reducedHoverFrames": 0
@@ -24,20 +24,35 @@
     {
       "name": "integrated",
       "query": "",
-      "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)",
-      "kind": "discrete",
-      "tier": "high",
+      "adapter": "ANGLE (Intel, Intel(R) Graphics (0x00007D67) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "kind": "integrated",
+      "tier": "low",
       "forced": null,
-      "probeMs": 379.1,
+      "probeMs": 57.6,
       "pixelRatio": 1,
       "maxPixelRatio": 1,
-      "antialias": true,
+      "antialias": false,
       "idleFramesIn2s": 0,
-      "breathingFps": 180.33333333333334,
+      "breathingFps": 36,
       "breathingStopsAfterS": 6.1,
-      "motionFps": 178.3,
+      "motionFps": 60.6,
       "hiddenFramesIn1500ms": 0,
       "museumFramesIn1500ms": 0,
+      "hintCollapsedBox": {
+        "x": 1396.34375,
+        "y": 96,
+        "width": 28,
+        "height": 28
+      },
+      "hintZh": "正在使用集成显卡\n×\n已改用省电画质 · 如何改用独立显卡？\nIntel(R) Graphics\n\n浏览器正在用集成显卡绘制本页，已自动改用省电画质。若电脑有独立显卡（如 NVIDIA GeForce RTX），可让浏览器改用它：\n\nWindows：设置 → 系统 → 屏幕 → 显示卡，在“应用的自定义选项”中选择浏览器，将 GPU 首选项设为“高性能”，然后重启浏览器。\n或在 Chrome / Edge 地址栏打开下面的地址，把“Force High Performance GPU”设为“已启用”（Enabled）并重启浏览器（耗电会增加）： edge://flags/#force-high-performance-gpu",
+      "hintEn": "Running on integrated graphics\n×\nLighter mode is on · How to use the discrete GPU?\nIntel(R) Graphics\n\nYour browser is using integrated graphics, so a lighter mode is on. If this computer has a discrete GPU (such as an NVIDIA GeForce RTX), you can switch the browser to it:\n\nWindows: Settings → System → Display → Graphics. Under \"Custom options for apps\" pick your browser, set its GPU preference to \"High performance\", then restart the browser.\nOr open this address in Chrome / Edge, set \"Force High Performance GPU\" to Enabled and relaunch (uses more battery): edge://flags/#force-high-performance-gpu",
+      "hintLabelEn": "Graphics notice",
+      "hintMobileBox": {
+        "x": 346,
+        "y": 120,
+        "width": 28,
+        "height": 28
+      },
       "reducedHoverFrames": 0
     },
     {
@@ -47,14 +62,14 @@
       "kind": "integrated",
       "tier": "low",
       "forced": "integrated",
-      "probeMs": 406.9,
+      "probeMs": 366.4,
       "pixelRatio": 1,
       "maxPixelRatio": 1,
       "antialias": false,
       "idleFramesIn2s": 0,
       "breathingFps": 36,
       "breathingStopsAfterS": 6.1,
-      "motionFps": 60.6,
+      "motionFps": 59.1,
       "hiddenFramesIn1500ms": 0,
       "museumFramesIn1500ms": 0,
       "hintCollapsedBox": {
@@ -81,7 +96,7 @@
       "kind": "software",
       "tier": "minimal",
       "forced": "software",
-      "probeMs": 391.5,
+      "probeMs": 394.1,
       "pixelRatio": 1,
       "maxPixelRatio": 1,
       "antialias": false,
@@ -130,19 +145,19 @@
       "run": "discrete",
       "name": "breathing frame rate (cap high)",
       "ok": true,
-      "detail": 180
+      "detail": 180.3
     },
     {
       "run": "discrete",
       "name": "breathing fades and the loop stops",
       "ok": true,
-      "detail": 6.1
+      "detail": 6
     },
     {
       "run": "discrete",
       "name": "motion frame rate",
       "ok": true,
-      "detail": 178.3
+      "detail": 178.9
     },
     {
       "run": "discrete",
@@ -186,11 +201,11 @@
     {
       "run": "integrated",
       "name": "tier",
-      "ok": false,
+      "ok": true,
       "detail": {
-        "kind": "discrete",
-        "tier": "high",
-        "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+        "kind": "integrated",
+        "tier": "low",
+        "adapter": "ANGLE (Intel, Intel(R) Graphics (0x00007D67) Direct3D11 vs_5_0 ps_5_0, D3D11)"
       }
     },
     {
@@ -202,8 +217,8 @@
     {
       "run": "integrated",
       "name": "breathing frame rate (cap low)",
-      "ok": false,
-      "detail": 180.3
+      "ok": true,
+      "detail": 36
     },
     {
       "run": "integrated",
@@ -214,8 +229,8 @@
     {
       "run": "integrated",
       "name": "motion frame rate",
-      "ok": false,
-      "detail": 178.3
+      "ok": true,
+      "detail": 60.6
     },
     {
       "run": "integrated",
@@ -247,8 +262,60 @@
     {
       "run": "integrated",
       "name": "notice shown only where it helps",
-      "ok": false,
-      "detail": false
+      "ok": true,
+      "detail": true
+    },
+    {
+      "run": "integrated",
+      "name": "collapsed notice clears the selected story",
+      "ok": true,
+      "detail": {
+        "hint": {
+          "x": 1396.34375,
+          "y": 96,
+          "width": 28,
+          "height": 28
+        },
+        "selectionTop": 329.828125
+      }
+    },
+    {
+      "run": "integrated",
+      "name": "notice follows the language",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "run": "integrated",
+      "name": "notice hidden in the reader",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "run": "integrated",
+      "name": "Escape dismisses the notice",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "run": "integrated",
+      "name": "dismissal is remembered",
+      "ok": true,
+      "detail": "dismissed"
+    },
+    {
+      "run": "integrated",
+      "name": "notice fits a 390 px window below the categories",
+      "ok": true,
+      "detail": {
+        "box": {
+          "x": 346,
+          "y": 120,
+          "width": 28,
+          "height": 28
+        },
+        "categoriesBottom": 92
+      }
     },
     {
       "run": "integrated",
@@ -288,7 +355,7 @@
       "run": "fake-integrated",
       "name": "motion frame rate",
       "ok": true,
-      "detail": 60.6
+      "detail": 59.1
     },
     {
       "run": "fake-integrated",
@@ -508,6 +575,6 @@
     }
   ],
   "errors": [],
-  "finishedAt": "2026-12-12T08:22:08.281Z",
+  "finishedAt": "2026-12-12T08:33:46.663Z",
   "knownErrors": []
 }
