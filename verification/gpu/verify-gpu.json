@@ -1,6 +1,6 @@
 {
   "base": "http://127.0.0.1:4173/",
-  "startedAt": "2026-12-11T03:24:02.963Z",
+  "startedAt": "2026-12-12T08:19:24.910Z",
   "runs": [
     {
       "name": "discrete",
@@ -9,14 +9,14 @@
       "kind": "discrete",
       "tier": "high",
       "forced": null,
-      "probeMs": 396.4,
+      "probeMs": 418.7,
       "pixelRatio": 1,
       "maxPixelRatio": 1,
       "antialias": true,
       "idleFramesIn2s": 0,
-      "breathingFps": 170.33333333333334,
+      "breathingFps": 180,
       "breathingStopsAfterS": 6.1,
-      "motionFps": 168.3,
+      "motionFps": 178.3,
       "hiddenFramesIn1500ms": 0,
       "museumFramesIn1500ms": 0,
       "reducedHoverFrames": 0
@@ -28,14 +28,14 @@
       "kind": "discrete",
       "tier": "high",
       "forced": null,
-      "probeMs": 348.4,
+      "probeMs": 379.1,
       "pixelRatio": 1,
       "maxPixelRatio": 1,
       "antialias": true,
       "idleFramesIn2s": 0,
-      "breathingFps": 170.66666666666666,
+      "breathingFps": 180.33333333333334,
       "breathingStopsAfterS": 6.1,
-      "motionFps": 165.9,
+      "motionFps": 178.3,
       "hiddenFramesIn1500ms": 0,
       "museumFramesIn1500ms": 0,
       "reducedHoverFrames": 0
@@ -47,14 +47,14 @@
       "kind": "integrated",
       "tier": "low",
       "forced": "integrated",
-      "probeMs": 313.6,
+      "probeMs": 406.9,
       "pixelRatio": 1,
       "maxPixelRatio": 1,
       "antialias": false,
       "idleFramesIn2s": 0,
-      "breathingFps": 34.333333333333336,
+      "breathingFps": 36,
       "breathingStopsAfterS": 6.1,
-      "motionFps": 55.6,
+      "motionFps": 60.6,
       "hiddenFramesIn1500ms": 0,
       "museumFramesIn1500ms": 0,
       "hintCollapsedBox": {
@@ -81,14 +81,14 @@
       "kind": "software",
       "tier": "minimal",
       "forced": "software",
-      "probeMs": 210.8,
+      "probeMs": 391.5,
       "pixelRatio": 1,
       "maxPixelRatio": 1,
       "antialias": false,
       "idleFramesIn2s": 0,
       "breathingFps": 0,
       "breathingStopsAfterS": 0,
-      "motionFps": 33.6,
+      "motionFps": 35.9,
       "hiddenFramesIn1500ms": 0,
       "museumFramesIn1500ms": 0,
       "hintCollapsedBox": {
@@ -130,7 +130,7 @@
       "run": "discrete",
       "name": "breathing frame rate (cap high)",
       "ok": true,
-      "detail": 170.3
+      "detail": 180
     },
     {
       "run": "discrete",
@@ -142,7 +142,7 @@
       "run": "discrete",
       "name": "motion frame rate",
       "ok": true,
-      "detail": 168.3
+      "detail": 178.3
     },
     {
       "run": "discrete",
@@ -203,7 +203,7 @@
       "run": "integrated",
       "name": "breathing frame rate (cap low)",
       "ok": false,
-      "detail": 170.7
+      "detail": 180.3
     },
     {
       "run": "integrated",
@@ -215,7 +215,7 @@
       "run": "integrated",
       "name": "motion frame rate",
       "ok": false,
-      "detail": 165.9
+      "detail": 178.3
     },
     {
       "run": "integrated",
@@ -276,7 +276,7 @@
       "run": "fake-integrated",
       "name": "breathing frame rate (cap low)",
       "ok": true,
-      "detail": 34.3
+      "detail": 36
     },
     {
       "run": "fake-integrated",
@@ -288,7 +288,7 @@
       "run": "fake-integrated",
       "name": "motion frame rate",
       "ok": true,
-      "detail": 55.6
+      "detail": 60.6
     },
     {
       "run": "fake-integrated",
@@ -413,7 +413,7 @@
       "run": "fake-software",
       "name": "motion frame rate",
       "ok": true,
-      "detail": 33.6
+      "detail": 35.9
     },
     {
       "run": "fake-software",
@@ -508,6 +508,6 @@
     }
   ],
   "errors": [],
-  "finishedAt": "2026-12-11T03:26:51.672Z",
+  "finishedAt": "2026-12-12T08:22:08.281Z",
   "knownErrors": []
 }

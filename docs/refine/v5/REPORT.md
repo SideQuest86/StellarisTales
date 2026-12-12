@@ -154,7 +154,7 @@ ran on that same code.
 
 | Check | Command | Result |
 | --- | --- | --- |
-| Node tests | `node --test tests/*.test.mjs` | **159 passed, 0 failed** |
+| Node tests | `node --test tests/*.test.mjs` | **164 passed, 0 failed** (159 before the naming pass) |
 | Python tests | `python -m unittest discover -s tests -p test_*.py` | **45 passed** |
 | Content audit | `node scripts/audit-content.mjs --strict` | passed (exit 0) |
 | Guide audit | `node scripts/audit-guides.mjs --strict` | passed (exit 0) |
@@ -182,6 +182,11 @@ ran on that same code.
 | Layout sweep | `verify-layout-sweep.mjs` | passed, 0 page errors |
 | GPU | `verify-gpu.mjs` | 52 passed, 4 failed — all four in the "integrated" run, see below |
 | UI performance | `verify-ui-perf.mjs` (headed, RTX 5070 Laptop, ANGLE D3D11, 170 Hz) | every interaction p50 5.9 ms; see below |
+| Sample-name audit (new) | `node scripts/audit-sample-names.mjs` | passed: 0 empires named from two ready-made empires |
+
+**Rerun on the released v5.0.0 build** (2026-12-11/12, after the naming pass; `verification/v5/checks/summary.txt`): all 28 checks
+of the runner. 27 passed with the results above; GPU again 52 passed, 4 failed, the same four "integrated" checks that this
+laptop cannot run (below). UI performance: every interaction p50 5.6 ms; longest single frame 217 ms, on opening a story.
 
 Failures found and what was done:
 - **A real bug — `verify-all-docs`:** 35 documents showed nothing. One was real: `cyber.855` (Cybernetic incidents), a
@@ -211,9 +216,9 @@ Failures found and what was done:
   (2026-12-11), then copied into `RELEASE`.
 - Everything committed and pushed to `main` (last code commit `8276f9af`). **Archive CI on `main`: passing** (the workflow badge, read once at 7:55 PM PST after the push; recompile identical to the committed output, Node and Python tests, category audit, build and smoke in CI). The commit that adds this line changes only this report.
 - **Published as v5.0.0 on 2026-12-11** (`4c7ca580`, tag `v5.0.0`). Rerun on that build, after the naming pass: Node 164/0;
-  map-follow 505/0; reading-journey, progress, search (24) and reader-v4 passed (`verification/v5/checks/summary.txt`). The
-  museum, audio, layout, all-docs, GPU and performance suites were not rerun after it; their results are those of 2026-12-10.
-  Archive CI run 219 and the Pages deployment green; smoke against the live site 15/15.
+  map-follow 505/0; reading-journey, progress, search (24) and reader-v4 passed (`verification/v5/checks/summary.txt`). Archive CI run 219 and the Pages deployment green; smoke against the live site 15/15.
+- **Every other check rerun on the released build just after the release** (2026-12-11 11:56 PM to 2026-12-12 12:23 AM PST, step 6).
+  Archive CI run 221 (`aaf81a2a`) green; run 220 was cancelled by that newer push.
 
 ## Remaining risks
 

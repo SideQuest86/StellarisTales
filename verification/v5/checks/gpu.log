@@ -1,8 +1,8 @@
 ok   discrete               tier {"kind":"discrete","tier":"high","adapter":"ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"}
 ok   discrete               idle archive draws nothing 0
-ok   discrete               breathing frame rate (cap high) 170.3
+ok   discrete               breathing frame rate (cap high) 180
 ok   discrete               breathing fades and the loop stops 6.1
-ok   discrete               motion frame rate 168.3
+ok   discrete               motion frame rate 178.3
 ok   discrete               hidden page draws nothing {"frames":0,"pending":false}
 ok   discrete               visible again: the archive resumes null
 ok   discrete               covered by museum draws nothing 0
@@ -11,9 +11,9 @@ ok   discrete               notice shown only where it helps false
 ok   discrete               reduced motion: no breathing 0
 FAIL integrated             tier {"kind":"discrete","tier":"high","adapter":"ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"}
 ok   integrated             idle archive draws nothing 0
-FAIL integrated             breathing frame rate (cap low) 170.7
+FAIL integrated             breathing frame rate (cap low) 180.3
 ok   integrated             breathing fades and the loop stops 6.1
-FAIL integrated             motion frame rate 165.9
+FAIL integrated             motion frame rate 178.3
 ok   integrated             hidden page draws nothing {"frames":0,"pending":false}
 ok   integrated             visible again: the archive resumes null
 ok   integrated             covered by museum draws nothing 0
@@ -22,9 +22,9 @@ FAIL integrated             notice shown only where it helps false
 ok   integrated             reduced motion: no breathing 0
 ok   fake-integrated        tier {"kind":"integrated","tier":"low","adapter":"ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"}
 ok   fake-integrated        idle archive draws nothing 0
-ok   fake-integrated        breathing frame rate (cap low) 34.3
+ok   fake-integrated        breathing frame rate (cap low) 36
 ok   fake-integrated        breathing fades and the loop stops 6.1
-ok   fake-integrated        motion frame rate 55.6
+ok   fake-integrated        motion frame rate 60.6
 ok   fake-integrated        hidden page draws nothing {"frames":0,"pending":false}
 ok   fake-integrated        visible again: the archive resumes null
 ok   fake-integrated        covered by museum draws nothing 0
@@ -41,7 +41,7 @@ ok   fake-software          tier {"kind":"software","tier":"minimal","adapter":"
 ok   fake-software          idle archive draws nothing 0
 ok   fake-software          breathing frame rate (cap minimal) 0
 ok   fake-software          breathing fades and the loop stops 0
-ok   fake-software          motion frame rate 33.6
+ok   fake-software          motion frame rate 35.9
 ok   fake-software          hidden page draws nothing {"frames":0,"pending":false}
 ok   fake-software          visible again: the archive resumes null
 ok   fake-software          covered by museum draws nothing 0

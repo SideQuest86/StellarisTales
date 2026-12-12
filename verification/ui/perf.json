@@ -1,5 +1,5 @@
 {
-  "measuredAt": "2026-12-11T03:28:37.783Z",
+  "measuredAt": "2026-12-12T08:22:41.260Z",
   "headless": false,
   "requestedGpu": "discrete (--force-high-performance-gpu)",
   "url": "http://127.0.0.1:4173/",
@@ -12,7 +12,7 @@
       "tier": "high",
       "caveat": false,
       "forced": null,
-      "probeMs": 378.6,
+      "probeMs": 376,
       "settings": {
         "name": "high",
         "maxPixelRatio": 2,
@@ -42,10 +42,10 @@
       "name": "idle (reference)",
       "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)",
       "rafIntervalsMs": {
-        "frames": 257,
-        "p50": 5.9,
-        "p95": 6,
-        "max": 6,
+        "frames": 270,
+        "p50": 5.6,
+        "p95": 5.7,
+        "max": 5.8,
         "over60Hz": 0,
         "over170Hz": 0
       },
@@ -53,7 +53,7 @@
       "sceneFramesPerRaf": 0,
       "gpuMsPerSceneFrame": null,
       "sceneGpuMsTotal": 0,
-      "spanMs": 1512,
+      "spanMs": 1500,
       "pixelRatioAfter": 1,
       "visibleInstances": 116,
       "drawCalls": 5
@@ -62,23 +62,23 @@
       "name": "hover breathing",
       "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)",
       "rafIntervalsMs": {
-        "frames": 528,
-        "p50": 5.9,
-        "p95": 6,
-        "max": 6.1,
+        "frames": 555,
+        "p50": 5.6,
+        "p95": 5.6,
+        "max": 5.8,
         "over60Hz": 0,
         "over170Hz": 0
       },
-      "sceneFramesRendered": 523,
+      "sceneFramesRendered": 551,
       "sceneFramesPerRaf": 0.99,
       "gpuMsPerSceneFrame": {
-        "samples": 523,
-        "p50": 0.33,
-        "p95": 0.33,
-        "max": 0.364
+        "samples": 551,
+        "p50": 0.43,
+        "p95": 2.16,
+        "max": 2.902
       },
-      "sceneGpuMsTotal": 170.7,
-      "spanMs": 3106,
+      "sceneGpuMsTotal": 346.4,
+      "spanMs": 3083,
       "pixelRatioAfter": 1,
       "visibleInstances": 116,
       "drawCalls": 5
@@ -87,48 +87,48 @@
       "name": "archive keyboard scroll",
       "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)",
       "rafIntervalsMs": {
-        "frames": 495,
-        "p50": 5.9,
-        "p95": 6,
-        "max": 23.6,
+        "frames": 505,
+        "p50": 5.6,
+        "p95": 5.7,
+        "max": 22.3,
         "over60Hz": 0,
-        "over170Hz": 5
+        "over170Hz": 2
       },
-      "sceneFramesRendered": 495,
+      "sceneFramesRendered": 505,
       "sceneFramesPerRaf": 1,
       "gpuMsPerSceneFrame": {
-        "samples": 495,
-        "p50": 0.32,
-        "p95": 0.35,
-        "max": 4.049
+        "samples": 505,
+        "p50": 0.41,
+        "p95": 2.07,
+        "max": 2.811
       },
-      "sceneGpuMsTotal": 170.7,
-      "spanMs": 2965,
+      "sceneGpuMsTotal": 301.2,
+      "spanMs": 2828,
       "pixelRatioAfter": 1,
-      "visibleInstances": 116,
+      "visibleInstances": 115,
       "drawCalls": 5
     },
     {
       "name": "archive drag + momentum",
       "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)",
       "rafIntervalsMs": {
-        "frames": 409,
-        "p50": 5.9,
-        "p95": 6,
-        "max": 11.8,
+        "frames": 424,
+        "p50": 5.6,
+        "p95": 5.7,
+        "max": 5.8,
         "over60Hz": 0,
-        "over170Hz": 2
+        "over170Hz": 0
       },
-      "sceneFramesRendered": 409,
+      "sceneFramesRendered": 424,
       "sceneFramesPerRaf": 1,
       "gpuMsPerSceneFrame": {
-        "samples": 408,
-        "p50": 0.33,
-        "p95": 0.35,
-        "max": 2.162
+        "samples": 423,
+        "p50": 0.47,
+        "p95": 2.81,
+        "max": 3.497
       },
-      "sceneGpuMsTotal": 137.7,
-      "spanMs": 2418,
+      "sceneGpuMsTotal": 338.5,
+      "spanMs": 2355,
       "pixelRatioAfter": 1,
       "visibleInstances": 116,
       "drawCalls": 5
@@ -137,23 +137,23 @@
       "name": "open story",
       "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)",
       "rafIntervalsMs": {
-        "frames": 263,
-        "p50": 5.9,
-        "p95": 6,
-        "max": 135.4,
-        "over60Hz": 4,
-        "over170Hz": 11
+        "frames": 271,
+        "p50": 5.6,
+        "p95": 5.7,
+        "max": 216.6,
+        "over60Hz": 2,
+        "over170Hz": 9
       },
-      "sceneFramesRendered": 263,
+      "sceneFramesRendered": 271,
       "sceneFramesPerRaf": 1,
       "gpuMsPerSceneFrame": {
-        "samples": 263,
-        "p50": 0.5,
-        "p95": 4.35,
-        "max": 29.499
+        "samples": 270,
+        "p50": 0.88,
+        "p95": 4.06,
+        "max": 16.642
       },
-      "sceneGpuMsTotal": 286.5,
-      "spanMs": 1829,
+      "sceneGpuMsTotal": 391.9,
+      "spanMs": 1817,
       "pixelRatioAfter": 1,
       "visibleInstances": 104,
       "drawCalls": 5
@@ -162,47 +162,47 @@
       "name": "chapter change",
       "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)",
       "rafIntervalsMs": {
-        "frames": 201,
-        "p50": 5.9,
-        "p95": 11.8,
-        "max": 235.3,
-        "over60Hz": 3,
-        "over170Hz": 13
+        "frames": 262,
+        "p50": 5.6,
+        "p95": 5.7,
+        "max": 83.3,
+        "over60Hz": 1,
+        "over170Hz": 8
       },
-      "sceneFramesRendered": 201,
+      "sceneFramesRendered": 262,
       "sceneFramesPerRaf": 1,
       "gpuMsPerSceneFrame": {
-        "samples": 201,
-        "p50": 0.5,
-        "p95": 2.59,
-        "max": 251.645
+        "samples": 262,
+        "p50": 0.71,
+        "p95": 3.74,
+        "max": 10.506
       },
-      "sceneGpuMsTotal": 512.2,
-      "spanMs": 1606,
+      "sceneGpuMsTotal": 340.2,
+      "spanMs": 1600,
       "pixelRatioAfter": 1,
-      "visibleInstances": 103,
+      "visibleInstances": 104,
       "drawCalls": 5
     },
     {
       "name": "go back",
       "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)",
       "rafIntervalsMs": {
-        "frames": 222,
-        "p50": 5.9,
-        "p95": 11.9,
-        "max": 35.3,
+        "frames": 268,
+        "p50": 5.6,
+        "p95": 5.7,
+        "max": 38.8,
         "over60Hz": 1,
-        "over170Hz": 42
+        "over170Hz": 12
       },
-      "sceneFramesRendered": 222,
+      "sceneFramesRendered": 268,
       "sceneFramesPerRaf": 1,
       "gpuMsPerSceneFrame": {
-        "samples": 222,
-        "p50": 0.51,
-        "p95": 4.07,
-        "max": 18.193
+        "samples": 267,
+        "p50": 0.73,
+        "p95": 3.2,
+        "max": 18.985
       },
-      "sceneGpuMsTotal": 230.4,
+      "sceneGpuMsTotal": 342,
       "spanMs": 1606,
       "pixelRatioAfter": 1,
       "visibleInstances": 105,
@@ -212,23 +212,23 @@
       "name": "map pan + zoom",
       "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)",
       "rafIntervalsMs": {
-        "frames": 278,
-        "p50": 5.9,
-        "p95": 6,
-        "max": 6.1,
-        "over60Hz": 0,
-        "over170Hz": 0
+        "frames": 269,
+        "p50": 5.6,
+        "p95": 5.6,
+        "max": 61.1,
+        "over60Hz": 1,
+        "over170Hz": 2
       },
-      "sceneFramesRendered": 236,
-      "sceneFramesPerRaf": 0.85,
+      "sceneFramesRendered": 237,
+      "sceneFramesPerRaf": 0.88,
       "gpuMsPerSceneFrame": {
-        "samples": 234,
-        "p50": 0.49,
-        "p95": 1.37,
-        "max": 5.141
+        "samples": 235,
+        "p50": 0.69,
+        "p95": 2.98,
+        "max": 5.313
       },
-      "sceneGpuMsTotal": 161.3,
-      "spanMs": 1635,
+      "sceneGpuMsTotal": 253.7,
+      "spanMs": 1567,
       "pixelRatioAfter": 1,
       "visibleInstances": 104,
       "drawCalls": 5
@@ -237,25 +237,25 @@
       "name": "close story",
       "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)",
       "rafIntervalsMs": {
-        "frames": 311,
-        "p50": 5.9,
-        "p95": 6,
-        "max": 6.3,
+        "frames": 325,
+        "p50": 5.6,
+        "p95": 5.7,
+        "max": 11,
         "over60Hz": 0,
-        "over170Hz": 0
+        "over170Hz": 1
       },
-      "sceneFramesRendered": 310,
+      "sceneFramesRendered": 325,
       "sceneFramesPerRaf": 1,
       "gpuMsPerSceneFrame": {
-        "samples": 310,
-        "p50": 0.33,
-        "p95": 3.05,
-        "max": 4.491
+        "samples": 324,
+        "p50": 0.42,
+        "p95": 2.63,
+        "max": 6.371
       },
-      "sceneGpuMsTotal": 179.2,
-      "spanMs": 1829,
+      "sceneGpuMsTotal": 273.3,
+      "spanMs": 1811,
       "pixelRatioAfter": 1,
-      "visibleInstances": 117,
+      "visibleInstances": 116,
       "drawCalls": 5
     }
   ],

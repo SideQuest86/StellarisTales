@@ -1,11 +1,11 @@
 adapter: ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11) | timer query: true | dpr 1
-idle (reference)       {"frames":257,"p50":5.9,"p95":6,"max":6,"over60Hz":0,"over170Hz":0} gpu null
-hover breathing        {"frames":528,"p50":5.9,"p95":6,"max":6.1,"over60Hz":0,"over170Hz":0} gpu {"samples":523,"p50":0.33,"p95":0.33,"max":0.364}
-archive keyboard scroll {"frames":495,"p50":5.9,"p95":6,"max":23.6,"over60Hz":0,"over170Hz":5} gpu {"samples":495,"p50":0.32,"p95":0.35,"max":4.049}
-archive drag + momentum {"frames":409,"p50":5.9,"p95":6,"max":11.8,"over60Hz":0,"over170Hz":2} gpu {"samples":408,"p50":0.33,"p95":0.35,"max":2.162}
-open story             {"frames":263,"p50":5.9,"p95":6,"max":135.4,"over60Hz":4,"over170Hz":11} gpu {"samples":263,"p50":0.5,"p95":4.35,"max":29.499}
-chapter change         {"frames":201,"p50":5.9,"p95":11.8,"max":235.3,"over60Hz":3,"over170Hz":13} gpu {"samples":201,"p50":0.5,"p95":2.59,"max":251.645}
-go back                {"frames":222,"p50":5.9,"p95":11.9,"max":35.3,"over60Hz":1,"over170Hz":42} gpu {"samples":222,"p50":0.51,"p95":4.07,"max":18.193}
-map pan + zoom         {"frames":278,"p50":5.9,"p95":6,"max":6.1,"over60Hz":0,"over170Hz":0} gpu {"samples":234,"p50":0.49,"p95":1.37,"max":5.141}
-close story            {"frames":311,"p50":5.9,"p95":6,"max":6.3,"over60Hz":0,"over170Hz":0} gpu {"samples":310,"p50":0.33,"p95":3.05,"max":4.491}
+idle (reference)       {"frames":270,"p50":5.6,"p95":5.7,"max":5.8,"over60Hz":0,"over170Hz":0} gpu null
+hover breathing        {"frames":555,"p50":5.6,"p95":5.6,"max":5.8,"over60Hz":0,"over170Hz":0} gpu {"samples":551,"p50":0.43,"p95":2.16,"max":2.902}
+archive keyboard scroll {"frames":505,"p50":5.6,"p95":5.7,"max":22.3,"over60Hz":0,"over170Hz":2} gpu {"samples":505,"p50":0.41,"p95":2.07,"max":2.811}
+archive drag + momentum {"frames":424,"p50":5.6,"p95":5.7,"max":5.8,"over60Hz":0,"over170Hz":0} gpu {"samples":423,"p50":0.47,"p95":2.81,"max":3.497}
+open story             {"frames":271,"p50":5.6,"p95":5.7,"max":216.6,"over60Hz":2,"over170Hz":9} gpu {"samples":270,"p50":0.88,"p95":4.06,"max":16.642}
+chapter change         {"frames":262,"p50":5.6,"p95":5.7,"max":83.3,"over60Hz":1,"over170Hz":8} gpu {"samples":262,"p50":0.71,"p95":3.74,"max":10.506}
+go back                {"frames":268,"p50":5.6,"p95":5.7,"max":38.8,"over60Hz":1,"over170Hz":12} gpu {"samples":267,"p50":0.73,"p95":3.2,"max":18.985}
+map pan + zoom         {"frames":269,"p50":5.6,"p95":5.6,"max":61.1,"over60Hz":1,"over170Hz":2} gpu {"samples":235,"p50":0.69,"p95":2.98,"max":5.313}
+close story            {"frames":325,"p50":5.6,"p95":5.7,"max":11,"over60Hz":0,"over170Hz":1} gpu {"samples":324,"p50":0.42,"p95":2.63,"max":6.371}
 written verification/ui/perf.json
