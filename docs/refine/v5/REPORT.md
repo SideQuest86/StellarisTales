@@ -210,6 +210,10 @@ Failures found and what was done:
 - Release notes drafted in `docs/refine/v5/RELEASE-DRAFT.md`; held until the user said "publish"
   (2026-12-11), then copied into `RELEASE`.
 - Everything committed and pushed to `main` (last code commit `8276f9af`). **Archive CI on `main`: passing** (the workflow badge, read once at 7:55 PM PST after the push; recompile identical to the committed output, Node and Python tests, category audit, build and smoke in CI). The commit that adds this line changes only this report.
+- **Published as v5.0.0 on 2026-12-11** (`4c7ca580`, tag `v5.0.0`). Rerun on that build, after the naming pass: Node 164/0;
+  map-follow 505/0; reading-journey, progress, search (24) and reader-v4 passed (`verification/v5/checks/summary.txt`). The
+  museum, audio, layout, all-docs, GPU and performance suites were not rerun after it; their results are those of 2026-12-10.
+  Archive CI run 219 and the Pages deployment green; smoke against the live site 15/15.
 
 ## Remaining risks
 
